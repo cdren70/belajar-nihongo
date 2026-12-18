@@ -1,0 +1,1710 @@
+{
+  "bab": 3,
+  "judul": "Tempat dan Harga",
+  "level": "N5",
+  "ringkasan": "Pelajari kata tunjuk tempat (ここ・そこ・あそこ), bentuk sopannya (こちら・そちら・あちら), menanyakan lokasi, asal produk, dan harga barang.",
+  "kosakata": [
+    {
+      "id": "b3-v1",
+      "kana": "ここ",
+      "romaji": "koko",
+      "arti": "di sini",
+      "jenis": "Kata Tunjuk Tempat",
+      "pitch": 0
+    },
+    {
+      "id": "b3-v2",
+      "kana": "そこ",
+      "romaji": "soko",
+      "arti": "di situ",
+      "jenis": "Kata Tunjuk Tempat",
+      "pitch": 0
+    },
+    {
+      "id": "b3-v3",
+      "kana": "あそこ",
+      "romaji": "asoko",
+      "arti": "di sana",
+      "jenis": "Kata Tunjuk Tempat",
+      "pitch": 0
+    },
+    {
+      "id": "b3-v4",
+      "kana": "どこ",
+      "romaji": "doko",
+      "arti": "di mana",
+      "jenis": "Kata Tanya",
+      "pitch": 1
+    },
+    {
+      "id": "b3-v5",
+      "kana": "こちら",
+      "romaji": "kochira",
+      "arti": "sebelah sini (sopan)",
+      "jenis": "Kata Tunjuk Arah",
+      "pitch": 0
+    },
+    {
+      "id": "b3-v6",
+      "kana": "そちら",
+      "romaji": "sochira",
+      "arti": "sebelah situ (sopan)",
+      "jenis": "Kata Tunjuk Arah",
+      "pitch": 0
+    },
+    {
+      "id": "b3-v7",
+      "kana": "あちら",
+      "romaji": "achira",
+      "arti": "sebelah sana (sopan)",
+      "jenis": "Kata Tunjuk Arah",
+      "pitch": 0
+    },
+    {
+      "id": "b3-v8",
+      "kana": "どちら",
+      "romaji": "dochira",
+      "arti": "sebelah mana / mana (sopan)",
+      "jenis": "Kata Tanya",
+      "pitch": 1
+    },
+    {
+      "id": "b3-v9",
+      "kana": "きょうしつ",
+      "kanji": "教室",
+      "romaji": "kyoushitsu",
+      "arti": "ruang kelas",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b3-v10",
+      "kana": "しょくどう",
+      "kanji": "食堂",
+      "romaji": "shokudou",
+      "arti": "kantin / ruang makan",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b3-v11",
+      "kana": "じむしょ",
+      "kanji": "事務所",
+      "romaji": "jimusho",
+      "arti": "ruang kantor / tata usaha",
+      "jenis": "Kata Benda",
+      "pitch": 2
+    },
+    {
+      "id": "b3-v12",
+      "kana": "かいぎしつ",
+      "kanji": "会議室",
+      "romaji": "kaigishitsu",
+      "arti": "ruang rapat",
+      "jenis": "Kata Benda",
+      "pitch": 3
+    },
+    {
+      "id": "b3-v13",
+      "kana": "うけつけ",
+      "kanji": "受付",
+      "romaji": "uketsuke",
+      "arti": "meja resepsionis",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b3-v14",
+      "kana": "トイレ",
+      "romaji": "toire",
+      "arti": "toilet",
+      "jenis": "Kata Benda",
+      "catatan": "Bentuk lebih sopan adalah おてあらい (otearai).",
+      "pitch": 1
+    },
+    {
+      "id": "b3-v15",
+      "kana": "かいだん",
+      "kanji": "階段",
+      "romaji": "kaidan",
+      "arti": "tangga",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b3-v16",
+      "kana": "うりば",
+      "kanji": "売り場",
+      "romaji": "uriba",
+      "arti": "bagian penjualan / konter",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b3-v17",
+      "kana": "～かい",
+      "kanji": "～階",
+      "romaji": "~kai",
+      "arti": "lantai ...",
+      "jenis": "Akhiran",
+      "catatan": "Lantai 3 dibaca さんがい (sangai); lantai berapa: なんがい."
+    },
+    {
+      "id": "b3-v18",
+      "kana": "いくら",
+      "romaji": "ikura",
+      "arti": "berapa harganya",
+      "jenis": "Kata Tanya",
+      "pitch": 1
+    }
+  ],
+  "polaKalimat": [
+    {
+      "id": "b3-p1",
+      "pola": "ここ ／ そこ ／ あそこ は Tempat です",
+      "artiSingkat": "Di sini / Di situ / Di sana adalah ...",
+      "penjelasan": "Menyebutkan fungsi suatu tempat menggunakan kata tunjuk lokasi. Untuk kesan lebih sopan (misalnya kepada tamu atau pelanggan), gunakan こちら・そちら・あちら.",
+      "contoh": [
+        {
+          "id": "b3-p1-c1",
+          "plainJp": "ここはしょくどうです。",
+          "romaji": "Koko wa shokudou desu.",
+          "arti": "Di sini adalah kantin.",
+          "segments": [
+            {
+              "t": "ここ",
+              "role": "pattern",
+              "note": "Menunjuk lokasi tempat pembicara berada."
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "食堂",
+              "f": "しょくどう"
+            },
+            {
+              "t": "です",
+              "role": "pattern"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b3-p2",
+      "pola": "N (Benda / Orang / Tempat) は Tempat です",
+      "artiSingkat": "N berada di (Tempat)",
+      "penjelasan": "Menanyakan atau menyebutkan letak suatu tempat, benda, atau seseorang.",
+      "contoh": [
+        {
+          "id": "b3-p2-c1",
+          "plainJp": "おてあらいはどこですか。あそこです。",
+          "romaji": "Otearai wa doko desu ka. Asoko desu.",
+          "arti": "Di manakah toilet? Di sana.",
+          "segments": [
+            {
+              "t": "お手洗い",
+              "f": "おてあらい"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "どこ",
+              "role": "pattern",
+              "note": "Kata tanya lokasi ('di mana')."
+            },
+            {
+              "t": "ですか",
+              "role": "pattern"
+            },
+            {
+              "t": "。あそこです。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b3-p3",
+      "pola": "お国 ／ 会社 は どちらですか",
+      "artiSingkat": "Dari negara / perusahaan manakah Anda? (sopan)",
+      "penjelasan": "どちら selain berarti 'sebelah mana' juga dipakai secara sopan untuk menanyakan negara asal, sekolah, atau perusahaan tempat bekerja.",
+      "contoh": [
+        {
+          "id": "b3-p3-c1",
+          "plainJp": "おくにはどちらですか。インドネシアです。",
+          "romaji": "Okuni wa dochira desu ka. Indoneshia desu.",
+          "arti": "Anda berasal dari negara mana? Dari Indonesia.",
+          "segments": [
+            {
+              "t": "お"
+            },
+            {
+              "t": "国",
+              "f": "くに"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "どちら",
+              "role": "pattern",
+              "note": "Bentuk sopan untuk menanyakan asal/afiliasi."
+            },
+            {
+              "t": "ですか",
+              "role": "pattern"
+            },
+            {
+              "t": "。インドネシアです。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b3-p4",
+      "pola": "N₁ の N₂ (buatan/merek) · いくらですか",
+      "artiSingkat": "N₂ buatan N₁ · Berapa harganya?",
+      "penjelasan": "Partikel の juga menyatakan negara atau perusahaan pembuat suatu barang. Untuk menanyakan harga, gunakan いくらですか diikuti angka + えん (円 / Yen).",
+      "contoh": [
+        {
+          "id": "b3-p4-c1",
+          "plainJp": "このカメラはいくらですか。さんまんごせんえんです。",
+          "romaji": "Kono kamera wa ikura desu ka. Sanman-gosen-en desu.",
+          "arti": "Berapa harga kamera ini? 35.000 yen.",
+          "segments": [
+            {
+              "t": "このカメラ"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "いくら",
+              "role": "pattern",
+              "note": "Kata tanya harga barang."
+            },
+            {
+              "t": "ですか",
+              "role": "pattern"
+            },
+            {
+              "t": "。"
+            },
+            {
+              "t": "35,000円",
+              "f": "さんまんごせんえん"
+            },
+            {
+              "t": "です",
+              "role": "pattern"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohKalimat": [
+    {
+      "id": "b3-e1",
+      "plainJp": "うけつけはいっかいです。",
+      "romaji": "Uketsuke wa ikkai desu.",
+      "arti": "Meja resepsionis ada di lantai 1.",
+      "segments": [
+        {
+          "t": "受付",
+          "f": "うけつけ"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "1階",
+          "f": "いっかい"
+        },
+        {
+          "t": "です",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b3-e2",
+      "plainJp": "かいぎしつはなんがいですか。さんがいです。",
+      "romaji": "Kaigishitsu wa nangai desu ka. Sangai desu.",
+      "arti": "Ruang rapat ada di lantai berapa? Di lantai 3.",
+      "segments": [
+        {
+          "t": "会議室",
+          "f": "かいぎしつ"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "何階",
+          "f": "なんがい"
+        },
+        {
+          "t": "ですか",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "3階",
+          "f": "さんがい"
+        },
+        {
+          "t": "です",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b3-e3",
+      "plainJp": "エレベーターはあちらです。",
+      "romaji": "Erebeetaa wa achira desu.",
+      "arti": "Lift ada di sebelah sana.",
+      "segments": [
+        {
+          "t": "エレベーター"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "あちら",
+          "role": "pattern"
+        },
+        {
+          "t": "です",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b3-e4",
+      "plainJp": "それはどこのくつですか。イタリアのくつです。",
+      "romaji": "Sore wa doko no kutsu desu ka. Itaria no kutsu desu.",
+      "arti": "Itu sepatu buatan mana? Sepatu buatan Italia.",
+      "segments": [
+        {
+          "t": "それ"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "どこ"
+        },
+        {
+          "t": "の",
+          "role": "particle"
+        },
+        {
+          "t": "靴",
+          "f": "くつ"
+        },
+        {
+          "t": "ですか",
+          "role": "pattern"
+        },
+        {
+          "t": "。イタリア"
+        },
+        {
+          "t": "の",
+          "role": "particle"
+        },
+        {
+          "t": "靴",
+          "f": "くつ"
+        },
+        {
+          "t": "です",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b3-e5",
+      "plainJp": "このかばんはにほんのです。",
+      "romaji": "Kono kaban wa Nihon no desu.",
+      "arti": "Tas ini buatan Jepang.",
+      "segments": [
+        {
+          "t": "このかばん"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "日本",
+          "f": "にほん"
+        },
+        {
+          "t": "の",
+          "role": "particle"
+        },
+        {
+          "t": "です",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b3-e6",
+      "plainJp": "あのネクタイはよんせんはっぴゃくえんです。",
+      "romaji": "Ano nekutai wa yonsen-happyaku-en desu.",
+      "arti": "Dasi itu harganya 4.800 yen.",
+      "segments": [
+        {
+          "t": "あのネクタイ"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "4,800円",
+          "f": "よんせんはっぴゃくえん"
+        },
+        {
+          "t": "です",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    }
+  ],
+  "percakapan": {
+    "judul": "Berbelanja di Departemen Store",
+    "konteks": "Rina menanyakan lokasi konter tas dan harga sebuah tas buatan Jepang kepada penjaga toko.",
+    "baris": [
+      {
+        "id": "b3-k1",
+        "speaker": "Rina",
+        "peran": "Pembeli",
+        "side": "left",
+        "plainJp": "すみません、かばんうりばはどこですか。",
+        "romaji": "Sumimasen, kaban uriba wa doko desu ka.",
+        "arti": "Permisi, di manakah bagian penjualan tas?",
+        "segments": [
+          {
+            "t": "すみません、かばん"
+          },
+          {
+            "t": "売り場",
+            "f": "うりば"
+          },
+          {
+            "t": "は",
+            "role": "particle"
+          },
+          {
+            "t": "どこ",
+            "role": "pattern"
+          },
+          {
+            "t": "ですか",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b3-k2",
+        "speaker": "Staf Toko",
+        "peran": "Pelayan",
+        "side": "right",
+        "plainJp": "ちかいっかいでございます。エスカレーターはあちらです。",
+        "romaji": "Chika ikkai de gozaimasu. Esukareetaa wa achira desu.",
+        "arti": "Ada di lantai B1 (bawah tanah 1). Eskalator ada di sebelah sana.",
+        "segments": [
+          {
+            "t": "地下1階",
+            "f": "ちかいっかい"
+          },
+          {
+            "t": "でございます。エスカレーター"
+          },
+          {
+            "t": "は",
+            "role": "particle"
+          },
+          {
+            "t": "あちら",
+            "role": "pattern"
+          },
+          {
+            "t": "です",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b3-k3",
+        "speaker": "Rina",
+        "peran": "Pembeli",
+        "side": "left",
+        "plainJp": "すみません、そのくろいかばんをみせてください。",
+        "romaji": "Sumimasen, sono kuroi kaban o misete kudasai.",
+        "arti": "Permisi, tolong perlihatkan tas hitam itu.",
+        "segments": [
+          {
+            "t": "すみません、その"
+          },
+          {
+            "t": "黒",
+            "f": "くろ"
+          },
+          {
+            "t": "いかばんを"
+          },
+          {
+            "t": "見",
+            "f": "み"
+          },
+          {
+            "t": "せてください。"
+          }
+        ]
+      },
+      {
+        "id": "b3-k4",
+        "speaker": "Staf Toko",
+        "peran": "Pelayan",
+        "side": "right",
+        "plainJp": "はい、どうぞ。こちらはにほんのかばんです。",
+        "romaji": "Hai, douzo. Kochira wa Nihon no kaban desu.",
+        "arti": "Ya, silakan. Yang ini adalah tas buatan Jepang.",
+        "segments": [
+          {
+            "t": "はい、どうぞ。"
+          },
+          {
+            "t": "こちら",
+            "role": "pattern"
+          },
+          {
+            "t": "は",
+            "role": "particle"
+          },
+          {
+            "t": "日本",
+            "f": "にほん"
+          },
+          {
+            "t": "の",
+            "role": "particle"
+          },
+          {
+            "t": "かばん"
+          },
+          {
+            "t": "です",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b3-k5",
+        "speaker": "Rina",
+        "peran": "Pembeli",
+        "side": "left",
+        "plainJp": "いくらですか。",
+        "romaji": "Ikura desu ka.",
+        "arti": "Berapa harganya?",
+        "segments": [
+          {
+            "t": "いくら",
+            "role": "pattern"
+          },
+          {
+            "t": "ですか",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b3-k6",
+        "speaker": "Staf Toko",
+        "peran": "Pelayan",
+        "side": "right",
+        "plainJp": "はっせんごひゃくえんです。",
+        "romaji": "Hassen-gohyaku-en desu.",
+        "arti": "Harganya 8.500 yen.",
+        "segments": [
+          {
+            "t": "8,500円",
+            "f": "はっせんごひゃくえん"
+          },
+          {
+            "t": "です",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      }
+    ]
+  },
+  "kanji": [
+    {
+      "karakter": "国",
+      "arti": "negara",
+      "onyomi": [
+        "コク"
+      ],
+      "kunyomi": [
+        "くに"
+      ],
+      "goresan": 8,
+      "tips": "Permata berharga (玉) yang dijaga di dalam batas wilayah (囗).",
+      "contohKata": [
+        {
+          "kata": "お国",
+          "baca": "おくに",
+          "arti": "negara asal (sopan)"
+        },
+        {
+          "kata": "外国",
+          "baca": "がいこく",
+          "arti": "luar negeri"
+        }
+      ]
+    },
+    {
+      "karakter": "円",
+      "arti": "Yen / lingkaran",
+      "onyomi": [
+        "エン"
+      ],
+      "kunyomi": [
+        "まる（い）"
+      ],
+      "goresan": 4,
+      "tips": "Mata uang resmi Jepang, aslinya melambangkan bentuk koin bulat.",
+      "contohKata": [
+        {
+          "kata": "百円",
+          "baca": "ひゃくえん",
+          "arti": "100 yen"
+        },
+        {
+          "kata": "千円",
+          "baca": "せんえん",
+          "arti": "1.000 yen"
+        }
+      ]
+    },
+    {
+      "karakter": "百",
+      "arti": "seratus (100)",
+      "onyomi": [
+        "ヒャク"
+      ],
+      "kunyomi": [],
+      "goresan": 6,
+      "tips": "Garis 一 (satu) di atas kanji 白 (putih). Perhatikan perubahan bunyi: 300=さんびゃく, 600=ろっぴゃく, 800=はっぴゃく.",
+      "contohKata": [
+        {
+          "kata": "三百円",
+          "baca": "さんびゃくえん",
+          "arti": "300 yen"
+        },
+        {
+          "kata": "八百円",
+          "baca": "はっぴゃくえん",
+          "arti": "800 yen"
+        }
+      ]
+    },
+    {
+      "karakter": "千",
+      "arti": "seribu (1.000)",
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "ち"
+      ],
+      "goresan": 3,
+      "tips": "Seperti angka sepuluh (十) dengan tambahan topi miring di atasnya. Perhatikan: 3000=さんぜん, 8000=はっせん.",
+      "contohKata": [
+        {
+          "kata": "三千円",
+          "baca": "さんぜんえん",
+          "arti": "3.000 yen"
+        },
+        {
+          "kata": "八千円",
+          "baca": "はっせんえん",
+          "arti": "8.000 yen"
+        }
+      ]
+    },
+    {
+      "karakter": "万",
+      "arti": "sepuluh ribu (10.000)",
+      "onyomi": [
+        "マン",
+        "バン"
+      ],
+      "kunyomi": [],
+      "goresan": 3,
+      "tips": "Satuan hitung Jepang melompat setiap 4 nol (10.000 = いちまん), bukan setiap 3 nol.",
+      "contohKata": [
+        {
+          "kata": "一万円",
+          "baca": "いちまんえん",
+          "arti": "10.000 yen"
+        },
+        {
+          "kata": "三万円",
+          "baca": "さんまんえん",
+          "arti": "30.000 yen"
+        }
+      ]
+    }
+  ],
+  "kuis": [
+    {
+      "id": "b3-q1",
+      "type": "multiple_choice",
+      "prompt": "Kata tanya yang tepat untuk menanyakan harga sebuah barang adalah...",
+      "promptJp": "このとけいは（　）ですか。",
+      "options": [
+        "どこ",
+        "いくら",
+        "だれ",
+        "なんがい"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "いくらですか dipakai untuk menanyakan harga barang."
+    },
+    {
+      "id": "b3-q2",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana cara membaca yang benar untuk 'Lantai 3' (3階)?",
+      "options": [
+        "さんかい",
+        "さんがい",
+        "みっかい",
+        "さんっかい"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Lantai 3 dibaca さんがい (sangai) dan 'lantai berapa' dibaca なんがい (nangai)."
+    },
+    {
+      "id": "b3-q3",
+      "type": "multiple_choice",
+      "prompt": "Bentuk yang lebih sopan untuk bertanya asal negara seseorang adalah...",
+      "promptJp": "おくには（　）ですか。",
+      "options": [
+        "これ",
+        "どれ",
+        "どちら",
+        "いくら"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "どちら adalah bentuk sopan dari どこ, sering digunakan untuk menanyakan negara asal, kampus, atau perusahaan."
+    },
+    {
+      "id": "b3-q4",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana cara membaca harga 3.800 yen dalam bahasa Jepang?",
+      "options": [
+        "さんせんはちひゃくえん",
+        "さんぜんはっぴゃくえん",
+        "さんせんはっぴゃくえん",
+        "さんぜんはちびゃくえん"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "3.000 dibaca さんぜん dan 800 dibaca はっぴゃく, sehingga 3.800 yen = さんぜんはっぴゃくえん."
+    },
+    {
+      "id": "b3-q5",
+      "type": "multiple_choice",
+      "prompt": "Kata tunjuk tempat yang berarti 'di sini' (tempat pembicara berada) adalah...",
+      "options": [
+        "ここ",
+        "そこ",
+        "あそこ",
+        "どこ"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "ここ = di sini, そこ = di situ, あそこ = di sana."
+    },
+    {
+      "id": "b3-q6",
+      "type": "multiple_choice",
+      "prompt": "Bentuk sopan dari あそこ ('di sana') adalah...",
+      "options": [
+        "こちら",
+        "そちら",
+        "あちら",
+        "どちら"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "あちら adalah bentuk sopan dari あそこ ('sebelah sana')."
+    },
+    {
+      "id": "b3-q7",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata しょくどう (食堂)?",
+      "promptJp": "しょくどう",
+      "options": [
+        "Ruang kelas",
+        "Kantin / ruang makan",
+        "Ruang rapat",
+        "Meja resepsionis"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "食堂 (しょくどう) berarti kantin atau ruang makan."
+    },
+    {
+      "id": "b3-q8",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata かいぎしつ (会議室)?",
+      "promptJp": "かいぎしつ",
+      "options": [
+        "Ruang kantor",
+        "Ruang rapat",
+        "Tangga",
+        "Bagian penjualan"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "会議室 (かいぎしつ) berarti ruang rapat."
+    },
+    {
+      "id": "b3-q9",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata うけつけ (受付)?",
+      "promptJp": "うけつけ",
+      "options": [
+        "Meja resepsionis",
+        "Toilet",
+        "Lift",
+        "Ruang kelas"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "受付 (うけつけ) berarti meja resepsionis / bagian penerimaan tamu."
+    },
+    {
+      "id": "b3-q10",
+      "type": "multiple_choice",
+      "prompt": "Bentuk bahasa yang lebih sopan dari トイレ adalah...",
+      "options": [
+        "うりば",
+        "おてあらい",
+        "かいだん",
+        "じむしょ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "お手洗い (おてあらい) adalah sebutan sopan untuk toilet."
+    },
+    {
+      "id": "b3-q11",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana cara membaca 'Lantai 1' (1階)?",
+      "options": [
+        "いちかい",
+        "いっかい",
+        "いちがい",
+        "ひとかい"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "1階 mengalami bunyi rangkap dan dibaca いっかい (ikkai)."
+    },
+    {
+      "id": "b3-q12",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata かいだん (階段)?",
+      "promptJp": "かいだん",
+      "options": [
+        "Eskalator",
+        "Lift",
+        "Tangga",
+        "Lantai bawah tanah"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "階段 (かいだん) berarti tangga."
+    },
+    {
+      "id": "b3-q13",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata うりば (売り場)?",
+      "promptJp": "うりば",
+      "options": [
+        "Konter / bagian penjualan",
+        "Kasir",
+        "Gudang",
+        "Pintu masuk"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "売り場 (うりば) berarti bagian penjualan / konter barang tertentu di toko."
+    },
+    {
+      "id": "b3-q14",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana cara membaca harga 10.000 yen (1万円)?",
+      "options": [
+        "じゅうせんえん",
+        "いちまんえん",
+        "ひゃくせんえん",
+        "いちせんえん"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Dalam bahasa Jepang, 10.000 adalah satuan baru yaitu 一万 (いちまん)."
+    },
+    {
+      "id": "b3-q15",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana cara membaca harga 600 yen (600円)?",
+      "options": [
+        "ろくひゃくえん",
+        "ろくびゃくえん",
+        "ろっぴゃくえん",
+        "むっぴゃくえん"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "600 memiliki perubahan bunyi khusus menjadi ろっぴゃく (roppyaku)."
+    },
+    {
+      "id": "b3-q16",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana cara membaca harga 8.000 yen (8,000円)?",
+      "options": [
+        "はちせんえん",
+        "はっせんえん",
+        "はちぜんえん",
+        "はっぜんえん"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "8.000 mengalami asimilasi bunyi dan dibaca はっせん (hassen)."
+    },
+    {
+      "id": "b3-q17",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat 'Ini adalah sepatu buatan Italia':",
+      "promptJp": "これはイタリア（　）くつです。",
+      "options": [
+        "は",
+        "も",
+        "の",
+        "か"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Partikel の digunakan untuk menyatakan negara asal atau merek pembuat suatu barang."
+    },
+    {
+      "id": "b3-q18",
+      "type": "multiple_choice",
+      "prompt": "Apa arti Kanji 外国?",
+      "options": [
+        "Dalam negeri",
+        "Luar negeri",
+        "Ibu kota",
+        "Negara Jepang"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "外国 (がいこく) berarti luar negeri / negara asing."
+    },
+    {
+      "id": "b3-q19",
+      "type": "multiple_choice",
+      "prompt": "Apa arti Kanji 三百円?",
+      "options": [
+        "30 yen",
+        "300 yen",
+        "3.000 yen",
+        "30.000 yen"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "三百円 (さんびゃくえん) berarti 300 yen."
+    },
+    {
+      "id": "b3-q20",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata きょうしつ (教室)?",
+      "promptJp": "きょうしつ",
+      "options": [
+        "Ruang kelas",
+        "Perpustakaan",
+        "Ruang guru",
+        "Asrama"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "教室 (きょうしつ) berarti ruang kelas."
+    },
+    {
+      "id": "b3-q21",
+      "type": "multiple_choice",
+      "prompt": "Untuk bertanya 'Ruang rapat di lantai berapa?', kata tanya yang tepat adalah...",
+      "promptJp": "かいぎしつは（　）ですか。",
+      "options": [
+        "いくら",
+        "なんがい",
+        "だれ",
+        "なんさい"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "何階 (なんがい) dipakai untuk menanyakan lantai berapa."
+    },
+    {
+      "id": "b3-q22",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kalimat 'ちかいっかいです。'?",
+      "promptJp": "ちかいっかいです。",
+      "options": [
+        "Di lantai 1.",
+        "Di lantai bawah tanah 1 (B1).",
+        "Di sebelah tangga.",
+        "Di lantai 11."
+      ],
+      "correctIndex": 1,
+      "pembahasan": "地下1階 (ちかいっかい) berarti lantai bawah tanah 1 (Basement 1 / B1)."
+    },
+    {
+      "id": "b3-q23",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi kalimat: 'Kantin berada di lantai 2.'",
+      "tokens": [
+        "です",
+        "にかい",
+        "は",
+        "しょくどう"
+      ],
+      "correctOrder": [
+        "しょくどう",
+        "は",
+        "にかい",
+        "です"
+      ],
+      "pembahasan": "Pola lokasi: [Tempat: しょくどう] + は + [Lokasi: にかい] + です."
+    },
+    {
+      "id": "b3-q24",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi pertanyaan: 'Itu sepatu buatan mana?'",
+      "tokens": [
+        "ですか",
+        "くつ",
+        "の",
+        "どこ",
+        "は",
+        "それ"
+      ],
+      "correctOrder": [
+        "それ",
+        "は",
+        "どこ",
+        "の",
+        "くつ",
+        "ですか"
+      ],
+      "pembahasan": "どこのくつ berarti 'sepatu buatan mana'."
+    },
+    {
+      "id": "b3-q25",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi pertanyaan: 'Di manakah meja resepsionis?'",
+      "tokens": [
+        "ですか",
+        "どこ",
+        "は",
+        "うけつけ"
+      ],
+      "correctOrder": [
+        "うけつけ",
+        "は",
+        "どこ",
+        "ですか"
+      ],
+      "pembahasan": "Menanyakan lokasi: [Nama tempat は] + どこですか."
+    },
+    {
+      "id": "b3-q26",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi pertanyaan: 'Berapakah harga kamera ini?'",
+      "tokens": [
+        "ですか",
+        "いくら",
+        "は",
+        "カメラ",
+        "この"
+      ],
+      "correctOrder": [
+        "この",
+        "カメラ",
+        "は",
+        "いくら",
+        "ですか"
+      ],
+      "pembahasan": "このカメラは ('kamera ini') + いくらですか ('berapa harganya?')."
+    },
+    {
+      "id": "b3-q27",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi kalimat sopan: 'Lift ada di sebelah sana.'",
+      "tokens": [
+        "です",
+        "あちら",
+        "は",
+        "エレベーター"
+      ],
+      "correctOrder": [
+        "エレベーター",
+        "は",
+        "あちら",
+        "です"
+      ],
+      "pembahasan": "あちら adalah kata tunjuk arah/tempat sopan untuk 'sebelah sana'."
+    },
+    {
+      "id": "b3-q28",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi kalimat: 'Tas ini buatan Jepang.'",
+      "tokens": [
+        "です",
+        "の",
+        "にほん",
+        "は",
+        "かばん",
+        "この"
+      ],
+      "correctOrder": [
+        "この",
+        "かばん",
+        "は",
+        "にほん",
+        "の",
+        "です"
+      ],
+      "pembahasan": "にほんのです menyingkat にほんのかばんです ('buatan Jepang')."
+    },
+    {
+      "id": "b3-q29",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi pertanyaan sopan: 'Anda berasal dari negara mana?'",
+      "tokens": [
+        "ですか",
+        "どちら",
+        "は",
+        "おくに"
+      ],
+      "correctOrder": [
+        "おくに",
+        "は",
+        "どちら",
+        "ですか"
+      ],
+      "pembahasan": "お国はどちらですか adalah ungkapan sopan untuk menanyakan negara asal."
+    },
+    {
+      "id": "b3-q30",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi pertanyaan: 'Di manakah bagian penjualan tas?'",
+      "tokens": [
+        "ですか",
+        "どこ",
+        "は",
+        "かばんうりば"
+      ],
+      "correctOrder": [
+        "かばんうりば",
+        "は",
+        "どこ",
+        "ですか"
+      ],
+      "pembahasan": "かばんうりば ('bagian penjualan tas') + は どこですか."
+    },
+    {
+      "id": "b3-q31",
+      "type": "multiple_choice",
+      "prompt": "Bentuk lebih sopan dari ここ (di sini) adalah…",
+      "options": [
+        "こちら",
+        "そちら",
+        "あちら",
+        "どちら"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "こちら adalah bentuk sopan dari ここ (di sini / sebelah sini)."
+    },
+    {
+      "id": "b3-q32",
+      "type": "multiple_choice",
+      "prompt": "Bentuk lebih sopan dari どこ (di mana) yang juga dipakai menanyakan nama negara/perusahaan adalah…",
+      "options": [
+        "こちら",
+        "そちら",
+        "あちら",
+        "どちら"
+      ],
+      "correctIndex": 3,
+      "pembahasan": "どちら adalah bentuk sopan dari どこ, mis. おくには どちらですか (Asal negara Anda dari mana?)."
+    },
+    {
+      "id": "b3-q33",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca 'lantai 3' (3階) yang tepat adalah…",
+      "options": [
+        "さんかい",
+        "さんがい",
+        "みっかい",
+        "さんき"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "3階 mengalami rendaku (perubahan bunyi) sehingga dibaca さんがい."
+    },
+    {
+      "id": "b3-q34",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca 'lantai 1' (1階) yang tepat adalah…",
+      "options": [
+        "いちかい",
+        "いっかい",
+        "ひとがい",
+        "いがい"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "1階 dibaca いっかい."
+    },
+    {
+      "id": "b3-q35",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca 'lantai berapa?' (何階) yang tepat adalah…",
+      "options": [
+        "なんかい",
+        "なんがい",
+        "なにがい",
+        "いくがい"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "何階 dibaca なんがい (lantai berapa?)."
+    },
+    {
+      "id": "b3-q36",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca harga '300 yen' (300円) adalah…",
+      "options": [
+        "さんひゃくえん",
+        "さんびゃくえん",
+        "さんぴゃくえん",
+        "みひゃくえん"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "300 dibaca さんびゃく (perubahan h → b), jadi 300円 = さんびゃくえん."
+    },
+    {
+      "id": "b3-q37",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca harga '600 yen' (600円) adalah…",
+      "options": [
+        "ろくひゃくえん",
+        "ろっぴゃくえん",
+        "ろくびゃくえん",
+        "むひゃくえん"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "600 dibaca ろっぴゃく, jadi 600円 = ろっぴゃくえん."
+    },
+    {
+      "id": "b3-q38",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca harga '800 yen' (800円) adalah…",
+      "options": [
+        "はちひゃくえん",
+        "はっぴゃくえん",
+        "はちびゃくえん",
+        "やひゃくえん"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "800 dibaca はっぴゃく, jadi 800円 = はっぴゃくえん."
+    },
+    {
+      "id": "b3-q39",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca harga '3.000 yen' (3,000円) adalah…",
+      "options": [
+        "さんせんえん",
+        "さんぜんえん",
+        "さんびゃくえん",
+        "さんまんえん"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "3.000 mengalami rendaku menjadi さんぜん (さんぜんえん)."
+    },
+    {
+      "id": "b3-q40",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca harga '8.000 yen' (8,000円) adalah…",
+      "options": [
+        "はちせんえん",
+        "はっせんえん",
+        "はちぜんえん",
+        "はっぴゃくえん"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "8.000 dibaca はっせん (はっせんえん)."
+    },
+    {
+      "id": "b3-q41",
+      "type": "multiple_choice",
+      "prompt": "Nilai uang 'いちまんえん' (1万円) dalam angka adalah…",
+      "options": [
+        "1.000 yen",
+        "10.000 yen",
+        "100.000 yen",
+        "100 yen"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "1万 (いちまん) bernilai 10.000, jadi 1万円 = 10.000 yen."
+    },
+    {
+      "id": "b3-q42",
+      "type": "multiple_choice",
+      "prompt": "Dialog di toko — Pelanggan:「すみません、そのくつを（　）。」 (Tolong perlihatkan sepatu itu.)",
+      "options": [
+        "みせてください",
+        "いくらですか",
+        "どちらですか",
+        "ちがいます"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "みせてください berarti 'tolong perlihatkan' saat berbelanja di toko."
+    },
+    {
+      "id": "b3-q43",
+      "type": "multiple_choice",
+      "prompt": "Dialog di toko — Pelanggan memutuskan membeli:「じゃ、（　）ください。」 (Kalau begitu, saya beli ini.)",
+      "options": [
+        "これを",
+        "ここを",
+        "どこを",
+        "いくらを"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "これをください adalah ungkapan standar saat membeli barang yang ditunjuk ('Saya ambil yang ini')."
+    },
+    {
+      "id": "b3-q44",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda うりば（売り場）?",
+      "options": [
+        "ruang rapat",
+        "bagian / konter penjualan (di mal)",
+        "kantin",
+        "tangga darurat"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "うりば（売り場）berarti konter/bagian penjualan, mis. くつうりば = konter sepatu."
+    },
+    {
+      "id": "b3-q45",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda ちか（地下）?",
+      "options": [
+        "lantai atas",
+        "ruang bawah tanah / basement",
+        "pintu keluar",
+        "resepsionis"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "ちか（地下）berarti lantai bawah tanah (mis. ちかいっかい = lantai B1)."
+    },
+    {
+      "id": "b3-q46",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda うけつけ（受付）?",
+      "options": [
+        "meja resepsionis",
+        "ruang kelas",
+        "lift",
+        "kantor"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "うけつけ（受付）berarti resepsionis / meja penerima tamu."
+    },
+    {
+      "id": "b3-q47",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda かいだん（階段）?",
+      "options": [
+        "lift",
+        "eskalator",
+        "tangga",
+        "lobi"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "かいだん（階段）berarti tangga."
+    },
+    {
+      "id": "b3-q48",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda しょくどう（食堂）?",
+      "options": [
+        "kantin / ruang makan",
+        "ruang rapat",
+        "kamar tidur",
+        "toko sepatu"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "しょくどう（食堂）berarti kantin atau ruang makan."
+    },
+    {
+      "id": "b3-q49",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「かいしゃは どちらですか。」 Apa yang ditanyakan oleh A?",
+      "options": [
+        "Di mana kantinnya?",
+        "Apa nama perusahaan tempat Anda bekerja?",
+        "Berapa harga tas itu?",
+        "Siapa nama atasan Anda?"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "かいしゃは どちらですか adalah cara sopan menanyakan nama perusahaan atau instansi tempat seseorang bekerja."
+    },
+    {
+      "id": "b3-q50",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Anggur ini buatan mana?'",
+      "promptJp": "このワインは（　）ワインですか。",
+      "options": [
+        "どこの",
+        "だれの",
+        "なんの",
+        "いくらの"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "どこの + Kata Benda menanyakan asal negara atau produsen suatu barang."
+    },
+    {
+      "id": "b3-q51",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 会議室?",
+      "options": [
+        "きょうしつ",
+        "かいぎしつ",
+        "じむしょ",
+        "しょくどう"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "会議室 dibaca かいぎしつ (ruang rapat)."
+    },
+    {
+      "id": "b3-q52",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang SALAH secara tata bahasa?",
+      "options": [
+        "トイレは あそこです。",
+        "あそこは トイレです。",
+        "トイレは あれです。",
+        "おてあらいは あちらです。"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "あれ dipakai untuk benda, bukan tempat. Untuk lokasi toilet gunakan あそこ atau あちら."
+    },
+    {
+      "id": "b3-q53",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Toilet ada di lantai 2.'",
+      "tokens": [
+        "にかいです",
+        "トイレは",
+        "あちらの"
+      ],
+      "correctOrder": [
+        "トイレは",
+        "あちらの",
+        "にかいです"
+      ],
+      "pembahasan": "Topik (トイレは) + Keterangan lokasi (あちらの にかいです)."
+    },
+    {
+      "id": "b3-q54",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Asal negara Anda dari mana?' (sopan)",
+      "tokens": [
+        "どちらですか",
+        "おくには",
+        "すみません、"
+      ],
+      "correctOrder": [
+        "すみません、",
+        "おくには",
+        "どちらですか"
+      ],
+      "pembahasan": "Pembuka sopan (すみません、) + おくには + どちらですか."
+    },
+    {
+      "id": "b3-q55",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Konter sepatu ada di lantai bawah tanah 1.'",
+      "tokens": [
+        "ちかいっかいです",
+        "くつうりばは",
+        "すみません、"
+      ],
+      "correctOrder": [
+        "すみません、",
+        "くつうりばは",
+        "ちかいっかいです"
+      ],
+      "pembahasan": "すみません、 + くつうりばは + ちかいっかいです."
+    },
+    {
+      "id": "b3-q56",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Kamera ini buatan Jepang.'",
+      "tokens": [
+        "カメラです",
+        "にほんの",
+        "このカメラは"
+      ],
+      "correctOrder": [
+        "このカメラは",
+        "にほんの",
+        "カメラです"
+      ],
+      "pembahasan": "Topik (このカメラは) + Asal (にほんの) + カメラです."
+    },
+    {
+      "id": "b3-q57",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Berapa harga dasi itu?'",
+      "tokens": [
+        "いくらですか",
+        "ネクタイは",
+        "その"
+      ],
+      "correctOrder": [
+        "その",
+        "ネクタイは",
+        "いくらですか"
+      ],
+      "pembahasan": "その + ネクタイは + いくらですか."
+    },
+    {
+      "id": "b3-q58",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tolong perlihatkan jam tangan itu.'",
+      "tokens": [
+        "みせてください",
+        "とけいを",
+        "その"
+      ],
+      "correctOrder": [
+        "その",
+        "とけいを",
+        "みせてください"
+      ],
+      "pembahasan": "その + とけいを + みせてください."
+    },
+    {
+      "id": "b3-q59",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Ruang rapat ada di lantai 3.'",
+      "tokens": [
+        "さんがいです",
+        "かいぎしつは",
+        "こちらの"
+      ],
+      "correctOrder": [
+        "かいぎしつは",
+        "こちらの",
+        "さんがいです"
+      ],
+      "pembahasan": "Topik (かいぎしつは) + こちらの + さんがいです."
+    },
+    {
+      "id": "b3-q60",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Kalau begitu, saya beli yang ini.'",
+      "tokens": [
+        "ください",
+        "これを",
+        "じゃ、"
+      ],
+      "correctOrder": [
+        "じゃ、",
+        "これを",
+        "ください"
+      ],
+      "pembahasan": "Ungkapan belanja standar: じゃ、これを ください."
+    }
+  ],
+  "ringkasanCepat": [
+    {
+      "judul": "Kata Tunjuk Tempat",
+      "rumus": "ここ (sini) ・ そこ (situ) ・ あそこ (sana)",
+      "tips": "Bentuk lebih sopannya: こちら ・ そちら ・ あちら (juga dipakai untuk arah & perusahaan)."
+    },
+    {
+      "judul": "Lokasi Tempat",
+      "rumus": "Tempat は ここ／そこ／あそこ です",
+      "tips": "Contoh: トイレは あそこです (Toilet ada di sana)."
+    },
+    {
+      "judul": "Asal Produk / Negara",
+      "rumus": "Benda は Negara／Perusahaan の Benda です",
+      "tips": "Contoh: これは にほんの くるまです (Ini mobil buatan Jepang)."
+    },
+    {
+      "judul": "Menanyakan Harga (いくら)",
+      "rumus": "Benda は いくらですか",
+      "tips": "Contoh: このネクタイは いくらですか → 3,500えんです."
+    }
+  ]
+}

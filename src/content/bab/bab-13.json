@@ -1,0 +1,1846 @@
+{
+  "bab": 13,
+  "judul": "Keinginan dan Tujuan Pergi",
+  "level": "N5",
+  "ringkasan": "Pelajari cara menyatakan keinginan memiliki benda (～が ほしいです), keinginan melakukan aksi (～たいです), tujuan pergi/datang/pulang (～に 行きます), serta kata tak tentu なにか dan どこか.",
+  "ringkasanCepat": [
+    {
+      "judul": "Ingin Benda (ほしいです)",
+      "rumus": "Benda + が + ほしいです ／ ほしくないです",
+      "tips": "ほしい adalah Kata Sifat い dan wajib memakai partikel が. Dipakai untuk keinginan diri sendiri atau bertanya ke lawan bicara."
+    },
+    {
+      "judul": "Ingin Melakukan Aksi (～たいです)",
+      "rumus": "Kata Kerja (buang ～ます) + たいです ／ たくないです",
+      "tips": "Contoh: 食べます → 食べたいです (ingin makan). Berubah seperti Kata Sifat い! Partikel を boleh diganti が."
+    },
+    {
+      "judul": "Tujuan Pergi / Datang (～に 行きます)",
+      "rumus": "Tempat へ + [Akar V-ます / KB Aksi] + に + 行きます／来ます／帰ります",
+      "tips": "Contoh: デパートへ くつを 買いに 行きます (Pergi ke mal untuk membeli sepatu)."
+    },
+    {
+      "judul": "Sesuatu & Suatu Tempat (なにか・どこか)",
+      "rumus": "なにか 飲みたいです  |  どこか 行きたいです",
+      "tips": "Setelah なにか / どこか, partikel を dan へ umumnya dihilangkan (langsung なにか 食べますか)."
+    }
+  ],
+  "kosakata": [
+    {
+      "id": "b13-v1",
+      "kana": "あそびます",
+      "kanji": "遊びます",
+      "romaji": "asobimasu",
+      "arti": "bermain / jalan-jalan",
+      "jenis": "Kata Kerja",
+      "pitch": 4
+    },
+    {
+      "id": "b13-v2",
+      "kana": "およぎます",
+      "kanji": "泳ぎます",
+      "romaji": "oyogimasu",
+      "arti": "berenang",
+      "jenis": "Kata Kerja",
+      "pitch": 4
+    },
+    {
+      "id": "b13-v3",
+      "kana": "むかえます",
+      "kanji": "迎えます",
+      "romaji": "mukaemasu",
+      "arti": "menjemput / menyambut",
+      "jenis": "Kata Kerja",
+      "pitch": 4
+    },
+    {
+      "id": "b13-v4",
+      "kana": "つかれます",
+      "kanji": "疲れます",
+      "romaji": "tsukaremasu",
+      "arti": "lelah / capek",
+      "jenis": "Kata Kerja",
+      "pitch": 4
+    },
+    {
+      "id": "b13-v5",
+      "kana": "けっこんします",
+      "kanji": "結婚します",
+      "romaji": "kekkon shimasu",
+      "arti": "menikah",
+      "jenis": "Kata Kerja",
+      "pitch": 5
+    },
+    {
+      "id": "b13-v6",
+      "kana": "かいものします",
+      "kanji": "買い物します",
+      "romaji": "kaimono shimasu",
+      "arti": "berbelanja",
+      "jenis": "Kata Kerja",
+      "pitch": 5
+    },
+    {
+      "id": "b13-v7",
+      "kana": "しょくじします",
+      "kanji": "食事します",
+      "romaji": "shokuji shimasu",
+      "arti": "bersantap / makan bersama",
+      "jenis": "Kata Kerja",
+      "pitch": 5
+    },
+    {
+      "id": "b13-v8",
+      "kana": "さんぽします",
+      "kanji": "散歩します",
+      "romaji": "sanpo shimasu",
+      "arti": "jalan-jalan santai",
+      "jenis": "Kata Kerja",
+      "catatan": "Tempat berjalan-jalan memakai partikel を: こうえんを さんぽします.",
+      "pitch": 5
+    },
+    {
+      "id": "b13-v9",
+      "kana": "ほしい",
+      "kanji": "欲しい",
+      "romaji": "hoshii",
+      "arti": "ingin (memiliki benda)",
+      "jenis": "Kata Sifat い",
+      "pitch": 2
+    },
+    {
+      "id": "b13-v10",
+      "kana": "たいへん",
+      "kanji": "大変",
+      "romaji": "taihen",
+      "arti": "berat / susah / sangat",
+      "jenis": "Kata Sifat な",
+      "pitch": 0
+    },
+    {
+      "id": "b13-v11",
+      "kana": "ひろい",
+      "kanji": "広い",
+      "romaji": "hiroi",
+      "arti": "luas",
+      "jenis": "Kata Sifat い",
+      "pitch": 2
+    },
+    {
+      "id": "b13-v12",
+      "kana": "せまい",
+      "kanji": "狭い",
+      "romaji": "semai",
+      "arti": "sempit",
+      "jenis": "Kata Sifat い",
+      "pitch": 2
+    },
+    {
+      "id": "b13-v13",
+      "kana": "プール",
+      "romaji": "puuru",
+      "arti": "kolam renang",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b13-v14",
+      "kana": "かわ",
+      "kanji": "川",
+      "romaji": "kawa",
+      "arti": "sungai",
+      "jenis": "Kata Benda",
+      "pitch": 2
+    },
+    {
+      "id": "b13-v15",
+      "kana": "びじゅつかん",
+      "kanji": "美術館",
+      "romaji": "bijutsukan",
+      "arti": "museum seni",
+      "jenis": "Kata Benda",
+      "pitch": 3
+    },
+    {
+      "id": "b13-v16",
+      "kana": "のどがかわきました",
+      "romaji": "nodo ga kawakimashita",
+      "arti": "haus (tenggorokan kering)",
+      "jenis": "Ungkapan",
+      "pitch": 4
+    },
+    {
+      "id": "b13-v17",
+      "kana": "おなかがすきました",
+      "romaji": "onaka ga sukimashita",
+      "arti": "lapar (perut kosong)",
+      "jenis": "Ungkapan",
+      "pitch": 4
+    },
+    {
+      "id": "b13-v18",
+      "kana": "なにか",
+      "kanji": "何か",
+      "romaji": "nanika",
+      "arti": "sesuatu",
+      "jenis": "Kata Ganti",
+      "pitch": 1
+    }
+  ],
+  "polaKalimat": [
+    {
+      "id": "b13-p1",
+      "pola": "Kata Benda + が + ほしいです",
+      "artiSingkat": "Saya ingin (benda)",
+      "penjelasan": "Digunakan untuk menyatakan keinginan memiliki benda atau hal tertentu (bukan tindakan). ほしい adalah Kata Sifat い sehingga negatifnya ほしくないです dan lampaunya ほしかったです.",
+      "catatan": "Tidak digunakan untuk menebak keinginan orang ketiga secara langsung; pakai untuk diri sendiri atau bertanya ke teman dekat.",
+      "contoh": [
+        {
+          "id": "b13-p1-c1",
+          "plainJp": "わたしはあたらしいパソコンがほしいです。",
+          "romaji": "Watashi wa atarashii pasokon ga hoshii desu.",
+          "arti": "Saya ingin laptop baru.",
+          "segments": [
+            {
+              "t": "私",
+              "f": "わたし"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "新",
+              "f": "あたら"
+            },
+            {
+              "t": "しいパソコン"
+            },
+            {
+              "t": "が",
+              "role": "particle",
+              "note": "Benda yang diinginkan ditandai が."
+            },
+            {
+              "t": "欲",
+              "f": "ほ"
+            },
+            {
+              "t": "しいです",
+              "role": "pattern"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b13-p2",
+      "pola": "Kata Kerja (akar ～ます) + たいです",
+      "artiSingkat": "Saya ingin melakukan (aksi)",
+      "penjelasan": "Buang akhiran ～ます lalu tambahkan たいです. Bentuk ～たい berubah persis seperti Kata Sifat い (negatif: ～たくないです, lampau: ～たかったです).",
+      "catatan": "Partikel objek を boleh diubah menjadi が (みずを のみたいです / みずが のみたいです), namun partikel lain (へ, で, に) TIDAK berubah.",
+      "contoh": [
+        {
+          "id": "b13-p2-c1",
+          "plainJp": "らいねんほっかいどうへいきたいです。",
+          "romaji": "Rainen Hokkaidou e ikitai desu.",
+          "arti": "Tahun depan saya ingin pergi ke Hokkaido.",
+          "segments": [
+            {
+              "t": "来年",
+              "f": "らいねん"
+            },
+            {
+              "t": "北海道",
+              "f": "ほっかいどう"
+            },
+            {
+              "t": "へ",
+              "role": "particle"
+            },
+            {
+              "t": "行",
+              "f": "い"
+            },
+            {
+              "t": "きたいです",
+              "role": "pattern",
+              "note": "行きます → 行きたいです ('ingin pergi')."
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b13-p3",
+      "pola": "Tempat へ + [Akar V-ます / KB Aksi] + に + 行きます／来ます／帰ります",
+      "artiSingkat": "Pergi / datang / pulang ke (Tempat) untuk (tujuan)",
+      "penjelasan": "Partikel に di depan kata kerja perpindahan menandai maksud atau tujuan perjalanan. Bisa diisi akar kata kerja (買いに, 見に) atau kata benda aktivitas (買い物に, 食事に, 勉強に).",
+      "catatan": "Kata benda aktivitas dari kata kerja します cukup dibuang します-nya: かいものします → かいものに いきます.",
+      "contoh": [
+        {
+          "id": "b13-p3-c1",
+          "plainJp": "にほんへにほんごのべんきょうにきました。",
+          "romaji": "Nihon e Nihongo no benkyou ni kimashita.",
+          "arti": "Saya datang ke Jepang untuk belajar bahasa Jepang.",
+          "segments": [
+            {
+              "t": "日本",
+              "f": "にほん"
+            },
+            {
+              "t": "へ",
+              "role": "particle"
+            },
+            {
+              "t": "日本語",
+              "f": "にほんご"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "勉強",
+              "f": "べんきょう"
+            },
+            {
+              "t": "に",
+              "role": "pattern",
+              "note": "Penanda tujuan kedatangan ('untuk belajar')."
+            },
+            {
+              "t": "来",
+              "f": "き"
+            },
+            {
+              "t": "ました",
+              "role": "verb"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b13-p4",
+      "pola": "なにか（sesuatu） ／ どこか（suatu tempat）",
+      "artiSingkat": "Menyatakan benda atau tempat yang belum ditentukan",
+      "penjelasan": "Menambahkan か di belakang kata tanya (なに → なにか, どこ → どこか) membentuk makna 'sesuatu' atau 'suatu tempat'.",
+      "catatan": "Partikel を dan へ biasanya tidak perlu ditulis setelah なにか / どこか.",
+      "contoh": [
+        {
+          "id": "b13-p4-c1",
+          "plainJp": "のどがかわきましたから、なにかのみたいです。",
+          "romaji": "Nodo ga kawakimashita kara, nanika nomitai desu.",
+          "arti": "Karena haus, saya ingin minum sesuatu.",
+          "segments": [
+            {
+              "t": "のどがかわきましたから、"
+            },
+            {
+              "t": "何",
+              "f": "なに"
+            },
+            {
+              "t": "か",
+              "role": "pattern",
+              "note": "Berarti 'sesuatu' (tanpa partikel を)."
+            },
+            {
+              "t": "飲",
+              "f": "の"
+            },
+            {
+              "t": "みたいです",
+              "role": "pattern"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohKalimat": [
+    {
+      "id": "b13-e1",
+      "plainJp": "いまなにがいちばんほしいですか。じかんがほしいです。",
+      "romaji": "Ima nani ga ichiban hoshii desu ka. Jikan ga hoshii desu.",
+      "arti": "Sekarang apa yang paling Anda inginkan? Saya ingin waktu.",
+      "segments": [
+        {
+          "t": "今",
+          "f": "いま"
+        },
+        {
+          "t": "何",
+          "f": "なに"
+        },
+        {
+          "t": "が",
+          "role": "particle"
+        },
+        {
+          "t": "一番",
+          "f": "いちばん"
+        },
+        {
+          "t": "欲",
+          "f": "ほ"
+        },
+        {
+          "t": "しいですか。"
+        },
+        {
+          "t": "時間",
+          "f": "じかん"
+        },
+        {
+          "t": "が",
+          "role": "particle"
+        },
+        {
+          "t": "欲",
+          "f": "ほ"
+        },
+        {
+          "t": "しいです",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b13-e2",
+      "plainJp": "おなかがすきましたから、なにかたべたいです。",
+      "romaji": "Onaka ga sukimashita kara, nanika tabetai desu.",
+      "arti": "Karena lapar, saya ingin makan sesuatu.",
+      "segments": [
+        {
+          "t": "おなかがすきました"
+        },
+        {
+          "t": "から",
+          "role": "particle"
+        },
+        {
+          "t": "、"
+        },
+        {
+          "t": "何",
+          "f": "なに"
+        },
+        {
+          "t": "か",
+          "role": "pattern"
+        },
+        {
+          "t": "食",
+          "f": "た"
+        },
+        {
+          "t": "べたいです",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b13-e3",
+      "plainJp": "きょうはつかれましたから、どこへもいきたくないです。",
+      "romaji": "Kyou wa tsukaremashita kara, doko e mo ikitakunai desu.",
+      "arti": "Karena hari ini lelah, saya tidak ingin pergi ke mana-mana.",
+      "segments": [
+        {
+          "t": "今日",
+          "f": "きょう"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "疲",
+          "f": "つか"
+        },
+        {
+          "t": "れましたから、どこへも"
+        },
+        {
+          "t": "行",
+          "f": "い"
+        },
+        {
+          "t": "きたくないです",
+          "role": "pattern",
+          "note": "Negatif dari 行きたいです."
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b13-e4",
+      "plainJp": "デパートへくつをかいにいきます。",
+      "romaji": "Depaato e kutsu o kai ni ikimasu.",
+      "arti": "Saya pergi ke department store untuk membeli sepatu.",
+      "segments": [
+        {
+          "t": "デパート"
+        },
+        {
+          "t": "へ",
+          "role": "particle"
+        },
+        {
+          "t": "くつを"
+        },
+        {
+          "t": "買",
+          "f": "か"
+        },
+        {
+          "t": "いに",
+          "role": "pattern",
+          "note": "買います → 買いに ('untuk membeli')."
+        },
+        {
+          "t": "行",
+          "f": "い"
+        },
+        {
+          "t": "きます",
+          "role": "verb"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b13-e5",
+      "plainJp": "びじゅつかんへえをみにいきました。",
+      "romaji": "Bijutsukan e e o mi ni ikimashita.",
+      "arti": "Saya pergi ke museum seni untuk melihat lukisan.",
+      "segments": [
+        {
+          "t": "美術館",
+          "f": "びじゅつかん"
+        },
+        {
+          "t": "へ",
+          "role": "particle"
+        },
+        {
+          "t": "絵",
+          "f": "え"
+        },
+        {
+          "t": "を",
+          "role": "particle"
+        },
+        {
+          "t": "見",
+          "f": "み"
+        },
+        {
+          "t": "に",
+          "role": "pattern"
+        },
+        {
+          "t": "行",
+          "f": "い"
+        },
+        {
+          "t": "きました",
+          "role": "verb"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b13-e6",
+      "plainJp": "くうこうへともだちをむかえにいきます。",
+      "romaji": "Kuukou e tomodachi o mukae ni ikimasu.",
+      "arti": "Saya pergi ke bandara untuk menjemput teman.",
+      "segments": [
+        {
+          "t": "空港",
+          "f": "くうこう"
+        },
+        {
+          "t": "へ",
+          "role": "particle"
+        },
+        {
+          "t": "友達",
+          "f": "ともだち"
+        },
+        {
+          "t": "を",
+          "role": "particle"
+        },
+        {
+          "t": "迎",
+          "f": "むか"
+        },
+        {
+          "t": "えに",
+          "role": "pattern"
+        },
+        {
+          "t": "行",
+          "f": "い"
+        },
+        {
+          "t": "きます",
+          "role": "verb"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    }
+  ],
+  "percakapan": {
+    "judul": "Rencana Akhir Pekan & Makan Siang",
+    "konteks": "Yuki dan Yamada mengobrol saat waktu istirahat siang mengenai rencana liburan.",
+    "baris": [
+      {
+        "id": "b13-k1",
+        "speaker": "Yamada",
+        "peran": "Rekan Kerja",
+        "side": "left",
+        "plainJp": "ゆきさん、おなかがすきましたね。なにかたべにいきませんか。",
+        "romaji": "Yuki-san, onaka ga sukimashita ne. Nanika tabe ni ikimasen ka.",
+        "arti": "Yuki, perut sudah lapar ya. Maukah pergi makan sesuatu?",
+        "segments": [
+          {
+            "t": "ゆきさん、おなかがすきましたね。"
+          },
+          {
+            "t": "何",
+            "f": "なに"
+          },
+          {
+            "t": "か",
+            "role": "pattern"
+          },
+          {
+            "t": "食",
+            "f": "た"
+          },
+          {
+            "t": "べに",
+            "role": "pattern"
+          },
+          {
+            "t": "行",
+            "f": "い"
+          },
+          {
+            "t": "きませんか。"
+          }
+        ]
+      },
+      {
+        "id": "b13-k2",
+        "speaker": "Yuki",
+        "peran": "Rekan Kerja",
+        "side": "right",
+        "plainJp": "いいですね。わたしはあたたかいラーメンがたべたいです。",
+        "romaji": "Ii desu ne. Watashi wa atatakai raamen ga tabetai desu.",
+        "arti": "Ide bagus. Saya ingin makan ramen yang hangat.",
+        "segments": [
+          {
+            "t": "いいですね。私",
+            "f": "わたし"
+          },
+          {
+            "t": "は"
+          },
+          {
+            "t": "暖",
+            "f": "あたた"
+          },
+          {
+            "t": "かいラーメン"
+          },
+          {
+            "t": "が",
+            "role": "particle"
+          },
+          {
+            "t": "食",
+            "f": "た"
+          },
+          {
+            "t": "べたいです",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b13-k3",
+        "speaker": "Yamada",
+        "peran": "Rekan Kerja",
+        "side": "left",
+        "plainJp": "わかりました。えきのちかくのラーメンやへいきましょう。",
+        "romaji": "Wakarimashita. Eki no chikaku no raamenya e ikimashou.",
+        "arti": "Baiklah. Ayo pergi ke kedai ramen dekat stasiun.",
+        "segments": [
+          {
+            "t": "わかりました。"
+          },
+          {
+            "t": "駅",
+            "f": "えき"
+          },
+          {
+            "t": "の"
+          },
+          {
+            "t": "近",
+            "f": "ちか"
+          },
+          {
+            "t": "くのラーメン屋へ"
+          },
+          {
+            "t": "行",
+            "f": "い"
+          },
+          {
+            "t": "きましょう。"
+          }
+        ]
+      },
+      {
+        "id": "b13-k4",
+        "speaker": "Yuki",
+        "peran": "Rekan Kerja",
+        "side": "right",
+        "plainJp": "ところで、やまださんはなつやすみにどこかへいきたいですか。",
+        "romaji": "Tokorode, Yamada-san wa natsuyasumi ni dokoka e ikitai desu ka.",
+        "arti": "Ngomong-ngomong, liburan musim panas nanti Yamada ingin pergi ke suatu tempat?",
+        "segments": [
+          {
+            "t": "ところで、"
+          },
+          {
+            "t": "山田",
+            "f": "やまだ"
+          },
+          {
+            "t": "さんは"
+          },
+          {
+            "t": "夏休",
+            "f": "なつやす"
+          },
+          {
+            "t": "みにどこかへ"
+          },
+          {
+            "t": "行",
+            "f": "い"
+          },
+          {
+            "t": "きたいですか",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b13-k5",
+        "speaker": "Yamada",
+        "peran": "Rekan Kerja",
+        "side": "left",
+        "plainJp": "はい、おきなわへうみでおよぎにいきたいです。",
+        "romaji": "Hai, Okinawa e umi de oyogi ni ikitai desu.",
+        "arti": "Ya, saya ingin pergi ke Okinawa untuk berenang di laut.",
+        "segments": [
+          {
+            "t": "はい、"
+          },
+          {
+            "t": "沖縄",
+            "f": "おきなわ"
+          },
+          {
+            "t": "へ",
+            "role": "particle"
+          },
+          {
+            "t": "海",
+            "f": "うみ"
+          },
+          {
+            "t": "で"
+          },
+          {
+            "t": "泳",
+            "f": "およ"
+          },
+          {
+            "t": "ぎに",
+            "role": "pattern"
+          },
+          {
+            "t": "行",
+            "f": "い"
+          },
+          {
+            "t": "きたいです",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b13-k6",
+        "speaker": "Yuki",
+        "peran": "Rekan Kerja",
+        "side": "right",
+        "plainJp": "すてきですね。わたしもあたらしいカメラをかいにいきたいです。",
+        "romaji": "Suteki desu ne. Watashi mo atarashii kamera o kai ni ikitai desu.",
+        "arti": "Keren sekali ya. Saya juga ingin pergi membeli kamera baru.",
+        "segments": [
+          {
+            "t": "すてきですね。私",
+            "f": "わたし"
+          },
+          {
+            "t": "も"
+          },
+          {
+            "t": "新",
+            "f": "あたら"
+          },
+          {
+            "t": "しいカメラを"
+          },
+          {
+            "t": "買",
+            "f": "か"
+          },
+          {
+            "t": "いに",
+            "role": "pattern"
+          },
+          {
+            "t": "行",
+            "f": "い"
+          },
+          {
+            "t": "きたいです",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      }
+    ]
+  },
+  "kanji": [
+    {
+      "karakter": "広",
+      "arti": "luas",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "ひろ(い)"
+      ],
+      "goresan": 5,
+      "tips": "Atap besar (广) dengan ruang kosong lega di bawahnya (ム).",
+      "contohKata": [
+        {
+          "kata": "広い",
+          "baca": "ひろい",
+          "arti": "luas"
+        },
+        {
+          "kata": "広場",
+          "baca": "ひろば",
+          "arti": "alun-alun / lapangan"
+        }
+      ]
+    },
+    {
+      "karakter": "川",
+      "arti": "sungai",
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "かわ"
+      ],
+      "goresan": 3,
+      "tips": "Tiga garis aliran air yang mengalir sejajar.",
+      "contohKata": [
+        {
+          "kata": "川",
+          "baca": "かわ",
+          "arti": "sungai"
+        },
+        {
+          "kata": "山川",
+          "baca": "やまかわ",
+          "arti": "gunung dan sungai"
+        }
+      ]
+    },
+    {
+      "karakter": "歩",
+      "arti": "berjalan / langkah",
+      "onyomi": [
+        "ホ"
+      ],
+      "kunyomi": [
+        "ある(く)"
+      ],
+      "goresan": 8,
+      "tips": "Telapak kaki berhenti (止) dan melangkah sedikit demi sedikit (少).",
+      "contohKata": [
+        {
+          "kata": "散歩",
+          "baca": "さんぽ",
+          "arti": "jalan-jalan santai"
+        },
+        {
+          "kata": "歩いて",
+          "baca": "あるいて",
+          "arti": "berjalan kaki"
+        }
+      ]
+    },
+    {
+      "karakter": "泳",
+      "arti": "berenang",
+      "onyomi": [
+        "エイ"
+      ],
+      "kunyomi": [
+        "およ(ぐ)"
+      ],
+      "goresan": 8,
+      "tips": "Tiga tetes air (氵) di kiri + aliran panjang (永) di kanan.",
+      "contohKata": [
+        {
+          "kata": "泳ぎます",
+          "baca": "およぎます",
+          "arti": "berenang"
+        },
+        {
+          "kata": "水泳",
+          "baca": "すいえい",
+          "arti": "olahraga renang"
+        }
+      ]
+    },
+    {
+      "karakter": "遊",
+      "arti": "bermain",
+      "onyomi": [
+        "ユウ"
+      ],
+      "kunyomi": [
+        "あそ(ぶ)"
+      ],
+      "goresan": 12,
+      "tips": "Anak (子) yang berjalan keluar (辶) untuk bermain.",
+      "contohKata": [
+        {
+          "kata": "遊びます",
+          "baca": "あそびます",
+          "arti": "bermain"
+        },
+        {
+          "kata": "遊び",
+          "baca": "あそび",
+          "arti": "permainan"
+        }
+      ]
+    }
+  ],
+  "kuis": [
+    {
+      "id": "b13-q1",
+      "type": "multiple_choice",
+      "prompt": "Partikel yang WAJIB digunakan sebelum ほしいです (ingin memiliki benda) adalah…",
+      "promptJp": "あたらしい くるま（　）ほしいです。",
+      "options": [
+        "を",
+        "が",
+        "に",
+        "で"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Benda yang diinginkan dengan ほしいです selalu ditandai partikel が."
+    },
+    {
+      "id": "b13-q2",
+      "type": "multiple_choice",
+      "prompt": "Bentuk 'ingin makan' dari たべます adalah…",
+      "options": [
+        "たべたいです",
+        "たべほしいです",
+        "たべますたいです",
+        "たべたかったです"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Buang ～ます dari たべます lalu tambah たいです → たべたいです."
+    },
+    {
+      "id": "b13-q3",
+      "type": "multiple_choice",
+      "prompt": "Bentuk negatif 'tidak ingin pergi' dari いきます adalah…",
+      "options": [
+        "いきたいじゃありません",
+        "いきたくないです",
+        "いきませんたいです",
+        "いかたいです"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Bentuk ～たい berubah seperti Kata Sifat い: いきたい → いきたくないです."
+    },
+    {
+      "id": "b13-q4",
+      "type": "multiple_choice",
+      "prompt": "Bentuk negatif dari ほしいです (tidak ingin) adalah…",
+      "options": [
+        "ほしいじゃありません",
+        "ほしくないです",
+        "ほしません",
+        "ほしくなかったです"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "ほしい adalah Kata Sifat い, jadi bentuk negatif non-lampaunya ほしくないです."
+    },
+    {
+      "id": "b13-q5",
+      "type": "multiple_choice",
+      "prompt": "Bentuk lampau 'dulu ingin membeli' dari かいたいです adalah…",
+      "options": [
+        "かいたいでした",
+        "かいたかったです",
+        "かいましたたいです",
+        "かいたくなかったです"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "～たい berubah seperti KS-い, jadi bentuk lampau positifnya かいたかったです."
+    },
+    {
+      "id": "b13-q6",
+      "type": "multiple_choice",
+      "prompt": "Partikel yang menandai tujuan kedatangan/kepergian ('pergi untuk membeli') adalah…",
+      "promptJp": "スーパーへ パンを かい（　）いきます。",
+      "options": [
+        "を",
+        "で",
+        "に",
+        "が"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Akar kata kerja + に + 行きます/来ます/帰ります menyatakan tujuan pergi."
+    },
+    {
+      "id": "b13-q7",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Saya pergi ke museum seni untuk melihat lukisan.'",
+      "promptJp": "びじゅつかんへ えを（　）いきます。",
+      "options": [
+        "みに",
+        "みるに",
+        "みてに",
+        "みたに"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "みます → buang ます jadi み + に → みに いきます."
+    },
+    {
+      "id": "b13-q8",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Saya pergi ke bandara untuk menjemput teman.'",
+      "promptJp": "くうこうへ ともだちを（　）いきます。",
+      "options": [
+        "むかえに",
+        "むかえるに",
+        "むかえますに",
+        "むかえたに"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "むかえます → buang ます jadi むかえ + に → むかえに いきます."
+    },
+    {
+      "id": "b13-q9",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat dengan kata benda aktivitas: 'Saya pergi ke kota untuk berbelanja.'",
+      "promptJp": "まちへ（　）いきます。",
+      "options": [
+        "かいものに",
+        "かいものを",
+        "かいもので",
+        "かいものが"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Kata benda aktivitas (かいもの, しょくじ, べんきょう, さんぽ) langsung diikuti に + いきます."
+    },
+    {
+      "id": "b13-q10",
+      "type": "multiple_choice",
+      "prompt": "Ungkapan yang tepat ketika Anda merasa LAPAR adalah…",
+      "options": [
+        "のどが かわきました。",
+        "おなかが すきました。",
+        "つかれました。",
+        "けっこんしました。"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "おなかが すきました = lapar; のどが かわきました = haus."
+    },
+    {
+      "id": "b13-q11",
+      "type": "multiple_choice",
+      "prompt": "Ungkapan yang tepat ketika Anda merasa HAUS adalah…",
+      "options": [
+        "おなかが すきました。",
+        "のどが かわきました。",
+        "ひろいです。",
+        "せまいです。"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "のどが かわきました berarti tenggorokan kering / haus."
+    },
+    {
+      "id": "b13-q12",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Karena haus, saya ingin minum sesuatu.'",
+      "promptJp": "のどが かわきましたから、（　）のみたいです。",
+      "options": [
+        "なにか",
+        "なにも",
+        "どこか",
+        "だれか"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "なにか berarti 'sesuatu' (tanpa partikel を)."
+    },
+    {
+      "id": "b13-q13",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Hari Minggu nanti saya ingin pergi ke suatu tempat.'",
+      "promptJp": "にちようびに（　）いきたいです。",
+      "options": [
+        "なにか",
+        "どこか",
+        "だれか",
+        "いつか"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "どこか (atau どこかへ) berarti 'ke suatu tempat'."
+    },
+    {
+      "id": "b13-q14",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata kerja およぎます（泳ぎます）?",
+      "options": [
+        "bermain",
+        "berenang",
+        "menjemput",
+        "berjalan santai"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "およぎます（泳ぎます）berarti berenang."
+    },
+    {
+      "id": "b13-q15",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata kerja あそびます（遊びます）?",
+      "options": [
+        "bermain / jalan-jalan",
+        "bekerja",
+        "berbelanja",
+        "menikah"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "あそびます（遊びます）berarti bermain / bersenang-senang."
+    },
+    {
+      "id": "b13-q16",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata kerja むかえます（迎えます）?",
+      "options": [
+        "mengirim",
+        "menjemput / menyambut",
+        "mengajar",
+        "meminjam"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "むかえます（迎えます）berarti menjemput (mis. di bandara/stasiun)."
+    },
+    {
+      "id": "b13-q17",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata kerja けっこんします（結婚します）?",
+      "options": [
+        "berbelanja",
+        "menikah",
+        "berjalan santai",
+        "bersantap"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "けっこんします（結婚します）berarti menikah."
+    },
+    {
+      "id": "b13-q18",
+      "type": "multiple_choice",
+      "prompt": "Partikel yang tepat untuk tempat berjalan-jalan santai dengan さんぽします adalah…",
+      "promptJp": "まいあさ こうえん（　）さんぽします。",
+      "options": [
+        "を",
+        "に",
+        "が",
+        "へ"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Tempat yang dilalui saat berjalan-jalan santai memakai partikel を (こうえんを さんぽします)."
+    },
+    {
+      "id": "b13-q19",
+      "type": "multiple_choice",
+      "prompt": "Lawan kata dari ひろい（広い = luas）adalah…",
+      "options": [
+        "せまい（狭い）",
+        "たいへん",
+        "とおい",
+        "かるい"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "ひろい (luas) berlawanan dengan せまい (sempit)."
+    },
+    {
+      "id": "b13-q20",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata sifat たいへん（大変）?",
+      "options": [
+        "luas",
+        "sempit",
+        "berat / susah / melelahkan",
+        "mudah"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "たいへん（大変, KS-な）berarti berat / repot / melelahkan."
+    },
+    {
+      "id": "b13-q21",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda びじゅつかん（美術館）?",
+      "options": [
+        "perpustakaan",
+        "museum seni",
+        "kolam renang",
+        "gedung olahraga"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "びじゅつかん（美術館）berarti museum seni."
+    },
+    {
+      "id": "b13-q22",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda かわ（川）?",
+      "options": [
+        "laut",
+        "gunung",
+        "sungai",
+        "kolam renang"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "かわ（川）berarti sungai."
+    },
+    {
+      "id": "b13-q23",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang SALAH secara tata bahasa?",
+      "options": [
+        "わたしは カメラが ほしいです。",
+        "わたしは カメラを ほしいです。",
+        "わたしは カメラを かいたいです。",
+        "わたしは カメラが かいたいです。"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "ほしいです TIDAK boleh memakai partikel を (wajib が). Sebaliknya, ～たいです boleh memakai を atau が."
+    },
+    {
+      "id": "b13-q24",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang SALAH dalam penggunaan ～たいです?",
+      "options": [
+        "にほんへ いきたいです。",
+        "にほんが いきたいです。",
+        "すしを たべたいです。",
+        "すしが たべたいです。"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Hanya partikel を yang boleh diganti が sebelum ～たいです; partikel へ (arah) TIDAK boleh diganti が."
+    },
+    {
+      "id": "b13-q25",
+      "type": "multiple_choice",
+      "prompt": "Perbedaan ほしいです dan ～たいです adalah…",
+      "options": [
+        "ほしいです untuk ingin BENDA, ～たいです untuk ingin melakukan AKSI",
+        "ほしいです untuk aksi, ～たいです untuk benda",
+        "ほしいです bentuk lampau dari ～たいです",
+        "Keduanya selalu boleh ditukar"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "N が ほしいです (ingin benda) vs V-ます→たいです (ingin melakukan kegiatan)."
+    },
+    {
+      "id": "b13-q26",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana mengatakan 'Saya ingin bermain sepak bola'?",
+      "options": [
+        "サッカーが ほしいです。",
+        "サッカーを したいです。",
+        "サッカーに いきたいです。",
+        "サッカーを すきです。"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "します → したいです ('ingin bermain/melakukan')."
+    },
+    {
+      "id": "b13-q27",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kalimat 'にほんへ けいざいの べんきょうに きました'?",
+      "options": [
+        "Saya datang ke Jepang untuk belajar ekonomi.",
+        "Saya ingin membeli buku ekonomi di Jepang.",
+        "Saya tidak suka belajar ekonomi di Jepang.",
+        "Saya pulang ke Jepang karena ekonomi."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "にほんへ (ke Jepang) + けいざいの べんきょうに (untuk belajar ekonomi) + きました (datang)."
+    },
+    {
+      "id": "b13-q28",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「なにか のみませんか。」 B:「ええ、（　）。」",
+      "options": [
+        "のみましょう",
+        "ほしいです",
+        "たべに いきます",
+        "つかれます"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Menyetujui ajakan ～ませんか menggunakan ええ、～ましょう."
+    },
+    {
+      "id": "b13-q29",
+      "type": "multiple_choice",
+      "prompt": "Dialog di restoran — Pelayan:「ごちゅうもんは？」 (Pesanannya apa?) Pelanggan:「ていしょくを おねがいします。」 Arti ごちゅうもん adalah…",
+      "options": [
+        "tagihan pembayaran",
+        "pesanan makanan/minuman",
+        "menu penutup",
+        "meja kosong"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "ちゅうもん（注文）berarti pesanan."
+    },
+    {
+      "id": "b13-q30",
+      "type": "multiple_choice",
+      "prompt": "Ungkapan 'べつべつに おねがいします' di kasir restoran berarti…",
+      "options": [
+        "Tolong bayar digabung jadi satu.",
+        "Tolong bayar terpisah (sendiri-sendiri).",
+        "Tolong bungkus bawa pulang.",
+        "Tolong tambah satu porsi lagi."
+      ],
+      "correctIndex": 1,
+      "pembahasan": "べつべつに（別々に）berarti secara terpisah."
+    },
+    {
+      "id": "b13-q31",
+      "type": "multiple_choice",
+      "prompt": "Bentuk 'ingin bertemu' dari あいます（会います）adalah…",
+      "options": [
+        "あいたいです",
+        "あうたいです",
+        "あってたいです",
+        "あいたいでした"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "あいます → buang ます → あいたいです (mis. かぞくに あいたいです)."
+    },
+    {
+      "id": "b13-q32",
+      "type": "multiple_choice",
+      "prompt": "Partikel sebelum あいたいです ('ingin bertemu keluarga') adalah…",
+      "promptJp": "かぞく（　）あいたいです。",
+      "options": [
+        "に",
+        "を",
+        "で",
+        "へ"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "会います memakai partikel に, dan saat menjadi あいたいです partikel に tetap dipakai (tidak berubah menjadi が)."
+    },
+    {
+      "id": "b13-q33",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Saya pergi ke kolam renang untuk berenang.'",
+      "promptJp": "プールへ（　）いきます。",
+      "options": [
+        "およぎに",
+        "およぐに",
+        "およいでに",
+        "およぎますに"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "およぎます → akar およぎ + に → およぎに いきます."
+    },
+    {
+      "id": "b13-q34",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Saya pergi ke rumah teman untuk bermain.'",
+      "promptJp": "ともだちの うちへ（　）いきます。",
+      "options": [
+        "あそびに",
+        "あそぶに",
+        "あそんでに",
+        "あそびを"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "あそびます → akar あそび + に → あそびに いきます."
+    },
+    {
+      "id": "b13-q35",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Saya pergi ke restoran untuk bersantap (makan bersama).'",
+      "promptJp": "レストランへ（　）いきます。",
+      "options": [
+        "しょくじに",
+        "しょくじを",
+        "しょくじで",
+        "しょくじが"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "しょくじ (kata benda aktivitas dari しょくじします) + に + いきます."
+    },
+    {
+      "id": "b13-q36",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 散歩?",
+      "options": [
+        "かいもの",
+        "さんぽ",
+        "しょくじ",
+        "けっこん"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "散歩 dibaca さんぽ (jalan-jalan santai)."
+    },
+    {
+      "id": "b13-q37",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 泳ぎます?",
+      "options": [
+        "あそびます",
+        "およぎます",
+        "むかえます",
+        "つかれます"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "泳ぎます dibaca およぎます (berenang)."
+    },
+    {
+      "id": "b13-q38",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 広い?",
+      "options": [
+        "せまい",
+        "ひろい",
+        "ほしい",
+        "とおい"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "広い dibaca ひろい (luas)."
+    },
+    {
+      "id": "b13-q39",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kalimat 'いま わたしは なにも ほしくないです'?",
+      "options": [
+        "Sekarang saya ingin semuanya.",
+        "Sekarang saya tidak ingin apa-apa.",
+        "Sekarang saya tidak pergi ke mana-mana.",
+        "Sekarang saya sangat lapar."
+      ],
+      "correctIndex": 1,
+      "pembahasan": "なにも + ほしくないです = tidak menginginkan apa pun."
+    },
+    {
+      "id": "b13-q40",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「つかれましたね。」 B:「ええ、（　）。」 (Ya, ayo istirahat sebentar.)",
+      "options": [
+        "ちょっと やすみましょう",
+        "ちょっと やすみたいですでした",
+        "ちょっと およぎに いきましょう",
+        "ちょっと ほしいです"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "ちょっと やすみましょう ('Ayo istirahat sebentar') adalah respons paling alami."
+    },
+    {
+      "id": "b13-q41",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari 'おまつり（お祭り）を みに いきます'?",
+      "options": [
+        "Pergi untuk melihat festival.",
+        "Ingin membeli festival.",
+        "Festivalnya sangat luas.",
+        "Pulang dari festival."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "みに いきます berarti pergi untuk melihat/menonton."
+    },
+    {
+      "id": "b13-q42",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang paling alami untuk menawarkan minuman kepada tamu?",
+      "options": [
+        "なにか のみたいですか。",
+        "なにか いかがですか。",
+        "みずが ほしいですか。",
+        "のどが かわきましたか。"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Dalam budaya sopan Jepang, menawarkan sesuatu kepada tamu/atasan memakai '～は いかがですか', bukan bertanya langsung 'ほしいですか'."
+    },
+    {
+      "id": "b13-q43",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda ていしょく（定食）di restoran Jepang?",
+      "options": [
+        "menu paket makanan lengkap",
+        "minuman dingin",
+        "makanan penutup",
+        "meja reservasi"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "ていしょく（定食）berarti set menu paket (nasi, lauk utama, sup miso, acar)."
+    },
+    {
+      "id": "b13-q44",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kalimat 'くにへ けっこんしきに かえります'?",
+      "options": [
+        "Saya pulang ke negara asal untuk menghadiri upacara pernikahan.",
+        "Saya pergi membeli hadiah pernikahan.",
+        "Saya tidak ingin menikah di negara asal.",
+        "Teman saya datang ke negara asal."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "けっこんしきに かえります = pulang untuk (tujuan) upacara pernikahan."
+    },
+    {
+      "id": "b13-q45",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya ingin komputer baru.'",
+      "tokens": [
+        "ほしいです",
+        "パソコンが",
+        "あたらしい",
+        "わたしは"
+      ],
+      "correctOrder": [
+        "わたしは",
+        "あたらしい",
+        "パソコンが",
+        "ほしいです"
+      ],
+      "pembahasan": "わたしは + あたらしい + パソコンが + ほしいです."
+    },
+    {
+      "id": "b13-q46",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya ingin makan sushi.'",
+      "tokens": [
+        "たべたいです",
+        "すしが",
+        "わたしは"
+      ],
+      "correctOrder": [
+        "わたしは",
+        "すしが",
+        "たべたいです"
+      ],
+      "pembahasan": "わたしは + すしが (atau すしを) + たべたいです."
+    },
+    {
+      "id": "b13-q47",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya pergi ke mal untuk membeli sepatu.'",
+      "tokens": [
+        "いきます",
+        "かいに",
+        "くつを",
+        "デパートへ"
+      ],
+      "correctOrder": [
+        "デパートへ",
+        "くつを",
+        "かいに",
+        "いきます"
+      ],
+      "pembahasan": "Tempat へ + Objek を + Akar V に + いきます."
+    },
+    {
+      "id": "b13-q48",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya datang ke Jepang untuk belajar bahasa Jepang.'",
+      "tokens": [
+        "きました",
+        "べんきょうに",
+        "にほんごの",
+        "にほんへ"
+      ],
+      "correctOrder": [
+        "にほんへ",
+        "にほんごの",
+        "べんきょうに",
+        "きました"
+      ],
+      "pembahasan": "にほんへ + にほんごの べんきょうに + きました."
+    },
+    {
+      "id": "b13-q49",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Karena haus, saya ingin minum sesuatu.'",
+      "tokens": [
+        "のみたいです",
+        "なにか",
+        "のどがかわきましたから、"
+      ],
+      "correctOrder": [
+        "のどがかわきましたから、",
+        "なにか",
+        "のみたいです"
+      ],
+      "pembahasan": "のどがかわきましたから、 + なにか + のみたいです."
+    },
+    {
+      "id": "b13-q50",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya ingin bertemu keluarga.'",
+      "tokens": [
+        "あいたいです",
+        "かぞくに",
+        "わたしは"
+      ],
+      "correctOrder": [
+        "わたしは",
+        "かぞくに",
+        "あいたいです"
+      ],
+      "pembahasan": "わたしは + かぞくに + あいたいです."
+    },
+    {
+      "id": "b13-q51",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya pergi ke kolam renang untuk berenang.'",
+      "tokens": [
+        "いきます",
+        "およぎに",
+        "プールへ"
+      ],
+      "correctOrder": [
+        "プールへ",
+        "およぎに",
+        "いきます"
+      ],
+      "pembahasan": "プールへ + およぎに + いきます."
+    },
+    {
+      "id": "b13-q52",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya pergi ke museum seni untuk melihat lukisan.'",
+      "tokens": [
+        "いきました",
+        "みに",
+        "えを",
+        "びじゅつかんへ"
+      ],
+      "correctOrder": [
+        "びじゅつかんへ",
+        "えを",
+        "みに",
+        "いきました"
+      ],
+      "pembahasan": "びじゅつかんへ + えを + みに + いきました."
+    },
+    {
+      "id": "b13-q53",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Karena lelah, saya tidak ingin pergi ke mana-mana.'",
+      "tokens": [
+        "いきたくないです",
+        "どこへも",
+        "つかれましたから、"
+      ],
+      "correctOrder": [
+        "つかれましたから、",
+        "どこへも",
+        "いきたくないです"
+      ],
+      "pembahasan": "つかれましたから、 + どこへも + いきたくないです."
+    },
+    {
+      "id": "b13-q54",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya pergi ke bandara untuk menjemput teman.'",
+      "tokens": [
+        "いきます",
+        "むかえに",
+        "ともだちを",
+        "くうこうへ"
+      ],
+      "correctOrder": [
+        "くうこうへ",
+        "ともだちを",
+        "むかえに",
+        "いきます"
+      ],
+      "pembahasan": "くうこうへ + ともだちを + むかえに + いきます."
+    },
+    {
+      "id": "b13-q55",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Setiap pagi saya berjalan santai di taman.'",
+      "tokens": [
+        "さんぽします",
+        "こうえんを",
+        "まいあさ"
+      ],
+      "correctOrder": [
+        "まいあさ",
+        "こうえんを",
+        "さんぽします"
+      ],
+      "pembahasan": "まいあさ + こうえんを (memakai を) + さんぽします."
+    },
+    {
+      "id": "b13-q56",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya pergi ke kota untuk berbelanja.'",
+      "tokens": [
+        "いきます",
+        "かいものに",
+        "まちへ"
+      ],
+      "correctOrder": [
+        "まちへ",
+        "かいものに",
+        "いきます"
+      ],
+      "pembahasan": "まちへ + かいものに + いきます."
+    },
+    {
+      "id": "b13-q57",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tahun depan saya ingin pergi ke Hokkaido.'",
+      "tokens": [
+        "いきたいです",
+        "ほっかいどうへ",
+        "らいねん"
+      ],
+      "correctOrder": [
+        "らいねん",
+        "ほっかいどうへ",
+        "いきたいです"
+      ],
+      "pembahasan": "らいねん + ほっかいどうへ + いきたいです."
+    },
+    {
+      "id": "b13-q58",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Sekarang apa yang paling Anda inginkan?'",
+      "tokens": [
+        "ほしいですか",
+        "いちばん",
+        "なにが",
+        "いま"
+      ],
+      "correctOrder": [
+        "いま",
+        "なにが",
+        "いちばん",
+        "ほしいですか"
+      ],
+      "pembahasan": "いま + なにが + いちばん + ほしいですか."
+    },
+    {
+      "id": "b13-q59",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Karena lapar, saya ingin makan ramen.'",
+      "tokens": [
+        "たべたいです",
+        "ラーメンを",
+        "おなかがすきましたから、"
+      ],
+      "correctOrder": [
+        "おなかがすきましたから、",
+        "ラーメンを",
+        "たべたいです"
+      ],
+      "pembahasan": "おなかがすきましたから、 + ラーメンを + たべたいです."
+    },
+    {
+      "id": "b13-q60",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tolong bayar terpisah.'",
+      "tokens": [
+        "おねがいします",
+        "べつべつに",
+        "すみません、"
+      ],
+      "correctOrder": [
+        "すみません、",
+        "べつべつに",
+        "おねがいします"
+      ],
+      "pembahasan": "すみません、 + べつべつに + おねがいします."
+    }
+  ]
+}

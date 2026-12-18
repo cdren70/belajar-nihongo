@@ -1,0 +1,1892 @@
+{
+  "bab": 5,
+  "judul": "Pergi, Datang, dan Pulang",
+  "level": "N5",
+  "ringkasan": "Pelajari kata kerja perpindahan (行きます・来ます・帰ります), partikel arah へ, alat transportasi dengan で, pergi bersama seseorang dengan と, serta tanggal dan bulan.",
+  "kosakata": [
+    {
+      "id": "b5-v1",
+      "kana": "いきます",
+      "kanji": "行きます",
+      "romaji": "ikimasu",
+      "arti": "pergi",
+      "jenis": "Kata Kerja",
+      "pitch": 3
+    },
+    {
+      "id": "b5-v2",
+      "kana": "きます",
+      "kanji": "来ます",
+      "romaji": "kimasu",
+      "arti": "datang",
+      "jenis": "Kata Kerja",
+      "pitch": 2
+    },
+    {
+      "id": "b5-v3",
+      "kana": "かえります",
+      "kanji": "帰ります",
+      "romaji": "kaerimasu",
+      "arti": "pulang",
+      "jenis": "Kata Kerja",
+      "pitch": 4
+    },
+    {
+      "id": "b5-v4",
+      "kana": "がっこう",
+      "kanji": "学校",
+      "romaji": "gakkou",
+      "arti": "sekolah",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b5-v5",
+      "kana": "スーパー",
+      "romaji": "suupaa",
+      "arti": "supermarket",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b5-v6",
+      "kana": "えき",
+      "kanji": "駅",
+      "romaji": "eki",
+      "arti": "stasiun",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b5-v7",
+      "kana": "ひこうき",
+      "kanji": "飛行機",
+      "romaji": "hikouki",
+      "arti": "pesawat terbang",
+      "jenis": "Kata Benda",
+      "pitch": 2
+    },
+    {
+      "id": "b5-v8",
+      "kana": "でんしゃ",
+      "kanji": "電車",
+      "romaji": "densha",
+      "arti": "kereta listrik",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b5-v9",
+      "kana": "ちかてつ",
+      "kanji": "地下鉄",
+      "romaji": "chikatetsu",
+      "arti": "kereta bawah tanah (MRT)",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b5-v10",
+      "kana": "しんかんせん",
+      "kanji": "新幹線",
+      "romaji": "shinkansen",
+      "arti": "kereta cepat Shinkansen",
+      "jenis": "Kata Benda",
+      "pitch": 3
+    },
+    {
+      "id": "b5-v11",
+      "kana": "バス",
+      "romaji": "basu",
+      "arti": "bus",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b5-v12",
+      "kana": "じてんしゃ",
+      "kanji": "自転車",
+      "romaji": "jitensha",
+      "arti": "sepeda",
+      "jenis": "Kata Benda",
+      "pitch": 2
+    },
+    {
+      "id": "b5-v13",
+      "kana": "あるいて",
+      "kanji": "歩いて",
+      "romaji": "aruite",
+      "arti": "berjalan kaki",
+      "jenis": "Ungkapan",
+      "catatan": "Berjalan kaki tidak memakai partikel で (langsung あるいて行きます).",
+      "pitch": 2
+    },
+    {
+      "id": "b5-v14",
+      "kana": "ともだち",
+      "kanji": "友達",
+      "romaji": "tomodachi",
+      "arti": "teman",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b5-v15",
+      "kana": "かぞく",
+      "kanji": "家族",
+      "romaji": "kazoku",
+      "arti": "keluarga",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b5-v16",
+      "kana": "ひとりで",
+      "kanji": "一人で",
+      "romaji": "hitori de",
+      "arti": "sendirian",
+      "jenis": "Ungkapan",
+      "pitch": 2
+    },
+    {
+      "id": "b5-v17",
+      "kana": "らいしゅう",
+      "kanji": "来週",
+      "romaji": "raishuu",
+      "arti": "minggu depan",
+      "jenis": "Keterangan Waktu",
+      "pitch": 0
+    },
+    {
+      "id": "b5-v18",
+      "kana": "いつ",
+      "romaji": "itsu",
+      "arti": "kapan",
+      "jenis": "Kata Tanya",
+      "pitch": 1
+    }
+  ],
+  "polaKalimat": [
+    {
+      "id": "b5-p1",
+      "pola": "Tempat + へ + 行きます ／ 来ます ／ 帰ります",
+      "artiSingkat": "Pergi / Datang / Pulang ke (Tempat)",
+      "penjelasan": "Partikel へ (ditulis 'he' tetapi dibaca 'e') menandai arah tujuan perpindahan tempat.",
+      "catatan": "Untuk menyangkal secara total ('tidak pergi ke mana pun'), gunakan どこへも行きません.",
+      "contoh": [
+        {
+          "id": "b5-p1-c1",
+          "plainJp": "わたしはきょうとへいきます。",
+          "romaji": "Watashi wa Kyouto e ikimasu.",
+          "arti": "Saya pergi ke Kyoto.",
+          "segments": [
+            {
+              "t": "私",
+              "f": "わたし"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "京都",
+              "f": "きょうと"
+            },
+            {
+              "t": "へ",
+              "role": "particle",
+              "note": "Partikel arah tujuan, dibaca 'e'."
+            },
+            {
+              "t": "行",
+              "f": "い"
+            },
+            {
+              "t": "きます",
+              "role": "verb"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b5-p2",
+      "pola": "Kendaraan + で + 行きます ／ 来ます ／ 帰ります",
+      "artiSingkat": "Pergi / Datang / Pulang dengan naik (Kendaraan)",
+      "penjelasan": "Partikel で menandai alat transportasi yang digunakan. Khusus untuk 'berjalan kaki', gunakan あるいて tanpa partikel で.",
+      "contoh": [
+        {
+          "id": "b5-p2-c1",
+          "plainJp": "しんかんせんでおおさかへいきます。",
+          "romaji": "Shinkansen de Oosaka e ikimasu.",
+          "arti": "Saya pergi ke Osaka naik Shinkansen.",
+          "segments": [
+            {
+              "t": "新幹線",
+              "f": "しんかんせん"
+            },
+            {
+              "t": "で",
+              "role": "particle",
+              "note": "Penanda sarana / alat transportasi."
+            },
+            {
+              "t": "大阪",
+              "f": "おおさか"
+            },
+            {
+              "t": "へ",
+              "role": "particle"
+            },
+            {
+              "t": "行",
+              "f": "い"
+            },
+            {
+              "t": "きます",
+              "role": "verb"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b5-p3",
+      "pola": "Orang + と + Kata Kerja",
+      "artiSingkat": "Melakukan aktivitas bersama (Orang)",
+      "penjelasan": "Partikel と setelah kata benda orang berarti 'bersama'. Jika melakukan sesuatu sendirian, gunakan ひとりで (tanpa と).",
+      "contoh": [
+        {
+          "id": "b5-p3-c1",
+          "plainJp": "かぞくとにほんへきました。",
+          "romaji": "Kazoku to Nihon e kimashita.",
+          "arti": "Saya datang ke Jepang bersama keluarga.",
+          "segments": [
+            {
+              "t": "家族",
+              "f": "かぞく"
+            },
+            {
+              "t": "と",
+              "role": "particle",
+              "note": "Menyatakan teman seperjalanan ('bersama')."
+            },
+            {
+              "t": "日本",
+              "f": "にほん"
+            },
+            {
+              "t": "へ",
+              "role": "particle"
+            },
+            {
+              "t": "来",
+              "f": "き"
+            },
+            {
+              "t": "ました",
+              "role": "verb"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b5-p4",
+      "pola": "いつ + Kata Kerja + か",
+      "artiSingkat": "Kapan melakukan ...?",
+      "penjelasan": "Kata tanya いつ ('kapan') tidak perlu diikuti partikel に. Namun saat menjawab dengan tanggal/bulan tertentu (mis. 3月15日), gunakan partikel に.",
+      "contoh": [
+        {
+          "id": "b5-p4-c1",
+          "plainJp": "いつくにへかえりますか。らいげつのとおかにかえります。",
+          "romaji": "Itsu kuni e kaerimasu ka. Raigetsu no tooka ni kaerimasu.",
+          "arti": "Kapan Anda pulang ke negara asal? Saya pulang tanggal 10 bulan depan.",
+          "segments": [
+            {
+              "t": "いつ",
+              "role": "pattern",
+              "note": "Kata tanya 'kapan' tidak memakai に."
+            },
+            {
+              "t": "国",
+              "f": "くに"
+            },
+            {
+              "t": "へ",
+              "role": "particle"
+            },
+            {
+              "t": "帰",
+              "f": "かえ"
+            },
+            {
+              "t": "りますか",
+              "role": "verb"
+            },
+            {
+              "t": "。"
+            },
+            {
+              "t": "来月",
+              "f": "らいげつ"
+            },
+            {
+              "t": "の",
+              "role": "particle"
+            },
+            {
+              "t": "10日",
+              "f": "とおか"
+            },
+            {
+              "t": "に",
+              "role": "particle"
+            },
+            {
+              "t": "帰",
+              "f": "かえ"
+            },
+            {
+              "t": "ります",
+              "role": "verb"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohKalimat": [
+    {
+      "id": "b5-e1",
+      "plainJp": "まいにちでんしゃでかいしゃへいきます。",
+      "romaji": "Mainichi densha de kaisha e ikimasu.",
+      "arti": "Setiap hari saya pergi ke kantor naik kereta.",
+      "segments": [
+        {
+          "t": "毎日",
+          "f": "まいにち"
+        },
+        {
+          "t": "電車",
+          "f": "でんしゃ"
+        },
+        {
+          "t": "で",
+          "role": "particle"
+        },
+        {
+          "t": "会社",
+          "f": "かいしゃ"
+        },
+        {
+          "t": "へ",
+          "role": "particle"
+        },
+        {
+          "t": "行",
+          "f": "い"
+        },
+        {
+          "t": "きます",
+          "role": "verb"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b5-e2",
+      "plainJp": "えきからあるいてうちへかえります。",
+      "romaji": "Eki kara aruite uchi e kaerimasu.",
+      "arti": "Dari stasiun saya pulang ke rumah dengan berjalan kaki.",
+      "segments": [
+        {
+          "t": "駅",
+          "f": "えき"
+        },
+        {
+          "t": "から",
+          "role": "particle"
+        },
+        {
+          "t": "歩",
+          "f": "ある"
+        },
+        {
+          "t": "いて",
+          "role": "pattern",
+          "note": "Berjalan kaki langsung tanpa で."
+        },
+        {
+          "t": "うち"
+        },
+        {
+          "t": "へ",
+          "role": "particle"
+        },
+        {
+          "t": "帰",
+          "f": "かえ"
+        },
+        {
+          "t": "ります",
+          "role": "verb"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b5-e3",
+      "plainJp": "にちようびどこへいきましたか。どこへもいきませんでした。",
+      "romaji": "Nichiyoubi doko e ikimashita ka. Doko e mo ikimasen deshita.",
+      "arti": "Hari Minggu kemarin pergi ke mana? Saya tidak pergi ke mana-mana.",
+      "segments": [
+        {
+          "t": "日曜日",
+          "f": "にちようび"
+        },
+        {
+          "t": "どこ"
+        },
+        {
+          "t": "へ",
+          "role": "particle"
+        },
+        {
+          "t": "行",
+          "f": "い"
+        },
+        {
+          "t": "きましたか",
+          "role": "verb"
+        },
+        {
+          "t": "。どこへも"
+        },
+        {
+          "t": "行",
+          "f": "い"
+        },
+        {
+          "t": "きませんでした",
+          "role": "verb"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b5-e4",
+      "plainJp": "だれとスーパーへいきますか。ひとりでいきます。",
+      "romaji": "Dare to suupaa e ikimasu ka. Hitori de ikimasu.",
+      "arti": "Pergi ke supermarket bersama siapa? Saya pergi sendirian.",
+      "segments": [
+        {
+          "t": "誰",
+          "f": "だれ"
+        },
+        {
+          "t": "と",
+          "role": "particle"
+        },
+        {
+          "t": "スーパー"
+        },
+        {
+          "t": "へ",
+          "role": "particle"
+        },
+        {
+          "t": "行",
+          "f": "い"
+        },
+        {
+          "t": "きますか",
+          "role": "verb"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "一人",
+          "f": "ひとり"
+        },
+        {
+          "t": "で",
+          "role": "particle"
+        },
+        {
+          "t": "行",
+          "f": "い"
+        },
+        {
+          "t": "きます",
+          "role": "verb"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b5-e5",
+      "plainJp": "ともだちとじてんしゃでこうえんへいきました。",
+      "romaji": "Tomodachi to jitensha de kouen e ikimashita.",
+      "arti": "Saya pergi ke taman bersama teman naik sepeda.",
+      "segments": [
+        {
+          "t": "友達",
+          "f": "ともだち"
+        },
+        {
+          "t": "と",
+          "role": "particle"
+        },
+        {
+          "t": "自転車",
+          "f": "じてんしゃ"
+        },
+        {
+          "t": "で",
+          "role": "particle"
+        },
+        {
+          "t": "公園",
+          "f": "こうえん"
+        },
+        {
+          "t": "へ",
+          "role": "particle"
+        },
+        {
+          "t": "行",
+          "f": "い"
+        },
+        {
+          "t": "きました",
+          "role": "verb"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b5-e6",
+      "plainJp": "たんじょうびはいつですか。はちがつじゅうしちにちです。",
+      "romaji": "Tanjoubi wa itsu desu ka. Hachigatsu juushichinichi desu.",
+      "arti": "Kapan ulang tahun Anda? Tanggal 17 Agustus.",
+      "segments": [
+        {
+          "t": "誕生日",
+          "f": "たんじょうび"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "いつ",
+          "role": "pattern"
+        },
+        {
+          "t": "ですか",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "8月17日",
+          "f": "はちがつじゅうしちにち"
+        },
+        {
+          "t": "です",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    }
+  ],
+  "percakapan": {
+    "judul": "Rencana Akhir Pekan ke Kyoto",
+    "konteks": "Budi dan Yamada berbincang di stasiun mengenai rencana perjalanan akhir pekan ke Kyoto.",
+    "baris": [
+      {
+        "id": "b5-k1",
+        "speaker": "Yamada",
+        "peran": "Rekan Kerja",
+        "side": "left",
+        "plainJp": "ブディさん、こんしゅうのどようびどこかへいきますか。",
+        "romaji": "Budi-san, konshuu no doyoubi dokoka e ikimasu ka.",
+        "arti": "Sdr. Budi, apakah hari Sabtu minggu ini pergi ke suatu tempat?",
+        "segments": [
+          {
+            "t": "ブディさん、"
+          },
+          {
+            "t": "今週",
+            "f": "こんしゅう"
+          },
+          {
+            "t": "の",
+            "role": "particle"
+          },
+          {
+            "t": "土曜日",
+            "f": "どようび"
+          },
+          {
+            "t": "どこか"
+          },
+          {
+            "t": "へ",
+            "role": "particle"
+          },
+          {
+            "t": "行",
+            "f": "い"
+          },
+          {
+            "t": "きますか",
+            "role": "verb"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b5-k2",
+        "speaker": "Budi",
+        "peran": "Insinyur",
+        "side": "right",
+        "plainJp": "はい、ともだちときょうとへいきます。",
+        "romaji": "Hai, tomodachi to Kyouto e ikimasu.",
+        "arti": "Ya, saya akan pergi ke Kyoto bersama teman.",
+        "segments": [
+          {
+            "t": "はい、"
+          },
+          {
+            "t": "友達",
+            "f": "ともだち"
+          },
+          {
+            "t": "と",
+            "role": "particle"
+          },
+          {
+            "t": "京都",
+            "f": "きょうと"
+          },
+          {
+            "t": "へ",
+            "role": "particle"
+          },
+          {
+            "t": "行",
+            "f": "い"
+          },
+          {
+            "t": "きます",
+            "role": "verb"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b5-k3",
+        "speaker": "Yamada",
+        "peran": "Rekan Kerja",
+        "side": "left",
+        "plainJp": "いいですね。なんでいきますか。",
+        "romaji": "Ii desu ne. Nan de ikimasu ka.",
+        "arti": "Menyenangkan sekali. Naik apa ke sana?",
+        "segments": [
+          {
+            "t": "いいですね。"
+          },
+          {
+            "t": "何",
+            "f": "なん"
+          },
+          {
+            "t": "で",
+            "role": "particle"
+          },
+          {
+            "t": "行",
+            "f": "い"
+          },
+          {
+            "t": "きますか",
+            "role": "verb"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b5-k4",
+        "speaker": "Budi",
+        "peran": "Insinyur",
+        "side": "right",
+        "plainJp": "しんかんせんでいきます。とうきょうえきからにじかんぐらいです。",
+        "romaji": "Shinkansen de ikimasu. Toukyou-eki kara nijikan gurai desu.",
+        "arti": "Naik Shinkansen. Dari Stasiun Tokyo sekitar dua jam.",
+        "segments": [
+          {
+            "t": "新幹線",
+            "f": "しんかんせん"
+          },
+          {
+            "t": "で",
+            "role": "particle"
+          },
+          {
+            "t": "行",
+            "f": "い"
+          },
+          {
+            "t": "きます",
+            "role": "verb"
+          },
+          {
+            "t": "。"
+          },
+          {
+            "t": "東京駅",
+            "f": "とうきょうえき"
+          },
+          {
+            "t": "から",
+            "role": "particle"
+          },
+          {
+            "t": "2時間",
+            "f": "にじかん"
+          },
+          {
+            "t": "ぐらいです。"
+          }
+        ]
+      },
+      {
+        "id": "b5-k5",
+        "speaker": "Yamada",
+        "peran": "Rekan Kerja",
+        "side": "left",
+        "plainJp": "いつとうきょうへかえりますか。",
+        "romaji": "Itsu Toukyou e kaerimasu ka.",
+        "arti": "Kapan Anda pulang ke Tokyo?",
+        "segments": [
+          {
+            "t": "いつ",
+            "role": "pattern"
+          },
+          {
+            "t": "東京",
+            "f": "とうきょう"
+          },
+          {
+            "t": "へ",
+            "role": "particle"
+          },
+          {
+            "t": "帰",
+            "f": "かえ"
+          },
+          {
+            "t": "りますか",
+            "role": "verb"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b5-k6",
+        "speaker": "Budi",
+        "peran": "Insinyur",
+        "side": "right",
+        "plainJp": "にちようびのよるかえります。",
+        "romaji": "Nichiyoubi no yoru kaerimasu.",
+        "arti": "Saya pulang pada hari Minggu malam.",
+        "segments": [
+          {
+            "t": "日曜日",
+            "f": "にちようび"
+          },
+          {
+            "t": "の",
+            "role": "particle"
+          },
+          {
+            "t": "夜",
+            "f": "よる"
+          },
+          {
+            "t": "帰",
+            "f": "かえ"
+          },
+          {
+            "t": "ります",
+            "role": "verb"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      }
+    ]
+  },
+  "kanji": [
+    {
+      "karakter": "行",
+      "arti": "pergi / berjalan",
+      "onyomi": [
+        "コウ",
+        "ギョウ"
+      ],
+      "kunyomi": [
+        "い（く）",
+        "おこな（う）"
+      ],
+      "goresan": 6,
+      "tips": "Bentuknya menggambarkan persimpangan jalan raya tempat orang melangkah pergi.",
+      "contohKata": [
+        {
+          "kata": "行きます",
+          "baca": "いきます",
+          "arti": "pergi"
+        },
+        {
+          "kata": "銀行",
+          "baca": "ぎんこう",
+          "arti": "bank"
+        }
+      ]
+    },
+    {
+      "karakter": "来",
+      "arti": "datang / berikutnya",
+      "onyomi": [
+        "ライ"
+      ],
+      "kunyomi": [
+        "く（る）",
+        "き（ます）"
+      ],
+      "goresan": 7,
+      "tips": "Aslinya gambar tanaman gandum yang dibawa datang dari jauh.",
+      "contohKata": [
+        {
+          "kata": "来ます",
+          "baca": "きます",
+          "arti": "datang"
+        },
+        {
+          "kata": "来週",
+          "baca": "らいしゅう",
+          "arti": "minggu depan"
+        }
+      ]
+    },
+    {
+      "karakter": "帰",
+      "arti": "pulang / kembali",
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": [
+        "かえ（る）"
+      ],
+      "goresan": 10,
+      "tips": "Kanan bawah mirip sapu & kain: kembali ke rumah untuk berbenah dan beristirahat.",
+      "contohKata": [
+        {
+          "kata": "帰ります",
+          "baca": "かえります",
+          "arti": "pulang"
+        },
+        {
+          "kata": "帰国",
+          "baca": "きこく",
+          "arti": "pulang ke negara asal"
+        }
+      ]
+    },
+    {
+      "karakter": "駅",
+      "arti": "stasiun",
+      "onyomi": [
+        "エキ"
+      ],
+      "kunyomi": [],
+      "goresan": 14,
+      "tips": "Kiri berarti kuda (馬): dahulu stasiun adalah pos tempat mengganti kuda perjalanan.",
+      "contohKata": [
+        {
+          "kata": "駅",
+          "baca": "えき",
+          "arti": "stasiun"
+        },
+        {
+          "kata": "東京駅",
+          "baca": "とうきょうえき",
+          "arti": "Stasiun Tokyo"
+        }
+      ]
+    },
+    {
+      "karakter": "友",
+      "arti": "teman",
+      "onyomi": [
+        "ユウ"
+      ],
+      "kunyomi": [
+        "とも"
+      ],
+      "goresan": 4,
+      "tips": "Dua tangan kanan yang saling bergandengan dan menolong.",
+      "contohKata": [
+        {
+          "kata": "友達",
+          "baca": "ともだち",
+          "arti": "teman"
+        },
+        {
+          "kata": "友人",
+          "baca": "ゆうじん",
+          "arti": "sahabat / teman (formal)"
+        }
+      ]
+    }
+  ],
+  "kuis": [
+    {
+      "id": "b5-q1",
+      "type": "multiple_choice",
+      "prompt": "Partikel yang benar untuk menandai alat transportasi 'naik bus' adalah...",
+      "promptJp": "バス（　）がっこうへいきます。",
+      "options": [
+        "へ",
+        "で",
+        "と",
+        "に"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Partikel で menandai sarana atau kendaraan yang digunakan untuk bepergian."
+    },
+    {
+      "id": "b5-q2",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana cara mengungkapkan 'pulang dengan berjalan kaki' secara benar?",
+      "promptJp": "えきから（　）うちへかえります。",
+      "options": [
+        "あるいてで",
+        "あるいて",
+        "あるきで",
+        "あるいてと"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "あるいて (berjalan kaki) sudah berfungsi sebagai keterangan cara, jadi TIDAK memakai partikel で."
+    },
+    {
+      "id": "b5-q3",
+      "type": "multiple_choice",
+      "prompt": "Partikel yang tepat untuk menyatakan 'bersama teman' adalah...",
+      "promptJp": "ともだち（　）きょうとへいきました。",
+      "options": [
+        "で",
+        "へ",
+        "と",
+        "を"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Partikel と setelah orang berarti 'bersama'."
+    },
+    {
+      "id": "b5-q4",
+      "type": "multiple_choice",
+      "prompt": "Kalimat yang benar untuk 'Saya tidak pergi ke mana pun' adalah...",
+      "options": [
+        "どこへいきます。",
+        "どこへもいきませんでした。",
+        "どこもへいきません。",
+        "どこでいきません。"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Pola baku penyangkalan total tempat tujuan adalah どこへも + bentuk negatif."
+    },
+    {
+      "id": "b5-q5",
+      "type": "multiple_choice",
+      "prompt": "Partikel arah tujuan pada kalimat 'Saya pergi ke Kyoto' adalah...",
+      "promptJp": "きょうと（　）いきます。",
+      "options": [
+        "へ",
+        "で",
+        "と",
+        "を"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Partikel へ (dibaca 'e') menandai arah tujuan bagi 行きます・来ます・帰ります."
+    },
+    {
+      "id": "b5-q6",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana ungkapan yang tepat untuk 'Saya pergi sendirian'?",
+      "promptJp": "（　）いきます。",
+      "options": [
+        "ひとりと",
+        "ひとりで",
+        "ひとりへ",
+        "ひとりを"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "'Sendirian' dalam bahasa Jepang adalah ひとりで (memakai で, bukan と)."
+    },
+    {
+      "id": "b5-q7",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata かえります (帰ります)?",
+      "promptJp": "かえります",
+      "options": [
+        "Pergi",
+        "Datang",
+        "Pulang",
+        "Berjalan"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "帰ります (かえります) berarti pulang (ke rumah atau negara asal)."
+    },
+    {
+      "id": "b5-q8",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata ちかてつ (地下鉄)?",
+      "promptJp": "ちかてつ",
+      "options": [
+        "Kereta cepat Shinkansen",
+        "Kereta bawah tanah (MRT)",
+        "Pesawat terbang",
+        "Sepeda"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "地下鉄 (ちかてつ) berarti kereta bawah tanah / MRT."
+    },
+    {
+      "id": "b5-q9",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata ひこうき (飛行機)?",
+      "promptJp": "ひこうき",
+      "options": [
+        "Kapal laut",
+        "Bus",
+        "Pesawat terbang",
+        "Taksi"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "飛行機 (ひこうき) berarti pesawat terbang."
+    },
+    {
+      "id": "b5-q10",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata じてんしゃ (自転車)?",
+      "promptJp": "じてんしゃ",
+      "options": [
+        "Mobil",
+        "Sepeda",
+        "Kereta listrik",
+        "Bus"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "自転車 (じてんしゃ) berarti sepeda."
+    },
+    {
+      "id": "b5-q11",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata らいしゅう (来週)?",
+      "promptJp": "らいしゅう",
+      "options": [
+        "Minggu lalu",
+        "Minggu ini",
+        "Minggu depan",
+        "Bulan depan"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "来週 (らいしゅう) berarti minggu depan (先週 = minggu lalu, 今週 = minggu ini)."
+    },
+    {
+      "id": "b5-q12",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata かぞく (家族)?",
+      "promptJp": "かぞく",
+      "options": [
+        "Teman",
+        "Keluarga",
+        "Guru",
+        "Tetangga"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "家族 (かぞく) berarti keluarga."
+    },
+    {
+      "id": "b5-q13",
+      "type": "multiple_choice",
+      "prompt": "Kata tanya untuk menanyakan 'Kapan datang ke Jepang?' (tanpa partikel に) adalah...",
+      "promptJp": "（　）にほんへきましたか。",
+      "options": [
+        "どこ",
+        "だれ",
+        "いつ",
+        "いくら"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "いつ berarti 'kapan' dan tidak perlu diikuti partikel に."
+    },
+    {
+      "id": "b5-q14",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana menanyakan 'Naik apa ke Kyoto?' dalam bahasa Jepang?",
+      "promptJp": "（　）きょうとへいきますか。",
+      "options": [
+        "だれと",
+        "なんで",
+        "どこへ",
+        "いつ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "何で (なんで) + 行きますか digunakan untuk menanyakan alat transportasi yang dipakai."
+    },
+    {
+      "id": "b5-q15",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana cara membaca tanggal 10 (10日) yang benar?",
+      "options": [
+        "じゅうにち",
+        "とおか",
+        "はつか",
+        "ようか"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Tanggal 10 dibaca khusus とおか (tooka), sedangkan tanggal 20 = はつか."
+    },
+    {
+      "id": "b5-q16",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata たんじょうび (誕生日)?",
+      "promptJp": "たんじょうび",
+      "options": [
+        "Hari libur",
+        "Hari ulang tahun",
+        "Hari Minggu",
+        "Akhir pekan"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "誕生日 (たんじょうび) berarti hari ulang tahun."
+    },
+    {
+      "id": "b5-q17",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana cara membaca Kanji 友達?",
+      "options": [
+        "かぞく",
+        "ともだち",
+        "せんせい",
+        "がくせい"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "友達 dibaca ともだち (tomodachi), artinya teman."
+    },
+    {
+      "id": "b5-q18",
+      "type": "multiple_choice",
+      "prompt": "Apa arti Kanji 東京駅 (とうきょうえき)?",
+      "options": [
+        "Universitas Tokyo",
+        "Stasiun Tokyo",
+        "Bandara Tokyo",
+        "Kantor Tokyo"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "駅 (えき) berarti stasiun, sehingga 東京駅 = Stasiun Tokyo."
+    },
+    {
+      "id": "b5-q19",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana cara membaca Kanji 来ます?",
+      "options": [
+        "いきます",
+        "きます",
+        "かえります",
+        "ねます"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "来ます dibaca きます (kimasu), artinya datang."
+    },
+    {
+      "id": "b5-q20",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana cara membaca Kanji 行きます?",
+      "options": [
+        "きます",
+        "かえります",
+        "いきます",
+        "おきます"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "行きます dibaca いきます (ikimasu), artinya pergi."
+    },
+    {
+      "id": "b5-q21",
+      "type": "multiple_choice",
+      "prompt": "Partikel apa yang dipakai pada 'Dari stasiun sampai rumah'?",
+      "promptJp": "えき（　）うち（　）あるいてかえります。",
+      "options": [
+        "から ／ まで",
+        "へ ／ で",
+        "と ／ に",
+        "は ／ の"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "から ('dari') dan まで ('sampai') juga dipakai untuk jarak atau titik tempat."
+    },
+    {
+      "id": "b5-q22",
+      "type": "multiple_choice",
+      "prompt": "Jika tanggal spesifik disebutkan ('Saya pulang pada tanggal 10'), partikel setelah とおか adalah...",
+      "promptJp": "とおか（　）くにへかえります。",
+      "options": [
+        "で",
+        "へ",
+        "に",
+        "と"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Tanggal spesifik (とおか) memakai partikel に sebagai penanda waktu kejadian."
+    },
+    {
+      "id": "b5-q23",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi kalimat: 'Saya pergi ke perusahaan naik kereta bawah tanah.'",
+      "tokens": [
+        "いきます",
+        "へ",
+        "かいしゃ",
+        "で",
+        "ちかてつ"
+      ],
+      "correctOrder": [
+        "ちかてつ",
+        "で",
+        "かいしゃ",
+        "へ",
+        "いきます"
+      ],
+      "pembahasan": "Urutan alami: [Kendaraan で] + [Tujuan へ] + [Kata Kerja Perpindahan]."
+    },
+    {
+      "id": "b5-q24",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi kalimat: 'Saya datang ke Jepang bersama keluarga.'",
+      "tokens": [
+        "きました",
+        "へ",
+        "にほん",
+        "と",
+        "かぞく"
+      ],
+      "correctOrder": [
+        "かぞく",
+        "と",
+        "にほん",
+        "へ",
+        "きました"
+      ],
+      "pembahasan": "[Orang と] + [Tujuan へ] + [きました (datang, lampau)]."
+    },
+    {
+      "id": "b5-q25",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi kalimat: 'Setiap hari saya pergi ke sekolah naik sepeda.'",
+      "tokens": [
+        "いきます",
+        "へ",
+        "がっこう",
+        "で",
+        "じてんしゃ",
+        "まいにち"
+      ],
+      "correctOrder": [
+        "まいにち",
+        "じてんしゃ",
+        "で",
+        "がっこう",
+        "へ",
+        "いきます"
+      ],
+      "pembahasan": "まいにち + じてんしゃで + がっこうへ + いきます."
+    },
+    {
+      "id": "b5-q26",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi kalimat: 'Saya pergi ke supermarket sendirian.'",
+      "tokens": [
+        "いきます",
+        "へ",
+        "スーパー",
+        "ひとりで"
+      ],
+      "correctOrder": [
+        "ひとりで",
+        "スーパー",
+        "へ",
+        "いきます"
+      ],
+      "pembahasan": "ひとりで ('sendirian') diikuti tujuan スーパーへ + いきます."
+    },
+    {
+      "id": "b5-q27",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi pertanyaan: 'Kapan Anda pulang ke negara asal?'",
+      "tokens": [
+        "かえりますか",
+        "へ",
+        "くに",
+        "いつ"
+      ],
+      "correctOrder": [
+        "いつ",
+        "くに",
+        "へ",
+        "かえりますか"
+      ],
+      "pembahasan": "いつ (tanpa に) + くにへ + かえりますか."
+    },
+    {
+      "id": "b5-q28",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi kalimat: 'Saya pergi ke Osaka naik Shinkansen.'",
+      "tokens": [
+        "いきます",
+        "へ",
+        "おおさか",
+        "で",
+        "しんかんせん"
+      ],
+      "correctOrder": [
+        "しんかんせん",
+        "で",
+        "おおさか",
+        "へ",
+        "いきます"
+      ],
+      "pembahasan": "しんかんせんで ('naik Shinkansen') + おおさかへ ('ke Osaka') + いきます."
+    },
+    {
+      "id": "b5-q29",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi kalimat: 'Dari stasiun saya pulang ke rumah berjalan kaki.'",
+      "tokens": [
+        "かえります",
+        "へ",
+        "うち",
+        "あるいて",
+        "から",
+        "えき"
+      ],
+      "correctOrder": [
+        "えき",
+        "から",
+        "あるいて",
+        "うち",
+        "へ",
+        "かえります"
+      ],
+      "pembahasan": "えきから ('dari stasiun') + あるいて ('berjalan kaki', tanpa で) + うちへかえります."
+    },
+    {
+      "id": "b5-q30",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi pertanyaan: 'Bersama siapa Anda pergi ke Kyoto?'",
+      "tokens": [
+        "いきますか",
+        "へ",
+        "きょうと",
+        "と",
+        "だれ"
+      ],
+      "correctOrder": [
+        "だれ",
+        "と",
+        "きょうと",
+        "へ",
+        "いきますか"
+      ],
+      "pembahasan": "だれと ('bersama siapa') + きょうとへ + いきますか."
+    },
+    {
+      "id": "b5-q31",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca tanggal 'tanggal 1' (1日) yang benar adalah…",
+      "options": [
+        "いちにち",
+        "ついたち",
+        "ひとにち",
+        "いっか"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "1日 sebagai tanggal kalender dibaca ついたち (sedangkan いちにち = durasi 1 hari)."
+    },
+    {
+      "id": "b5-q32",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca tanggal 'tanggal 4' (4日) yang benar adalah…",
+      "options": [
+        "よんにち",
+        "よっか",
+        "しにち",
+        "よか"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Tanggal 4 dibaca よっか (empat hari juga dibaca よっか)."
+    },
+    {
+      "id": "b5-q33",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca tanggal 'tanggal 8' (8日) yang benar adalah…",
+      "options": [
+        "はちにち",
+        "ようか",
+        "よっか",
+        "やっか"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Tanggal 8 dibaca ようか (bedakan dengan よっか = tanggal 4)."
+    },
+    {
+      "id": "b5-q34",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca tanggal 'tanggal 10' (10日) yang benar adalah…",
+      "options": [
+        "じゅうにち",
+        "とおか",
+        "じゅっか",
+        "とうか"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Tanggal 10 dibaca とおか."
+    },
+    {
+      "id": "b5-q35",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca tanggal 'tanggal 20' (20日) yang khusus adalah…",
+      "options": [
+        "にじゅうにち",
+        "はつか",
+        "はたち",
+        "ふつか"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Tanggal 20 dibaca はつか (jangan tertukar dengan はたち = usia 20 tahun)."
+    },
+    {
+      "id": "b5-q36",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca 'bulan April' (4月) yang benar adalah…",
+      "options": [
+        "よんがつ",
+        "しがつ",
+        "よがつ",
+        "しがち"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "4月 dibaca しがつ (bukan よんがつ)."
+    },
+    {
+      "id": "b5-q37",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca 'bulan Juli' (7月) yang benar adalah…",
+      "options": [
+        "なながつ",
+        "しちがつ",
+        "ななっがつ",
+        "しがつ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "7月 secara standar dibaca しちがつ."
+    },
+    {
+      "id": "b5-q38",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca 'bulan September' (9月) yang benar adalah…",
+      "options": [
+        "きゅうがつ",
+        "くがつ",
+        "ここのがつ",
+        "くうがつ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "9月 dibaca くがつ (bukan きゅうがつ)."
+    },
+    {
+      "id": "b5-q39",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata waktu せんげつ（先月）?",
+      "options": [
+        "bulan ini",
+        "bulan lalu",
+        "bulan depan",
+        "tahun lalu"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "せんげつ（先月）= bulan lalu; こんげつ = bulan ini; らいげつ = bulan depan."
+    },
+    {
+      "id": "b5-q40",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata waktu きょねん（去年）?",
+      "options": [
+        "tahun ini",
+        "tahun lalu",
+        "tahun depan",
+        "minggu lalu"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "きょねん（去年）= tahun lalu; ことし = tahun ini; らいねん = tahun depan."
+    },
+    {
+      "id": "b5-q41",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata waktu らいねん（来年）?",
+      "options": [
+        "minggu depan",
+        "bulan depan",
+        "tahun depan",
+        "tahun lalu"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "らいねん（来年）berarti tahun depan."
+    },
+    {
+      "id": "b5-q42",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang SALAH secara tata bahasa?",
+      "options": [
+        "あるいて えきへ いきます。",
+        "あるいてで えきへ いきます。",
+        "じてんしゃで がっこうへ いきます。",
+        "ひとりで きょうとへ いきます。"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "あるいて (berjalan kaki) TIDAK boleh diikuti partikel で."
+    },
+    {
+      "id": "b5-q43",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang SALAH saat menyatakan 'sendirian' atau 'bersama orang'?",
+      "options": [
+        "ともだちと とうきょうへ いきました。",
+        "かぞくと にほんへ きました。",
+        "ひとりで うちへ かえりました。",
+        "ひとりと うちへ かえりました。"
+      ],
+      "correctIndex": 3,
+      "pembahasan": "Untuk menyatakan 'sendirian', gunakan ひとりで, bukan ひとりと."
+    },
+    {
+      "id": "b5-q44",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「たんじょうびは いつですか。」 Jawaban yang sesuai adalah…",
+      "options": [
+        "ろくがつ いつかです。",
+        "でんしゃで いきます。",
+        "ともだちと いきます。",
+        "スーパーへ いきます。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Pertanyaan 'Kapan ulang tahun Anda?' dijawab dengan bulan dan tanggal (ろくがつ いつか = 5 Juni)."
+    },
+    {
+      "id": "b5-q45",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「このでんしゃは きょうとへ いきますか。」 B:「いいえ、いきません。（　）ふつうですよ。」 (Kereta berikutnya.)",
+      "options": [
+        "つぎの",
+        "いつ",
+        "だれと",
+        "どこも"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "つぎの (berikutnya) dipakai di stasiun saat merujuk kereta berikutnya (つぎの ふつう)."
+    },
+    {
+      "id": "b5-q46",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda ふね（船）?",
+      "options": [
+        "pesawat",
+        "kapal laut",
+        "kereta cepat",
+        "taksi"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "ふね（船）berarti kapal laut."
+    },
+    {
+      "id": "b5-q47",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda こいびと（恋人）?",
+      "options": [
+        "keluarga",
+        "teman sekelas",
+        "pacar / kekasih",
+        "atasan"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "こいびと（恋人）berarti pacar / kekasih."
+    },
+    {
+      "id": "b5-q48",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 帰ります?",
+      "options": [
+        "いきます",
+        "きます",
+        "かえります",
+        "あるきます"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "帰ります dibaca かえります (pulang ke rumah / negara asal)."
+    },
+    {
+      "id": "b5-q49",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 飛行機?",
+      "options": [
+        "でんしゃ",
+        "ちかてつ",
+        "ひこうき",
+        "じてんしゃ"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "飛行機 dibaca ひこうき (pesawat terbang)."
+    },
+    {
+      "id": "b5-q50",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 自転車?",
+      "options": [
+        "じどうしゃ",
+        "じてんしゃ",
+        "しんかんせん",
+        "ちかてつ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "自転車 dibaca じてんしゃ (sepeda)."
+    },
+    {
+      "id": "b5-q51",
+      "type": "multiple_choice",
+      "prompt": "Partikel yang dipakai dengan kata tanya いつ (kapan) adalah…",
+      "promptJp": "いつ（　）にほんへ きましたか。",
+      "options": [
+        "tidak perlu partikel (langsung いつ)",
+        "に",
+        "で",
+        "を"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Kata tanya いつ (kapan) TIDAK memakai partikel に: いつ にほんへ きましたか."
+    },
+    {
+      "id": "b5-q52",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana mengatakan 'Hari Minggu lalu saya tidak pergi ke mana-mana'?",
+      "options": [
+        "せんしゅうの にちようび どこへも いきませんでした。",
+        "せんしゅうの にちようび どこへ いきませんでした。",
+        "せんしゅうの にちようび だれも いきませんでした。",
+        "せんしゅうの にちようび どこへも いきました。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "どこへも + bentuk negatif lampau (いきませんでした) = tidak pergi ke mana pun."
+    },
+    {
+      "id": "b5-q53",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tahun lalu saya datang ke Jepang.'",
+      "tokens": [
+        "きました",
+        "にほんへ",
+        "きょねん"
+      ],
+      "correctOrder": [
+        "きょねん",
+        "にほんへ",
+        "きました"
+      ],
+      "pembahasan": "Waktu relatif (きょねん tanpa に) + Arah (にほんへ) + きました."
+    },
+    {
+      "id": "b5-q54",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya pergi ke stasiun dengan berjalan kaki.'",
+      "tokens": [
+        "いきます",
+        "えきへ",
+        "あるいて"
+      ],
+      "correctOrder": [
+        "あるいて",
+        "えきへ",
+        "いきます"
+      ],
+      "pembahasan": "あるいて (tanpa で) + えきへ + いきます."
+    },
+    {
+      "id": "b5-q55",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Kapan Anda pulang ke negara asal?'",
+      "tokens": [
+        "かえりますか",
+        "くにへ",
+        "いつ"
+      ],
+      "correctOrder": [
+        "いつ",
+        "くにへ",
+        "かえりますか"
+      ],
+      "pembahasan": "いつ (tanpa に) + くにへ + かえりますか."
+    },
+    {
+      "id": "b5-q56",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Bulan depan saya pergi ke Bali bersama keluarga.'",
+      "tokens": [
+        "いきます",
+        "バリへ",
+        "かぞくと",
+        "らいげつ"
+      ],
+      "correctOrder": [
+        "らいげつ",
+        "かぞくと",
+        "バリへ",
+        "いきます"
+      ],
+      "pembahasan": "Waktu (らいげつ) + Bersama (かぞくと) + Tujuan (バリへ) + いきます."
+    },
+    {
+      "id": "b5-q57",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya pergi ke sekolah naik sepeda.'",
+      "tokens": [
+        "いきます",
+        "がっこうへ",
+        "じてんしゃで"
+      ],
+      "correctOrder": [
+        "じてんしゃで",
+        "がっこうへ",
+        "いきます"
+      ],
+      "pembahasan": "Transportasi (じてんしゃで) + Tujuan (がっこうへ) + いきます."
+    },
+    {
+      "id": "b5-q58",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Minggu lalu saya tidak pergi ke mana pun.'",
+      "tokens": [
+        "いきませんでした",
+        "どこへも",
+        "せんしゅう"
+      ],
+      "correctOrder": [
+        "せんしゅう",
+        "どこへも",
+        "いきませんでした"
+      ],
+      "pembahasan": "せんしゅう + どこへも + いきませんでした."
+    },
+    {
+      "id": "b5-q59",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya pulang sendirian naik taksi.'",
+      "tokens": [
+        "かえりました",
+        "タクシーで",
+        "ひとりで"
+      ],
+      "correctOrder": [
+        "ひとりで",
+        "タクシーで",
+        "かえりました"
+      ],
+      "pembahasan": "ひとりで + タクシーで + かえりました."
+    },
+    {
+      "id": "b5-q60",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Ulang tahun saya tanggal 20 Maret.'",
+      "tokens": [
+        "はつかです",
+        "さんがつ",
+        "たんじょうびは"
+      ],
+      "correctOrder": [
+        "たんじょうびは",
+        "さんがつ",
+        "はつかです"
+      ],
+      "pembahasan": "たんじょうびは + さんがつ (Maret) + はつかです (tanggal 20)."
+    }
+  ],
+  "ringkasanCepat": [
+    {
+      "judul": "Arah Perpindahan (へ)",
+      "rumus": "Tempat + へ + 行きます／来ます／帰ります",
+      "tips": "Ditulis へ tetapi dibaca 'e'. Untuk 'tidak ke mana pun': どこへも 行きません."
+    },
+    {
+      "judul": "Alat Transportasi (で)",
+      "rumus": "Kendaraan + で + 行きます",
+      "tips": "Pengecualian wajib: 'berjalan kaki' adalah あるいて (TANPA partikel で)."
+    },
+    {
+      "judul": "Pergi Bersama (と)",
+      "rumus": "Orang + と + Kata Kerja",
+      "tips": "Untuk 'sendirian' gunakan ひとりで (TANPA partikel と)."
+    },
+    {
+      "judul": "Tanggal & Bulan",
+      "rumus": "～がつ (bulan) ・ ～にち (tanggal) ・ いつ (kapan)",
+      "tips": "Hafalkan tanggal spesial 1–10: ついたち, ふつか, みっか, よっか, いつか, むいか, なのか, ようか, ここのか, とおか."
+    }
+  ]
+}

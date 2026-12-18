@@ -1,0 +1,1105 @@
+{
+  "bab": 19,
+  "judul": "Pengalaman dan Perubahan Keadaan",
+  "level": "N5",
+  "ringkasan": "Pelajari cara membentuk Kata Kerja Bentuk た (た形), menceritakan pengalaman hidup (～たことがあります), menyebutkan beberapa contoh aktivitas secara santai (～たり、～たりします), serta menggambarkan perubahan keadaan (～くなります / ～になります).",
+  "ringkasanCepat": [
+    {
+      "judul": "Rumus Bentuk た (た形)",
+      "rumus": "Sama persis dengan Bentuk て — cukup ganti て→た dan で→だ",
+      "tips": "かいて→かいた, のんで→のんだ, いって→いった, たべて→たべた, して→した, きて→きた."
+    },
+    {
+      "judul": "Pernah / Tidak Pernah (～たことがあります)",
+      "rumus": "V Bentuk た + ことがあります / ありません",
+      "tips": "Untuk pengalaman hidup (tidak memakai waktu spesifik seperti きのう). 'Sekali pun tidak pernah' = いちども ～たことがありません."
+    },
+    {
+      "judul": "Contoh Kegiatan Acak (～たり、～たりします)",
+      "rumus": "V1 Bentuk た + り、V2 Bentuk た + り + します",
+      "tips": "Menyebutkan 2–3 contoh kegiatan (tidak harus berurutan). Waktu lampau/keinginan selalu ditaruh di します paling akhir!"
+    },
+    {
+      "judul": "Perubahan Keadaan (～くなります / ～になります)",
+      "rumus": "い-Adj: い→くなります (いい→よくなります)  |  な-Adj & N: + になります",
+      "tips": "Dipakai bersama だんだん (lama-kelamaan) atau もうすぐ (sebentar lagi), mis. だんだん さむくなります."
+    }
+  ],
+  "kosakata": [
+    {
+      "id": "b19-v1",
+      "kana": "のぼります",
+      "kanji": "登ります",
+      "romaji": "noborimasu",
+      "arti": "mendaki (gunung)",
+      "jenis": "Kata Kerja (Gol. I)",
+      "catatan": "Gunung yang didaki ditandai partikel に: ふじさんに のぼります.",
+      "pitch": 4
+    },
+    {
+      "id": "b19-v2",
+      "kana": "とまります",
+      "kanji": "泊まります",
+      "romaji": "tomarimasu",
+      "arti": "menginap (di hotel / rumah teman)",
+      "jenis": "Kata Kerja (Gol. I)",
+      "catatan": "Tempat menginap ditandai partikel に: ホテルに とまります.",
+      "pitch": 4
+    },
+    {
+      "id": "b19-v3",
+      "kana": "そうじします",
+      "kanji": "掃除します",
+      "romaji": "souji shimasu",
+      "arti": "membersihkan (ruangan)",
+      "jenis": "Kata Kerja (Gol. III)",
+      "pitch": 5
+    },
+    {
+      "id": "b19-v4",
+      "kana": "せんたくします",
+      "kanji": "洗濯します",
+      "romaji": "sentaku shimasu",
+      "arti": "mencuci pakaian",
+      "jenis": "Kata Kerja (Gol. III)",
+      "pitch": 6
+    },
+    {
+      "id": "b19-v5",
+      "kana": "れんしゅうします",
+      "kanji": "練習します",
+      "romaji": "renshuu shimasu",
+      "arti": "berlatih",
+      "jenis": "Kata Kerja (Gol. III)",
+      "pitch": 6
+    },
+    {
+      "id": "b19-v6",
+      "kana": "なります",
+      "romaji": "narimasu",
+      "arti": "menjadi",
+      "jenis": "Kata Kerja (Gol. I)",
+      "catatan": "Menyatakan perubahan keadaan atau profesi/usia.",
+      "pitch": 3
+    },
+    {
+      "id": "b19-v7",
+      "kana": "ねむい",
+      "kanji": "眠い",
+      "romaji": "nemui",
+      "arti": "mengantuk",
+      "jenis": "Kata Sifat い",
+      "pitch": 0
+    },
+    {
+      "id": "b19-v8",
+      "kana": "つよい",
+      "kanji": "強い",
+      "romaji": "tsuyoi",
+      "arti": "kuat",
+      "jenis": "Kata Sifat い",
+      "pitch": 2
+    },
+    {
+      "id": "b19-v9",
+      "kana": "よわい",
+      "kanji": "弱い",
+      "romaji": "yowai",
+      "arti": "lemah",
+      "jenis": "Kata Sifat い",
+      "pitch": 2
+    },
+    {
+      "id": "b19-v10",
+      "kana": "ちょうし",
+      "kanji": "調子",
+      "romaji": "choushi",
+      "arti": "kondisi (tubuh / mesin)",
+      "jenis": "Kata Benda",
+      "catatan": "Contoh: からだの ちょうしが いいです / わるいです.",
+      "pitch": 0
+    },
+    {
+      "id": "b19-v11",
+      "kana": "いちど",
+      "kanji": "一度",
+      "romaji": "ichido",
+      "arti": "satu kali / sekali",
+      "jenis": "Kata Keterangan",
+      "pitch": 3
+    },
+    {
+      "id": "b19-v12",
+      "kana": "いちども",
+      "kanji": "一度も",
+      "romaji": "ichido mo",
+      "arti": "sekali pun tidak (diikuti negatif)",
+      "jenis": "Kata Keterangan",
+      "catatan": "Selalu dipasangkan dengan kalimat negatif: いちども ありません.",
+      "pitch": 3
+    },
+    {
+      "id": "b19-v13",
+      "kana": "だんだん",
+      "romaji": "dandan",
+      "arti": "lama-kelamaan / berangsur-angsur",
+      "jenis": "Kata Keterangan",
+      "pitch": 0
+    },
+    {
+      "id": "b19-v14",
+      "kana": "もうすぐ",
+      "romaji": "mou sugu",
+      "arti": "sebentar lagi / segera",
+      "jenis": "Kata Keterangan",
+      "pitch": 3
+    },
+    {
+      "id": "b19-v15",
+      "kana": "おかげさまで",
+      "romaji": "okagesama de",
+      "arti": "berkat Anda / puji syukur",
+      "jenis": "Ungkapan",
+      "catatan": "Dipakai saat mengabarkan kondisi sudah membaik atau berhasil.",
+      "pitch": 0
+    },
+    {
+      "id": "b19-v16",
+      "kana": "かんぱい",
+      "kanji": "乾杯",
+      "romaji": "kanpai",
+      "arti": "bersulang",
+      "jenis": "Ungkapan",
+      "pitch": 0
+    },
+    {
+      "id": "b19-v17",
+      "kana": "ダイエット",
+      "romaji": "daietto",
+      "arti": "diet",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b19-v18",
+      "kana": "むり",
+      "kanji": "無理",
+      "romaji": "muri",
+      "arti": "mustahil / berlebihan / memaksakan diri",
+      "jenis": "Kata Sifat な",
+      "catatan": "Contoh: むりを しないでください (jangan memaksakan diri).",
+      "pitch": 1
+    }
+  ],
+  "polaKalimat": [
+    {
+      "id": "b19-p1",
+      "pola": "Pembentukan Bentuk た (た形)",
+      "artiSingkat": "Bentuk lampau dasar kata kerja",
+      "penjelasan": "Aturan konjugasi Bentuk た identik 100% dengan Bentuk て (Bab 14): cukup ubah huruf terakhir て menjadi た, dan で menjadi だ. Misalnya: いきます→いった, かきます→かいた, およぎます→およいだ, のみます→のんだ, たべます→たべた, します→した, きます→きた.",
+      "catatan": "Kalau Anda sudah hafal Bentuk て, Anda otomatis langsung menguasai Bentuk た tanpa perlu menghafal tabel baru!",
+      "contoh": [
+        {
+          "id": "b19-p1-c1",
+          "plainJp": "のぼってはのぼった、よんではよんだ、きてはきたになります。",
+          "romaji": "Nobotte wa nobotta, yonde wa yonda, kite wa kita ni narimasu.",
+          "arti": "Nobotte menjadi nobotta, yonde menjadi yonda, dan kite menjadi kita.",
+          "segments": [
+            { "t": "登", "f": "のぼ" },
+            { "t": "っては" },
+            { "t": "登", "f": "のぼ" },
+            { "t": "った", "role": "pattern" },
+            { "t": "、" },
+            { "t": "読", "f": "よ" },
+            { "t": "んでは" },
+            { "t": "読", "f": "よ" },
+            { "t": "んだ", "role": "pattern" },
+            { "t": "、" },
+            { "t": "来", "f": "き" },
+            { "t": "ては" },
+            { "t": "来", "f": "き" },
+            { "t": "た", "role": "pattern" },
+            { "t": "になります。" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b19-p2",
+      "pola": "V Bentuk た + ことがあります / ありません",
+      "artiSingkat": "Pernah / tidak pernah melakukan ...",
+      "penjelasan": "Pola ini menceritakan pengalaman hidup yang pernah atau belum pernah dialami sepanjang hidup. Berbeda dengan ～ました (menceritakan kejadian pada waktu tertentu seperti 'kemarin'), ～たことがあります menyoroti ada/tidaknya pengalaman tersebut.",
+      "catatan": "Untuk menegaskan 'belum pernah sekali pun', gunakan いちども + V Bentuk た + ことが ありません.",
+      "contoh": [
+        {
+          "id": "b19-p2-c1",
+          "plainJp": "わたしはふじさんにのぼったことがあります。",
+          "romaji": "Watashi wa Fujisan ni nobotta koto ga arimasu.",
+          "arti": "Saya pernah mendaki Gunung Fuji.",
+          "segments": [
+            { "t": "私", "f": "わたし" },
+            { "t": "は", "role": "particle" },
+            { "t": "富士山", "f": "ふじさん" },
+            { "t": "に", "role": "particle" },
+            { "t": "登", "f": "のぼ" },
+            { "t": "ったことがあります", "role": "pattern", "note": "V Bentuk た + ことがあります = pernah." },
+            { "t": "。" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b19-p3",
+      "pola": "V1 Bentuk た + り、V2 Bentuk た + り + します",
+      "artiSingkat": "Melakukan hal seperti V1, V2, dan sebagainya",
+      "penjelasan": "Berbeda dengan Bentuk て yang menuntut urutan waktu yang kaku, pola ～たり、～たりします menyebutkan contoh kegiatan secara representatif (bisa diacak atau diselingi kegiatan lain). Selalu akhiri dengan します/しました/したいです untuk menentukan tensi atau keinginan.",
+      "catatan": "Hati-hati pada akhiran で/だ: のんだ → のんだり, あそんだ → あそんだり (bukan のんたり!).",
+      "contoh": [
+        {
+          "id": "b19-p3-c1",
+          "plainJp": "にちようびはへやをそうじしたり、せんたくしたりします。",
+          "romaji": "Nichiyoubi wa heya o souji shitari, sentaku shitari shimasu.",
+          "arti": "Pada hari Minggu, saya melakukan hal-hal seperti membersihkan kamar, mencuci pakaian, dan sebagainya.",
+          "segments": [
+            { "t": "日曜日", "f": "にちようび" },
+            { "t": "は" },
+            { "t": "部屋", "f": "へや" },
+            { "t": "を" },
+            { "t": "掃除", "f": "そうじ" },
+            { "t": "したり", "role": "pattern" },
+            { "t": "、" },
+            { "t": "洗濯", "f": "せんたく" },
+            { "t": "したりします", "role": "pattern", "note": "Wajib ditutup dengan します." },
+            { "t": "。" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b19-p4",
+      "pola": "い-Adj (い→く) / な-Adj & N (+ に) + なります",
+      "artiSingkat": "Menjadi ... (perubahan keadaan)",
+      "penjelasan": "Kata kerja なります menyatakan perubahan dari satu kondisi ke kondisi lain. Kata sifat い mengganti い menjadi く (さむい → さむくなります, khusus いい → よくなります), sedangkan kata sifat な dan kata benda cukup ditambah に (げんきになります, にじゅうごさいになります).",
+      "catatan": "Sering dipadukan dengan だんだん (berangsur-angsur) atau もうすぐ (sebentar lagi).",
+      "contoh": [
+        {
+          "id": "b19-p4-c1",
+          "plainJp": "だんだんあたたかくなりましたね。",
+          "romaji": "Dandan atatakaku narimashita ne.",
+          "arti": "Lama-kelamaan sudah menjadi hangat ya.",
+          "segments": [
+            { "t": "だんだん" },
+            { "t": "暖", "f": "あたた" },
+            { "t": "かくなりました", "role": "pattern", "note": "Kata sifat い (い→く) + なります." },
+            { "t": "ね。" }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohKalimat": [
+    {
+      "id": "b19-e1",
+      "plainJp": "にほんのりょかんにとまったことがありますか。いいえ、いちどもありません。",
+      "romaji": "Nihon no ryokan ni tomatta koto ga arimasu ka. Iie, ichido mo arimasen.",
+      "arti": "Apakah Anda pernah menginap di penginapan tradisional Jepang? Tidak, belum pernah sekali pun.",
+      "segments": [
+        { "t": "日本", "f": "にほん" },
+        { "t": "の" },
+        { "t": "旅館", "f": "りょかん" },
+        { "t": "に", "role": "particle" },
+        { "t": "泊", "f": "と" },
+        { "t": "まったことがありますか", "role": "pattern" },
+        { "t": "。いいえ、" },
+        { "t": "一度", "f": "いちど" },
+        { "t": "もありません。" }
+      ]
+    },
+    {
+      "id": "b19-e2",
+      "plainJp": "きのうのやすみは、えいがをみたり、かいものをしたりしました。",
+      "romaji": "Kinou no yasumi wa, eiga o mitari, kaimono o shitari shimashita.",
+      "arti": "Pada hari libur kemarin, saya menonton film, berbelanja, dan lain-lain.",
+      "segments": [
+        { "t": "昨日", "f": "きのう" },
+        { "t": "の休みは、映画を" },
+        { "t": "見", "f": "み" },
+        { "t": "たり", "role": "pattern" },
+        { "t": "、買い物を" },
+        { "t": "したりしました", "role": "pattern", "note": "Tensi lampau ditaruh di しました akhir." },
+        { "t": "。" }
+      ]
+    },
+    {
+      "id": "b19-e3",
+      "plainJp": "おかげさまで、からだのちょうしがよくなりました。",
+      "romaji": "Okagesama de, karada no choushi ga yoku narimashita.",
+      "arti": "Puji syukur / berkat Anda, kondisi tubuh saya sudah membaik.",
+      "segments": [
+        { "t": "おかげさまで、" },
+        { "t": "体", "f": "からだ" },
+        { "t": "の" },
+        { "t": "調子", "f": "ちょうし" },
+        { "t": "が" },
+        { "t": "よくなりました", "role": "pattern", "note": "いい → よく + なります." },
+        { "t": "。" }
+      ]
+    },
+    {
+      "id": "b19-e4",
+      "plainJp": "まいにちれんしゅうしましたから、にほんごがじょうずになりました。",
+      "romaji": "Mainichi renshuu shimashita kara, Nihongo ga jouzu ni narimashita.",
+      "arti": "Karena berlatih setiap hari, bahasa Jepang saya menjadi mahir.",
+      "segments": [
+        { "t": "毎日", "f": "まいにち" },
+        { "t": "練習", "f": "れんしゅう" },
+        { "t": "しましたから、日本語が" },
+        { "t": "上手", "f": "じょうず" },
+        { "t": "になりました", "role": "pattern", "note": "Kata sifat な + に + なります." },
+        { "t": "。" }
+      ]
+    },
+    {
+      "id": "b19-e5",
+      "plainJp": "もうすぐはたちになります。",
+      "romaji": "Mou sugu hatachi ni narimasu.",
+      "arti": "Sebentar lagi saya berusia 20 tahun.",
+      "segments": [
+        { "t": "もうすぐ" },
+        { "t": "二十歳", "f": "はたち" },
+        { "t": "になります", "role": "pattern", "note": "Kata benda + に + なります." },
+        { "t": "。" }
+      ]
+    },
+    {
+      "id": "b19-e6",
+      "plainJp": "なつやすみはうみでおよいだり、やまにのぼったりしたいです。",
+      "romaji": "Natsuyasumi wa umi de oyoidari, yama ni nobottari shitai desu.",
+      "arti": "Pada liburan musim panas, saya ingin melakukan hal seperti berenang di laut dan mendaki gunung.",
+      "segments": [
+        { "t": "夏休みは海で" },
+        { "t": "泳", "f": "およ" },
+        { "t": "いだり", "role": "pattern" },
+        { "t": "、山に" },
+        { "t": "登", "f": "のぼ" },
+        { "t": "ったりしたいです", "role": "pattern", "note": "Bentuk keinginan ditaruh di したいです." },
+        { "t": "。" }
+      ]
+    }
+  ],
+  "percakapan": {
+    "judul": "Pengalaman Mendaki & Rencana Akhir Pekan",
+    "konteks": "Budi dan Sato berbincang tentang cuaca yang mulai sejuk, pengalaman mendaki Gunung Fuji, dan rencana liburan.",
+    "baris": [
+      {
+        "id": "b19-k1",
+        "speaker": "Sato",
+        "peran": "Senior",
+        "side": "right",
+        "plainJp": "ブディさん、だんだんすずしくなりましたね。かぜのちょうしはどうですか。",
+        "romaji": "Budi-san, dandan suzushiku narimashita ne. Kaze no choushi wa dou desu ka.",
+        "arti": "Budi, lama-kelamaan sudah menjadi sejuk ya. Bagaimana kondisi flu kamu?",
+        "segments": [
+          { "t": "ブディさん、だんだん" },
+          { "t": "涼", "f": "すず" },
+          { "t": "しくなりました", "role": "pattern" },
+          { "t": "ね。かぜの" },
+          { "t": "調子", "f": "ちょうし" },
+          { "t": "はどうですか。" }
+        ]
+      },
+      {
+        "id": "b19-k2",
+        "speaker": "Budi",
+        "peran": "Junior",
+        "side": "left",
+        "plainJp": "おかげさまで、もうげんきになりました。ありがとうございます。",
+        "romaji": "Okagesama de, mou genki ni narimashita. Arigatou gozaimasu.",
+        "arti": "Puji syukur, saya sudah sehat kembali. Terima kasih.",
+        "segments": [
+          { "t": "おかげさまで、もう" },
+          { "t": "元気", "f": "げんき" },
+          { "t": "になりました", "role": "pattern" },
+          { "t": "。ありがとうございます。" }
+        ]
+      },
+      {
+        "id": "b19-k3",
+        "speaker": "Sato",
+        "peran": "Senior",
+        "side": "right",
+        "plainJp": "よかったですね。こんどのやすみはなにをしますか。",
+        "romaji": "Yokatta desu ne. Kondo no yasumi wa nani o shimasu ka.",
+        "arti": "Syukurlah kalau begitu. Libur kali ini kamu mau melakukan apa?",
+        "segments": [
+          { "t": "よかったですね。今度の休みは何をしますか。" }
+        ]
+      },
+      {
+        "id": "b19-k4",
+        "speaker": "Budi",
+        "peran": "Junior",
+        "side": "left",
+        "plainJp": "へやをそうじしたり、にほんごをれんしゅうしたりします。さとうさんは？",
+        "romaji": "Heya o souji shitari, Nihongo o renshuu shitari shimasu. Satou-san wa?",
+        "arti": "Saya akan membersihkan kamar, berlatih bahasa Jepang, dan sebagainya. Kalau Sato?",
+        "segments": [
+          { "t": "部屋を" },
+          { "t": "掃除", "f": "そうじ" },
+          { "t": "したり", "role": "pattern" },
+          { "t": "、日本語を" },
+          { "t": "練習", "f": "れんしゅう" },
+          { "t": "したりします", "role": "pattern" },
+          { "t": "。佐藤さんは？" }
+        ]
+      },
+      {
+        "id": "b19-k5",
+        "speaker": "Sato",
+        "peran": "Senior",
+        "side": "right",
+        "plainJp": "ともだちとやまにのぼります。ブディさんはふじさんにのぼったことがありますか。",
+        "romaji": "Tomodachi to yama ni noborimasu. Budi-san wa Fujisan ni nobotta koto ga arimasu ka.",
+        "arti": "Saya mau mendaki gunung bersama teman. Budi, apakah kamu pernah mendaki Gunung Fuji?",
+        "segments": [
+          { "t": "友達と山に" },
+          { "t": "登", "f": "のぼ" },
+          { "t": "ります。ブディさんは" },
+          { "t": "富士山", "f": "ふじさん" },
+          { "t": "に" },
+          { "t": "登", "f": "のぼ" },
+          { "t": "ったことがありますか", "role": "pattern" },
+          { "t": "。" }
+        ]
+      },
+      {
+        "id": "b19-k6",
+        "speaker": "Budi",
+        "peran": "Junior",
+        "side": "left",
+        "plainJp": "いいえ、いちどもありません。らいねんのなつ、ぜひのぼってみたいです。",
+        "romaji": "Iie, ichido mo arimasen. Rainen no natsu, zehi nobotte mitai desu.",
+        "arti": "Belum, sekali pun belum pernah. Musim panas tahun depan saya sangat ingin mencobanya.",
+        "segments": [
+          { "t": "いいえ、" },
+          { "t": "一度", "f": "いちど" },
+          { "t": "もありません。来年の夏、ぜひ登ってみたいです。" }
+        ]
+      }
+    ]
+  },
+  "kanji": [
+    {
+      "karakter": "登",
+      "arti": "mendaki / naik",
+      "onyomi": ["トウ", "ト"],
+      "kunyomi": ["のぼ(る)"],
+      "goresan": 12,
+      "tips": "Dua telapak kaki di atas (癶) melangkah naik di atas pijakan (豆).",
+      "contohKata": [
+        { "kata": "登ります", "baca": "のぼります", "arti": "mendaki" },
+        { "kata": "登山", "baca": "とざん", "arti": "pendakian gunung" }
+      ]
+    },
+    {
+      "karakter": "泊",
+      "arti": "menginap",
+      "onyomi": ["ハク"],
+      "kunyomi": ["と(まる)"],
+      "goresan": 8,
+      "tips": "Air (氵) dan putih/bening (白) — perahu yang berlabuh dan bermalam di tepi air tenang.",
+      "contohKata": [
+        { "kata": "泊まります", "baca": "とまります", "arti": "menginap" },
+        { "kata": "一泊", "baca": "いっぱく", "arti": "menginap satu malam" }
+      ]
+    },
+    {
+      "karakter": "強",
+      "arti": "kuat / belajar keras",
+      "onyomi": ["キョウ", "ゴウ"],
+      "kunyomi": ["つよ(い)"],
+      "goresan": 11,
+      "tips": "Busur panah (弓) di kiri yang ditarik dengan tenaga kuat.",
+      "contohKata": [
+        { "kata": "強い", "baca": "つよい", "arti": "kuat" },
+        { "kata": "勉強", "baca": "べんきょう", "arti": "belajar" }
+      ]
+    },
+    {
+      "karakter": "弱",
+      "arti": "lemah",
+      "onyomi": ["ジャク"],
+      "kunyomi": ["よわ(い)"],
+      "goresan": 10,
+      "tips": "Dua busur panah tipis/lentur berdampingan yang melambangkan kelembutan/lemah.",
+      "contohKata": [
+        { "kata": "弱い", "baca": "よわい", "arti": "lemah" },
+        { "kata": "弱点", "baca": "じゃくてん", "arti": "titik lemah" }
+      ]
+    },
+    {
+      "karakter": "練",
+      "arti": "berlatih / menempa",
+      "onyomi": ["レン"],
+      "kunyomi": ["ね(る)"],
+      "goresan": 14,
+      "tips": "Benang sutra (糸) yang dipintal dan disempurnakan berulang-ulang (東) = berlatih.",
+      "contohKata": [
+        { "kata": "練習", "baca": "れんしゅう", "arti": "latihan" },
+        { "kata": "練習します", "baca": "れんしゅうします", "arti": "berlatih" }
+      ]
+    }
+  ],
+  "kuis": [
+    {
+      "id": "b19-q1",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk た yang benar dari kata kerja いきます (行きます = pergi):",
+      "options": ["いった", "いいた", "いきた", "いんだ"],
+      "correctIndex": 0,
+      "pembahasan": "行きます adalah pengecualian Gol. I: Bentuk て = いって → Bentuk た = いった."
+    },
+    {
+      "id": "b19-q2",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk た yang benar dari のみます (飲みます = minum):",
+      "options": ["のんだ", "のんた", "のみた", "のった"],
+      "correctIndex": 0,
+      "pembahasan": "飲みます memiliki Bentuk て = のんで, sehingga Bentuk た berubah で → だ menjadi のんだ."
+    },
+    {
+      "id": "b19-q3",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk た yang benar dari およぎます (泳ぎます = berenang):",
+      "options": ["およいだ", "およいた", "およぎた", "およんだ"],
+      "correctIndex": 0,
+      "pembahasan": "泳ぎます (ぎ → いで) → Bentuk た menjadi およいだ."
+    },
+    {
+      "id": "b19-q4",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk た yang benar dari のぼります (登ります = mendaki):",
+      "options": ["のぼった", "のぼりた", "のぼんだ", "のぼいた"],
+      "correctIndex": 0,
+      "pembahasan": "登ります (Gol. I berakhiran り → って) → Bentuk た menjadi のぼった."
+    },
+    {
+      "id": "b19-q5",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk た yang benar dari きます (来ます = datang):",
+      "options": ["きた", "こた", "くた", "きった"],
+      "correctIndex": 0,
+      "pembahasan": "来ます (Gol. III): Bentuk て = きて → Bentuk た = きた."
+    },
+    {
+      "id": "b19-q6",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk た yang benar dari かきます (書きます = menulis):",
+      "options": ["かいた", "かいだ", "かった", "かきた"],
+      "correctIndex": 0,
+      "pembahasan": "書きます (Gol. I berakhiran き → いて) → Bentuk た menjadi かいた."
+    },
+    {
+      "id": "b19-q7",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat pengalaman 'Saya pernah makan sukiyaki':",
+      "promptJp": "わたしは すきやきを（　）ことがあります。",
+      "options": ["たべた", "たべる", "たべて", "たべました"],
+      "correctIndex": 0,
+      "pembahasan": "Pola menyatakan pengalaman ('pernah') wajib memakai Bentuk た + ことがあります → たべたことがあります."
+    },
+    {
+      "id": "b19-q8",
+      "type": "multiple_choice",
+      "prompt": "Pilih jawaban yang benar untuk 'Apakah Anda pernah pergi ke Hokkaido?' jika BELUM pernah sekali pun:",
+      "promptJp": "ほっかいどうへ いったことが ありますか。",
+      "options": [
+        "いいえ、いちども ありません。",
+        "いいえ、いちど あります。",
+        "いいえ、いちども いきました。",
+        "いいえ、いちども いきます。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "一度も (いちども = sekali pun) selalu berpasangan dengan bentuk negatif ありません."
+    },
+    {
+      "id": "b19-q9",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat contoh kegiatan hari libur berikut:",
+      "promptJp": "やすみの ひは ほんを（　）、おんがくを きいたりします。",
+      "options": ["よんだり", "よんたり", "よみたり", "よむたり"],
+      "correctIndex": 0,
+      "pembahasan": "読めます/読みます → Bentuk た: よんだ + り = よんだり (tetap memakai だ, bukan た!)."
+    },
+    {
+      "id": "b19-q10",
+      "type": "multiple_choice",
+      "prompt": "Pilih akhiran yang tepat untuk pola ～たり、～たり pada kegiatan KEMARIN:",
+      "promptJp": "きのうは そうじしたり、せんたくしたり（　）。",
+      "options": ["しました", "します", "した", "しています"],
+      "correctIndex": 0,
+      "pembahasan": "Karena ada keterangan waktu きのう (kemarin), します di akhir pola ～たり、～たり wajib berbentuk lampau sopan: しました."
+    },
+    {
+      "id": "b19-q11",
+      "type": "multiple_choice",
+      "prompt": "Pilih bentuk perubahan yang benar untuk kata sifat い (さむい = dingin):",
+      "promptJp": "だんだん（　）なりましたね。",
+      "options": ["さむく", "さむに", "さむい", "さむくて"],
+      "correctIndex": 0,
+      "pembahasan": "Kata sifat い sebelum なります mengubah huruf い menjadi く: さむい → さむくなります."
+    },
+    {
+      "id": "b19-q12",
+      "type": "multiple_choice",
+      "prompt": "Pilih bentuk perubahan yang benar untuk kata sifat いい (baik/bagus):",
+      "promptJp": "くすりを のんで、からだが（　）なりました。",
+      "options": ["よく", "いく", "いいに", "いいく"],
+      "correctIndex": 0,
+      "pembahasan": "いい adalah pengecualian wajib: bentuk sebelum なります adalah よく → よくなります."
+    },
+    {
+      "id": "b19-q13",
+      "type": "multiple_choice",
+      "prompt": "Pilih bentuk perubahan yang benar untuk kata sifat な (じょうず = mahir):",
+      "promptJp": "ブディさんは にほんごが（　）なりました。",
+      "options": ["じょうずに", "じょうずく", "じょうずな", "じょうずで"],
+      "correctIndex": 0,
+      "pembahasan": "Kata sifat な sebelum なります ditambah partikel に: じょうずに なります."
+    },
+    {
+      "id": "b19-q14",
+      "type": "multiple_choice",
+      "prompt": "Pilih bentuk perubahan yang benar untuk kata benda (いしゃ = dokter):",
+      "promptJp": "おとうとは しょうらい いしゃ（　）なりたいです。",
+      "options": ["に", "く", "が", "を"],
+      "correctIndex": 0,
+      "pembahasan": "Kata benda sebelum なります selalu diikuti partikel に: いしゃに なりたいです (ingin menjadi dokter)."
+    },
+    {
+      "id": "b19-q15",
+      "type": "multiple_choice",
+      "prompt": "Pilih partikel yang tepat untuk 'mendaki gunung' dan 'menginap di hotel':",
+      "promptJp": "やま（　）のぼってから、ホテル（　）とまりました。",
+      "options": ["に · に", "を · で", "で · を", "へ · を"],
+      "correctIndex": 0,
+      "pembahasan": "Baik 登ります (やまに のぼります) maupun 泊まります (ホテルに とまります) menandai target/tempat menginap dengan partikel に."
+    },
+    {
+      "id": "b19-q16",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata sifat ねむい (眠い)?",
+      "options": ["Mengantuk", "Kuat", "Lemah", "Lelah"],
+      "correctIndex": 0,
+      "pembahasan": "眠い (ねむい) adalah kata sifat い yang berarti mengantuk."
+    },
+    {
+      "id": "b19-q17",
+      "type": "multiple_choice",
+      "prompt": "Lawan kata dari つよい (強い = kuat) adalah ...",
+      "options": ["よわい", "ねむい", "くらい", "わかい"],
+      "correctIndex": 0,
+      "pembahasan": "強い (つよい = kuat) berlawanan arti dengan 弱い (よわい = lemah)."
+    },
+    {
+      "id": "b19-q18",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata keterangan だんだん?",
+      "options": ["Lama-kelamaan / berangsur-angsur", "Sebentar lagi", "Sekali pun tidak", "Sama sekali tidak"],
+      "correctIndex": 0,
+      "pembahasan": "だんだん menggambarkan perubahan yang terjadi sedikit demi sedikit (mis. だんだん あたたかくなります)."
+    },
+    {
+      "id": "b19-q19",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata keterangan もうすぐ?",
+      "options": ["Sebentar lagi / segera", "Lama-kelamaan", "Terkadang", "Baru saja"],
+      "correctIndex": 0,
+      "pembahasan": "もうすぐ dipakai untuk hal yang akan segera tiba, mis. もうすぐ はるに なります (Sebentar lagi musim semi)."
+    },
+    {
+      "id": "b19-q20",
+      "type": "multiple_choice",
+      "prompt": "Kapan ungkapan おかげさまで paling tepat digunakan?",
+      "options": [
+        "Saat bersyukur/berterima kasih karena kondisi sudah membaik atau berhasil",
+        "Saat bersulang minuman bersama teman",
+        "Saat meminta maaf karena terlambat",
+        "Saat mengucapkan selamat tinggal"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "おかげさまで berarti 'berkat Anda / puji syukur', lazim diucapkan saat menjawab kabar kesehatan atau keberhasilan."
+    },
+    {
+      "id": "b19-q21",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari ちょうし (調子) dalam kalimat 'パソコンの ちょうしが わるいです'?",
+      "options": ["Kondisi / performa mesin", "Harga barang", "Ukuran layar", "Warna perangkat"],
+      "correctIndex": 0,
+      "pembahasan": "調子 (ちょうし) berarti kondisi/keadaan, baik untuk tubuh (からだの ちょうし) maupun mesin (パソコンの ちょうし)."
+    },
+    {
+      "id": "b19-q22",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari ungkapan かんぱい (乾杯)?",
+      "options": ["Bersulang (cheers)", "Selamat makan", "Terima kasih atas kerja kerasnya", "Sampai jumpa"],
+      "correctIndex": 0,
+      "pembahasan": "乾杯 (かんぱい) diucapkan saat mengangkat gelas bersama sebelum minum di acara makan/pesta."
+    },
+    {
+      "id": "b19-q23",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan yang benar untuk Kanji 登ります dan 泊まります?",
+      "options": ["のぼります · とまります", "とまります · のぼります", "そうじします · せんたくします", "おぼえます · わすれます"],
+      "correctIndex": 0,
+      "pembahasan": "登ります = のぼります (mendaki) dan 泊まります = とまります (menginap)."
+    },
+    {
+      "id": "b19-q24",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan yang benar untuk Kanji 練習します?",
+      "options": ["れんしゅうします", "せんたくします", "そうじします", "べんきょうします"],
+      "correctIndex": 0,
+      "pembahasan": "練習します dibaca れんしゅうします, artinya berlatih."
+    },
+    {
+      "id": "b19-q25",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan yang benar untuk Kanji 強い dan 弱い?",
+      "options": ["つよい · よわい", "よわい · つよい", "ねむい · わかい", "あつい · さむい"],
+      "correctIndex": 0,
+      "pembahasan": "強い dibaca つよい (kuat) dan 弱い dibaca よわい (lemah)."
+    },
+    {
+      "id": "b19-q26",
+      "type": "multiple_choice",
+      "prompt": "Kalimat mana yang SALAH dalam penggunaan ～たことがあります?",
+      "options": [
+        "きのう すしを たべたことが あります。",
+        "にほんへ いったことが あります。",
+        "うまに のったことが ありますか。",
+        "ゆきを みたことが ありません。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "～たことがあります menyatakan pengalaman hidup secara umum, TIDAK dipakai dengan waktu spesifik baru saja seperti きのう (seharusnya きのう すしを たべました)."
+    },
+    {
+      "id": "b19-q27",
+      "type": "multiple_choice",
+      "prompt": "Pilih bentuk yang tepat untuk menyatakan keinginan dengan pola ～たり、～たり:",
+      "promptJp": "きょうとで おてらを みたり、きものを きたり（　）。",
+      "options": ["したいです", "しますか", "しました", "しません"],
+      "correctIndex": 0,
+      "pembahasan": "Bentuk keinginan ('ingin melakukan hal seperti...') diletakkan pada します akhir menjadi したいです."
+    },
+    {
+      "id": "b19-q28",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk た yang benar dari あそびます (遊びます = bermain):",
+      "options": ["あそんだ", "あそんた", "あそびた", "あそった"],
+      "correctIndex": 0,
+      "pembahasan": "遊びます (び → んで) → Bentuk た menjadi あそんだ."
+    },
+    {
+      "id": "b19-q29",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk た yang benar dari はなします (話します = berbicara):",
+      "options": ["はなした", "はなった", "はないた", "はなんだ"],
+      "correctIndex": 0,
+      "pembahasan": "話します (し → して) → Bentuk た menjadi はなした."
+    },
+    {
+      "id": "b19-q30",
+      "type": "multiple_choice",
+      "prompt": "Pilih bentuk ～たり yang benar dari のみます (minum) dan たべます (makan):",
+      "options": ["のんだり · たべたり", "のんたり · たべたり", "のみたり · たべたり", "のんだり · たべだり"],
+      "correctIndex": 0,
+      "pembahasan": "飲みます → のんだ + り = のんだり; 食べます → たべた + り = たべたり."
+    },
+    {
+      "id": "b19-q31",
+      "type": "multiple_choice",
+      "prompt": "Pilih kalimat yang benar untuk 'Ruangan ini menjadi gelap':",
+      "options": [
+        "へやが くらく なりました。",
+        "へやが くらいに なりました。",
+        "へやが くらい なりました。",
+        "へやが くらくて なりました。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "暗い (kata sifat い) mengubah い → く sebelum なります: くらく なりました."
+    },
+    {
+      "id": "b19-q32",
+      "type": "multiple_choice",
+      "prompt": "Pilih kalimat yang benar untuk 'Ruangan menjadi bersih (setelah dibersihkan)':",
+      "options": [
+        "へやが きれいに なりました。",
+        "へやが きれく なりました。",
+        "へやが きれいく なりました。",
+        "へやが きれいな なりました。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "きれい adalah kata sifat な (pengecualian yang berakhir い), sehingga berubah menjadi きれいに なりました."
+    },
+    {
+      "id": "b19-q33",
+      "type": "multiple_choice",
+      "prompt": "Apa perbedaan antara 'てがみを かいて、ほんを よみます' dan 'てがみを かいたり、ほんを よんだりします'?",
+      "options": [
+        "Bentuk て menunjukkan urutan pasti; ～たり～たり hanya menyebutkan beberapa contoh kegiatan.",
+        "Bentuk て hanya untuk masa lampau; ～たり～たり hanya untuk masa depan.",
+        "～たり～たり berarti dilarang melakukan keduanya.",
+        "Keduanya memiliki makna dan nuansa yang sama persis."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "～て menekankan urutan kronologis (menulis surat dulu baru baca buku), sedangkan ～たり～たり menyebutkan contoh kegiatan secara bebas."
+    },
+    {
+      "id": "b19-q34",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kalimat berikut?",
+      "promptJp": "むりな ダイエットは からだに よくないです。",
+      "options": [
+        "Diet yang berlebihan/memaksakan diri tidak baik untuk tubuh.",
+        "Diet yang sehat membuat tubuh kuat.",
+        "Saya pernah mencoba diet satu kali.",
+        "Sebentar lagi saya ingin mulai diet."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "無理な (むりな) = berlebihan/mustahil; からだに よくないです = tidak baik bagi tubuh."
+    },
+    {
+      "id": "b19-q35",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat berikut dengan bentuk ～たり yang benar:",
+      "promptJp": "まいしゅう どようびに へやを（　）、せんたくしたりします。",
+      "options": ["そうじしたり", "そうじするたり", "そうじしてり", "そうじした"],
+      "correctIndex": 0,
+      "pembahasan": "掃除します → Bentuk た adalah そうじした, lalu ditambah り menjadi そうじしたり."
+    },
+    {
+      "id": "b19-q36",
+      "type": "multiple_choice",
+      "prompt": "Pilih kata yang tepat untuk melengkapi kalimat berikut:",
+      "promptJp": "（　）はるに なりますね。さくらが たのしみです。",
+      "options": ["もうすぐ", "いちども", "なかなか", "おかげさまで"],
+      "correctIndex": 0,
+      "pembahasan": "もうすぐ はるに なります = Sebentar lagi menjadi musim semi."
+    },
+    {
+      "id": "b19-q37",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk た yang benar dari かります (借ります = meminjam) dan かえります (帰ります = pulang):",
+      "options": ["かりた · かえった", "かった · かえりた", "かりった · かえった", "かりた · かえりた"],
+      "correctIndex": 0,
+      "pembahasan": "借ります (Gol. II) → かりた; 帰ります (Gol. I berakhiran り) → かえった."
+    },
+    {
+      "id": "b19-q38",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kalimat berikut?",
+      "promptJp": "ねむく なりましたから、もう ねます。",
+      "options": [
+        "Karena sudah menjadi mengantuk, saya akan tidur sekarang.",
+        "Karena tidak mengantuk, saya masih belajar.",
+        "Karena lelah, saya pergi minum kopi.",
+        "Karena hari sudah pagi, saya bangun tidur."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "眠い (ねむい) → ねむく なりました (menjadi mengantuk); もう ねます (tidur sekarang)."
+    },
+    {
+      "id": "b19-q39",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang BENAR secara tata bahasa?",
+      "options": [
+        "しゅうまつは テニスを したり、えいがを みたりしました。",
+        "しゅうまつは テニスを したり、えいがを みました。",
+        "しゅうまつは テニスを するたり、えいがを みるたりします。",
+        "しゅうまつは テニスを してり、えいがを みてりします。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Dalam pola ～たり、～たりします, kedua kata kerja menggunakan ～たり dan wajib ditutup dengan します/しました."
+    },
+    {
+      "id": "b19-q40",
+      "type": "multiple_choice",
+      "prompt": "Pilih arti yang tepat dari 'かぜが つよく なりました':",
+      "options": [
+        "Anginnya menjadi kencang/kuat.",
+        "Anginnya menjadi lemah.",
+        "Saya sembuh dari masuk angin.",
+        "Hujannya sudah berhenti."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "風 (かぜ = angin) + 強い (つよい → つよく なりました = menjadi kuat/kencang)."
+    },
+    {
+      "id": "b19-q41",
+      "type": "multiple_choice",
+      "prompt": "Pilih kalimat yang benar untuk 'Saya pernah satu kali menginap di rumah teman Jepang':",
+      "options": [
+        "にほんじんの ともだちの うちに いちど とまったことが あります。",
+        "にほんじんの ともだちの うちに いちども とまったことが あります。",
+        "にほんじんの ともだちの うちに いちど とまることが あります。",
+        "にほんじんの ともだちの うちに いちど とまってことが あります。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Positif 'satu kali' memakai いちど (bukan いちども) + Bentuk た (とまった) + ことが あります."
+    },
+    {
+      "id": "b19-q42",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk た yang benar dari もってきます (持って来ます = membawa datang):",
+      "options": ["もってきた", "もってこた", "もっていった", "もってくた"],
+      "correctIndex": 0,
+      "pembahasan": "Karena diakhiri 来ます (きます), Bentuk た-nya mengikuti 来ます → きた menjadi もってきた."
+    },
+    {
+      "id": "b19-q43",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata kerja せんたくします (洗濯します)?",
+      "options": ["Mencuci pakaian", "Membersihkan kamar", "Berlatih olahraga", "Menginap di hotel"],
+      "correctIndex": 0,
+      "pembahasan": "洗濯します (せんたくします) khusus berarti mencuci pakaian (laundry), sedangkan 掃除します membersihkan ruangan."
+    },
+    {
+      "id": "b19-q44",
+      "type": "multiple_choice",
+      "prompt": "Pilih bentuk perubahan usia 'menjadi 30 tahun' yang benar:",
+      "promptJp": "らいげつ さんじゅっさい（　）なります。",
+      "options": ["に", "く", "が", "を"],
+      "correctIndex": 0,
+      "pembahasan": "Usia (さんじゅっさい) adalah kata benda sehingga diikuti に + なります."
+    },
+    {
+      "id": "b19-q45",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya pernah mendaki Gunung Fuji.'",
+      "tokens": ["わたしは", "ふじさんに", "のぼった", "ことが", "あります。"],
+      "correctOrder": ["わたしは", "ふじさんに", "のぼった", "ことが", "あります。"],
+      "pembahasan": "Pola pengalaman: わたしは ふじさんに のぼった ことが あります。"
+    },
+    {
+      "id": "b19-q46",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya belum pernah sekali pun melihat salju.'",
+      "tokens": ["いちども", "ゆきを", "みたことが", "ありません。"],
+      "correctOrder": ["いちども", "ゆきを", "みたことが", "ありません。"],
+      "pembahasan": "いちども selalu berpasangan dengan negatif: いちども ゆきを みたことが ありません。"
+    },
+    {
+      "id": "b19-q47",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Hari Minggu saya membersihkan kamar, mencuci baju, dan lain-lain.'",
+      "tokens": ["にちようびは", "そうじしたり、", "せんたくしたり", "します。"],
+      "correctOrder": ["にちようびは", "そうじしたり、", "せんたくしたり", "します。"],
+      "pembahasan": "Pola ～たり、～たり します: にちようびは そうじしたり、せんたくしたり します。"
+    },
+    {
+      "id": "b19-q48",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Lama-kelamaan menjadi hangat.'",
+      "tokens": ["だんだん", "あたたかく", "なりました。"],
+      "correctOrder": ["だんだん", "あたたかく", "なりました。"],
+      "pembahasan": "い-adj (い→く) + なりました: だんだん あたたかく なりました。"
+    },
+    {
+      "id": "b19-q49",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Bahasa Jepang saya sudah menjadi mahir.'",
+      "tokens": ["にほんごが", "じょうずに", "なりました。"],
+      "correctOrder": ["にほんごが", "じょうずに", "なりました。"],
+      "pembahasan": "な-adj + に + なりました: にほんごが じょうずに なりました。"
+    },
+    {
+      "id": "b19-q50",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Apakah Anda pernah menginap di ryokan Jepang?'",
+      "tokens": ["にほんの", "りょかんに", "とまったことが", "ありますか。"],
+      "correctOrder": ["にほんの", "りょかんに", "とまったことが", "ありますか。"],
+      "pembahasan": "泊まります memakai に + Bentuk た + ことが ありますか."
+    },
+    {
+      "id": "b19-q51",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Kemarin saya membaca buku, mendengarkan musik, dan lain-lain.'",
+      "tokens": ["きのうは", "ほんを", "よんだり、", "おんがくを", "きいたりしました。"],
+      "correctOrder": ["きのうは", "ほんを", "よんだり、", "おんがくを", "きいたりしました。"],
+      "pembahasan": "Tensi lampau pada しました akhir: きのうは ほんを よんだり、おんがくを きいたりしました。"
+    },
+    {
+      "id": "b19-q52",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Kondisi tubuh saya sudah menjadi baik.'",
+      "tokens": ["からだの", "ちょうしが", "よく", "なりました。"],
+      "correctOrder": ["からだの", "ちょうしが", "よく", "なりました。"],
+      "pembahasan": "いい → よく + なりました: からだの ちょうしが よく なりました。"
+    },
+    {
+      "id": "b19-q53",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Sebentar lagi akan menjadi musim dingin.'",
+      "tokens": ["もうすぐ", "ふゆに", "なります。"],
+      "correctOrder": ["もうすぐ", "ふゆに", "なります。"],
+      "pembahasan": "Kata benda + に + なります: もうすぐ ふゆに なります。"
+    },
+    {
+      "id": "b19-q54",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Kamarnya sudah menjadi sangat bersih.'",
+      "tokens": ["へやが", "とても", "きれいに", "なりました。"],
+      "correctOrder": ["へやが", "とても", "きれいに", "なりました。"],
+      "pembahasan": "きれい adalah kata sifat な → きれいに なりました."
+    },
+    {
+      "id": "b19-q55",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya menjadi mengantuk.'",
+      "tokens": ["わたしは", "ねむく", "なりました。"],
+      "correctOrder": ["わたしは", "ねむく", "なりました。"],
+      "pembahasan": "眠い (い→く) + なりました: わたしは ねむく なりました。"
+    },
+    {
+      "id": "b19-q56",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Pada liburan musim panas, saya ingin berenang, mendaki gunung, dan sebagainya.'",
+      "tokens": ["なつやすみは", "およいだり、", "やまに", "のぼったり", "したいです。"],
+      "correctOrder": ["なつやすみは", "およいだり、", "やまに", "のぼったり", "したいです。"],
+      "pembahasan": "Bentuk keinginan pada したいです akhir: なつやすみは およいだり、やまに のぼったり したいです。"
+    },
+    {
+      "id": "b19-q57",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Apakah kamu pernah naik kuda?'",
+      "tokens": ["うまに", "のった", "ことが", "ありますか。"],
+      "correctOrder": ["うまに", "のった", "ことが", "ありますか。"],
+      "pembahasan": "乗ります memakai に + Bentuk た (のった) + ことが ありますか."
+    },
+    {
+      "id": "b19-q58",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Anginnya lama-kelamaan menjadi kencang.'",
+      "tokens": ["かぜが", "だんだん", "つよく", "なりました。"],
+      "correctOrder": ["かぜが", "だんだん", "つよく", "なりました。"],
+      "pembahasan": "強い (い→く) + なりました: かぜが だんだん つよく なりました。"
+    },
+    {
+      "id": "b19-q59",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Puji syukur, saya sudah menjadi sehat.'",
+      "tokens": ["おかげさまで、", "げんきに", "なりました。"],
+      "correctOrder": ["おかげさまで、", "げんきに", "なりました。"],
+      "pembahasan": "元気 (な-adj) + に + なりました: おかげさまで、げんきに なりました。"
+    },
+    {
+      "id": "b19-q60",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Di akhir pekan saya berlatih piano, menonton film, dan lain-lain.'",
+      "tokens": ["しゅうまつは", "ピアノを", "れんしゅうしたり、", "えいがを", "みたりします。"],
+      "correctOrder": ["しゅうまつは", "ピアノを", "れんしゅうしたり、", "えいがを", "みたりします。"],
+      "pembahasan": "練習します → れんしゅうしたり + 見ます → みたりします."
+    }
+  ]
+}

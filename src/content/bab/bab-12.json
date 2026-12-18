@@ -1,0 +1,1822 @@
+{
+  "bab": 12,
+  "judul": "Masa Lampau dan Perbandingan",
+  "level": "N5",
+  "ringkasan": "Pelajari bentuk lampau Kata Benda & Kata Sifat (～でした・～かったです・～くなかったです), perbandingan dua hal dengan より dan どちらが～のほうが, serta tingkat paling unggul dengan いちばん.",
+  "ringkasanCepat": [
+    {
+      "judul": "Lampau Kata Benda & KS-な",
+      "rumus": "Positif: ～でした  |  Negatif: ～じゃありませんでした",
+      "tips": "Contoh: きのうは あめでした (Kemarin hujan); しずかじゃありませんでした (Tidak sepi)."
+    },
+    {
+      "judul": "Lampau Kata Sifat い",
+      "rumus": "Positif: buang い → かったです  |  Negatif: buang い → くなかったです",
+      "tips": "Pengecualian wajib: いい → よかったです (bagus) / よくなかったです (tidak bagus)!"
+    },
+    {
+      "judul": "Membandingkan 2 Hal (より / どちらが)",
+      "rumus": "A は B より KS です  |  A と B と どちらが KS ですか → A のほうが KS です",
+      "tips": "より artinya 'dibandingkan'; どちらが untuk memilih antara 2 pilihan."
+    },
+    {
+      "judul": "Tingkat Paling Unggul (いちばん)",
+      "rumus": "Kelompok で + N が + いちばん + KS です",
+      "tips": "Untuk 3 pilihan atau lebih! Tanya: …で なに／どこ／だれ／いつ が いちばん KS ですか."
+    }
+  ],
+  "kosakata": [
+    {
+      "id": "b12-v1",
+      "kana": "かんたん",
+      "kanji": "簡単",
+      "romaji": "kantan",
+      "arti": "mudah / sederhana",
+      "jenis": "Kata Sifat な",
+      "pitch": 0
+    },
+    {
+      "id": "b12-v2",
+      "kana": "ちかい",
+      "kanji": "近い",
+      "romaji": "chikai",
+      "arti": "dekat",
+      "jenis": "Kata Sifat い",
+      "pitch": 2
+    },
+    {
+      "id": "b12-v3",
+      "kana": "とおい",
+      "kanji": "遠い",
+      "romaji": "tooi",
+      "arti": "jauh",
+      "jenis": "Kata Sifat い",
+      "pitch": 0
+    },
+    {
+      "id": "b12-v4",
+      "kana": "はやい",
+      "kanji": "速い",
+      "romaji": "hayai",
+      "arti": "cepat (kecepatan/waktu)",
+      "jenis": "Kata Sifat い",
+      "pitch": 2
+    },
+    {
+      "id": "b12-v5",
+      "kana": "おそい",
+      "kanji": "遅い",
+      "romaji": "osoi",
+      "arti": "lambat / terlambat",
+      "jenis": "Kata Sifat い",
+      "pitch": 0
+    },
+    {
+      "id": "b12-v6",
+      "kana": "おおい",
+      "kanji": "多い",
+      "romaji": "ooi",
+      "arti": "banyak (orang/jumlah)",
+      "jenis": "Kata Sifat い",
+      "catatan": "Umumnya dipakai di akhir kalimat (ひとが おおいです).",
+      "pitch": 1
+    },
+    {
+      "id": "b12-v7",
+      "kana": "すくない",
+      "kanji": "少ない",
+      "romaji": "sukunai",
+      "arti": "sedikit (orang/jumlah)",
+      "jenis": "Kata Sifat い",
+      "pitch": 3
+    },
+    {
+      "id": "b12-v8",
+      "kana": "あたたかい",
+      "kanji": "暖かい",
+      "romaji": "atatakai",
+      "arti": "hangat",
+      "jenis": "Kata Sifat い",
+      "pitch": 4
+    },
+    {
+      "id": "b12-v9",
+      "kana": "すずしい",
+      "kanji": "涼しい",
+      "romaji": "suzushii",
+      "arti": "sejuk",
+      "jenis": "Kata Sifat い",
+      "pitch": 3
+    },
+    {
+      "id": "b12-v10",
+      "kana": "あまい",
+      "kanji": "甘い",
+      "romaji": "amai",
+      "arti": "manis",
+      "jenis": "Kata Sifat い",
+      "pitch": 0
+    },
+    {
+      "id": "b12-v11",
+      "kana": "からい",
+      "kanji": "辛い",
+      "romaji": "karai",
+      "arti": "pedas",
+      "jenis": "Kata Sifat い",
+      "pitch": 2
+    },
+    {
+      "id": "b12-v12",
+      "kana": "おもい",
+      "kanji": "重い",
+      "romaji": "omoi",
+      "arti": "berat",
+      "jenis": "Kata Sifat い",
+      "pitch": 0
+    },
+    {
+      "id": "b12-v13",
+      "kana": "かるい",
+      "kanji": "軽い",
+      "romaji": "karui",
+      "arti": "ringan",
+      "jenis": "Kata Sifat い",
+      "pitch": 0
+    },
+    {
+      "id": "b12-v14",
+      "kana": "きせつ",
+      "kanji": "季節",
+      "romaji": "kisetsu",
+      "arti": "musim",
+      "jenis": "Kata Benda",
+      "pitch": 2
+    },
+    {
+      "id": "b12-v15",
+      "kana": "てんき",
+      "kanji": "天気",
+      "romaji": "tenki",
+      "arti": "cuaca",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b12-v16",
+      "kana": "あめ",
+      "kanji": "雨",
+      "romaji": "ame",
+      "arti": "hujan",
+      "jenis": "Kata Benda",
+      "catatan": "Aksen nada 1 (A-me) = hujan; aksen 0 (a-ME) = permen.",
+      "pitch": 1
+    },
+    {
+      "id": "b12-v17",
+      "kana": "ゆき",
+      "kanji": "雪",
+      "romaji": "yuki",
+      "arti": "salju",
+      "jenis": "Kata Benda",
+      "pitch": 2
+    },
+    {
+      "id": "b12-v18",
+      "kana": "いちばん",
+      "kanji": "一番",
+      "romaji": "ichiban",
+      "arti": "paling / nomor satu",
+      "jenis": "Kata Keterangan",
+      "pitch": 2
+    }
+  ],
+  "polaKalimat": [
+    {
+      "id": "b12-p1",
+      "pola": "KB / KS-な + でした（じゃありませんでした） ／ KS-い + かったです（くなかったです）",
+      "artiSingkat": "Bentuk lampau untuk Kata Benda & Kata Sifat",
+      "penjelasan": "Kata Benda dan Kata Sifat な memakai でした / じゃありませんでした. Kata Sifat い membuang い terakhir lalu menjadi かったです (positif) atau くなかったです (negatif).",
+      "catatan": "Pengecualian いい (bagus): lampau positif = よかったです, lampau negatif = よくなかったです.",
+      "contoh": [
+        {
+          "id": "b12-p1-c1",
+          "plainJp": "きのうのてんきはとてもよかったです。",
+          "romaji": "Kinou no tenki wa totemo yokatta desu.",
+          "arti": "Cuaca kemarin sangat bagus.",
+          "segments": [
+            {
+              "t": "昨日",
+              "f": "きのう"
+            },
+            {
+              "t": "の",
+              "role": "particle"
+            },
+            {
+              "t": "天気",
+              "f": "てんき"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "とても"
+            },
+            {
+              "t": "よかったです",
+              "role": "pattern",
+              "note": "Bentuk lampau tak beraturan dari いいです."
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b12-p2",
+      "pola": "A は + B より + Kata Sifat です",
+      "artiSingkat": "A lebih (sifat) daripada B",
+      "penjelasan": "Partikel より diletakkan setelah pembanding (B) dengan arti 'daripada / dibandingkan B'.",
+      "catatan": "Jika ingin menekankan perbedaan besar, tambahkan ずっと ('jauh lebih') sebelum kata sifat.",
+      "contoh": [
+        {
+          "id": "b12-p2-c1",
+          "plainJp": "しんかんせんはバスよりずっとはやいです。",
+          "romaji": "Shinkansen wa basu yori zutto hayai desu.",
+          "arti": "Shinkansen jauh lebih cepat daripada bus.",
+          "segments": [
+            {
+              "t": "新幹線",
+              "f": "しんかんせん"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "バス"
+            },
+            {
+              "t": "より",
+              "role": "pattern",
+              "note": "Artinya 'daripada / dibandingkan'."
+            },
+            {
+              "t": "ずっと"
+            },
+            {
+              "t": "速",
+              "f": "はや"
+            },
+            {
+              "t": "いです。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b12-p3",
+      "pola": "A と B と どちらが + KS ですか → A のほうが + KS です",
+      "artiSingkat": "Antara A dan B, manakah yang lebih ...? → A lebih ...",
+      "penjelasan": "Untuk membandingkan tepat DUA pilihan (benda, orang, tempat, atau waktu), selalu gunakan kata tanya どちらが dan jawab dengan のほうが.",
+      "catatan": "Jika keduanya sama-sama unggul, jawab どちらも (keduanya sama-sama ...).",
+      "contoh": [
+        {
+          "id": "b12-p3-c1",
+          "plainJp": "うみとやまとどちらがすきですか。やまのほうがすきです。",
+          "romaji": "Umi to yama to dochira ga suki desu ka. Yama no hou ga suki desu.",
+          "arti": "Antara laut dan gunung, mana yang lebih Anda suka? Saya lebih suka gunung.",
+          "segments": [
+            {
+              "t": "海",
+              "f": "うみ"
+            },
+            {
+              "t": "と",
+              "role": "particle"
+            },
+            {
+              "t": "山",
+              "f": "やま"
+            },
+            {
+              "t": "と",
+              "role": "particle"
+            },
+            {
+              "t": "どちらが",
+              "role": "pattern",
+              "note": "Kata tanya pembanding khusus untuk 2 pilihan."
+            },
+            {
+              "t": "好",
+              "f": "す"
+            },
+            {
+              "t": "きですか。"
+            },
+            {
+              "t": "山",
+              "f": "やま"
+            },
+            {
+              "t": "のほうが",
+              "role": "pattern",
+              "note": "Menunjukkan pilihan yang lebih unggul."
+            },
+            {
+              "t": "好",
+              "f": "す"
+            },
+            {
+              "t": "きです。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b12-p4",
+      "pola": "Kelompok で + (Kata Tanya / N) が + いちばん + KS です",
+      "artiSingkat": "Di antara (kelompok), ... yang paling ...",
+      "penjelasan": "Untuk 3 hal atau lebih (seperti musim, olahraga, makanan, atau negara), gunakan Kelompok + で diikuti いちばん ('paling').",
+      "catatan": "Pilih kata tanya sesuai jenis: なに (benda), どこ (tempat), だれ (orang), いつ (waktu).",
+      "contoh": [
+        {
+          "id": "b12-p4-c1",
+          "plainJp": "いちねんであきがいちばんすずしいです。",
+          "romaji": "Ichinen de aki ga ichiban suzushii desu.",
+          "arti": "Dalam setahun, musim gugur yang paling sejuk.",
+          "segments": [
+            {
+              "t": "一年",
+              "f": "いちねん"
+            },
+            {
+              "t": "で",
+              "role": "particle",
+              "note": "Menandai ruang lingkup kelompok perbandingan."
+            },
+            {
+              "t": "秋",
+              "f": "あき"
+            },
+            {
+              "t": "が",
+              "role": "particle"
+            },
+            {
+              "t": "一番",
+              "f": "いちばん",
+              "role": "pattern",
+              "note": "Artinya 'paling'."
+            },
+            {
+              "t": "涼",
+              "f": "すず"
+            },
+            {
+              "t": "しいです。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohKalimat": [
+    {
+      "id": "b12-e1",
+      "plainJp": "きのうはあめでしたから、どこへもいきませんでした。",
+      "romaji": "Kinou wa ame deshita kara, doko e mo ikimasen deshita.",
+      "arti": "Karena kemarin hujan, saya tidak pergi ke mana-mana.",
+      "segments": [
+        {
+          "t": "昨日",
+          "f": "きのう"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "雨",
+          "f": "あめ"
+        },
+        {
+          "t": "でした",
+          "role": "pattern"
+        },
+        {
+          "t": "から",
+          "role": "particle"
+        },
+        {
+          "t": "、どこへも"
+        },
+        {
+          "t": "行",
+          "f": "い"
+        },
+        {
+          "t": "きませんでした。"
+        }
+      ]
+    },
+    {
+      "id": "b12-e2",
+      "plainJp": "しけんはあまりむずかしくなかったです。",
+      "romaji": "Shiken wa amari muzukashikunakatta desu.",
+      "arti": "Ujiannya tidak terlalu sulit.",
+      "segments": [
+        {
+          "t": "試験",
+          "f": "しけん"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "あまり"
+        },
+        {
+          "t": "難",
+          "f": "むずか"
+        },
+        {
+          "t": "しくなかったです",
+          "role": "pattern",
+          "note": "Negatif lampau KS-い: むずかしい → むずかしくなかったです."
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b12-e3",
+      "plainJp": "パーティーはとてもにぎやかでした。",
+      "romaji": "Paatii wa totemo nigiyaka deshita.",
+      "arti": "Pestanya sangat ramai.",
+      "segments": [
+        {
+          "t": "パーティー"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "とてもにぎやか"
+        },
+        {
+          "t": "でした",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b12-e4",
+      "plainJp": "インドネシアのりょうりはにほんのりょうりよりからいです。",
+      "romaji": "Indoneshia no ryouri wa Nihon no ryouri yori karai desu.",
+      "arti": "Masakan Indonesia lebih pedas daripada masakan Jepang.",
+      "segments": [
+        {
+          "t": "インドネシアの"
+        },
+        {
+          "t": "料理",
+          "f": "りょうり"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "日本",
+          "f": "にほん"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "料理",
+          "f": "りょうり"
+        },
+        {
+          "t": "より",
+          "role": "pattern"
+        },
+        {
+          "t": "辛",
+          "f": "から"
+        },
+        {
+          "t": "いです。"
+        }
+      ]
+    },
+    {
+      "id": "b12-e5",
+      "plainJp": "コーヒーとおちゃとどちらがいいですか。おちゃのほうがいいです。",
+      "romaji": "Koohii to ocha to dochira ga ii desu ka. Ocha no hou ga ii desu.",
+      "arti": "Antara kopi dan teh, mana yang lebih Anda pilih? Lebih baik teh.",
+      "segments": [
+        {
+          "t": "コーヒー"
+        },
+        {
+          "t": "と",
+          "role": "particle"
+        },
+        {
+          "t": "お茶",
+          "f": "おちゃ"
+        },
+        {
+          "t": "と",
+          "role": "particle"
+        },
+        {
+          "t": "どちらが",
+          "role": "pattern"
+        },
+        {
+          "t": "いいですか。"
+        },
+        {
+          "t": "お茶",
+          "f": "おちゃ"
+        },
+        {
+          "t": "のほうが",
+          "role": "pattern"
+        },
+        {
+          "t": "いいです。"
+        }
+      ]
+    },
+    {
+      "id": "b12-e6",
+      "plainJp": "くだもののなかでマンゴーがいちばんすきです。",
+      "romaji": "Kudamono no naka de mangoo ga ichiban suki desu.",
+      "arti": "Di antara buah-buahan, saya paling suka mangga.",
+      "segments": [
+        {
+          "t": "果物",
+          "f": "くだもの"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "中",
+          "f": "なか"
+        },
+        {
+          "t": "で",
+          "role": "particle"
+        },
+        {
+          "t": "マンゴー"
+        },
+        {
+          "t": "が",
+          "role": "particle"
+        },
+        {
+          "t": "一番",
+          "f": "いちばん",
+          "role": "pattern"
+        },
+        {
+          "t": "好",
+          "f": "す"
+        },
+        {
+          "t": "きです。"
+        }
+      ]
+    }
+  ],
+  "percakapan": {
+    "judul": "Cerita Liburan ke Kyoto & Musim Favorit",
+    "konteks": "Mika menanyakan kesan liburan Budi ke Kyoto akhir pekan lalu.",
+    "baris": [
+      {
+        "id": "b12-k1",
+        "speaker": "Mika",
+        "peran": "Teman Kantor",
+        "side": "left",
+        "plainJp": "ブディさん、きょうとのりょこうはどうでしたか。",
+        "romaji": "Budi-san, Kyouto no ryokou wa dou deshita ka.",
+        "arti": "Budi, bagaimana perjalanan wisata ke Kyoto kemarin?",
+        "segments": [
+          {
+            "t": "ブディさん、"
+          },
+          {
+            "t": "京都",
+            "f": "きょうと"
+          },
+          {
+            "t": "の"
+          },
+          {
+            "t": "旅行",
+            "f": "りょこう"
+          },
+          {
+            "t": "は",
+            "role": "particle"
+          },
+          {
+            "t": "どうでしたか",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b12-k2",
+        "speaker": "Budi",
+        "peran": "Teman Kantor",
+        "side": "right",
+        "plainJp": "とてもたのしかったです。てんきもよかったですよ。",
+        "romaji": "Totemo tanoshikatta desu. Tenki mo yokatta desu yo.",
+        "arti": "Sangat menyenangkan. Cuacanya juga bagus lho.",
+        "segments": [
+          {
+            "t": "とても"
+          },
+          {
+            "t": "楽",
+            "f": "たの"
+          },
+          {
+            "t": "しかったです",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          },
+          {
+            "t": "天気",
+            "f": "てんき"
+          },
+          {
+            "t": "も"
+          },
+          {
+            "t": "よかったですよ",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b12-k3",
+        "speaker": "Mika",
+        "peran": "Teman Kantor",
+        "side": "left",
+        "plainJp": "それはよかったですね。ひとはおおかったですか。",
+        "romaji": "Sore wa yokatta desu ne. Hito wa ookatta desu ka.",
+        "arti": "Syukurlah. Apakah pengunjungnya ramai?",
+        "segments": [
+          {
+            "t": "それはよかったですね。"
+          },
+          {
+            "t": "人",
+            "f": "ひと"
+          },
+          {
+            "t": "は"
+          },
+          {
+            "t": "多",
+            "f": "おお"
+          },
+          {
+            "t": "かったですか",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b12-k4",
+        "speaker": "Budi",
+        "peran": "Teman Kantor",
+        "side": "right",
+        "plainJp": "ええ、おおかったです。でもとうきょうよりしずかでした。",
+        "romaji": "Ee, ookatta desu. Demo Toukyou yori shizuka deshita.",
+        "arti": "Ya, ramai. Tapi lebih tenang dibandingkan Tokyo.",
+        "segments": [
+          {
+            "t": "ええ、"
+          },
+          {
+            "t": "多",
+            "f": "おお"
+          },
+          {
+            "t": "かったです。でも"
+          },
+          {
+            "t": "東京",
+            "f": "とうきょう"
+          },
+          {
+            "t": "より",
+            "role": "pattern"
+          },
+          {
+            "t": "静",
+            "f": "しず"
+          },
+          {
+            "t": "かでした",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b12-k5",
+        "speaker": "Mika",
+        "peran": "Teman Kantor",
+        "side": "left",
+        "plainJp": "ブディさんはにほんのきせつでいつがいちばんすきですか。",
+        "romaji": "Budi-san wa Nihon no kisetsu de itsu ga ichiban suki desu ka.",
+        "arti": "Di antara musim-musim di Jepang, kapan yang paling Budi suka?",
+        "segments": [
+          {
+            "t": "ブディさんは"
+          },
+          {
+            "t": "日本",
+            "f": "にほん"
+          },
+          {
+            "t": "の"
+          },
+          {
+            "t": "季節",
+            "f": "きせつ"
+          },
+          {
+            "t": "で",
+            "role": "particle"
+          },
+          {
+            "t": "いつが"
+          },
+          {
+            "t": "一番",
+            "f": "いちばん",
+            "role": "pattern"
+          },
+          {
+            "t": "好",
+            "f": "す"
+          },
+          {
+            "t": "きですか。"
+          }
+        ]
+      },
+      {
+        "id": "b12-k6",
+        "speaker": "Budi",
+        "peran": "Teman Kantor",
+        "side": "right",
+        "plainJp": "はるがいちばんすきです。あたたかくてさくらがきれいですから。",
+        "romaji": "Haru ga ichiban suki desu. Atatakakute sakura ga kirei desu kara.",
+        "arti": "Saya paling suka musim semi. Karena hangat dan bunganya sakura indah.",
+        "segments": [
+          {
+            "t": "春",
+            "f": "はる"
+          },
+          {
+            "t": "が",
+            "role": "particle"
+          },
+          {
+            "t": "一番",
+            "f": "いちばん",
+            "role": "pattern"
+          },
+          {
+            "t": "好",
+            "f": "す"
+          },
+          {
+            "t": "きです。"
+          },
+          {
+            "t": "暖",
+            "f": "あたた"
+          },
+          {
+            "t": "かくてさくらがきれいですから。"
+          }
+        ]
+      }
+    ]
+  },
+  "kanji": [
+    {
+      "karakter": "天",
+      "arti": "langit / surga",
+      "onyomi": [
+        "テン"
+      ],
+      "kunyomi": [
+        "あま"
+      ],
+      "goresan": 4,
+      "tips": "Garis di atas kata 大 (besar): langit yang menaungi manusia.",
+      "contohKata": [
+        {
+          "kata": "天気",
+          "baca": "てんき",
+          "arti": "cuaca"
+        },
+        {
+          "kata": "天ぷら",
+          "baca": "てんぷら",
+          "arti": "tempura"
+        }
+      ]
+    },
+    {
+      "karakter": "雨",
+      "arti": "hujan",
+      "onyomi": [
+        "ウ"
+      ],
+      "kunyomi": [
+        "あめ"
+      ],
+      "goresan": 8,
+      "tips": "Tetesan empat titik air hujan yang turun dari awan di balik jendela.",
+      "contohKata": [
+        {
+          "kata": "雨",
+          "baca": "あめ",
+          "arti": "hujan"
+        },
+        {
+          "kata": "大雨",
+          "baca": "おおあめ",
+          "arti": "hujan deras"
+        }
+      ]
+    },
+    {
+      "karakter": "多",
+      "arti": "banyak",
+      "onyomi": [
+        "タ"
+      ],
+      "kunyomi": [
+        "おお(い)"
+      ],
+      "goresan": 6,
+      "tips": "Dua bulan sabit (夕) bertumpuk menandakan jumlah yang banyak.",
+      "contohKata": [
+        {
+          "kata": "多い",
+          "baca": "おおい",
+          "arti": "banyak"
+        },
+        {
+          "kata": "多分",
+          "baca": "たぶん",
+          "arti": "mungkin / barangkali"
+        }
+      ]
+    },
+    {
+      "karakter": "少",
+      "arti": "sedikit",
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "すく(ない)",
+        "すこ(し)"
+      ],
+      "goresan": 4,
+      "tips": "Kanji 小 (kecil) dicoret miring sehingga makin sedikit.",
+      "contohKata": [
+        {
+          "kata": "少ない",
+          "baca": "すくない",
+          "arti": "sedikit (jumlah)"
+        },
+        {
+          "kata": "少し",
+          "baca": "すこし",
+          "arti": "sedikit"
+        }
+      ]
+    },
+    {
+      "karakter": "近",
+      "arti": "dekat",
+      "onyomi": [
+        "キン"
+      ],
+      "kunyomi": [
+        "ちか(い)"
+      ],
+      "goresan": 7,
+      "tips": "Radikal jalan (辶) dengan jarak yang singkat (斤).",
+      "contohKata": [
+        {
+          "kata": "近い",
+          "baca": "ちかい",
+          "arti": "dekat"
+        },
+        {
+          "kata": "最近",
+          "baca": "さいきん",
+          "arti": "akhir-akhir ini"
+        }
+      ]
+    }
+  ],
+  "kuis": [
+    {
+      "id": "b12-q1",
+      "type": "multiple_choice",
+      "prompt": "Bentuk lampau positif dari あめです (hujan) adalah…",
+      "options": [
+        "あめかったです",
+        "あめでした",
+        "あめくなかったです",
+        "あめじゃありません"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Kata Benda (あめ) memakai でした untuk masa lampau positif."
+    },
+    {
+      "id": "b12-q2",
+      "type": "multiple_choice",
+      "prompt": "Bentuk lampau negatif dari しずかです (tenang) adalah…",
+      "options": [
+        "しずかくなかったです",
+        "しずかじゃありませんでした",
+        "しずかでした",
+        "しずかじゃないです"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Kata Sifat な (しずか) memakai じゃありませんでした untuk lampau negatif."
+    },
+    {
+      "id": "b12-q3",
+      "type": "multiple_choice",
+      "prompt": "Bentuk lampau positif dari たのしいです (menyenangkan) adalah…",
+      "options": [
+        "たのしいでした",
+        "たのしかったです",
+        "たのしくなかったです",
+        "たのしいかったです"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Kata Sifat い membuang い terakhir lalu menambah かったです (たのしかったです)."
+    },
+    {
+      "id": "b12-q4",
+      "type": "multiple_choice",
+      "prompt": "Bentuk lampau negatif dari あついです (panas) adalah…",
+      "options": [
+        "あつくないでした",
+        "あつくなかったです",
+        "あついじゃありませんでした",
+        "あつかったです"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Lampau negatif KS-い: buang い → くなかったです (あつくなかったです)."
+    },
+    {
+      "id": "b12-q5",
+      "type": "multiple_choice",
+      "prompt": "Bentuk lampau positif yang BENAR dari いいです (bagus) adalah…",
+      "options": [
+        "いかったです",
+        "いいでした",
+        "よかったです",
+        "よくかったです"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "いい adalah pengecualian wajib: lampau positif = よかったです."
+    },
+    {
+      "id": "b12-q6",
+      "type": "multiple_choice",
+      "prompt": "Bentuk lampau negatif yang BENAR dari いいです (bagus) adalah…",
+      "options": [
+        "いくなかったです",
+        "よくなかったです",
+        "いいじゃありませんでした",
+        "よかったです"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Lampau negatif dari いい adalah よくなかったです."
+    },
+    {
+      "id": "b12-q7",
+      "type": "multiple_choice",
+      "prompt": "Partikel pembanding yang berarti 'daripada' adalah…",
+      "promptJp": "とうきょうは わたしのくに（　）さむいです。",
+      "options": [
+        "より",
+        "から",
+        "まで",
+        "のほうが"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "A は B より KS です berarti 'A lebih ... daripada B'."
+    },
+    {
+      "id": "b12-q8",
+      "type": "multiple_choice",
+      "prompt": "Kata tanya untuk membandingkan tepat DUA pilihan adalah…",
+      "promptJp": "サッカーと やきゅうと（　）おもしろいですか。",
+      "options": [
+        "どちらが",
+        "なにが",
+        "どこが",
+        "だれが"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Perbandingan dua hal (A と B と) selalu memakai kata tanya どちらが."
+    },
+    {
+      "id": "b12-q9",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi jawaban untuk 'コーヒーと おちゃと どちらが すきですか':",
+      "promptJp": "おちゃ（　）すきです。",
+      "options": [
+        "より",
+        "のほうが",
+        "いちばん",
+        "で"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Jawaban perbandingan 2 pilihan memakai pola 'Pilihan + のほうが + KS です'."
+    },
+    {
+      "id": "b12-q10",
+      "type": "multiple_choice",
+      "prompt": "Kata keterangan untuk menyatakan 'paling / nomor satu' di antara 3 hal atau lebih adalah…",
+      "promptJp": "スポーツで サッカーが（　）すきです。",
+      "options": [
+        "より",
+        "ずっと",
+        "いちばん",
+        "どちら"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "いちばん（一番）berarti 'paling'."
+    },
+    {
+      "id": "b12-q11",
+      "type": "multiple_choice",
+      "prompt": "Partikel setelah nama kelompok dalam perbandingan 3 hal atau lebih adalah…",
+      "promptJp": "いちねん（　）いつが いちばん さむいですか。",
+      "options": [
+        "で",
+        "を",
+        "へ",
+        "より"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Ruang lingkup kelompok perbandingan ditandai dengan partikel で (いちねんで)."
+    },
+    {
+      "id": "b12-q12",
+      "type": "multiple_choice",
+      "prompt": "Lawan kata dari ちかい（近い = dekat）adalah…",
+      "options": [
+        "とおい（遠い）",
+        "おそい（遅い）",
+        "おもい（重い）",
+        "すくない（少ない）"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "ちかい (dekat) berlawanan dengan とおい (jauh)."
+    },
+    {
+      "id": "b12-q13",
+      "type": "multiple_choice",
+      "prompt": "Lawan kata dari はやい（速い = cepat）adalah…",
+      "options": [
+        "とおい",
+        "おそい（遅い）",
+        "かるい",
+        "すずしい"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "はやい (cepat) berlawanan dengan おそい (lambat)."
+    },
+    {
+      "id": "b12-q14",
+      "type": "multiple_choice",
+      "prompt": "Lawan kata dari おもい（重い = berat）adalah…",
+      "options": [
+        "かるい（軽い）",
+        "あまい",
+        "ちかい",
+        "おおい"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "おもい (berat) berlawanan dengan かるい (ringan)."
+    },
+    {
+      "id": "b12-q15",
+      "type": "multiple_choice",
+      "prompt": "Lawan kata dari おおい（多い = banyak）adalah…",
+      "options": [
+        "かるい",
+        "すくない（少ない）",
+        "おそい",
+        "とおい"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "おおい (banyak) berlawanan dengan すくない (sedikit)."
+    },
+    {
+      "id": "b12-q16",
+      "type": "multiple_choice",
+      "prompt": "Lawan kata dari あまい（甘い = manis）dalam konteks rasa makanan Bab 12 adalah…",
+      "options": [
+        "からい（辛い = pedas）",
+        "すずしい",
+        "かるい",
+        "かんたん"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "あまい = manis; からい = pedas."
+    },
+    {
+      "id": "b12-q17",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata sifat かんたん（簡単）?",
+      "options": [
+        "sulit",
+        "mudah / sederhana",
+        "berat",
+        "hangat"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "かんたん（簡単, KS-な）berarti mudah / sederhana."
+    },
+    {
+      "id": "b12-q18",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata sifat すずしい（涼しい）?",
+      "options": [
+        "panas",
+        "hangat",
+        "sejuk",
+        "dingin membeku"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "すずしい = sejuk (musim gugur); あたたかい = hangat (musim semi)."
+    },
+    {
+      "id": "b12-q19",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata sifat あたたかい（暖かい）?",
+      "options": [
+        "sejuk",
+        "hangat",
+        "pedas",
+        "ringan"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "あたたかい（暖かい）berarti hangat."
+    },
+    {
+      "id": "b12-q20",
+      "type": "multiple_choice",
+      "prompt": "Jika keduanya sama-sama disukai saat ditanya 'A と B と どちらが すきですか', jawabannya adalah…",
+      "options": [
+        "どちらも すきです。",
+        "どちらが すきです。",
+        "いちばん すきです。",
+        "より すきです。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "どちらも berarti 'keduanya sama-sama ...'."
+    },
+    {
+      "id": "b12-q21",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata keterangan ずっと dalam 'ひこうきは ふねより ずっと はやいです'?",
+      "options": [
+        "sedikit lebih",
+        "jauh lebih",
+        "tidak terlalu",
+        "sama seperti"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "ずっと sebelum kata sifat dalam kalimat perbandingan berarti 'jauh lebih'."
+    },
+    {
+      "id": "b12-q22",
+      "type": "multiple_choice",
+      "prompt": "Musim apakah はる（春）?",
+      "options": [
+        "musim semi",
+        "musim panas",
+        "musim gugur",
+        "musim dingin"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "4 musim Jepang: はる (semi), なつ (panas), あき (gugur), ふゆ (dingin)."
+    },
+    {
+      "id": "b12-q23",
+      "type": "multiple_choice",
+      "prompt": "Musim apakah あき（秋）?",
+      "options": [
+        "musim semi",
+        "musim panas",
+        "musim gugur",
+        "musim dingin"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "あき（秋）adalah musim gugur."
+    },
+    {
+      "id": "b12-q24",
+      "type": "multiple_choice",
+      "prompt": "Musim apakah ふゆ（冬）?",
+      "options": [
+        "musim semi",
+        "musim panas",
+        "musim gugur",
+        "musim dingin"
+      ],
+      "correctIndex": 3,
+      "pembahasan": "ふゆ（冬）adalah musim dingin."
+    },
+    {
+      "id": "b12-q25",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda ゆき（雪）?",
+      "options": [
+        "hujan",
+        "angin",
+        "salju",
+        "awan"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "ゆき（雪）berarti salju."
+    },
+    {
+      "id": "b12-q26",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda まつり（祭り）?",
+      "options": [
+        "pesta ulang tahun",
+        "festival tradisional",
+        "perjalanan wisata",
+        "ujian sekolah"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "おまつり / まつり（祭り）berarti festival."
+    },
+    {
+      "id": "b12-q27",
+      "type": "multiple_choice",
+      "prompt": "Kata tanya untuk menanyakan kesan kejadian MASA LAMPAU ('Bagaimana perjalanan kemarin?') adalah…",
+      "promptJp": "きのうの りょこうは（　）。",
+      "options": [
+        "どうですか",
+        "どうでしたか",
+        "どんなですか",
+        "どちらですか"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Karena kejadiannya kemarin (きのう), gunakan bentuk lampau どうでしたか."
+    },
+    {
+      "id": "b12-q28",
+      "type": "multiple_choice",
+      "prompt": "Kata tanya yang tepat untuk 'Di keluarga Anda, SIAPA yang paling tinggi?'",
+      "promptJp": "かぞくで（　）いちばん せが たかいですか。",
+      "options": [
+        "だれが",
+        "なにが",
+        "どこが",
+        "いつが"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Untuk menanyakan orang dalam kelompok perbandingan, gunakan だれが."
+    },
+    {
+      "id": "b12-q29",
+      "type": "multiple_choice",
+      "prompt": "Kata tanya yang tepat untuk 'Di Jepang, DI MANA yang paling indah?'",
+      "promptJp": "にほんで（　）いちばん きれいですか。",
+      "options": [
+        "だれが",
+        "どこが",
+        "いつが",
+        "なにが"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Untuk menanyakan tempat dalam perbandingan, gunakan どこが."
+    },
+    {
+      "id": "b12-q30",
+      "type": "multiple_choice",
+      "prompt": "Kata tanya yang tepat untuk 'Dalam setahun, KAPAN yang paling panas?'",
+      "promptJp": "いちねんで（　）いちばん あついですか。",
+      "options": [
+        "どこが",
+        "だれが",
+        "いつが",
+        "なにが"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Untuk menanyakan waktu/musim/bulan dalam setahun, gunakan いつが."
+    },
+    {
+      "id": "b12-q31",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang SALAH secara tata bahasa?",
+      "options": [
+        "きのうは ひまでした。",
+        "きのうは ひまじゃありませんでした。",
+        "きのうは いそがしいでした。",
+        "きのうは いそがしかったです。"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "いそがしい adalah KS-い, jadi bentuk lampaunya WAJIB いそがしかったです, bukan いそがしいでした."
+    },
+    {
+      "id": "b12-q32",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat bentuk lampau Kata Sifat な yang SALAH?",
+      "options": [
+        "きのうの しけんは かんたんでした。",
+        "きのうの しけんは かんたんかったです。",
+        "きのうの しけんは むずかしくなかったです。",
+        "きのうの しけんは むずかしかったです。"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "かんたん adalah KS-な, sehingga lampaunya かんたんでした (bukan かんたんかったです)."
+    },
+    {
+      "id": "b12-q33",
+      "type": "multiple_choice",
+      "prompt": "Bentuk lampau positif dari きれい (cantik/bersih) adalah…",
+      "options": [
+        "きれいかったです",
+        "きれいでした",
+        "きれくなかったです",
+        "きれいなでした"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "きれい adalah KS-な, jadi lampau positifnya きれいでした."
+    },
+    {
+      "id": "b12-q34",
+      "type": "multiple_choice",
+      "prompt": "Bentuk lampau negatif dari べんり (praktis) adalah…",
+      "options": [
+        "べんりくなかったです",
+        "べんりじゃありませんでした",
+        "べんりなかったです",
+        "べんりでした"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "べんり adalah KS-な, lampau negatifnya べんりじゃありませんでした."
+    },
+    {
+      "id": "b12-q35",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 天気?",
+      "options": [
+        "きせつ",
+        "てんき",
+        "でんき",
+        "げんき"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "天気 dibaca てんき (cuaca). Bedakan dengan 電気 (でんき = listrik) dan 元気 (げんき = sehat)."
+    },
+    {
+      "id": "b12-q36",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 多い?",
+      "options": [
+        "おおきい",
+        "おおい",
+        "とおい",
+        "おそい"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "多い dibaca おおい (banyak). Bedakan dengan 大きい (おおきい = besar) dan 遠い (とおい = jauh)."
+    },
+    {
+      "id": "b12-q37",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 近い?",
+      "options": [
+        "とおい",
+        "ちかい",
+        "はやい",
+        "おそい"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "近い dibaca ちかい (dekat)."
+    },
+    {
+      "id": "b12-q38",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「きのうの ケーキは おいしかったですか。」 B:「いいえ、あまり（　）。」",
+      "options": [
+        "おいしくなかったです",
+        "おいしかったです",
+        "おいしいじゃありませんでした",
+        "おいしくないです"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Karena ditanya dalam bentuk lampau (おいしかったですか), jawaban negatifnya memakai lampau negatif おいしくなかったです."
+    },
+    {
+      "id": "b12-q39",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「ただいま。」 (Saya pulang.) Jawaban standar orang di rumah adalah…",
+      "options": [
+        "おかえりなさい。",
+        "いってきます。",
+        "いらっしゃいませ。",
+        "おめでとうございます。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "ただいま (Saya pulang) dijawab おかえりなさい (Selamat datang kembali)."
+    },
+    {
+      "id": "b12-q40",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari ungkapan 'つかれました' setelah pulang perjalanan jauh?",
+      "options": [
+        "Saya lapar.",
+        "Saya lelah / capek.",
+        "Saya senang.",
+        "Saya terlambat."
+      ],
+      "correctIndex": 1,
+      "pembahasan": "つかれました（疲れました）berarti 'Saya lelah / capek'."
+    },
+    {
+      "id": "b12-q41",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kalimat 'きのうは きょうより すずしかったです'?",
+      "options": [
+        "Hari ini lebih sejuk daripada kemarin.",
+        "Kemarin lebih sejuk daripada hari ini.",
+        "Kemarin sama sejuknya dengan hari ini.",
+        "Besok akan lebih sejuk daripada kemarin."
+      ],
+      "correctIndex": 1,
+      "pembahasan": "きのうは (kemarin) + きょうより (daripada hari ini) + すずしかったです (lebih sejuk)."
+    },
+    {
+      "id": "b12-q42",
+      "type": "multiple_choice",
+      "prompt": "Jika Anda membandingkan 3 kota (Tokyo, Osaka, Kyoto), pola yang BENAR adalah…",
+      "options": [
+        "とうきょうと おおさかと きょうとで どこが いちばん すきですか。",
+        "とうきょうと おおさかと きょうとと どちらが すきですか。",
+        "とうきょうは おおさか いちばん です。",
+        "とうきょうのほうが いちばん です。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Untuk 3 hal atau lebih, gunakan どこが いちばん, BUKAN どちらが (yang khusus untuk 2 pilihan)."
+    },
+    {
+      "id": "b12-q43",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda せかい（世界）?",
+      "options": [
+        "negara",
+        "dunia",
+        "kota",
+        "musim"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "せかい（世界）berarti dunia (mis. せかいで いちばん たかい やま = gunung tertinggi di dunia)."
+    },
+    {
+      "id": "b12-q44",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda くうこう（空港）?",
+      "options": [
+        "pelabuhan",
+        "bandara",
+        "stasiun",
+        "terminal bus"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "くうこう（空港）berarti bandar udara (bandara)."
+    },
+    {
+      "id": "b12-q45",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Kemarin hujan.'",
+      "tokens": [
+        "でした",
+        "あめ",
+        "きのうは"
+      ],
+      "correctOrder": [
+        "きのうは",
+        "あめ",
+        "でした"
+      ],
+      "pembahasan": "きのうは + あめ + でした."
+    },
+    {
+      "id": "b12-q46",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Cuaca kemarin sangat bagus.'",
+      "tokens": [
+        "よかったです",
+        "とても",
+        "きのうのてんきは"
+      ],
+      "correctOrder": [
+        "きのうのてんきは",
+        "とても",
+        "よかったです"
+      ],
+      "pembahasan": "きのうのてんきは + とても + よかったです."
+    },
+    {
+      "id": "b12-q47",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Ujiannya tidak terlalu sulit.'",
+      "tokens": [
+        "むずかしくなかったです",
+        "あまり",
+        "しけんは"
+      ],
+      "correctOrder": [
+        "しけんは",
+        "あまり",
+        "むずかしくなかったです"
+      ],
+      "pembahasan": "しけんは + あまり + むずかしくなかったです."
+    },
+    {
+      "id": "b12-q48",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Shinkansen jauh lebih cepat daripada bus.'",
+      "tokens": [
+        "はやいです",
+        "ずっと",
+        "バスより",
+        "しんかんせんは"
+      ],
+      "correctOrder": [
+        "しんかんせんは",
+        "バスより",
+        "ずっと",
+        "はやいです"
+      ],
+      "pembahasan": "しんかんせんは + バスより + ずっと + はやいです."
+    },
+    {
+      "id": "b12-q49",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Antara laut dan gunung, mana yang lebih suka?'",
+      "tokens": [
+        "すきですか",
+        "どちらが",
+        "やまと",
+        "うみと"
+      ],
+      "correctOrder": [
+        "うみと",
+        "やまと",
+        "どちらが",
+        "すきですか"
+      ],
+      "pembahasan": "A と B と どちらが KS ですか."
+    },
+    {
+      "id": "b12-q50",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya lebih suka teh.'",
+      "tokens": [
+        "すきです",
+        "のほうが",
+        "おちゃ"
+      ],
+      "correctOrder": [
+        "おちゃ",
+        "のほうが",
+        "すきです"
+      ],
+      "pembahasan": "Pilihan + のほうが + すきです."
+    },
+    {
+      "id": "b12-q51",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Dalam setahun, musim gugur yang paling sejuk.'",
+      "tokens": [
+        "すずしいです",
+        "いちばん",
+        "あきが",
+        "いちねんで"
+      ],
+      "correctOrder": [
+        "いちねんで",
+        "あきが",
+        "いちばん",
+        "すずしいです"
+      ],
+      "pembahasan": "Kelompok で + N が + いちばん + KS です."
+    },
+    {
+      "id": "b12-q52",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Di antara olahraga, saya paling suka sepak bola.'",
+      "tokens": [
+        "すきです",
+        "いちばん",
+        "サッカーが",
+        "スポーツで"
+      ],
+      "correctOrder": [
+        "スポーツで",
+        "サッカーが",
+        "いちばん",
+        "すきです"
+      ],
+      "pembahasan": "スポーツで + サッカーが + いちばん + すきです."
+    },
+    {
+      "id": "b12-q53",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Bagaimana perjalanan ke Bali?'",
+      "tokens": [
+        "どうでしたか",
+        "りょこうは",
+        "バリの"
+      ],
+      "correctOrder": [
+        "バリの",
+        "りょこうは",
+        "どうでしたか"
+      ],
+      "pembahasan": "バリの + りょこうは + どうでしたか."
+    },
+    {
+      "id": "b12-q54",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Kemarin tidak senggang (tidak luang).'",
+      "tokens": [
+        "じゃありませんでした",
+        "ひま",
+        "きのうは"
+      ],
+      "correctOrder": [
+        "きのうは",
+        "ひま",
+        "じゃありませんでした"
+      ],
+      "pembahasan": "きのうは + ひま + じゃありませんでした."
+    },
+    {
+      "id": "b12-q55",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tas ini lebih ringan daripada tas itu.'",
+      "tokens": [
+        "かるいです",
+        "そのかばんより",
+        "このかばんは"
+      ],
+      "correctOrder": [
+        "このかばんは",
+        "そのかばんより",
+        "かるいです"
+      ],
+      "pembahasan": "このかばんは + そのかばんより + かるいです."
+    },
+    {
+      "id": "b12-q56",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Di antara buah-buahan, apa yang paling enak?'",
+      "tokens": [
+        "おいしいですか",
+        "いちばん",
+        "なにが",
+        "くだもので"
+      ],
+      "correctOrder": [
+        "くだもので",
+        "なにが",
+        "いちばん",
+        "おいしいですか"
+      ],
+      "pembahasan": "くだもので + なにが + いちばん + おいしいですか."
+    },
+    {
+      "id": "b12-q57",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Masakan ini lebih pedas daripada kari itu.'",
+      "tokens": [
+        "からいです",
+        "そのカレーより",
+        "このりょうりは"
+      ],
+      "correctOrder": [
+        "このりょうりは",
+        "そのカレーより",
+        "からいです"
+      ],
+      "pembahasan": "このりょうりは + そのカレーより + からいです."
+    },
+    {
+      "id": "b12-q58",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Keduanya sama-sama menarik.'",
+      "tokens": [
+        "おもしろいです",
+        "どちらも",
+        "はい、"
+      ],
+      "correctOrder": [
+        "はい、",
+        "どちらも",
+        "おもしろいです"
+      ],
+      "pembahasan": "はい、 + どちらも + おもしろいです."
+    },
+    {
+      "id": "b12-q59",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Di keluarga, ibu yang paling pandai memasak.'",
+      "tokens": [
+        "じょうずです",
+        "いちばん",
+        "りょうりが",
+        "ははが",
+        "かぞくで"
+      ],
+      "correctOrder": [
+        "かぞくで",
+        "ははが",
+        "いちばん",
+        "りょうりが",
+        "じょうずです"
+      ],
+      "pembahasan": "かぞくで + ははが + いちばん + りょうりが + じょうずです."
+    },
+    {
+      "id": "b12-q60",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Pesta kemarin sangat ramai.'",
+      "tokens": [
+        "にぎやかでした",
+        "とても",
+        "きのうのパーティーは"
+      ],
+      "correctOrder": [
+        "きのうのパーティーは",
+        "とても",
+        "にぎやかでした"
+      ],
+      "pembahasan": "きのうのパーティーは + とても + にぎやかでした."
+    }
+  ]
+}

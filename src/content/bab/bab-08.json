@@ -1,0 +1,1756 @@
+{
+  "bab": 8,
+  "judul": "Menggambarkan Sesuatu",
+  "level": "N5",
+  "ringkasan": "Pelajari dua kelompok kata sifat bahasa Jepang (い形容詞 dan な形容詞), bentuk negatifnya, cara menerangkan kata benda, serta kata tanya どうですか dan どんな.",
+  "ringkasanCepat": [
+    {
+      "judul": "Negatif Kata Sifat い",
+      "rumus": "Buang い terakhir → tambah くないです",
+      "tips": "Contoh: おおきい → おおきくないです. Pengecualian wajib: いい → よくないです!"
+    },
+    {
+      "judul": "Negatif Kata Sifat な",
+      "rumus": "Kata Sifat な (tanpa な) + じゃありません",
+      "tips": "Contoh: しずか → しずかじゃありません. Hati-hati: きれい dan ゆうめい adalah Kata Sifat な!"
+    },
+    {
+      "judul": "Menerangkan Kata Benda",
+      "rumus": "KS-い + KB  |  KS-な + な + KB",
+      "tips": "Contoh: おいしい料理 (KS-い langsung), しずかな町 (KS-な wajib pakai な)."
+    },
+    {
+      "judul": "どうですか vs どんな",
+      "rumus": "N は どうですか  |  どんな + Kata Benda",
+      "tips": "どうですか menanyakan kesan ('bagaimana?'), どんな menanyakan jenis/ciri sebelum kata benda."
+    }
+  ],
+  "kosakata": [
+    {
+      "id": "b8-v1",
+      "kana": "おおきい",
+      "kanji": "大きい",
+      "romaji": "ookii",
+      "arti": "besar",
+      "jenis": "Kata Sifat い",
+      "pitch": 3
+    },
+    {
+      "id": "b8-v2",
+      "kana": "ちいさい",
+      "kanji": "小さい",
+      "romaji": "chiisai",
+      "arti": "kecil",
+      "jenis": "Kata Sifat い",
+      "pitch": 3
+    },
+    {
+      "id": "b8-v3",
+      "kana": "あたらしい",
+      "kanji": "新しい",
+      "romaji": "atarashii",
+      "arti": "baru",
+      "jenis": "Kata Sifat い",
+      "pitch": 4
+    },
+    {
+      "id": "b8-v4",
+      "kana": "ふるい",
+      "kanji": "古い",
+      "romaji": "furui",
+      "arti": "lama / tua (benda)",
+      "jenis": "Kata Sifat い",
+      "pitch": 2
+    },
+    {
+      "id": "b8-v5",
+      "kana": "いい",
+      "romaji": "ii",
+      "arti": "bagus / baik",
+      "jenis": "Kata Sifat い",
+      "catatan": "Bentuk negatifnya tidak beraturan: よくないです.",
+      "pitch": 1
+    },
+    {
+      "id": "b8-v6",
+      "kana": "あつい",
+      "kanji": "暑い",
+      "romaji": "atsui",
+      "arti": "panas (cuaca/benda)",
+      "jenis": "Kata Sifat い",
+      "pitch": 2
+    },
+    {
+      "id": "b8-v7",
+      "kana": "さむい",
+      "kanji": "寒い",
+      "romaji": "samui",
+      "arti": "dingin (cuaca)",
+      "jenis": "Kata Sifat い",
+      "pitch": 2
+    },
+    {
+      "id": "b8-v8",
+      "kana": "おいしい",
+      "romaji": "oishii",
+      "arti": "enak / lezat",
+      "jenis": "Kata Sifat い",
+      "pitch": 0
+    },
+    {
+      "id": "b8-v9",
+      "kana": "いそがしい",
+      "kanji": "忙しい",
+      "romaji": "isogashii",
+      "arti": "sibuk",
+      "jenis": "Kata Sifat い",
+      "pitch": 4
+    },
+    {
+      "id": "b8-v10",
+      "kana": "たのしい",
+      "kanji": "楽しい",
+      "romaji": "tanoshii",
+      "arti": "menyenangkan",
+      "jenis": "Kata Sifat い",
+      "pitch": 3
+    },
+    {
+      "id": "b8-v11",
+      "kana": "きれい",
+      "romaji": "kirei",
+      "arti": "cantik / bersih",
+      "jenis": "Kata Sifat な",
+      "catatan": "Meski berakhiran 'i', termasuk Kata Sifat な (きれいな花).",
+      "pitch": 1
+    },
+    {
+      "id": "b8-v12",
+      "kana": "しずか",
+      "kanji": "静か",
+      "romaji": "shizuka",
+      "arti": "tenang / sepi",
+      "jenis": "Kata Sifat な",
+      "pitch": 1
+    },
+    {
+      "id": "b8-v13",
+      "kana": "にぎやか",
+      "romaji": "nigiyaka",
+      "arti": "ramai",
+      "jenis": "Kata Sifat な",
+      "pitch": 2
+    },
+    {
+      "id": "b8-v14",
+      "kana": "ゆうめい",
+      "kanji": "有名",
+      "romaji": "yuumei",
+      "arti": "terkenal",
+      "jenis": "Kata Sifat な",
+      "catatan": "Termasuk Kata Sifat な (ゆうめいな町).",
+      "pitch": 0
+    },
+    {
+      "id": "b8-v15",
+      "kana": "しんせつ",
+      "kanji": "親切",
+      "romaji": "shinsetsu",
+      "arti": "ramah / baik hati",
+      "jenis": "Kata Sifat な",
+      "pitch": 1
+    },
+    {
+      "id": "b8-v16",
+      "kana": "べんり",
+      "kanji": "便利",
+      "romaji": "benri",
+      "arti": "praktis / nyaman",
+      "jenis": "Kata Sifat な",
+      "pitch": 1
+    },
+    {
+      "id": "b8-v17",
+      "kana": "まち",
+      "kanji": "町",
+      "romaji": "machi",
+      "arti": "kota / kawasan",
+      "jenis": "Kata Benda",
+      "pitch": 2
+    },
+    {
+      "id": "b8-v18",
+      "kana": "とても",
+      "romaji": "totemo",
+      "arti": "sangat",
+      "jenis": "Kata Keterangan",
+      "pitch": 0
+    }
+  ],
+  "polaKalimat": [
+    {
+      "id": "b8-p1",
+      "pola": "N は + KS-い です ／ KS-な です",
+      "artiSingkat": "N bersifat ... (kalimat positif)",
+      "penjelasan": "Di akhir kalimat positif sopan, baik kata sifat い maupun kata sifat な (tanpa な) sama-sama diikuti です.",
+      "catatan": "Kata keterangan とても (sangat) dipakai di kalimat positif, sedangkan あまり (tidak terlalu) wajib diikuti kalimat negatif.",
+      "contoh": [
+        {
+          "id": "b8-p1-c1",
+          "plainJp": "にほんのりょうりはとてもおいしいです。",
+          "romaji": "Nihon no ryouri wa totemo oishii desu.",
+          "arti": "Masakan Jepang sangat enak.",
+          "segments": [
+            {
+              "t": "日本",
+              "f": "にほん"
+            },
+            {
+              "t": "の",
+              "role": "particle"
+            },
+            {
+              "t": "料理",
+              "f": "りょうり"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "とても"
+            },
+            {
+              "t": "おいしいです",
+              "role": "pattern",
+              "note": "Kata sifat い diikuti です."
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b8-p2",
+      "pola": "KS-い (～くないです) ／ KS-な (～じゃありません)",
+      "artiSingkat": "Tidak bersifat ... (kalimat negatif)",
+      "penjelasan": "Cara meniadakan dua kelompok kata sifat berbeda: Kata Sifat い mengganti huruf い terakhir menjadi くないです, sedangkan Kata Sifat な memakai じゃありません.",
+      "catatan": "Ingat pengecualian: いい (bagus) → よくないです (tidak bagus), BUKAN いくないです.",
+      "contoh": [
+        {
+          "id": "b8-p2-c1",
+          "plainJp": "このへやはあまりひろくないです。",
+          "romaji": "Kono heya wa amari hirokunai desu.",
+          "arti": "Kamar ini tidak terlalu luas.",
+          "segments": [
+            {
+              "t": "この"
+            },
+            {
+              "t": "部屋",
+              "f": "へや"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "あまり",
+              "note": "Dipakai bersama bentuk negatif ('tidak terlalu')."
+            },
+            {
+              "t": "広",
+              "f": "ひろ"
+            },
+            {
+              "t": "くないです",
+              "role": "pattern",
+              "note": "Negatif kata sifat い: ひろい → ひろくないです."
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b8-p3",
+      "pola": "KS-い + Kata Benda ／ KS-な + な + Kata Benda",
+      "artiSingkat": "(Kata Benda) yang bersifat ...",
+      "penjelasan": "Saat menerangkan kata benda di belakangnya, Kata Sifat い langsung ditempel, sedangkan Kata Sifat な wajib menyisipkan な di antara kata sifat dan kata benda.",
+      "catatan": "Contoh kontras: あたらしいかばん (tas baru) vs きれいなこうえん (taman yang indah).",
+      "contoh": [
+        {
+          "id": "b8-p3-c1",
+          "plainJp": "きょうとはゆうめいなまちです。",
+          "romaji": "Kyouto wa yuumei na machi desu.",
+          "arti": "Kyoto adalah kota yang terkenal.",
+          "segments": [
+            {
+              "t": "京都",
+              "f": "きょうと"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "有名",
+              "f": "ゆうめい"
+            },
+            {
+              "t": "な",
+              "role": "pattern",
+              "note": "Wajib menyisipkan な sebelum kata benda untuk KS-な."
+            },
+            {
+              "t": "町",
+              "f": "まち"
+            },
+            {
+              "t": "です。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b8-p4",
+      "pola": "N は どうですか ／ どんな + Kata Benda + ですか",
+      "artiSingkat": "Bagaimana N? / (Benda) yang seperti apa?",
+      "penjelasan": "どうですか menanyakan kesan atau pendapat tentang sesuatu, sedangkan どんな selalu diletakkan di depan kata benda untuk menanyakan sifat atau cirinya.",
+      "catatan": "Contoh: しごとはどうですか (Bagaimana pekerjaan Anda?) vs どんなまちですか (Kota yang seperti apa?).",
+      "contoh": [
+        {
+          "id": "b8-p4-c1",
+          "plainJp": "にほんのせいかつはどうですか。とてもたのしいです。",
+          "romaji": "Nihon no seikatsu wa dou desu ka. Totemo tanoshii desu.",
+          "arti": "Bagaimana kehidupan di Jepang? Sangat menyenangkan.",
+          "segments": [
+            {
+              "t": "日本",
+              "f": "にほん"
+            },
+            {
+              "t": "の",
+              "role": "particle"
+            },
+            {
+              "t": "生活",
+              "f": "せいかつ"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "どうですか",
+              "role": "pattern",
+              "note": "Menanyakan pendapat/kesan ('bagaimana?')."
+            },
+            {
+              "t": "。とても"
+            },
+            {
+              "t": "楽",
+              "f": "たの"
+            },
+            {
+              "t": "しいです。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohKalimat": [
+    {
+      "id": "b8-e1",
+      "plainJp": "さくらはきれいなはなです。",
+      "romaji": "Sakura wa kirei na hana desu.",
+      "arti": "Sakura adalah bunga yang cantik.",
+      "segments": [
+        {
+          "t": "さくら"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "きれい"
+        },
+        {
+          "t": "な",
+          "role": "pattern",
+          "note": "きれい adalah KS-な, wajib memakai な sebelum kata benda."
+        },
+        {
+          "t": "花",
+          "f": "はな"
+        },
+        {
+          "t": "です。"
+        }
+      ]
+    },
+    {
+      "id": "b8-e2",
+      "plainJp": "きょうはあまりさむくないです。",
+      "romaji": "Kyou wa amari samukunai desu.",
+      "arti": "Hari ini tidak terlalu dingin.",
+      "segments": [
+        {
+          "t": "今日",
+          "f": "きょう"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "あまり"
+        },
+        {
+          "t": "寒",
+          "f": "さむ"
+        },
+        {
+          "t": "くないです",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b8-e3",
+      "plainJp": "このまちはしずかじゃありません。とてもにぎやかです。",
+      "romaji": "Kono machi wa shizuka ja arimasen. Totemo nigiyaka desu.",
+      "arti": "Kota ini tidak sepi. Sangat ramai.",
+      "segments": [
+        {
+          "t": "この"
+        },
+        {
+          "t": "町",
+          "f": "まち"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "静",
+          "f": "しず"
+        },
+        {
+          "t": "か"
+        },
+        {
+          "t": "じゃありません",
+          "role": "pattern"
+        },
+        {
+          "t": "。とてもにぎやかです。"
+        }
+      ]
+    },
+    {
+      "id": "b8-e4",
+      "plainJp": "あたらしいパソコンはべんりですが、たかいです。",
+      "romaji": "Atarashii pasokon wa benri desu ga, takai desu.",
+      "arti": "Laptop baru itu praktis, tetapi mahal.",
+      "segments": [
+        {
+          "t": "新",
+          "f": "あたら"
+        },
+        {
+          "t": "しいパソコン"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "便利",
+          "f": "べんり"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "が",
+          "role": "particle",
+          "note": "Penghubung kontras 'tetapi'."
+        },
+        {
+          "t": "、"
+        },
+        {
+          "t": "高",
+          "f": "たか"
+        },
+        {
+          "t": "いです。"
+        }
+      ]
+    },
+    {
+      "id": "b8-e5",
+      "plainJp": "たなかさんはしんせつなひとです。",
+      "romaji": "Tanaka-san wa shinsetsu na hito desu.",
+      "arti": "Sdr. Tanaka adalah orang yang ramah.",
+      "segments": [
+        {
+          "t": "田中",
+          "f": "たなか"
+        },
+        {
+          "t": "さん"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "親切",
+          "f": "しんせつ"
+        },
+        {
+          "t": "な",
+          "role": "pattern"
+        },
+        {
+          "t": "人",
+          "f": "ひと"
+        },
+        {
+          "t": "です。"
+        }
+      ]
+    },
+    {
+      "id": "b8-e6",
+      "plainJp": "ジャカルタはどんなまちですか。おおきくてにぎやかなまちです。",
+      "romaji": "Jakaruta wa donna machi desu ka. Ookikute nigiyaka na machi desu.",
+      "arti": "Jakarta kota yang seperti apa? Kota yang besar dan ramai.",
+      "segments": [
+        {
+          "t": "ジャカルタ"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "どんな",
+          "role": "pattern"
+        },
+        {
+          "t": "町",
+          "f": "まち"
+        },
+        {
+          "t": "ですか。"
+        },
+        {
+          "t": "大",
+          "f": "おお"
+        },
+        {
+          "t": "きくてにぎやか"
+        },
+        {
+          "t": "な",
+          "role": "pattern"
+        },
+        {
+          "t": "町",
+          "f": "まち"
+        },
+        {
+          "t": "です。"
+        }
+      ]
+    }
+  ],
+  "percakapan": {
+    "judul": "Kesan Tentang Kota Baru",
+    "konteks": "Sato menanyakan kesan Sari setelah pindah ke apartemen dekat taman.",
+    "baris": [
+      {
+        "id": "b8-k1",
+        "speaker": "Sato",
+        "peran": "Senior",
+        "side": "left",
+        "plainJp": "サリさん、あたらしいせいかつはどうですか。",
+        "romaji": "Sari-san, atarashii seikatsu wa dou desu ka.",
+        "arti": "Sari, bagaimana kehidupan baru Anda?",
+        "segments": [
+          {
+            "t": "サリさん、"
+          },
+          {
+            "t": "新",
+            "f": "あたら"
+          },
+          {
+            "t": "しい"
+          },
+          {
+            "t": "生活",
+            "f": "せいかつ"
+          },
+          {
+            "t": "は",
+            "role": "particle"
+          },
+          {
+            "t": "どうですか",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b8-k2",
+        "speaker": "Sari",
+        "peran": "Staf Baru",
+        "side": "right",
+        "plainJp": "まいにちいそがしいですが、とてもたのしいです。",
+        "romaji": "Mainichi isogashii desu ga, totemo tanoshii desu.",
+        "arti": "Setiap hari sibuk, tetapi sangat menyenangkan.",
+        "segments": [
+          {
+            "t": "毎日",
+            "f": "まいにち"
+          },
+          {
+            "t": "忙",
+            "f": "いそが"
+          },
+          {
+            "t": "しいです"
+          },
+          {
+            "t": "が",
+            "role": "particle"
+          },
+          {
+            "t": "、とても"
+          },
+          {
+            "t": "楽",
+            "f": "たの"
+          },
+          {
+            "t": "しいです。"
+          }
+        ]
+      },
+      {
+        "id": "b8-k3",
+        "speaker": "Sato",
+        "peran": "Senior",
+        "side": "left",
+        "plainJp": "あたらしいまちはどんなまちですか。",
+        "romaji": "Atarashii machi wa donna machi desu ka.",
+        "arti": "Kawasan baru itu tempat yang seperti apa?",
+        "segments": [
+          {
+            "t": "新",
+            "f": "あたら"
+          },
+          {
+            "t": "しい"
+          },
+          {
+            "t": "町",
+            "f": "まち"
+          },
+          {
+            "t": "は",
+            "role": "particle"
+          },
+          {
+            "t": "どんな",
+            "role": "pattern"
+          },
+          {
+            "t": "町",
+            "f": "まち"
+          },
+          {
+            "t": "ですか。"
+          }
+        ]
+      },
+      {
+        "id": "b8-k4",
+        "speaker": "Sari",
+        "peran": "Staf Baru",
+        "side": "right",
+        "plainJp": "とてもしずかなまちです。そしてスーパーがちかくてべんりです。",
+        "romaji": "Totemo shizuka na machi desu. Soshite suupaa ga chikakute benri desu.",
+        "arti": "Kawasan yang sangat tenang. Lalu supermarketnya dekat dan praktis.",
+        "segments": [
+          {
+            "t": "とても"
+          },
+          {
+            "t": "静",
+            "f": "しず"
+          },
+          {
+            "t": "か"
+          },
+          {
+            "t": "な",
+            "role": "pattern"
+          },
+          {
+            "t": "町",
+            "f": "まち"
+          },
+          {
+            "t": "です。そしてスーパーが近くて"
+          },
+          {
+            "t": "便利",
+            "f": "べんり"
+          },
+          {
+            "t": "です。"
+          }
+        ]
+      },
+      {
+        "id": "b8-k5",
+        "speaker": "Sato",
+        "peran": "Senior",
+        "side": "left",
+        "plainJp": "いいですね。ちかくにおいしいレストランはありますか。",
+        "romaji": "Ii desu ne. Chikaku ni oishii resutoran wa arimasu ka.",
+        "arti": "Bagus sekali ya. Apakah ada restoran enak di dekat sana?",
+        "segments": [
+          {
+            "t": "いいですね。近くに"
+          },
+          {
+            "t": "おいしい"
+          },
+          {
+            "t": "レストランはありますか。"
+          }
+        ]
+      },
+      {
+        "id": "b8-k6",
+        "speaker": "Sari",
+        "peran": "Staf Baru",
+        "side": "right",
+        "plainJp": "はい、ちいさいですが、とてもゆうめいなラーメンやがあります。",
+        "romaji": "Hai, chiisai desu ga, totemo yuumei na raamenya ga arimasu.",
+        "arti": "Ya, meski kecil, ada kedai ramen yang sangat terkenal.",
+        "segments": [
+          {
+            "t": "はい、"
+          },
+          {
+            "t": "小",
+            "f": "ちい"
+          },
+          {
+            "t": "さいです"
+          },
+          {
+            "t": "が",
+            "role": "particle"
+          },
+          {
+            "t": "、とても"
+          },
+          {
+            "t": "有名",
+            "f": "ゆうめい"
+          },
+          {
+            "t": "な",
+            "role": "pattern"
+          },
+          {
+            "t": "ラーメン屋があります。"
+          }
+        ]
+      }
+    ]
+  },
+  "kanji": [
+    {
+      "karakter": "大",
+      "arti": "besar",
+      "onyomi": [
+        "ダイ",
+        "タイ"
+      ],
+      "kunyomi": [
+        "おお(きい)"
+      ],
+      "goresan": 3,
+      "tips": "Orang yang merentangkan kedua tangan dan kaki selebar-lebarnya.",
+      "contohKata": [
+        {
+          "kata": "大きい",
+          "baca": "おおきい",
+          "arti": "besar"
+        },
+        {
+          "kata": "大学",
+          "baca": "だいがく",
+          "arti": "universitas"
+        }
+      ]
+    },
+    {
+      "karakter": "小",
+      "arti": "kecil",
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "ちい(さい)"
+      ],
+      "goresan": 3,
+      "tips": "Garis tengah membelah sesuatu menjadi potongan kecil di kiri dan kanan.",
+      "contohKata": [
+        {
+          "kata": "小さい",
+          "baca": "ちいさい",
+          "arti": "kecil"
+        },
+        {
+          "kata": "小学校",
+          "baca": "しょうがっこう",
+          "arti": "sekolah dasar (SD)"
+        }
+      ]
+    },
+    {
+      "karakter": "新",
+      "arti": "baru",
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [
+        "あたら(しい)"
+      ],
+      "goresan": 13,
+      "tips": "Pohon (木) yang ditebang dengan kapak (斤) menghasilkan kayu baru yang segar.",
+      "contohKata": [
+        {
+          "kata": "新しい",
+          "baca": "あたらしい",
+          "arti": "baru"
+        },
+        {
+          "kata": "新聞",
+          "baca": "しんぶん",
+          "arti": "koran"
+        }
+      ]
+    },
+    {
+      "karakter": "古",
+      "arti": "lama / tua",
+      "onyomi": [
+        "コ"
+      ],
+      "kunyomi": [
+        "ふる(い)"
+      ],
+      "goresan": 5,
+      "tips": "Sepuluh (十) generasi yang diceritakan dari mulut (口) ke mulut = tua/kuno.",
+      "contohKata": [
+        {
+          "kata": "古い",
+          "baca": "ふるい",
+          "arti": "lama / kuno"
+        },
+        {
+          "kata": "中古",
+          "baca": "ちゅうこ",
+          "arti": "barang bekas (secondhand)"
+        }
+      ]
+    },
+    {
+      "karakter": "安",
+      "arti": "murah / tenang",
+      "onyomi": [
+        "アン"
+      ],
+      "kunyomi": [
+        "やす(い)"
+      ],
+      "goresan": 6,
+      "tips": "Atap rumah (宀) yang melindungi dengan tenang di bawahnya.",
+      "contohKata": [
+        {
+          "kata": "安い",
+          "baca": "やすい",
+          "arti": "murah"
+        },
+        {
+          "kata": "安心",
+          "baca": "あんしん",
+          "arti": "lega / tenang"
+        }
+      ]
+    }
+  ],
+  "kuis": [
+    {
+      "id": "b8-q1",
+      "type": "multiple_choice",
+      "prompt": "Manakah yang termasuk Kata Sifat な meskipun bunyi akhirnya 'i'?",
+      "options": [
+        "おおきい",
+        "きれい",
+        "あたらしい",
+        "おいしい"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "きれい (cantik/bersih) dan ゆうめい (terkenal) adalah pengecualian terkenal yang masuk golongan Kata Sifat な."
+    },
+    {
+      "id": "b8-q2",
+      "type": "multiple_choice",
+      "prompt": "Bentuk negatif sopan dari おおきい (besar) adalah…",
+      "options": [
+        "おおきいじゃありません",
+        "おおきくないです",
+        "おおきいません",
+        "おおきなくです"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Kata sifat い meniadakan dengan membuang い terakhir lalu menambah くないです (おおきくないです)."
+    },
+    {
+      "id": "b8-q3",
+      "type": "multiple_choice",
+      "prompt": "Bentuk negatif sopan yang BENAR dari いい (bagus) adalah…",
+      "options": [
+        "いくないです",
+        "いいじゃありません",
+        "よくないです",
+        "いいくないです"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "いい adalah kata sifat い tidak beraturan: bentuk negatifnya adalah よくないです."
+    },
+    {
+      "id": "b8-q4",
+      "type": "multiple_choice",
+      "prompt": "Bentuk negatif sopan dari しずか (tenang) adalah…",
+      "options": [
+        "しずかくないです",
+        "しずかじゃありません",
+        "しずかないです",
+        "しずくありません"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "しずか adalah kata sifat な, sehingga bentuk negatifnya adalah しずかじゃありません."
+    },
+    {
+      "id": "b8-q5",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi frasa 'kota yang terkenal':",
+      "promptJp": "ゆうめい（　）まち",
+      "options": [
+        "の",
+        "い",
+        "な",
+        "に"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "ゆうめい adalah kata sifat な, sehingga wajib memakai な saat menerangkan kata benda."
+    },
+    {
+      "id": "b8-q6",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi frasa 'kamus yang baru':",
+      "promptJp": "（　）じしょ",
+      "options": [
+        "あたらしい",
+        "あたらしいな",
+        "あたらしいの",
+        "あたらしな"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Kata sifat い (あたらしい) langsung menempel di depan kata benda tanpa な atau の."
+    },
+    {
+      "id": "b8-q7",
+      "type": "multiple_choice",
+      "prompt": "Kata keterangan あまり (tidak terlalu) WAJIB diikuti bentuk kalimat…",
+      "options": [
+        "positif lampau",
+        "negatif",
+        "ajakan",
+        "tanya"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "あまり selalu berpasangan dengan bentuk negatif, misalnya あまりさむくないです (tidak terlalu dingin)."
+    },
+    {
+      "id": "b8-q8",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi pertanyaan 'Bagaimana kehidupan di Jepang?'",
+      "promptJp": "にほんの せいかつは（　）ですか。",
+      "options": [
+        "どんな",
+        "どう",
+        "どこ",
+        "だれ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "どうですか dipakai untuk menanyakan kesan/keadaan sesuatu ('bagaimana?')."
+    },
+    {
+      "id": "b8-q9",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi pertanyaan 'Orang yang seperti apa Sdr. Tanaka?'",
+      "promptJp": "たなかさんは（　）ひとですか。",
+      "options": [
+        "どう",
+        "どんな",
+        "どこ",
+        "いつ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Karena diikuti kata benda ひと (orang), kata tanya yang tepat adalah どんな."
+    },
+    {
+      "id": "b8-q10",
+      "type": "multiple_choice",
+      "prompt": "Lawan kata dari しずか (tenang/sepi) adalah…",
+      "options": [
+        "しんせつ",
+        "べんり",
+        "にぎやか",
+        "きれい"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "しずか (tenang/sepi) berlawanan arti dengan にぎやか (ramai)."
+    },
+    {
+      "id": "b8-q11",
+      "type": "multiple_choice",
+      "prompt": "Lawan kata dari あたらしい (baru) adalah…",
+      "options": [
+        "ふるい",
+        "ちいさい",
+        "さむい",
+        "おいしい"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "あたらしい（新しい = baru）berlawanan dengan ふるい（古い = lama/tua）."
+    },
+    {
+      "id": "b8-q12",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata sifat しんせつ（親切）?",
+      "options": [
+        "praktis",
+        "ramah / baik hati",
+        "terkenal",
+        "sibuk"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "しんせつ（親切）berarti ramah / baik hati (KS-な)."
+    },
+    {
+      "id": "b8-q13",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata sifat べんり（便利）?",
+      "options": [
+        "mahal",
+        "sibuk",
+        "praktis / memudahkan",
+        "lezat"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "べんり（便利）berarti praktis / nyaman dipakai."
+    },
+    {
+      "id": "b8-q14",
+      "type": "multiple_choice",
+      "prompt": "Partikel penghubung untuk dua sifat yang berlawanan ('enak, TETAPI mahal') adalah…",
+      "promptJp": "このりょうりは おいしいです（　）、たかいです。",
+      "options": [
+        "が",
+        "を",
+        "へ",
+        "に"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "～ですが menghubungkan dua klausa yang kontras ('... tetapi ...')."
+    },
+    {
+      "id": "b8-q15",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang BENAR untuk 'Bunga ini tidak cantik'?",
+      "options": [
+        "このはなは きれいくないです。",
+        "このはなは きれいじゃありません。",
+        "このはなは きれいなじゃありません。",
+        "このはなは きれいないです。"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "きれい adalah KS-な, jadi negatifnya adalah きれいじゃありません (tanpa な dan bukan きれいくない)."
+    },
+    {
+      "id": "b8-q16",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 忙しい?",
+      "options": [
+        "たのしい",
+        "おいしい",
+        "いそがしい",
+        "あたらしい"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "忙しい dibaca いそがしい dan berarti sibuk."
+    },
+    {
+      "id": "b8-q17",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 安い?",
+      "options": [
+        "たかい",
+        "やすい",
+        "ふるい",
+        "あつい"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "安い dibaca やすい dan berarti murah."
+    },
+    {
+      "id": "b8-q18",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Hari ini SANGAT panas.'",
+      "promptJp": "きょうは（　）あついです。",
+      "options": [
+        "あまり",
+        "とても",
+        "どんな",
+        "もう"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "とても (sangat) digunakan pada kalimat positif untuk menguatkan kata sifat."
+    },
+    {
+      "id": "b8-q19",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kalimat 'このカメラは あまり よくないです'?",
+      "options": [
+        "Kamera ini sangat bagus.",
+        "Kamera ini tidak terlalu bagus.",
+        "Kamera ini sangat mahal.",
+        "Kamera ini tidak terlalu baru."
+      ],
+      "correctIndex": 1,
+      "pembahasan": "あまり + よくないです (negatif dari いい) berarti 'tidak terlalu bagus'."
+    },
+    {
+      "id": "b8-q20",
+      "type": "multiple_choice",
+      "prompt": "Manakah yang BUKAN Kata Sifat な?",
+      "options": [
+        "ゆうめい",
+        "しんせつ",
+        "しずか",
+        "さむい"
+      ],
+      "correctIndex": 3,
+      "pembahasan": "さむい (dingin) adalah Kata Sifat い, sedangkan ゆうめい, しんせつ, dan しずか adalah Kata Sifat な."
+    },
+    {
+      "id": "b8-q21",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata sifat たのしい（楽しい）?",
+      "options": [
+        "sibuk",
+        "menyenangkan",
+        "sulit",
+        "dingin"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "たのしい（楽しい）berarti menyenangkan."
+    },
+    {
+      "id": "b8-q22",
+      "type": "multiple_choice",
+      "prompt": "Pilih kalimat yang tepat untuk 'Ruangan ini bersih dan tenang':",
+      "options": [
+        "このへやは きれいです。そして しずかです。",
+        "このへやは きれいです。でも しずかです。",
+        "このへやは きれいじゃありません。そして しずかです。",
+        "このへやは きれいなです。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "そして ('dan juga / lalu') menghubungkan dua sifat yang sejalan (sama-sama positif)."
+    },
+    {
+      "id": "b8-q23",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Masakan Jepang sangat enak.'",
+      "tokens": [
+        "おいしいです",
+        "にほんのりょうりは",
+        "とても"
+      ],
+      "correctOrder": [
+        "にほんのりょうりは",
+        "とても",
+        "おいしいです"
+      ],
+      "pembahasan": "Topik (にほんのりょうりは) + とても + Kata Sifat (おいしいです)."
+    },
+    {
+      "id": "b8-q24",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Kyoto adalah kota yang terkenal.'",
+      "tokens": [
+        "まちです",
+        "きょうとは",
+        "ゆうめいな"
+      ],
+      "correctOrder": [
+        "きょうとは",
+        "ゆうめいな",
+        "まちです"
+      ],
+      "pembahasan": "Topik (きょうとは) + KS-な dengan な (ゆうめいな) + Kata Benda (まちです)."
+    },
+    {
+      "id": "b8-q25",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Hari ini tidak terlalu dingin.'",
+      "tokens": [
+        "さむくないです",
+        "きょうは",
+        "あまり"
+      ],
+      "correctOrder": [
+        "きょうは",
+        "あまり",
+        "さむくないです"
+      ],
+      "pembahasan": "Topik (きょうは) + あまり + bentuk negatif KS-い (さむくないです)."
+    },
+    {
+      "id": "b8-q26",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Sdr. Tanaka adalah orang yang ramah.'",
+      "tokens": [
+        "ひとです",
+        "たなかさんは",
+        "しんせつな"
+      ],
+      "correctOrder": [
+        "たなかさんは",
+        "しんせつな",
+        "ひとです"
+      ],
+      "pembahasan": "しんせつ (KS-な) wajib menambahkan な sebelum ひと."
+    },
+    {
+      "id": "b8-q27",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Sakura adalah bunga yang cantik.'",
+      "tokens": [
+        "はなです",
+        "きれいな",
+        "さくらは"
+      ],
+      "correctOrder": [
+        "さくらは",
+        "きれいな",
+        "はなです"
+      ],
+      "pembahasan": "きれい adalah KS-な sehingga menjadi きれいなはな."
+    },
+    {
+      "id": "b8-q28",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Bagaimana kehidupan di Jepang?'",
+      "tokens": [
+        "どうですか",
+        "にほんの",
+        "せいかつは"
+      ],
+      "correctOrder": [
+        "にほんの",
+        "せいかつは",
+        "どうですか"
+      ],
+      "pembahasan": "にほんのせいかつは (kehidupan di Jepang) + どうですか (bagaimana?)."
+    },
+    {
+      "id": "b8-q29",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Kota ini tidak sepi.'",
+      "tokens": [
+        "じゃありません",
+        "しずか",
+        "このまちは"
+      ],
+      "correctOrder": [
+        "このまちは",
+        "しずか",
+        "じゃありません"
+      ],
+      "pembahasan": "Bentuk negatif KS-な memakai じゃありません."
+    },
+    {
+      "id": "b8-q30",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Laptop ini praktis, tetapi mahal.'",
+      "tokens": [
+        "たかいです",
+        "べんりですが",
+        "このパソコンは"
+      ],
+      "correctOrder": [
+        "このパソコンは",
+        "べんりですが",
+        "たかいです"
+      ],
+      "pembahasan": "Topik + sifat pertama dengan が (べんりですが) + sifat kontras (たかいです)."
+    },
+    {
+      "id": "b8-q31",
+      "type": "multiple_choice",
+      "prompt": "Manakah pasangan lawan kata yang BENAR?",
+      "options": [
+        "たかい ↔ やすい",
+        "あつい ↔ おおきい",
+        "しずか ↔ きれい",
+        "むずかしい ↔ さむい"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "たかい (mahal/tinggi) berlawanan dengan やすい (murah)."
+    },
+    {
+      "id": "b8-q32",
+      "type": "multiple_choice",
+      "prompt": "Lawan kata dari むずかしい (sulit) adalah…",
+      "options": [
+        "やさしい",
+        "いそがしい",
+        "おもしろい",
+        "たのしい"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "むずかしい（難しい = sulit）berlawanan dengan やさしい（易しい = mudah）."
+    },
+    {
+      "id": "b8-q33",
+      "type": "multiple_choice",
+      "prompt": "Lawan kata dari たかい (tinggi/mahal) khusus untuk 'tinggi badan/gedung' adalah…",
+      "options": [
+        "ひくい",
+        "やすい",
+        "ちいさい",
+        "ふるい"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Untuk ketinggian fisik, lawan kata たかい adalah ひくい (rendah)."
+    },
+    {
+      "id": "b8-q34",
+      "type": "multiple_choice",
+      "prompt": "Lawan kata dari べんり (praktis) adalah…",
+      "options": [
+        "ふべん",
+        "しずか",
+        "ひま",
+        "げんき"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "べんり（便利）berlawanan dengan ふべん（不便 = tidak praktis/repot）."
+    },
+    {
+      "id": "b8-q35",
+      "type": "multiple_choice",
+      "prompt": "Lawan kata dari いそがしい (sibuk) adalah…",
+      "options": [
+        "ひま（暇）",
+        "にぎやか",
+        "たのしい",
+        "つめたい"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "いそがしい (sibuk, KS-い) berlawanan arti dengan ひま (senggang/luang, KS-な)."
+    },
+    {
+      "id": "b8-q36",
+      "type": "multiple_choice",
+      "prompt": "Perbedaan antara さむい dan つめたい adalah…",
+      "options": [
+        "さむい untuk cuaca/udara dingin, つめたい untuk benda/air dingin",
+        "さむい untuk air es, つめたい untuk salju",
+        "Keduanya hanya untuk makanan",
+        "つめたい adalah Kata Sifat な"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "さむい dipakai untuk suhu udara/cuaca, sedangkan つめたい untuk benda/minuman yang disentuh."
+    },
+    {
+      "id": "b8-q37",
+      "type": "multiple_choice",
+      "prompt": "Manakah yang termasuk Kata Sifat な?",
+      "options": [
+        "ひま (senggang)",
+        "ひくい (rendah)",
+        "しろい (putih)",
+        "くろい (hitam)"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "ひま（暇）adalah Kata Sifat な (ひまなとき = waktu senggang)."
+    },
+    {
+      "id": "b8-q38",
+      "type": "multiple_choice",
+      "prompt": "Manakah yang termasuk Kata Sifat な meskipun berakhiran 'i'?",
+      "options": [
+        "げんき",
+        "きらい",
+        "あかい",
+        "あおい"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "きらい (tidak suka), きれい (cantik), dan ゆうめい (terkenal) adalah KS-な."
+    },
+    {
+      "id": "b8-q39",
+      "type": "multiple_choice",
+      "prompt": "Bentuk negatif sopan dari おもしろい (menarik) adalah…",
+      "options": [
+        "おもしろくないです",
+        "おもしろいじゃありません",
+        "おもしろじゃありません",
+        "おもしろありません"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "おもしろい adalah KS-い: buang い terakhir lalu tambah くないです."
+    },
+    {
+      "id": "b8-q40",
+      "type": "multiple_choice",
+      "prompt": "Bentuk negatif sopan dari げんき (sehat/bersemangat) adalah…",
+      "options": [
+        "げんきくないです",
+        "げんきじゃありません",
+        "げんきないです",
+        "げんくないです"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "げんき（元気）adalah KS-な, jadi negatifnya げんきじゃありません."
+    },
+    {
+      "id": "b8-q41",
+      "type": "multiple_choice",
+      "prompt": "Bentuk negatif sopan dari たかい (mahal) adalah…",
+      "options": [
+        "たかくないです",
+        "たかいじゃありません",
+        "たかないです",
+        "たかじゃありません"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "たかい adalah KS-い, bentuk negatifnya たかくないです."
+    },
+    {
+      "id": "b8-q42",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「もう いっぱい いかがですか。」 (Mau tambah secangkir lagi?) Jawaban menolak halus adalah…",
+      "options": [
+        "いいえ、けっこうです。",
+        "はい、とてもです。",
+        "いいえ、あまりです。",
+        "はい、どんなです。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "いいえ、けっこうです adalah cara sangat sopan menolak tawaran ('Tidak, terima kasih sudah cukup')."
+    },
+    {
+      "id": "b8-q43",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata sifat おもしろい?",
+      "options": [
+        "sulit",
+        "menarik / lucu",
+        "sibuk",
+        "luas"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "おもしろい berarti menarik / seru / lucu."
+    },
+    {
+      "id": "b8-q44",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata sifat ひろい（広い）?",
+      "options": [
+        "sempit",
+        "luas",
+        "tinggi",
+        "baru"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "ひろい（広い）berarti luas (lawan katanya せまい = sempit)."
+    },
+    {
+      "id": "b8-q45",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata sifat ハンサム?",
+      "options": [
+        "ramah",
+        "tampan / ganteng",
+        "terkenal",
+        "sehat"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "ハンサム (KS-な) berarti tampan / ganteng."
+    },
+    {
+      "id": "b8-q46",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 新しい?",
+      "options": [
+        "ふるい",
+        "あたらしい",
+        "おいしい",
+        "たのしい"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "新しい dibaca あたらしい (baru)."
+    },
+    {
+      "id": "b8-q47",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 古い?",
+      "options": [
+        "ふるい",
+        "ひろい",
+        "ひくい",
+        "あつい"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "古い dibaca ふるい (lama / tua untuk benda)."
+    },
+    {
+      "id": "b8-q48",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 有名?",
+      "options": [
+        "しんせつ",
+        "べんり",
+        "ゆうめい",
+        "しずか"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "有名 dibaca ゆうめい (terkenal)."
+    },
+    {
+      "id": "b8-q49",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang SALAH secara tata bahasa?",
+      "options": [
+        "これは おいしい ケーキです。",
+        "あれは たかい やまです。",
+        "あそこは しずか こうえんです。",
+        "かれは しんせつな ひとです。"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "しずか adalah KS-な, sehingga WAJIB memakai な sebelum kata benda: しずかな こうえん."
+    },
+    {
+      "id": "b8-q50",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang BENAR menggunakan kata tanya どれ ('yang mana?')?",
+      "promptJp": "たなかさんの かさは（　）ですか。— あの あかい かさです。",
+      "options": [
+        "どれ",
+        "どの",
+        "どう",
+        "どんな"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "どれ berdiri sendiri sebelum ですか ('Payung Tanaka yang mana?'), sedangkan どの harus diikuti kata benda."
+    },
+    {
+      "id": "b8-q51",
+      "type": "multiple_choice",
+      "prompt": "Arti dari kalimat 'にほんごの べんきょうは むずかしいですが、おもしろいです' adalah…",
+      "options": [
+        "Belajar bahasa Jepang mudah dan membosankan.",
+        "Belajar bahasa Jepang sulit, tetapi menarik.",
+        "Belajar bahasa Jepang tidak sulit dan tidak menarik.",
+        "Bagaimana belajar bahasa Jepang?"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "むずかしいですが (sulit, tetapi) + おもしろいです (menarik)."
+    },
+    {
+      "id": "b8-q52",
+      "type": "multiple_choice",
+      "prompt": "Kata sifat untuk warna 'merah' (KS-い) adalah…",
+      "options": [
+        "あかい",
+        "あおい",
+        "しろい",
+        "くろい"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "あかい = merah, あおい = biru, しろい = putih, くろい = hitam."
+    },
+    {
+      "id": "b8-q53",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Film ini tidak terlalu menarik.'",
+      "tokens": [
+        "おもしろくないです",
+        "あまり",
+        "このえいがは"
+      ],
+      "correctOrder": [
+        "このえいがは",
+        "あまり",
+        "おもしろくないです"
+      ],
+      "pembahasan": "このえいがは + あまり + おもしろくないです."
+    },
+    {
+      "id": "b8-q54",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Gunung Fuji adalah gunung yang tinggi.'",
+      "tokens": [
+        "やまです",
+        "たかい",
+        "ふじさんは"
+      ],
+      "correctOrder": [
+        "ふじさんは",
+        "たかい",
+        "やまです"
+      ],
+      "pembahasan": "ふじさんは + たかい (KS-い langsung) + やまです."
+    },
+    {
+      "id": "b8-q55",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Kamar ini tidak terlalu luas.'",
+      "tokens": [
+        "ひろくないです",
+        "あまり",
+        "このへやは"
+      ],
+      "correctOrder": [
+        "このへやは",
+        "あまり",
+        "ひろくないです"
+      ],
+      "pembahasan": "このへやは + あまり + ひろくないです."
+    },
+    {
+      "id": "b8-q56",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Kota yang seperti apa Tokyo?'",
+      "tokens": [
+        "まちですか",
+        "どんな",
+        "とうきょうは"
+      ],
+      "correctOrder": [
+        "とうきょうは",
+        "どんな",
+        "まちですか"
+      ],
+      "pembahasan": "とうきょうは + どんな + まちですか."
+    },
+    {
+      "id": "b8-q57",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya minum air dingin.'",
+      "tokens": [
+        "のみます",
+        "みずを",
+        "つめたい"
+      ],
+      "correctOrder": [
+        "つめたい",
+        "みずを",
+        "のみます"
+      ],
+      "pembahasan": "Untuk air dingin pakai つめたい (bukan さむい): つめたい みずを のみます."
+    },
+    {
+      "id": "b8-q58",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Sepatu ini tidak mahal.'",
+      "tokens": [
+        "たかくないです",
+        "くつは",
+        "この"
+      ],
+      "correctOrder": [
+        "この",
+        "くつは",
+        "たかくないです"
+      ],
+      "pembahasan": "この + くつは + たかくないです."
+    },
+    {
+      "id": "b8-q59",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Pekerjaan hari ini sangat sibuk.'",
+      "tokens": [
+        "いそがしいです",
+        "とても",
+        "きょうのしごとは"
+      ],
+      "correctOrder": [
+        "きょうのしごとは",
+        "とても",
+        "いそがしいです"
+      ],
+      "pembahasan": "きょうのしごとは + とても + いそがしいです."
+    },
+    {
+      "id": "b8-q60",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Bagaimana masakan Indonesia?'",
+      "tokens": [
+        "どうですか",
+        "りょうりは",
+        "インドネシアの"
+      ],
+      "correctOrder": [
+        "インドネシアの",
+        "りょうりは",
+        "どうですか"
+      ],
+      "pembahasan": "インドネシアの + りょうりは + どうですか."
+    }
+  ]
+}

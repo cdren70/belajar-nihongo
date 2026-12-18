@@ -1,0 +1,1114 @@
+{
+  "bab": 17,
+  "judul": "Kewajiban dan Larangan Halus",
+  "level": "N5",
+  "ringkasan": "Pelajari cara membentuk kata kerja Bentuk ない (ない形), meminta orang lain agar tidak melakukan sesuatu (～ないでください), menyatakan kewajiban (～なければなりません), menyatakan ketidakharusan (～なくてもいいです), serta batas waktu ～までに.",
+  "ringkasanCepat": [
+    {
+      "judul": "Rumus Bentuk ない (ない形)",
+      "rumus": "Gol. I: baris い→あ+ない (い→わない)  |  Gol. II: ます→ない  |  します→しない・きます→こない",
+      "tips": "Perhatikan 2 jebakan wajib: かいます→かわない (bukan かあない!) dan あります→ない (bukan あらない!)."
+    },
+    {
+      "judul": "Tolong Jangan ... (～ないでください)",
+      "rumus": "Kata Kerja Bentuk ない + でください",
+      "tips": "Permintaan larangan sopan. Lebih halus daripada ～てはいけません (Bab 15)."
+    },
+    {
+      "judul": "Harus / Wajib ... (～なければなりません)",
+      "rumus": "Bentuk ない (buang い) + ければなりません",
+      "tips": "Contoh: のまない → のまなければなりません (harus minum). Lampau: ～なければなりませんでした."
+    },
+    {
+      "judul": "Tidak Perlu ... & Batas Waktu (～なくてもいいです / ～までに)",
+      "rumus": "Bentuk ない (buang い) + くてもいいです  |  Waktu + までに",
+      "tips": "までに = paling lambat (deadline), berbeda dengan まで = terus berlangsung sampai."
+    }
+  ],
+  "kosakata": [
+    {
+      "id": "b17-v1",
+      "kana": "おぼえます",
+      "kanji": "覚えます",
+      "romaji": "oboemasu",
+      "arti": "mengingat / menghafal",
+      "jenis": "Kata Kerja (Gol. II)",
+      "catatan": "Bentuk ない: おぼえない.",
+      "pitch": 4
+    },
+    {
+      "id": "b17-v2",
+      "kana": "わすれます",
+      "kanji": "忘れます",
+      "romaji": "wasuremasu",
+      "arti": "lupa",
+      "jenis": "Kata Kerja (Gol. II)",
+      "catatan": "Bentuk ない: わすれない.",
+      "pitch": 4
+    },
+    {
+      "id": "b17-v3",
+      "kana": "なくします",
+      "kanji": "失くします",
+      "romaji": "nakushimasu",
+      "arti": "menghilangkan (barang)",
+      "jenis": "Kata Kerja (Gol. I)",
+      "catatan": "Bentuk ない: なくさない (bukan なくしない!).",
+      "pitch": 4
+    },
+    {
+      "id": "b17-v4",
+      "kana": "だします",
+      "kanji": "出します",
+      "romaji": "dashimasu",
+      "arti": "menyerahkan / mengumpulkan (laporan)",
+      "jenis": "Kata Kerja (Gol. I)",
+      "catatan": "Contoh: レポートを だします (mengumpulkan laporan).",
+      "pitch": 3
+    },
+    {
+      "id": "b17-v5",
+      "kana": "はらいます",
+      "kanji": "払います",
+      "romaji": "haraimasu",
+      "arti": "membayar",
+      "jenis": "Kata Kerja (Gol. I)",
+      "catatan": "Bentuk ない: はらわない (い→わない).",
+      "pitch": 4
+    },
+    {
+      "id": "b17-v6",
+      "kana": "かえします",
+      "kanji": "返します",
+      "romaji": "kaeshimasu",
+      "arti": "mengembalikan (barang/buku)",
+      "jenis": "Kata Kerja (Gol. I)",
+      "catatan": "Bentuk ない: かえさない.",
+      "pitch": 4
+    },
+    {
+      "id": "b17-v7",
+      "kana": "でかけます",
+      "kanji": "出かけます",
+      "romaji": "dekakemasu",
+      "arti": "pergi keluar (rumah/kantor)",
+      "jenis": "Kata Kerja (Gol. II)",
+      "pitch": 4
+    },
+    {
+      "id": "b17-v8",
+      "kana": "ぬぎます",
+      "kanji": "脱ぎます",
+      "romaji": "nugimasu",
+      "arti": "melepas (sepatu / pakaian)",
+      "jenis": "Kata Kerja (Gol. I)",
+      "catatan": "Bentuk ない: ぬがない.",
+      "pitch": 3
+    },
+    {
+      "id": "b17-v9",
+      "kana": "もっていきます",
+      "kanji": "持って行きます",
+      "romaji": "motte ikimasu",
+      "arti": "membawa pergi",
+      "jenis": "Kata Kerja (Gol. I)",
+      "pitch": 6
+    },
+    {
+      "id": "b17-v10",
+      "kana": "もってきます",
+      "kanji": "持って来ます",
+      "romaji": "motte kimasu",
+      "arti": "membawa datang",
+      "jenis": "Kata Kerja (Gol. III)",
+      "catatan": "Bentuk ない: もってこない.",
+      "pitch": 5
+    },
+    {
+      "id": "b17-v11",
+      "kana": "しんぱいします",
+      "kanji": "心配します",
+      "romaji": "shinpai shimasu",
+      "arti": "khawatir",
+      "jenis": "Kata Kerja (Gol. III)",
+      "catatan": "Sering dipakai: しんぱいしないでください (jangan khawatir).",
+      "pitch": 6
+    },
+    {
+      "id": "b17-v12",
+      "kana": "ざんぎょうします",
+      "kanji": "残業します",
+      "romaji": "zangyou shimasu",
+      "arti": "bekerja lembur",
+      "jenis": "Kata Kerja (Gol. III)",
+      "pitch": 6
+    },
+    {
+      "id": "b17-v13",
+      "kana": "しゅっちょうします",
+      "kanji": "出張します",
+      "romaji": "shucchou shimasu",
+      "arti": "dinas ke luar kota",
+      "jenis": "Kata Kerja (Gol. III)",
+      "pitch": 6
+    },
+    {
+      "id": "b17-v14",
+      "kana": "たいせつ",
+      "kanji": "大切",
+      "romaji": "taisetsu",
+      "arti": "penting / berharga",
+      "jenis": "Kata Sifat な",
+      "pitch": 0
+    },
+    {
+      "id": "b17-v15",
+      "kana": "だいじょうぶ",
+      "kanji": "大丈夫",
+      "romaji": "daijoubu",
+      "arti": "tidak apa-apa / baik-baik saja",
+      "jenis": "Kata Sifat な",
+      "pitch": 3
+    },
+    {
+      "id": "b17-v16",
+      "kana": "あぶない",
+      "kanji": "危ない",
+      "romaji": "abunai",
+      "arti": "berbahaya",
+      "jenis": "Kata Sifat い",
+      "pitch": 0
+    },
+    {
+      "id": "b17-v17",
+      "kana": "きんえん",
+      "kanji": "禁煙",
+      "romaji": "kin'en",
+      "arti": "dilarang merokok",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b17-v18",
+      "kana": "ほけんしょう",
+      "kanji": "保険証",
+      "romaji": "hokenshou",
+      "arti": "kartu asuransi kesehatan",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    }
+  ],
+  "polaKalimat": [
+    {
+      "id": "b17-p1",
+      "pola": "Pembentukan Bentuk ない (ない形)",
+      "artiSingkat": "Bentuk negatif dasar kata kerja",
+      "penjelasan": "Golongan I: ubah bunyi baris い sebelum ます menjadi baris あ lalu tambah ない (かきます→かかない, のみます→のまない; khusus akhiran い menjadi わ: かいます→かわない; dan あります→ない). Golongan II: ganti ます menjadi ない (たべます→たべない). Golongan III: します→しない, きます→こない.",
+      "catatan": "Jangan tertukar antara Gol. I berakhiran ります (かえります→かえらない) dan Gol. II (みます→みない, かります→かりない).",
+      "contoh": [
+        {
+          "id": "b17-p1-c1",
+          "plainJp": "かきますはかかない、かいますはかわない、きますはこないです。",
+          "romaji": "Kakimasu wa kakanai, kaimasu wa kawanai, kimasu wa konai desu.",
+          "arti": "Kakimasu menjadi kakanai, kaimasu menjadi kawanai, dan kimasu menjadi konai.",
+          "segments": [
+            { "t": "書", "f": "か" },
+            { "t": "きますは" },
+            { "t": "書", "f": "か" },
+            { "t": "かない", "role": "pattern" },
+            { "t": "、" },
+            { "t": "買", "f": "か" },
+            { "t": "いますは" },
+            { "t": "買", "f": "か" },
+            { "t": "わない", "role": "pattern", "note": "Akhiran い berubah menjadi わ + ない." },
+            { "t": "、" },
+            { "t": "来", "f": "き" },
+            { "t": "ますは" },
+            { "t": "来", "f": "こ" },
+            { "t": "ない", "role": "pattern", "note": "来ます (きます) berubah vokal menjadi こない." },
+            { "t": "です。" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b17-p2",
+      "pola": "Kata Kerja Bentuk ない + でください",
+      "artiSingkat": "Tolong jangan ...",
+      "penjelasan": "Menambahkan でください pada Bentuk ない digunakan untuk meminta atau menyarankan lawan bicara dengan sopan agar tidak melakukan suatu tindakan.",
+      "catatan": "Perhatikan partikelnya: ～ないでください (memakai で), BUKAN ～ないてください.",
+      "contoh": [
+        {
+          "id": "b17-p2-c1",
+          "plainJp": "たいせつなしりょうですから、なくさないでください。",
+          "romaji": "Taisetsu na shiryou desu kara, nakusanaide kudasai.",
+          "arti": "Karena ini dokumen penting, tolong jangan sampai hilang.",
+          "segments": [
+            { "t": "大切", "f": "たいせつ" },
+            { "t": "な" },
+            { "t": "資料", "f": "しりょう" },
+            { "t": "ですから、" },
+            { "t": "失", "f": "な" },
+            { "t": "くさないでください", "role": "pattern", "note": "Bentuk ない + でください = tolong jangan." },
+            { "t": "。" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b17-p3",
+      "pola": "Kata Kerja Bentuk ない (buang い) + ければなりません",
+      "artiSingkat": "Harus / wajib melakukan ...",
+      "penjelasan": "Untuk menyatakan kewajiban ('harus'), hilangkan huruf い terakhir dari Bentuk ない lalu tambahkan ければなりません. Untuk kewajiban di masa lampau ('tadi/kemarin harus ...'), ubah ujungnya menjadi なければなりませんでした.",
+      "catatan": "Secara harfiah berarti 'jika tidak melakukannya, maka tidak jadi/tidak beres', sehingga bermakna wajib.",
+      "contoh": [
+        {
+          "id": "b17-p3-c1",
+          "plainJp": "まいにちくすりをのまなければなりません。",
+          "romaji": "Mainichi kusuri o nomanakereba narimasen.",
+          "arti": "Saya harus minum obat setiap hari.",
+          "segments": [
+            { "t": "毎日", "f": "まいにち" },
+            { "t": "薬", "f": "くすり" },
+            { "t": "を", "role": "particle" },
+            { "t": "飲", "f": "の" },
+            { "t": "まなければなりません", "role": "pattern", "note": "のまない → のまなければなりません." },
+            { "t": "。" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b17-p4",
+      "pola": "Kata Kerja Bentuk ない (buang い) + くてもいいです · ～までに",
+      "artiSingkat": "Tidak perlu / tidak harus ... & Batas waktu paling lambat",
+      "penjelasan": "Bentuk ない (tanpa い) + くてもいいです menyatakan sesuatu tidak wajib dilakukan ('tidak usah juga boleh'). Sementara partikel waktu ～までに menunjukkan tenggat/deadline ('paling lambat ...'), berbeda dengan ～まで yang berarti aksi terus berlangsung hingga batas waktu tersebut.",
+      "catatan": "Contoh kontras: どようびまでに ほんを かえします (mengembalikan buku paling lambat Sabtu) vs ごじまで はたらきます (bekerja terus sampai jam 5).",
+      "contoh": [
+        {
+          "id": "b17-p4-c1",
+          "plainJp": "あしたはやすみですから、はやくおきなくてもいいです。",
+          "romaji": "Ashita wa yasumi desu kara, hayaku okinakute mo ii desu.",
+          "arti": "Karena besok hari libur, tidak perlu bangun pagi-pagi.",
+          "segments": [
+            { "t": "明日", "f": "あした" },
+            { "t": "は" },
+            { "t": "休", "f": "やす" },
+            { "t": "みですから、" },
+            { "t": "早", "f": "はや" },
+            { "t": "く" },
+            { "t": "起", "f": "お" },
+            { "t": "きなくてもいいです", "role": "pattern", "note": "おきない → おきなくてもいいです (tidak perlu)." },
+            { "t": "。" }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohKalimat": [
+    {
+      "id": "b17-e1",
+      "plainJp": "ここはきんえんですから、たばこをすわないでください。",
+      "romaji": "Koko wa kin'en desu kara, tabako o suwanaide kudasai.",
+      "arti": "Karena di sini area bebas rokok, tolong jangan merokok.",
+      "segments": [
+        { "t": "ここは" },
+        { "t": "禁煙", "f": "きんえん" },
+        { "t": "ですから、たばこを" },
+        { "t": "吸", "f": "す" },
+        { "t": "わないでください", "role": "pattern" },
+        { "t": "。" }
+      ]
+    },
+    {
+      "id": "b17-e2",
+      "plainJp": "きんようびまでにレポートをださなければなりません。",
+      "romaji": "Kinyoubi made ni repooto o dasanakereba narimasen.",
+      "arti": "Saya harus mengumpulkan laporan paling lambat hari Jumat.",
+      "segments": [
+        { "t": "金曜日", "f": "きんようび" },
+        { "t": "までに", "role": "pattern", "note": "Tenggat waktu (paling lambat)." },
+        { "t": "レポートを" },
+        { "t": "出", "f": "だ" },
+        { "t": "さなければなりません", "role": "pattern" },
+        { "t": "。" }
+      ]
+    },
+    {
+      "id": "b17-e3",
+      "plainJp": "くつをぬがなくてもいいですか。いいえ、ここでぬいでください。",
+      "romaji": "Kutsu o nuganakute mo ii desu ka. Iie, koko de nuide kudasai.",
+      "arti": "Apakah tidak perlu melepas sepatu? Tidak, silakan lepas di sini.",
+      "segments": [
+        { "t": "靴", "f": "くつ" },
+        { "t": "を", "role": "particle" },
+        { "t": "脱", "f": "ぬ" },
+        { "t": "がなくてもいいですか", "role": "pattern" },
+        { "t": "。いいえ、ここで" },
+        { "t": "脱", "f": "ぬ" },
+        { "t": "いでください。" }
+      ]
+    },
+    {
+      "id": "b17-e4",
+      "plainJp": "きのうはざんぎょうしなければなりませんでした。",
+      "romaji": "Kinou wa zangyou shinakereba narimasen deshita.",
+      "arti": "Kemarin saya harus bekerja lembur.",
+      "segments": [
+        { "t": "昨日", "f": "きのう" },
+        { "t": "は" },
+        { "t": "残業", "f": "ざんぎょう" },
+        { "t": "しなければなりませんでした", "role": "pattern", "note": "Kewajiban bentuk lampau." },
+        { "t": "。" }
+      ]
+    },
+    {
+      "id": "b17-e5",
+      "plainJp": "ほけんしょうはわすれないで、もってきてください。",
+      "romaji": "Hokenshou wa wasurenaide, motte kite kudasai.",
+      "arti": "Kartu asuransi kesehatannya jangan sampai lupa, tolong bawa ya.",
+      "segments": [
+        { "t": "保険証", "f": "ほけんしょう" },
+        { "t": "は", "role": "particle", "note": "Objek dijadikan topik dengan は untuk penekanan." },
+        { "t": "忘", "f": "わす" },
+        { "t": "れないで", "role": "pattern" },
+        { "t": "、" },
+        { "t": "持", "f": "も" },
+        { "t": "って" },
+        { "t": "来", "f": "き" },
+        { "t": "てください。" }
+      ]
+    },
+    {
+      "id": "b17-e6",
+      "plainJp": "ここはあぶないですから、はいらないでください。",
+      "romaji": "Koko wa abunai desu kara, hairanaide kudasai.",
+      "arti": "Karena di sini berbahaya, tolong jangan masuk.",
+      "segments": [
+        { "t": "ここは" },
+        { "t": "危", "f": "あぶ" },
+        { "t": "ないですから、" },
+        { "t": "入", "f": "はい" },
+        { "t": "らないでください", "role": "pattern" },
+        { "t": "。" }
+      ]
+    }
+  ],
+  "percakapan": {
+    "judul": "Pesan Dokter di Klinik",
+    "konteks": "Sari memeriksakan diri di klinik karena demam ringan dan menerima arahan dari dr. Yamada.",
+    "baris": [
+      {
+        "id": "b17-k1",
+        "speaker": "Yamada",
+        "peran": "Dokter",
+        "side": "right",
+        "plainJp": "かぜですね。だいじょうぶですから、しんぱいしないでください。",
+        "romaji": "Kaze desu ne. Daijoubu desu kara, shinpai shinaide kudasai.",
+        "arti": "Ini masuk angin ya. Tidak apa-apa, jadi tolong jangan khawatir.",
+        "segments": [
+          { "t": "かぜですね。" },
+          { "t": "大丈夫", "f": "だいじょうぶ" },
+          { "t": "ですから、" },
+          { "t": "心配", "f": "しんぱい" },
+          { "t": "しないでください", "role": "pattern" },
+          { "t": "。" }
+        ]
+      },
+      {
+        "id": "b17-k2",
+        "speaker": "Sari",
+        "peran": "Pasien",
+        "side": "left",
+        "plainJp": "ありがとうございます。くすりはまいにちのまなければなりませんか。",
+        "romaji": "Arigatou gozaimasu. Kusuri wa mainichi nomanakereba narimasen ka.",
+        "arti": "Terima kasih. Apakah obatnya harus diminum setiap hari?",
+        "segments": [
+          { "t": "ありがとうございます。" },
+          { "t": "薬", "f": "くすり" },
+          { "t": "は" },
+          { "t": "毎日", "f": "まいにち" },
+          { "t": "飲", "f": "の" },
+          { "t": "まなければなりませんか", "role": "pattern" },
+          { "t": "。" }
+        ]
+      },
+      {
+        "id": "b17-k3",
+        "speaker": "Yamada",
+        "peran": "Dokter",
+        "side": "right",
+        "plainJp": "はい、みっかかんのんでください。それから、きょうはおふろにはいらないでください。",
+        "romaji": "Hai, mikkakan nonde kudasai. Sorekara, kyou wa ofuro ni hairanaide kudasai.",
+        "arti": "Ya, silakan minum selama tiga hari. Lalu, hari ini tolong jangan berendam di bak mandi.",
+        "segments": [
+          { "t": "はい、三日間飲んでください。それから、きょうはおふろに" },
+          { "t": "入", "f": "はい" },
+          { "t": "らないでください", "role": "pattern" },
+          { "t": "。" }
+        ]
+      },
+      {
+        "id": "b17-k4",
+        "speaker": "Sari",
+        "peran": "Pasien",
+        "side": "left",
+        "plainJp": "わかりました。あしたもびょういんへこなければなりませんか。",
+        "romaji": "Wakarimashita. Ashita mo byouin e konakereba narimasen ka.",
+        "arti": "Baik, saya mengerti. Apakah besok saya juga harus datang ke rumah sakit?",
+        "segments": [
+          { "t": "わかりました。" },
+          { "t": "明日", "f": "あした" },
+          { "t": "も" },
+          { "t": "病院", "f": "びょういん" },
+          { "t": "へ" },
+          { "t": "来", "f": "こ" },
+          { "t": "なければなりませんか", "role": "pattern" },
+          { "t": "。" }
+        ]
+      },
+      {
+        "id": "b17-k5",
+        "speaker": "Yamada",
+        "peran": "Dokter",
+        "side": "right",
+        "plainJp": "いいえ、あしたはこなくてもいいです。でも、むりをしてでかけないでくださいね。",
+        "romaji": "Iie, ashita wa konakute mo ii desu. Demo, muri o shite dekakenaide kudasai ne.",
+        "arti": "Tidak, besok tidak perlu datang. Tapi tolong jangan memaksakan diri pergi keluar ya.",
+        "segments": [
+          { "t": "いいえ、あしたは" },
+          { "t": "来", "f": "こ" },
+          { "t": "なくてもいいです", "role": "pattern" },
+          { "t": "。でも、無理をして" },
+          { "t": "出", "f": "で" },
+          { "t": "かけないでください", "role": "pattern" },
+          { "t": "ね。" }
+        ]
+      },
+      {
+        "id": "b17-k6",
+        "speaker": "Sari",
+        "peran": "Pasien",
+        "side": "left",
+        "plainJp": "はい、おだいじにします。あ、ほけんしょうをわすれないでもってかえります。",
+        "romaji": "Hai, odaiji ni shimasu. A, hokenshou o wasurenaide motte kaerimasu.",
+        "arti": "Baik, saya akan menjaga kondisi saya. Oh, kartu asuransinya akan saya bawa pulang tanpa lupa.",
+        "segments": [
+          { "t": "はい、お大事にします。あ、" },
+          { "t": "保険証", "f": "ほけんしょう" },
+          { "t": "を" },
+          { "t": "忘", "f": "わす" },
+          { "t": "れないで", "role": "pattern" },
+          { "t": "持って帰ります。" }
+        ]
+      }
+    ]
+  },
+  "kanji": [
+    {
+      "karakter": "覚",
+      "arti": "mengingat / menghafal",
+      "onyomi": ["カク"],
+      "kunyomi": ["おぼ(える)"],
+      "goresan": 12,
+      "tips": "Bagian atas belajar (学) di atas mata yang melihat (見) = melihat sambil belajar hingga hafal.",
+      "contohKata": [
+        { "kata": "覚えます", "baca": "おぼえます", "arti": "mengingat / menghafal" },
+        { "kata": "感覚", "baca": "かんかく", "arti": "sensasi / indra" }
+      ]
+    },
+    {
+      "karakter": "忘",
+      "arti": "lupa",
+      "onyomi": ["ボウ"],
+      "kunyomi": ["わす(れる)"],
+      "goresan": 7,
+      "tips": "Hilang/lenyap (亡) dari hati/pikiran (心) = lupa.",
+      "contohKata": [
+        { "kata": "忘れます", "baca": "わすれます", "arti": "lupa" },
+        { "kata": "忘れ物", "baca": "わすれもの", "arti": "barang yang tertinggal" }
+      ]
+    },
+    {
+      "karakter": "払",
+      "arti": "membayar / menepis",
+      "onyomi": ["フツ"],
+      "kunyomi": ["はら(う)"],
+      "goresan": 5,
+      "tips": "Radikal tangan (扌) yang menyerahkan uang atau menepis debu.",
+      "contohKata": [
+        { "kata": "払います", "baca": "はらいます", "arti": "membayar" },
+        { "kata": "支払い", "baca": "しはらい", "arti": "pembayaran" }
+      ]
+    },
+    {
+      "karakter": "返",
+      "arti": "mengembalikan",
+      "onyomi": ["ヘン"],
+      "kunyomi": ["かえ(す)"],
+      "goresan": 7,
+      "tips": "Jalan (辶) membawa benda berbalik arah (反) kembali ke pemiliknya.",
+      "contohKata": [
+        { "kata": "返します", "baca": "かえします", "arti": "mengembalikan" },
+        { "kata": "返事", "baca": "へんじ", "arti": "balasan / jawaban" }
+      ]
+    },
+    {
+      "karakter": "危",
+      "arti": "berbahaya",
+      "onyomi": ["キ"],
+      "kunyomi": ["あぶ(ない)"],
+      "goresan": 6,
+      "tips": "Orang di tepi tebing (厂) yang hampir tergelincir = berbahaya.",
+      "contohKata": [
+        { "kata": "危ない", "baca": "あぶない", "arti": "berbahaya" },
+        { "kata": "危険", "baca": "きけん", "arti": "bahaya (kata benda/な-adj)" }
+      ]
+    }
+  ],
+  "kuis": [
+    {
+      "id": "b17-q1",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk ない yang benar dari kata kerja かいます (買います = membeli):",
+      "options": ["かわない", "かあない", "かいない", "かさない"],
+      "correctIndex": 0,
+      "pembahasan": "Untuk Gol. I berakhiran い (かいます, はらいます, すいます), huruf い berubah menjadi わ sebelum ない → かわない."
+    },
+    {
+      "id": "b17-q2",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk ない yang benar dari kata kerja きます (来ます = datang):",
+      "options": ["こない", "きない", "くない", "かいない"],
+      "correctIndex": 0,
+      "pembahasan": "来ます (Gol. III) mengalami perubahan bacaan vokal menjadi こない."
+    },
+    {
+      "id": "b17-q3",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk ない yang benar dari kata kerja します (melakukan):",
+      "options": ["しない", "さない", "せない", "すない"],
+      "correctIndex": 0,
+      "pembahasan": "します (Gol. III) berubah menjadi しない."
+    },
+    {
+      "id": "b17-q4",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk ない yang benar dari kata kerja あります (ada — benda mati):",
+      "options": ["ない", "あらない", "ありない", "あわない"],
+      "correctIndex": 0,
+      "pembahasan": "あります adalah pengecualian paling penting: Bentuk ない-nya cukup ない (bukan あらない!)."
+    },
+    {
+      "id": "b17-q5",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk ない yang benar dari はらいます (払います = membayar):",
+      "options": ["はらわない", "はらあない", "はらいない", "はらさない"],
+      "correctIndex": 0,
+      "pembahasan": "払います termasuk Gol. I berakhiran い, sehingga berubah menjadi はらわない."
+    },
+    {
+      "id": "b17-q6",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk ない yang benar dari ぬぎます (脱ぎます = melepas sepatu/baju):",
+      "options": ["ぬがない", "ぬぎない", "ぬかない", "ぬがらない"],
+      "correctIndex": 0,
+      "pembahasan": "脱ぎます adalah Gol. I berakhiran ぎ → baris あ-nya adalah が → ぬがない."
+    },
+    {
+      "id": "b17-q7",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk ない yang benar dari おぼえます (覚えます = menghafal):",
+      "options": ["おぼえない", "おぼわらない", "おぼわない", "おぼあない"],
+      "correctIndex": 0,
+      "pembahasan": "覚えます termasuk Gol. II (akhiran え sebelum ます), cukup ganti ます → ない menjadi おぼえない."
+    },
+    {
+      "id": "b17-q8",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk ない yang benar dari なくします (失くします = menghilangkan):",
+      "options": ["なくさない", "なくしない", "なくせない", "なくわない"],
+      "correctIndex": 0,
+      "pembahasan": "失くします adalah Gol. I (bukan kata kerja します Gol. III!), jadi し → さ → なくさない."
+    },
+    {
+      "id": "b17-q9",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk ない yang benar dari かえします (返します = mengembalikan):",
+      "options": ["かえさない", "かえしない", "かえらない", "かえわない"],
+      "correctIndex": 0,
+      "pembahasan": "返します (Gol. I, し→さ) menjadi かえさない. Bedakan dengan 帰ります (pulang → かえらない)."
+    },
+    {
+      "id": "b17-q10",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi permintaan larangan sopan 'Tolong jangan ambil foto di sini':",
+      "promptJp": "ここで しゃしんを（　）。",
+      "options": ["とらないでください", "とらなくていいです", "とらないてください", "とらなければなりません"],
+      "correctIndex": 0,
+      "pembahasan": "Pola 'tolong jangan ...' adalah Bentuk ない + でください. 取ります/撮ります → とらない + でください."
+    },
+    {
+      "id": "b17-q11",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat kewajiban 'Saya harus belajar untuk ujian besok':",
+      "promptJp": "あした しけんが ありますから、べんきょう（　）。",
+      "options": ["しなければなりません", "しないでください", "しなくてもいいです", "しなくてもなりません"],
+      "correctIndex": 0,
+      "pembahasan": "Untuk menyatakan 'harus belajar' sesuai pola Bab 17: べんきょうしない → べんきょうしなければなりません."
+    },
+    {
+      "id": "b17-q12",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat 'Karena hari ini gratis, tidak perlu membayar uang':",
+      "promptJp": "きょうは ただですから、おかねを（　）。",
+      "options": ["はらわなくてもいいです", "はらわなければなりません", "はらわないでください", "はらわなくてもいけません"],
+      "correctIndex": 0,
+      "pembahasan": "'Tidak perlu / tidak harus' menggunakan Bentuk ない (buang い) + くてもいいです → はらわなくてもいいです."
+    },
+    {
+      "id": "b17-q13",
+      "type": "multiple_choice",
+      "prompt": "Pilih partikel waktu yang tepat untuk tenggat/deadline pengumpulan buku:",
+      "promptJp": "どようび（　）この ほんを かえさなければなりません。",
+      "options": ["までに", "まで", "から", "ごろ"],
+      "correctIndex": 0,
+      "pembahasan": "Mengembalikan buku adalah aksi satu kali sebelum batas waktu (deadline), sehingga wajib memakai までに ('paling lambat Sabtu')."
+    },
+    {
+      "id": "b17-q14",
+      "type": "multiple_choice",
+      "prompt": "Pilih partikel waktu yang tepat untuk aksi yang berlangsung terus-menerus:",
+      "promptJp": "きのうは よる じゅういちじ（　）ざんぎょうしました。",
+      "options": ["まで", "までに", "に", "へ"],
+      "correctIndex": 0,
+      "pembahasan": "Lembur berlangsung terus hingga pukul 11 malam (bukan deadline satu titik), sehingga menggunakan まで."
+    },
+    {
+      "id": "b17-q15",
+      "type": "multiple_choice",
+      "prompt": "Pilih jawaban yang tepat untuk 'Apakah saya harus melepas sepatu di sini?' jika TIDAK perlu:",
+      "promptJp": "ここで くつを ぬがなければなりませんか。",
+      "options": [
+        "いいえ、ぬがなくてもいいです。",
+        "いいえ、ぬがないでください。",
+        "いいえ、ぬいでください。",
+        "いいえ、ぬがなければなりません。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Jawaban negatif untuk pertanyaan kewajiban ～なければなりませんか adalah いいえ、～なくてもいいです ('Tidak, tidak perlu')."
+    },
+    {
+      "id": "b17-q16",
+      "type": "multiple_choice",
+      "prompt": "Pilih kalimat yang benar untuk 'Tolong jangan khawatir':",
+      "options": [
+        "しんぱいしないでください。",
+        "しんぱいしなくてもいいです。",
+        "しんぱいさなないでください。",
+        "しんぱいしなければなりません。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "心配します (Gol. III) → Bentuk ない: しんぱいしない + でください = しんぱいしないでください."
+    },
+    {
+      "id": "b17-q17",
+      "type": "multiple_choice",
+      "prompt": "Pilih bentuk lampau dari 'Saya harus lembur kemarin':",
+      "promptJp": "きのうは ざんぎょう（　）。",
+      "options": [
+        "しなければなりませんでした",
+        "しなければなりません",
+        "しませんでした",
+        "しなくてもよかったです"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Kewajiban di masa lampau dibentuk dengan mengubah なりません → なりませんでした."
+    },
+    {
+      "id": "b17-q18",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata kerja もってきます (持って来ます)?",
+      "options": ["Membawa datang (ke sini)", "Membawa pergi (ke sana)", "Mengembalikan barang", "Menghilangkan barang"],
+      "correctIndex": 0,
+      "pembahasan": "持って来ます = membawa datang menuju pembicara; lawannya 持って行きます = membawa pergi."
+    },
+    {
+      "id": "b17-q19",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk ない dari もってきます (membawa datang):",
+      "options": ["もってこない", "もってきない", "もっていかない", "もってくない"],
+      "correctIndex": 0,
+      "pembahasan": "Karena diakhiri 来ます (きます), Bentuk ない-nya mengikuti 来ます → こない menjadi もってこない."
+    },
+    {
+      "id": "b17-q20",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata sifat たいせつ (大切)?",
+      "options": ["Penting / berharga", "Berbahaya", "Tidak apa-apa", "Bekerja lembur"],
+      "correctIndex": 0,
+      "pembahasan": "大切 (たいせつ) adalah kata sifat な yang berarti penting atau berharga."
+    },
+    {
+      "id": "b17-q21",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata sifat あぶない (危ない)?",
+      "options": ["Berbahaya", "Aman", "Penting", "Lupa"],
+      "correctIndex": 0,
+      "pembahasan": "危ない (あぶない) adalah kata sifat い yang berarti berbahaya."
+    },
+    {
+      "id": "b17-q22",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari きんえん (禁煙)?",
+      "options": ["Dilarang merokok", "Dilarang masuk", "Dilarang parkir", "Dilarang memotret"],
+      "correctIndex": 0,
+      "pembahasan": "禁煙 (きんえん) terdiri dari 禁 (larang) + 煙 (asap/rokok) = area dilarang merokok."
+    },
+    {
+      "id": "b17-q23",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari ほけんしょう (保険証)?",
+      "options": ["Kartu asuransi kesehatan", "Paspor", "Kartu pelajar", "Kartu ATM"],
+      "correctIndex": 0,
+      "pembahasan": "保険証 (ほけんしょう) adalah kartu asuransi kesehatan yang biasa dibawa saat berobat ke klinik/rumah sakit di Jepang."
+    },
+    {
+      "id": "b17-q24",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan yang benar untuk Kanji 忘れます?",
+      "options": ["わすれます", "おぼえます", "はらいます", "かえします"],
+      "correctIndex": 0,
+      "pembahasan": "忘れます dibaca わすれます, artinya lupa."
+    },
+    {
+      "id": "b17-q25",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan yang benar untuk Kanji 覚えます?",
+      "options": ["おぼえます", "わすれます", "でかけます", "ぬぎます"],
+      "correctIndex": 0,
+      "pembahasan": "覚えます dibaca おぼえます, artinya mengingat/menghafal."
+    },
+    {
+      "id": "b17-q26",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata kerja しゅっちょうします (出張します)?",
+      "options": ["Dinas ke luar kota", "Bekerja lembur", "Khawatir", "Pergi keluar sebentar"],
+      "correctIndex": 0,
+      "pembahasan": "出張します (しゅっちょうします) berarti melakukan perjalanan dinas kerja."
+    },
+    {
+      "id": "b17-q27",
+      "type": "multiple_choice",
+      "prompt": "Pilih kalimat yang tepat untuk 'Tolong jangan lupa paspor Anda':",
+      "options": [
+        "パスポートを わすれないでください。",
+        "パスポートを わすららないでください。",
+        "パスポートを わすれなくてもいいです。",
+        "パスポートを わすれなければなりません。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "忘れます (Gol. II) → わすれない + でください = わすれないでください."
+    },
+    {
+      "id": "b17-q28",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk ない yang tepat dari はいります (入ります = masuk):",
+      "options": ["はいらない", "はいりない", "はいわない", "はいない"],
+      "correctIndex": 0,
+      "pembahasan": "入ります termasuk Gol. I berakhiran ります, jadi り → ら → はいらない."
+    },
+    {
+      "id": "b17-q29",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk ない yang tepat dari かります (借ります = meminjam):",
+      "options": ["かりない", "からない", "かりわない", "かりさない"],
+      "correctIndex": 0,
+      "pembahasan": "借ります adalah kata kerja Golongan II, sehingga Bentuk ない-nya adalah かりない (bukan からない!)."
+    },
+    {
+      "id": "b17-q30",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk ない yang tepat dari まちます (待ちます = menunggu):",
+      "options": ["またない", "まちない", "まわない", "まさない"],
+      "correctIndex": 0,
+      "pembahasan": "待ちます (Gol. I, ち → た) berubah menjadi またない."
+    },
+    {
+      "id": "b17-q31",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk ない yang tepat dari あそびます (遊びます = bermain):",
+      "options": ["あそばない", "あそびない", "あそわない", "あそまない"],
+      "correctIndex": 0,
+      "pembahasan": "遊びます (Gol. I, び → ば) berubah menjadi あそばない."
+    },
+    {
+      "id": "b17-q32",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk ない yang tepat dari いそぎます (急ぎます = terburu-buru):",
+      "options": ["いそがない", "いそぎない", "いそかない", "いそわない"],
+      "correctIndex": 0,
+      "pembahasan": "急ぎます (Gol. I, ぎ → が) berubah menjadi いそがない."
+    },
+    {
+      "id": "b17-q33",
+      "type": "multiple_choice",
+      "prompt": "Manakah arti yang paling tepat dari kalimat berikut?",
+      "promptJp": "なまえは かかなくてもいいです。",
+      "options": [
+        "Nama tidak perlu ditulis.",
+        "Tolong jangan menulis nama.",
+        "Nama harus ditulis.",
+        "Saya lupa menulis nama."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "かかなくてもいいです = tidak perlu menulis. Partikel は pada なまえは menekankan objek sebagai topik."
+    },
+    {
+      "id": "b17-q34",
+      "type": "multiple_choice",
+      "prompt": "Mengapa partikel を sering diganti は dalam kalimat seperti 'パスポートは なくさないでください'?",
+      "options": [
+        "Untuk mengangkat objek menjadi topik yang disorot/ditekankan.",
+        "Karena Bentuk ない tidak pernah boleh memakai partikel を.",
+        "Karena パスポート adalah nama tempat.",
+        "Karena kalimatnya berbentuk lampau."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Objek langsung (を) boleh dipindah ke depan dan ditandai は ketika pembicara ingin menyorot benda tersebut sebagai topik utama."
+    },
+    {
+      "id": "b17-q35",
+      "type": "multiple_choice",
+      "prompt": "Pilih kata kerja yang tepat untuk melengkapi 'Tolong jangan masuk karena berbahaya':",
+      "promptJp": "あぶないですから、ここに（　）ください。",
+      "options": ["はいらないで", "はいりないで", "はいらなくて", "はいらなければ"],
+      "correctIndex": 0,
+      "pembahasan": "入ります → はいらない + でください = はいらないでください."
+    },
+    {
+      "id": "b17-q36",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat 'Saya harus pergi ke kantor sebelum/paling lambat jam 9':",
+      "promptJp": "くじまでに かいしゃへ（　）。",
+      "options": ["いかなければなりません", "いかなくてもいいです", "いかないでください", "いってはいけません"],
+      "correctIndex": 0,
+      "pembahasan": "行きます → いかない → いかなければなりません (harus pergi)."
+    },
+    {
+      "id": "b17-q37",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kalimat berikut?",
+      "promptJp": "にちようびは かいしゃへ こなくてもいいです。",
+      "options": [
+        "Hari Minggu tidak perlu datang ke kantor.",
+        "Hari Minggu harus datang ke kantor.",
+        "Hari Minggu tolong jangan pulang dari kantor.",
+        "Hari Minggu kantor ditutup paling lambat sore."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "来ます → こない → こなくてもいいです berarti 'tidak perlu datang'."
+    },
+    {
+      "id": "b17-q38",
+      "type": "multiple_choice",
+      "prompt": "Pilih bacaan yang benar untuk Kanji 払います dan 返します:",
+      "options": ["はらいます · かえします", "かえします · はらいます", "わすれます · おぼえます", "ぬぎます · だします"],
+      "correctIndex": 0,
+      "pembahasan": "払います dibaca はらいます (membayar), dan 返します dibaca かえします (mengembalikan)."
+    },
+    {
+      "id": "b17-q39",
+      "type": "multiple_choice",
+      "prompt": "Pilih kata sifat yang paling tepat untuk menjawab 'Apakah kamu baik-baik saja?'",
+      "promptJp": "あたまが いたいですか。…いいえ、（　）です。",
+      "options": ["だいじょうぶ", "あぶない", "きんえん", "たいせつ"],
+      "correctIndex": 0,
+      "pembahasan": "大丈夫です (だいじょうぶです) digunakan untuk menyatakan 'tidak apa-apa / baik-baik saja'."
+    },
+    {
+      "id": "b17-q40",
+      "type": "multiple_choice",
+      "prompt": "Pilih kalimat yang SALAH secara tata bahasa:",
+      "options": [
+        "あした しけんが ありますから、べんきょうしなくてもいいです。",
+        "ここに じゅうしょを かかなくてもいいです。",
+        "らいしゅうまでに おかねを はらわなければなりません。",
+        "かぜですから、きょうは おふろに はいらないでください。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Secara logika & konteks 'karena besok ada ujian', seharusnya べんきょうしなければなりません (harus belajar), bukan しなくてもいいです (tidak perlu belajar)."
+    },
+    {
+      "id": "b17-q41",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk ない dari でかけます (出かけます = pergi keluar):",
+      "options": ["でかけない", "でかからない", "でかけわない", "でかかない"],
+      "correctIndex": 0,
+      "pembahasan": "出かけます adalah kata kerja Gol. II, cukup ubah ます → ない menjadi でかけない."
+    },
+    {
+      "id": "b17-q42",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana mengatakan 'Saya harus menghafal 20 kanji sampai (paling lambat) besok'?",
+      "options": [
+        "あしたまでに かんじを にじゅう おぼえなければなりません。",
+        "あしたまで かんじを にじゅう おぼえないでください。",
+        "あしたまでに かんじを にじゅう おぼえなくてもいいです。",
+        "あしたまで かんじを にじゅう わすれなければなりません。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Paling lambat besok = あしたまでに; harus menghafal = おぼえなければなりません."
+    },
+    {
+      "id": "b17-q43",
+      "type": "multiple_choice",
+      "prompt": "Pilih perbedaan nuansa antara ～てはいけません (Bab 15) dan ～ないでください (Bab 17):",
+      "options": [
+        "～てはいけません adalah larangan tegas/aturan; ～ないでください adalah permintaan larangan yang lebih sopan.",
+        "～ないでください jauh lebih kasar daripada ～てはいけません.",
+        "～ないでください artinya tidak perlu; ～てはいけません artinya wajib.",
+        "Keduanya hanya boleh dipakai kepada bawahan."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "～てはいけません menyatakan larangan/aturan ('tidak boleh'), sedangkan ～ないでください bernuansa permohonan/saran sopan ('tolong jangan')."
+    },
+    {
+      "id": "b17-q44",
+      "type": "multiple_choice",
+      "prompt": "Pilih kata kerja yang tepat untuk 'membawa pergi payung':",
+      "promptJp": "あめが ふっていますから、かさを（　）ください。",
+      "options": ["もっていって", "もってきて", "かえして", "なくして"],
+      "correctIndex": 0,
+      "pembahasan": "Saat keluar rumah membawa payung pergi, gunakan 持って行きます (もっていってください)."
+    },
+    {
+      "id": "b17-q45",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tolong jangan memotret di sini.'",
+      "tokens": ["ここで", "しゃしんを", "とらないで", "ください。"],
+      "correctOrder": ["ここで", "しゃしんを", "とらないで", "ください。"],
+      "pembahasan": "Pola ～ないでください: ここで しゃしんを とらないで ください。"
+    },
+    {
+      "id": "b17-q46",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya harus minum obat setiap hari.'",
+      "tokens": ["まいにち", "くすりを", "のまなければ", "なりません。"],
+      "correctOrder": ["まいにち", "くすりを", "のまなければ", "なりません。"],
+      "pembahasan": "のまない → のまなければ なりません: まいにち くすりを のまなければ なりません。"
+    },
+    {
+      "id": "b17-q47",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Besok tidak perlu datang ke kantor.'",
+      "tokens": ["あしたは", "かいしゃへ", "こなくても", "いいです。"],
+      "correctOrder": ["あしたは", "かいしゃへ", "こなくても", "いいです。"],
+      "pembahasan": "来ます → こない → こなくても いいです: あしたは かいしゃへ こなくても いいです。"
+    },
+    {
+      "id": "b17-q48",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Harus mengumpulkan laporan paling lambat hari Jumat.'",
+      "tokens": ["きんようび", "までに", "レポートを", "ださなければ", "なりません。"],
+      "correctOrder": ["きんようび", "までに", "レポートを", "ださなければ", "なりません。"],
+      "pembahasan": "Tenggat waktu memakai までに: きんようび までに レポートを ださなければ なりません。"
+    },
+    {
+      "id": "b17-q49",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tolong jangan khawatir karena tidak apa-apa.'",
+      "tokens": ["だいじょうぶ", "ですから、", "しんぱい", "しないで", "ください。"],
+      "correctOrder": ["だいじょうぶ", "ですから、", "しんぱい", "しないで", "ください。"],
+      "pembahasan": "Alasan (～ですから) di depan diikuti permintaan sopan: だいじょうぶ ですから、しんぱい しないで ください。"
+    },
+    {
+      "id": "b17-q50",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Karena di sini berbahaya, tolong jangan masuk.'",
+      "tokens": ["ここは", "あぶないですから、", "はいらないで", "ください。"],
+      "correctOrder": ["ここは", "あぶないですから、", "はいらないで", "ください。"],
+      "pembahasan": "ここは あぶないですから、はいらないで ください。"
+    },
+    {
+      "id": "b17-q51",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya harus mengembalikan buku paling lambat hari Minggu.'",
+      "tokens": ["にちようび", "までに", "ほんを", "かえさなければ", "なりません。"],
+      "correctOrder": ["にちようび", "までに", "ほんを", "かえさなければ", "なりません。"],
+      "pembahasan": "返します → かえさない → かえさなければ なりません."
+    },
+    {
+      "id": "b17-q52",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tidak perlu melepas sepatu di sini.'",
+      "tokens": ["ここで", "くつを", "ぬがなくても", "いいです。"],
+      "correctOrder": ["ここで", "くつを", "ぬがなくても", "いいです。"],
+      "pembahasan": "脱ぎます → ぬがない → ぬがなくても いいです."
+    },
+    {
+      "id": "b17-q53",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tolong jangan menghilangkan paspor.'",
+      "tokens": ["パスポートを", "なくさないで", "ください。"],
+      "correctOrder": ["パスポートを", "なくさないで", "ください。"],
+      "pembahasan": "失くします (Gol. I) → なくさないで ください."
+    },
+    {
+      "id": "b17-q54",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Hari ini saya harus pulang paling lambat jam 8.'",
+      "tokens": ["きょうは", "はちじまでに", "うちへ", "かえらなければ", "なりません。"],
+      "correctOrder": ["きょうは", "はちじまでに", "うちへ", "かえらなければ", "なりません。"],
+      "pembahasan": "帰ります (Gol. I) → かえらない → かえらなければ なりません."
+    },
+    {
+      "id": "b17-q55",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Besok harus membawa datang kartu asuransi.'",
+      "tokens": ["あした", "ほけんしょうを", "もってこなければ", "なりません。"],
+      "correctOrder": ["あした", "ほけんしょうを", "もってこなければ", "なりません。"],
+      "pembahasan": "持って来ます → もってこない → もってこなければ なりません."
+    },
+    {
+      "id": "b17-q56",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tolong jangan merokok karena di sini dilarang merokok.'",
+      "tokens": ["ここは", "きんえんですから、", "たばこを", "すわないで", "ください。"],
+      "correctOrder": ["ここは", "きんえんですから、", "たばこを", "すわないで", "ください。"],
+      "pembahasan": "吸います (い→わ) → すわないで ください."
+    },
+    {
+      "id": "b17-q57",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Minggu depan saya harus dinas luar kota ke Osaka.'",
+      "tokens": ["らいしゅう", "おおさかへ", "しゅっちょう", "しなければ", "なりません。"],
+      "correctOrder": ["らいしゅう", "おおさかへ", "しゅっちょう", "しなければ", "なりません。"],
+      "pembahasan": "出張します → しゅっちょうしなければ なりません."
+    },
+    {
+      "id": "b17-q58",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tidak perlu membayar uang hari ini.'",
+      "tokens": ["きょう", "おかねを", "はらわなくても", "いいです。"],
+      "correctOrder": ["きょう", "おかねを", "はらわなくても", "いいです。"],
+      "pembahasan": "払います (い→わ) → はらわない → はらわなくても いいです."
+    },
+    {
+      "id": "b17-q59",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Kemarin saya harus bekerja lembur.'",
+      "tokens": ["きのうは", "ざんぎょう", "しなければ", "なりませんでした。"],
+      "correctOrder": ["きのうは", "ざんぎょう", "しなければ", "なりませんでした。"],
+      "pembahasan": "Kewajiban lampau: ざんぎょうしなければ なりませんでした."
+    },
+    {
+      "id": "b17-q60",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tolong jangan melupakan kanji ini.'",
+      "tokens": ["この", "かんじを", "わすれないで", "ください。"],
+      "correctOrder": ["この", "かんじを", "わすれないで", "ください。"],
+      "pembahasan": "忘れます → わすれないで ください: この かんじを わすれないで ください。"
+    }
+  ]
+}

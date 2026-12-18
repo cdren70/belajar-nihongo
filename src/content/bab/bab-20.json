@@ -1,0 +1,1119 @@
+{
+  "bab": 20,
+  "judul": "Ragam Bahasa Santai (普通形)",
+  "level": "N5",
+  "ringkasan": "Pelajari Bentuk Biasa / Kasual (普通形) untuk seluruh kategori kata (Kata Kerja, Kata Sifat い, Kata Sifat な, dan Kata Benda), cara bercakap akrab dengan teman atau keluarga, serta ciri khas percakapan santai seperti pelesapan partikel, ～てる, dan けど.",
+  "ringkasanCepat": [
+    {
+      "judul": "Bentuk Biasa Kata Kerja (4 Kotak)",
+      "rumus": "Positif: 辞書形 (かく) | Negatif: ない形 (かかない) | Lampau+: た形 (かいた) | Lampau-: なかった (かかなかった)",
+      "tips": "Semua bentuk dasar yang Anda pelajari di Bab 17–19 menyatu di sini! Khusus あります → ある / ない / あった / なかった."
+    },
+    {
+      "judul": "Bentuk Biasa Kata Sifat い",
+      "rumus": "Cukup buang です! (あつい / あつくない / あつかった / あつくなかった)",
+      "tips": "Jangan pernah menambahkan だ di belakang kata sifat い (SALAH: あついだ!)."
+    },
+    {
+      "judul": "Bentuk Biasa Kata Sifat な & Kata Benda",
+      "rumus": "Positif: + だ  |  Negatif: + じゃない  |  Lampau+: + だった  |  Lampau-: + じゃなかった",
+      "tips": "Contoh: ひまだ / ひまじゃない / ひまだった / ひまじゃなかった. Pada pertanyaan, だ dibuang: ひま？"
+    },
+    {
+      "judul": "Ciri Khas Percakapan Akrab",
+      "rumus": "うん (Ya) / ううん (Tidak)  |  ～ている→～てる  |  ～が→～けど  |  Tanya tanpa か (intonasi naik)",
+      "tips": "Gunakan Bentuk Biasa hanya kepada teman akrab, keluarga, atau yang lebih muda. Kepada atasan/orang baru, tetap pakai Bentuk Sopan (です/ます)."
+    }
+  ],
+  "kosakata": [
+    {
+      "id": "b20-v1",
+      "kana": "いります",
+      "kanji": "要ります",
+      "romaji": "irimasu",
+      "arti": "memerlukan / membutuhkan",
+      "jenis": "Kata Kerja (Gol. I)",
+      "catatan": "Hati-hati! Golongan I: いる / いらない / いった (bukan いりる!). Objek memakai が: ビザが いります.",
+      "pitch": 3
+    },
+    {
+      "id": "b20-v2",
+      "kana": "しらべます",
+      "kanji": "調べます",
+      "romaji": "shirabemasu",
+      "arti": "memeriksa / mencari tahu / meneliti",
+      "jenis": "Kata Kerja (Gol. II)",
+      "catatan": "Bentuk biasa: しらべる / しらべない / しらべた.",
+      "pitch": 4
+    },
+    {
+      "id": "b20-v3",
+      "kana": "なおします",
+      "kanji": "直します",
+      "romaji": "naoshimasu",
+      "arti": "memperbaiki / mengoreksi",
+      "jenis": "Kata Kerja (Gol. I)",
+      "catatan": "Bentuk biasa: なおす / なおさない / なおした.",
+      "pitch": 4
+    },
+    {
+      "id": "b20-v4",
+      "kana": "しゅうりします",
+      "kanji": "修理します",
+      "romaji": "shuuri shimasu",
+      "arti": "mereparasi (mesin / barang rusak)",
+      "jenis": "Kata Kerja (Gol. III)",
+      "pitch": 5
+    },
+    {
+      "id": "b20-v5",
+      "kana": "でんわします",
+      "kanji": "電話します",
+      "romaji": "denwa shimasu",
+      "arti": "menelepon",
+      "jenis": "Kata Kerja (Gol. III)",
+      "pitch": 5
+    },
+    {
+      "id": "b20-v6",
+      "kana": "ぼく",
+      "kanji": "僕",
+      "romaji": "boku",
+      "arti": "aku / saya (ragam santai, laki-laki)",
+      "jenis": "Kata Ganti",
+      "pitch": 1
+    },
+    {
+      "id": "b20-v7",
+      "kana": "きみ",
+      "kanji": "君",
+      "romaji": "kimi",
+      "arti": "kamu (ragam santai ke sebaya/lebih muda)",
+      "jenis": "Kata Ganti",
+      "pitch": 0
+    },
+    {
+      "id": "b20-v8",
+      "kana": "～くん",
+      "kanji": "～君",
+      "romaji": "~kun",
+      "arti": "panggilan akrab (umumnya untuk laki-laki sebaya/lebih muda)",
+      "jenis": "Akhiran Nama",
+      "pitch": 0
+    },
+    {
+      "id": "b20-v9",
+      "kana": "うん",
+      "romaji": "un",
+      "arti": "ya / he-eh (bentuk santai dari はい)",
+      "jenis": "Ungkapan",
+      "pitch": 1
+    },
+    {
+      "id": "b20-v10",
+      "kana": "ううん",
+      "romaji": "uun",
+      "arti": "tidak / enggak (bentuk santai dari いいえ)",
+      "jenis": "Ungkapan",
+      "pitch": 0
+    },
+    {
+      "id": "b20-v11",
+      "kana": "サラリーマン",
+      "romaji": "sarariiman",
+      "arti": "karyawan kantor / pekerja kantoran",
+      "jenis": "Kata Benda",
+      "pitch": 3
+    },
+    {
+      "id": "b20-v12",
+      "kana": "ことば",
+      "kanji": "言葉",
+      "romaji": "kotoba",
+      "arti": "kata / bahasa",
+      "jenis": "Kata Benda",
+      "pitch": 3
+    },
+    {
+      "id": "b20-v13",
+      "kana": "ぶっか",
+      "kanji": "物価",
+      "romaji": "bukka",
+      "arti": "harga barang-barang / biaya hidup",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b20-v14",
+      "kana": "きもの",
+      "kanji": "着物",
+      "romaji": "kimono",
+      "arti": "kimono (pakaian tradisional Jepang)",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b20-v15",
+      "kana": "ビザ",
+      "romaji": "biza",
+      "arti": "visa",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b20-v16",
+      "kana": "はじめ",
+      "kanji": "初め",
+      "romaji": "hajime",
+      "arti": "awal / permulaan",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b20-v17",
+      "kana": "おわり",
+      "kanji": "終わり",
+      "romaji": "owari",
+      "arti": "akhir / penghujung",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b20-v18",
+      "kana": "～けど",
+      "romaji": "~kedo",
+      "arti": "tetapi / sih, ... (bentuk santai dari ～が)",
+      "jenis": "Kata Sambung",
+      "pitch": 0
+    }
+  ],
+  "polaKalimat": [
+    {
+      "id": "b20-p1",
+      "pola": "Bentuk Sopan (丁寧形) vs Bentuk Biasa (普通形)",
+      "artiSingkat": "Dua tingkat kesopanan utama dalam bahasa Jepang",
+      "penjelasan": "Bahasa Jepang membedakan Bentuk Sopan (です/ます — untuk orang baru dikenal, atasan, guru, situasi resmi) dan Bentuk Biasa (普通形 — untuk teman akrab, keluarga, buku harian, koran, dan fondasi tata bahasa tingkat lanjut mulai Bab 21).",
+      "catatan": "Menguasai Bentuk Biasa bukan hanya untuk bicara santai, tetapi WAJIB sebagai jembatan menuju Bab 21–50!",
+      "contoh": [
+        {
+          "id": "b20-p1-c1",
+          "plainJp": "あしたとうきょうへいく。きみもくる？",
+          "romaji": "Ashita Toukyou e iku. Kimi mo kuru?",
+          "arti": "Besok aku pergi ke Tokyo. Kamu ikut datang juga?",
+          "segments": [
+            { "t": "明日", "f": "あした" },
+            { "t": "東京", "f": "とうきょう" },
+            { "t": "へ" },
+            { "t": "行", "f": "い" },
+            { "t": "く", "role": "pattern", "note": "Bentuk biasa dari 行きます." },
+            { "t": "。" },
+            { "t": "君", "f": "きみ" },
+            { "t": "も" },
+            { "t": "来", "f": "く" },
+            { "t": "る？", "role": "pattern", "note": "Pertanyaan santai tanpa か dengan intonasi naik." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b20-p2",
+      "pola": "Bentuk Biasa Kata Kerja (動詞の普通形)",
+      "artiSingkat": "辞書形 / ない形 / た形 / なかった形",
+      "penjelasan": "Empat bentuk kata kerja santai: Non-lampau positif = Bentuk Kamus (たべる); Non-lampau negatif = Bentuk ない (たべない); Lampau positif = Bentuk た (たべた); Lampau negatif = ubah ない menjadi なかった (たべなかった).",
+      "catatan": "Perhatikan あります: ある / ない / あった / なかった. Dan 要ります (butuh, Gol. I): いる / いらない / いった / いらなかった.",
+      "contoh": [
+        {
+          "id": "b20-p2-c1",
+          "plainJp": "きのうはあめだったから、どこへもいかなかった。",
+          "romaji": "Kinou wa ame datta kara, doko e mo ikanakatta.",
+          "arti": "Karena kemarin hujan, aku tidak pergi ke mana-mana.",
+          "segments": [
+            { "t": "昨日", "f": "きのう" },
+            { "t": "は" },
+            { "t": "雨", "f": "あめ" },
+            { "t": "だった", "role": "pattern", "note": "Lampau santai kata benda (でした → だった)." },
+            { "t": "から、どこへも" },
+            { "t": "行", "f": "い" },
+            { "t": "かなかった", "role": "pattern", "note": "Lampau negatif santai (いきませんでした → いかなかった)." },
+            { "t": "。" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b20-p3",
+      "pola": "Bentuk Biasa Kata Sifat い, Kata Sifat な, & Kata Benda",
+      "artiSingkat": "い-Adj buang です  |  な-Adj & N pakai だ / じゃない / だった / じゃなかった",
+      "penjelasan": "Kata sifat い sangat sederhana: cukup hapus です di akhir (おいしい / おいしくない / おいしかった / おいしくなかった; khusus いい → いい / よくない / よかった / よくなかった). Kata sifat な dan Kata Benda mengganti です→だ, じゃありません→じゃない, でした→だった, じゃありませんでした→じゃなかった.",
+      "catatan": "Kesalahan paling sering pemula: menaruh だ setelah kata sifat い (SALAH: さむいだ!). Kata sifat い TIDAK PERNAH diikuti だ.",
+      "contoh": [
+        {
+          "id": "b20-p3-c1",
+          "plainJp": "このりょうりはちょっとからいけど、とてもおいしい。",
+          "romaji": "Kono ryouri wa chotto karai kedo, totemo oishii.",
+          "arti": "Masakan ini agak pedas sih, tapi sangat enak.",
+          "segments": [
+            { "t": "この" },
+            { "t": "料理", "f": "りょうり" },
+            { "t": "はちょっと" },
+            { "t": "辛", "f": "から" },
+            { "t": "いけど", "role": "pattern", "note": "Bentuk santai kata sifat い + けど (tetapi)." },
+            { "t": "、とてもおいしい。" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b20-p4",
+      "pola": "Ciri Percakapan Santai (Tanya tanpa か/だ · ～てる · Pelesapan Partikel)",
+      "artiSingkat": "Aturan alami saat bercakap dalam gaya kasual",
+      "penjelasan": "Dalam obrolan santai: (1) Pertanyaan tidak memakai か, cukup naikkan intonasi; untuk Kata Benda & な-adj buang だ (ひま？ bukan ひまだ？). (2) はい/いいえ menjadi うん/ううん. (3) ～ている sering disingkat ～てる (しってる？). (4) Partikel jelas seperti は/を/へ sering dilesapkan (ごはんたべる？).",
+      "catatan": "Meskipun partikel boleh dilesapkan dalam obrolan akrab, partikel yang mengubah arti penting (で, に, から, まで, と) biasanya tetap diucapkan.",
+      "contoh": [
+        {
+          "id": "b20-p4-c1",
+          "plainJp": "あしたひま？うん、ひまだよ。えいがみにいかない？",
+          "romaji": "Ashita hima? Un, hima da yo. Eiga mi ni ikanai?",
+          "arti": "Besok senggang? Ya, senggang kok. Mau pergi nonton film?",
+          "segments": [
+            { "t": "明日", "f": "あした" },
+            { "t": "暇", "f": "ひま" },
+            { "t": "？", "role": "pattern", "note": "Tanya santai な-adj: buang だ." },
+            { "t": "うん、" },
+            { "t": "暇", "f": "ひま" },
+            { "t": "だよ", "role": "pattern" },
+            { "t": "。映画見に" },
+            { "t": "行", "f": "い" },
+            { "t": "かない？", "role": "pattern", "note": "Ajakan santai dari いきませんか." }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohKalimat": [
+    {
+      "id": "b20-e1",
+      "plainJp": "にほんへいくとき、ビザがいる？うん、いるよ。",
+      "romaji": "Nihon e iku toki, biza ga iru? Un, iru yo.",
+      "arti": "Saat pergi ke Jepang, perlu visa? Ya, perlu kok.",
+      "segments": [
+        { "t": "日本", "f": "にほん" },
+        { "t": "へ行くとき、ビザが" },
+        { "t": "要", "f": "い" },
+        { "t": "る？", "role": "pattern", "note": "要ります (Gol. I) → いる." },
+        { "t": "うん、" },
+        { "t": "要", "f": "い" },
+        { "t": "るよ。" }
+      ]
+    },
+    {
+      "id": "b20-e2",
+      "plainJp": "きのうのテスト、むずかしかった？ううん、あまりむずかしくなかった。",
+      "romaji": "Kinou no tesuto, muzukashikatta? Uun, amari muzukashikunakatta.",
+      "arti": "Tes kemarin sulit? Enggak, tidak terlalu sulit.",
+      "segments": [
+        { "t": "昨日", "f": "きのう" },
+        { "t": "のテスト、" },
+        { "t": "難", "f": "むずか" },
+        { "t": "しかった？", "role": "pattern" },
+        { "t": "ううん、あまり" },
+        { "t": "難", "f": "むずか" },
+        { "t": "しくなかった", "role": "pattern" },
+        { "t": "。" }
+      ]
+    },
+    {
+      "id": "b20-e3",
+      "plainJp": "このことばのいみ、しってる？ううん、しらない。じしょでしらべるね。",
+      "romaji": "Kono kotoba no imi, shitteru? Uun, shiranai. Jisho de shiraberu ne.",
+      "arti": "Tahu arti kata ini? Enggak tahu. Aku cari di kamus ya.",
+      "segments": [
+        { "t": "この" },
+        { "t": "言葉", "f": "ことば" },
+        { "t": "の意味、" },
+        { "t": "知", "f": "し" },
+        { "t": "ってる？", "role": "pattern", "note": "Singkatan santai dari しっていますか." },
+        { "t": "ううん、" },
+        { "t": "知", "f": "し" },
+        { "t": "らない", "role": "pattern", "note": "Negatif santai dari しりません." },
+        { "t": "。辞書で" },
+        { "t": "調", "f": "しら" },
+        { "t": "べるね。" }
+      ]
+    },
+    {
+      "id": "b20-e4",
+      "plainJp": "とうきょうはぶっかがたかいけど、とてもべんりだ。",
+      "romaji": "Toukyou wa bukka ga takai kedo, totemo benri da.",
+      "arti": "Tokyo harga barang-barangnya mahal sih, tapi sangat praktis.",
+      "segments": [
+        { "t": "東京", "f": "とうきょう" },
+        { "t": "は" },
+        { "t": "物価", "f": "ぶっか" },
+        { "t": "が" },
+        { "t": "高", "f": "たか" },
+        { "t": "いけど", "role": "pattern" },
+        { "t": "、とても" },
+        { "t": "便利", "f": "べんり" },
+        { "t": "だ", "role": "pattern" },
+        { "t": "。" }
+      ]
+    },
+    {
+      "id": "b20-e5",
+      "plainJp": "じてんしゃがこわれたから、あしたしゅうりする。",
+      "romaji": "Jitensha ga kowareta kara, ashita shuuri suru.",
+      "arti": "Karena sepedaku rusak, besok aku akan mereparasinya.",
+      "segments": [
+        { "t": "自転車", "f": "じてんしゃ" },
+        { "t": "が壊れたから、明日" },
+        { "t": "修理", "f": "しゅうり" },
+        { "t": "する", "role": "pattern" },
+        { "t": "。" }
+      ]
+    },
+    {
+      "id": "b20-e6",
+      "plainJp": "ぼくのあにはサラリーマンじゃない。だいがくのせんせいだ。",
+      "romaji": "Boku no ani wa sarariiman ja nai. Daigaku no sensei da.",
+      "arti": "Kakak laki-lakiku bukan karyawan kantor. Dia dosen universitas.",
+      "segments": [
+        { "t": "僕", "f": "ぼく" },
+        { "t": "の兄はサラリーマン" },
+        { "t": "じゃない", "role": "pattern", "note": "Negatif santai kata benda." },
+        { "t": "。大学の先生" },
+        { "t": "だ", "role": "pattern" },
+        { "t": "。" }
+      ]
+    }
+  ],
+  "percakapan": {
+    "judul": "Obrolan Akrab Tentang Liburan ke Kyoto",
+    "konteks": "Budi dan sahabat dekatnya Andi mengobrol santai mengenai rencana liburan musim panas di akhir bulan.",
+    "baris": [
+      {
+        "id": "b20-k1",
+        "speaker": "Andi",
+        "peran": "Sahabat",
+        "side": "left",
+        "plainJp": "ブディ、なつやすみはどこかいく？",
+        "romaji": "Budi, natsuyasumi wa dokoka iku?",
+        "arti": "Budi, liburan musim panas mau pergi ke suatu tempat?",
+        "segments": [
+          { "t": "ブディ、夏休みはどこか" },
+          { "t": "行", "f": "い" },
+          { "t": "く？", "role": "pattern" }
+        ]
+      },
+      {
+        "id": "b20-k2",
+        "speaker": "Budi",
+        "peran": "Sahabat",
+        "side": "right",
+        "plainJp": "うん、はちがつのおわりにきょうとへいくつもり。きみは？",
+        "romaji": "Un, hachigatsu no owari ni Kyouto e iku tsumori. Kimi wa?",
+        "arti": "Ya, di akhir Agustus rencananya aku pergi ke Kyoto. Kalau kamu?",
+        "segments": [
+          { "t": "うん、8月の" },
+          { "t": "終", "f": "お" },
+          { "t": "わりに京都へ" },
+          { "t": "行", "f": "い" },
+          { "t": "くつもり。" },
+          { "t": "君", "f": "きみ" },
+          { "t": "は？" }
+        ]
+      },
+      {
+        "id": "b20-k3",
+        "speaker": "Andi",
+        "peran": "Sahabat",
+        "side": "left",
+        "plainJp": "ぼくはまだきめてない。きょうと、いいなあ。ホテルはもうよやくした？",
+        "romaji": "Boku wa mada kimete nai. Kyouto, ii naa. Hoteru wa mou yoyaku shita?",
+        "arti": "Aku belum memutuskan. Kyoto, asyik ya. Hotelnya sudah dipesan?",
+        "segments": [
+          { "t": "僕", "f": "ぼく" },
+          { "t": "はまだ決めてない。京都、いいなあ。ホテルはもう" },
+          { "t": "予約", "f": "よやく" },
+          { "t": "した？", "role": "pattern" }
+        ]
+      },
+      {
+        "id": "b20-k4",
+        "speaker": "Budi",
+        "peran": "Sahabat",
+        "side": "right",
+        "plainJp": "ううん、まだ。いまネットでやすいホテルをしらべてるんだ。",
+        "romaji": "Uun, mada. Ima netto de yasui hoteru o shirabeteru n da.",
+        "arti": "Belum. Sekarang aku lagi cari-cari hotel murah di internet nih.",
+        "segments": [
+          { "t": "ううん、まだ。今ネットで安いホテルを" },
+          { "t": "調", "f": "しら" },
+          { "t": "べてる", "role": "pattern" },
+          { "t": "んだ。" }
+        ]
+      },
+      {
+        "id": "b20-k5",
+        "speaker": "Andi",
+        "peran": "Sahabat",
+        "side": "left",
+        "plainJp": "きょうとはあついけど、きものをきてあるくのはたのしいよ。ぼくもいっしょにいってもいい？",
+        "romaji": "Kyouto wa atsui kedo, kimono o kite aruku no wa tanoshii yo. Boku mo issho ni itte mo ii?",
+        "arti": "Kyoto memang panas sih, tapi jalan-jalan pakai kimono itu seru lho. Boleh enggak aku ikut bareng?",
+        "segments": [
+          { "t": "京都は" },
+          { "t": "暑", "f": "あつ" },
+          { "t": "いけど", "role": "pattern" },
+          { "t": "、" },
+          { "t": "着物", "f": "きもの" },
+          { "t": "を着て歩くのは楽しいよ。" },
+          { "t": "僕", "f": "ぼく" },
+          { "t": "も一緒に行ってもいい？" }
+        ]
+      },
+      {
+        "id": "b20-k6",
+        "speaker": "Budi",
+        "peran": "Sahabat",
+        "side": "right",
+        "plainJp": "もちろん！じゃあ、よるでんわするね。",
+        "romaji": "Mochiron! Jaa, yoru denwa suru ne.",
+        "arti": "Tentu saja! Kalau begitu, nanti malam aku telepon ya.",
+        "segments": [
+          { "t": "もちろん！じゃあ、夜" },
+          { "t": "電話", "f": "でんわ" },
+          { "t": "するね", "role": "pattern" },
+          { "t": "。" }
+        ]
+      }
+    ]
+  },
+  "kanji": [
+    {
+      "karakter": "要",
+      "arti": "perlu / inti",
+      "onyomi": ["ヨウ"],
+      "kunyomi": ["い(る)"],
+      "goresan": 9,
+      "tips": "Bagian atas menyerupai pinggang (覀) di atas perempuan (女) = bagian inti yang paling penting/diperlukan.",
+      "contohKata": [
+        { "kata": "要ります", "baca": "いります", "arti": "memerlukan" },
+        { "kata": "必要", "baca": "ひつよう", "arti": "perlu / kebutuhan" }
+      ]
+    },
+    {
+      "karakter": "調",
+      "arti": "memeriksa / nada / kondisi",
+      "onyomi": ["チョウ"],
+      "kunyomi": ["しら(べる)"],
+      "goresan": 15,
+      "tips": "Kata-kata (言) yang ditelusuri secara menyeluruh (周) = memeriksa dengan teliti.",
+      "contohKata": [
+        { "kata": "調べます", "baca": "しらべます", "arti": "memeriksa / mencari tahu" },
+        { "kata": "調子", "baca": "ちょうし", "arti": "kondisi (tubuh/mesin)" }
+      ]
+    },
+    {
+      "karakter": "直",
+      "arti": "lurus / memperbaiki",
+      "onyomi": ["チョク", "ジキ"],
+      "kunyomi": ["なお(す)", "ただ(ちに)"],
+      "goresan": 8,
+      "tips": "Mata (目) yang melihat tepat lurus ke target — meluruskan kesalahan atau memperbaiki.",
+      "contohKata": [
+        { "kata": "直します", "baca": "なおします", "arti": "memperbaiki / mengoreksi" },
+        { "kata": "正直", "baca": "しょうじき", "arti": "jujur" }
+      ]
+    },
+    {
+      "karakter": "初",
+      "arti": "awal / pertama kali",
+      "onyomi": ["ショ"],
+      "kunyomi": ["はじ(め)", "はつ"],
+      "goresan": 7,
+      "tips": "Pakaian (衤) dan pisau potong (刀) — langkah pertama membuat baju adalah memotong kain.",
+      "contohKata": [
+        { "kata": "初め", "baca": "はじめ", "arti": "permulaan / awal" },
+        { "kata": "初めて", "baca": "はじめて", "arti": "pertama kalinya" }
+      ]
+    },
+    {
+      "karakter": "終",
+      "arti": "akhir / selesai",
+      "onyomi": ["シュウ"],
+      "kunyomi": ["お(わる)", "お(わり)"],
+      "goresan": 11,
+      "tips": "Benang (糸) di penghujung musim dingin (冬) = ujung atau akhir.",
+      "contohKata": [
+        { "kata": "終わり", "baca": "おわり", "arti": "akhir / penghujung" },
+        { "kata": "終わります", "baca": "おわります", "arti": "selesai / berakhir" }
+      ]
+    }
+  ],
+  "kuis": [
+    {
+      "id": "b20-q1",
+      "type": "multiple_choice",
+      "prompt": "Ubah kalimat sopan 'あした いきます' ke Bentuk Biasa (普通形):",
+      "options": ["あした いく", "あした いった", "あした いかない", "あした いくだ"],
+      "correctIndex": 0,
+      "pembahasan": "Bentuk biasa non-lampau positif kata kerja adalah Bentuk Kamus (行きます → いく), tanpa だ."
+    },
+    {
+      "id": "b20-q2",
+      "type": "multiple_choice",
+      "prompt": "Ubah 'きのう いきませんでした' ke Bentuk Biasa (lampau negatif):",
+      "options": ["きのう いかなかった", "きのう いけない", "きのう いったない", "きのう いかじゃない"],
+      "correctIndex": 0,
+      "pembahasan": "Lampau negatif santai kata kerja dibentuk dari Bentuk ない dengan mengganti ない → なかった: いかない → いかなかった."
+    },
+    {
+      "id": "b20-q3",
+      "type": "multiple_choice",
+      "prompt": "Ubah 'きょうは あついです' ke Bentuk Biasa yang benar:",
+      "options": ["きょうは あつい", "きょうは あついだ", "きょうは あついじゃない", "きょうは あつく"],
+      "correctIndex": 0,
+      "pembahasan": "Bentuk biasa kata sifat い cukup membuang です. Jangan pernah menaruh だ di belakang kata sifat い!"
+    },
+    {
+      "id": "b20-q4",
+      "type": "multiple_choice",
+      "prompt": "Ubah 'きのうは あつくなかったです' ke Bentuk Biasa:",
+      "options": ["きのうは あつくなかった", "きのうは あつくないだった", "きのうは あつかったない", "きのうは あついじゃなかった"],
+      "correctIndex": 0,
+      "pembahasan": "Kata sifat い lampau negatif cukup buang です: あつくなかったです → あつくなかった."
+    },
+    {
+      "id": "b20-q5",
+      "type": "multiple_choice",
+      "prompt": "Ubah 'きょうは ひまです' (kata sifat な) ke Bentuk Biasa (pernyataan):",
+      "options": ["きょうは ひまだ", "きょうは ひまな", "きょうは ひまだった", "きょうは ひまい"],
+      "correctIndex": 0,
+      "pembahasan": "Bentuk biasa positif non-lampau kata sifat な mengganti です menjadi だ → ひまだ."
+    },
+    {
+      "id": "b20-q6",
+      "type": "multiple_choice",
+      "prompt": "Ubah 'きのうは あめでした' (kata benda lampau) ke Bentuk Biasa:",
+      "options": ["きのうは あめだった", "きのうは あめだ", "きのうは あめかった", "きのうは あめじゃなかった"],
+      "correctIndex": 0,
+      "pembahasan": "Bentuk biasa lampau positif untuk kata benda dan kata sifat な mengganti でした → だった."
+    },
+    {
+      "id": "b20-q7",
+      "type": "multiple_choice",
+      "prompt": "Ubah 'かれは がくせいじゃありません' ke Bentuk Biasa:",
+      "options": ["かれは がくせいじゃない", "かれは がくせいはない", "かれは がくせいだない", "かれは がくせいくない"],
+      "correctIndex": 0,
+      "pembahasan": "Bentuk biasa negatif kata benda/な-adj mengubah じゃありません → じゃない."
+    },
+    {
+      "id": "b20-q8",
+      "type": "multiple_choice",
+      "prompt": "Ubah 'きのうは ひまじゃありませんでした' ke Bentuk Biasa:",
+      "options": ["きのうは ひまじゃなかった", "きのうは ひまじゃないだった", "きのうは ひまなかった", "きのうは ひまくなかった"],
+      "correctIndex": 0,
+      "pembahasan": "じゃありませんでした dalam Bentuk Biasa menjadi じゃなかった."
+    },
+    {
+      "id": "b20-q9",
+      "type": "multiple_choice",
+      "prompt": "Ubah pertanyaan sopan 'あした ひまですか' ke pertanyaan santai yang alami:",
+      "options": ["あした ひま？", "あした ひまだ？", "あした ひまか？", "あした ひまな？"],
+      "correctIndex": 0,
+      "pembahasan": "Dalam kalimat tanya santai untuk Kata Benda & Kata Sifat な, akhiran だ WAJIB dihilangkan: ひま？"
+    },
+    {
+      "id": "b20-q10",
+      "type": "multiple_choice",
+      "prompt": "Pilih 4 Bentuk Biasa yang benar dari kata kerja あります (ada — benda):",
+      "options": [
+        "ある · ない · あった · なかった",
+        "ある · あらない · あった · あらなかった",
+        "ありる · ない · ありた · なかった",
+        "ある · ありない · あった · ありなかった"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "あります memiliki bentuk negatif singkat ない dan lampau negatif なかった."
+    },
+    {
+      "id": "b20-q11",
+      "type": "multiple_choice",
+      "prompt": "Pilih bentuk negatif santai yang benar dari 要ります (いります = memerlukan):",
+      "options": ["いらない", "いない", "いりない", "いわない"],
+      "correctIndex": 0,
+      "pembahasan": "要ります (memerlukan) adalah Golongan I → いらない. Jangan tertukar dengan 居ます (ada makhluk hidup, Gol. II → いない)!"
+    },
+    {
+      "id": "b20-q12",
+      "type": "multiple_choice",
+      "prompt": "Pilih 4 Bentuk Biasa yang benar dari kata sifat いい (bagus/baik):",
+      "options": [
+        "いい · よくない · よかった · よくなかった",
+        "いい · いくない · いかった · いくなかった",
+        "いいだ · よくない · よかった · よくなかった",
+        "いい · いいじゃない · いいだった · いいじゃなかった"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Kata sifat いい berkonjugasi dari akar よい: いい / よくない / よかった / よくなかった."
+    },
+    {
+      "id": "b20-q13",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk Biasa dari きます (来ます = datang) untuk 4 kotak lengkap:",
+      "options": [
+        "くる · こない · きた · こなかった",
+        "きる · きない · きた · きなかった",
+        "くる · きない · きた · こなかった",
+        "くる · くない · くた · くなかった"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "来ます (Gol. III): くる (kamus), こない (negatif), きた (lampau+), こなかった (lampau-)."
+    },
+    {
+      "id": "b20-q14",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk Biasa dari します (melakukan) untuk 4 kotak lengkap:",
+      "options": [
+        "する · しない · した · しなかった",
+        "す · さない · した · さなかった",
+        "しる · しない · した · しなかった",
+        "する · すない · すた · すなかった"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "します (Gol. III): する / しない / した / しなかった."
+    },
+    {
+      "id": "b20-q15",
+      "type": "multiple_choice",
+      "prompt": "Pilih padanan santai yang tepat untuk 'はい' dan 'いいえ':",
+      "options": ["うん · ううん", "ううん · うん", "ぼく · きみ", "けど · から"],
+      "correctIndex": 0,
+      "pembahasan": "うん (pendek, 1 ketukan kuat) = ya; ううん (lebih panjang dengan intonasi turun-naik) = tidak."
+    },
+    {
+      "id": "b20-q16",
+      "type": "multiple_choice",
+      "prompt": "Bentuk percakapan santai yang sering dipakai untuk 'たべていますか' adalah ...",
+      "options": ["たべてる？", "たべているか？", "たべてだ？", "たべたいる？"],
+      "correctIndex": 0,
+      "pembahasan": "Dalam percakapan akrab, huruf い pada ～ている sering luruh menjadi ～てる: たべてる？"
+    },
+    {
+      "id": "b20-q17",
+      "type": "multiple_choice",
+      "prompt": "Pilih jawaban santai yang tepat untuk 'たなかさんの じゅうしょ、しってる？' jika TIDAK tahu:",
+      "options": ["ううん、しらない。", "ううん、しってない。", "ううん、しりません。", "うん、しらない。"],
+      "correctIndex": 0,
+      "pembahasan": "Sama seperti Bab 15 (しっています ↔ しりません), versi santai negatif dari しってる adalah しらない."
+    },
+    {
+      "id": "b20-q18",
+      "type": "multiple_choice",
+      "prompt": "Pilih kata sambung santai pengganti ～が ('tetapi') dalam kalimat berikut:",
+      "promptJp": "この パソコンは たかい（　）、とても べんりだ。",
+      "options": ["けど", "から", "ので", "まで"],
+      "correctIndex": 0,
+      "pembahasan": "～けど adalah bentuk santai percakapan dari ～が ('tetapi / sih')."
+    },
+    {
+      "id": "b20-q19",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda ぶっか (物価)?",
+      "options": ["Harga barang-barang / tingkat harga", "Pakaian tradisional", "Karyawan kantor", "Visa perjalanan"],
+      "correctIndex": 0,
+      "pembahasan": "物価 (ぶっか) berarti tingkat harga barang kebutuhan secara umum (mis. とうきょうは ぶっかが たかい)."
+    },
+    {
+      "id": "b20-q20",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata kerja しらべます (調べます)?",
+      "options": ["Memeriksa / mencari tahu", "Memperbaiki", "Memerlukan", "Menelepon"],
+      "correctIndex": 0,
+      "pembahasan": "調べます (しらべます) berarti memeriksa atau mencari informasi (mis. じしょで しらべます)."
+    },
+    {
+      "id": "b20-q21",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata kerja なおします (直します)?",
+      "options": ["Memperbaiki / mengoreksi", "Mencari tahu", "Memerlukan", "Menginap"],
+      "correctIndex": 0,
+      "pembahasan": "直します (なおします) berarti memperbaiki barang atau mengoreksi kesalahan tulisan."
+    },
+    {
+      "id": "b20-q22",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari pasangan kata はじめ (初め) dan おわり (終わり)?",
+      "options": ["Awal · Akhir", "Akhir · Awal", "Kanan · Kiri", "Atas · Bawah"],
+      "correctIndex": 0,
+      "pembahasan": "初め (はじめ) = awal/permulaan; 終わり (おわり) = akhir/penghujung (mis. はちがつの おわりに)."
+    },
+    {
+      "id": "b20-q23",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari ことば (言葉)?",
+      "options": ["Kata / bahasa", "Kamus", "Surat", "Kalimat tanya"],
+      "correctIndex": 0,
+      "pembahasan": "言葉 (ことば) berarti kata atau bahasa."
+    },
+    {
+      "id": "b20-q24",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan yang benar untuk Kanji 調べます dan 直します?",
+      "options": ["しらべます · なおします", "なおします · しらべます", "いります · しらべます", "はじめます · おわります"],
+      "correctIndex": 0,
+      "pembahasan": "調べます dibaca しらべます (memeriksa/mencari tahu) dan 直します dibaca なおします (memperbaiki)."
+    },
+    {
+      "id": "b20-q25",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan yang benar untuk Kanji 初め dan 終わり?",
+      "options": ["はじめ · おわり", "おわり · はじめ", "いり · なおし", "ことば · ぶっか"],
+      "correctIndex": 0,
+      "pembahasan": "初め dibaca はじめ (awal) dan 終わり dibaca おわり (akhir)."
+    },
+    {
+      "id": "b20-q26",
+      "type": "multiple_choice",
+      "prompt": "Kapan kata ganti ぼく (僕) dan きみ (君) tepat digunakan?",
+      "options": [
+        "Dalam obrolan santai (terutama laki-laki kepada teman akrab / lebih muda)",
+        "Saat wawancara kerja dengan direktur perusahaan",
+        "Saat berbicara dengan guru atau dosen di kelas",
+        "Saat melayani tamu hotel"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "僕 (ぼく) dan 君 (きみ) bersifat kasual; untuk situasi resmi/atasan gunakan わたし dan nama + さん."
+    },
+    {
+      "id": "b20-q27",
+      "type": "multiple_choice",
+      "prompt": "Ubah kalimat 'コーヒーを のみませんか' (ajakan sopan) ke Bentuk Biasa:",
+      "options": ["コーヒー、のまない？", "コーヒー、のむ？", "コーヒー、のんだ？", "コーヒー、のまなかった？"],
+      "correctIndex": 0,
+      "pembahasan": "Ajakan ～ませんか menjadi bentuk negatif santai dengan intonasi tanya: のまない？"
+    },
+    {
+      "id": "b20-q28",
+      "type": "multiple_choice",
+      "prompt": "Ubah kalimat 'にほんへ いきたいです' ke Bentuk Biasa:",
+      "options": ["にほんへ いきたい", "にほんへ いきたいだ", "にほんへ いくたい", "にほんへ いったい"],
+      "correctIndex": 0,
+      "pembahasan": "～たい berkonjugasi persis seperti kata sifat い, sehingga Bentuk Biasanya cukup membuang です → いきたい."
+    },
+    {
+      "id": "b20-q29",
+      "type": "multiple_choice",
+      "prompt": "Ubah kalimat 'きょうとへ いったことが あります' ke Bentuk Biasa:",
+      "options": [
+        "きょうとへ いったことが ある",
+        "きょうとへ いったことが あるだ",
+        "きょうとへ いくことが ある",
+        "きょうとへ いったことが あった"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Cukup ubah kata kerja terakhir あります menjadi Bentuk Kamus ある → いったことが ある."
+    },
+    {
+      "id": "b20-q30",
+      "type": "multiple_choice",
+      "prompt": "Ubah kalimat 'ここで しゃしんを とっても いいですか' ke Bentuk Biasa:",
+      "options": [
+        "ここで しゃしん とっても いい？",
+        "ここで しゃしん とっても いいだ？",
+        "ここで しゃしん とっても よかった？",
+        "ここで しゃしん とるも いい？"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "いいですか berubah menjadi いい？ (buang ですか, intonasi naik)."
+    },
+    {
+      "id": "b20-q31",
+      "type": "multiple_choice",
+      "prompt": "Pilih kalimat Bentuk Biasa yang SALAH secara tata bahasa:",
+      "options": [
+        "この ラーメンは おいしいだ。",
+        "この ラーメンは おいしい。",
+        "この まちは しずかだ。",
+        "きのうは にちようびだった。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Kata sifat い (おいしい) TIDAK BOLEH diikuti だ! Yang benar cukup この ラーメンは おいしい."
+    },
+    {
+      "id": "b20-q32",
+      "type": "multiple_choice",
+      "prompt": "Pilih partikel yang tepat untuk kata kerja 要ります (memerlukan):",
+      "promptJp": "にほんへ いくとき、ビザ（　）いるよ。",
+      "options": ["が", "を", "で", "へ"],
+      "correctIndex": 0,
+      "pembahasan": "Benda yang diperlukan dengan 要ります/いる selalu ditandai partikel が (ビザが いる)."
+    },
+    {
+      "id": "b20-q33",
+      "type": "multiple_choice",
+      "prompt": "Pilih kalimat santai yang tepat untuk 'Apakah kamu punya uang receh sekarang?'",
+      "options": [
+        "いま、こまかい おかね ある？",
+        "いま、こまかい おかね いる？",
+        "いま、こまかい おかね あるだ？",
+        "いま、こまかい おかね あった？"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Kepemilikan benda memakai あります → Bentuk biasa: ある？"
+    },
+    {
+      "id": "b20-q34",
+      "type": "multiple_choice",
+      "prompt": "Ubah kalimat 'パソコンを しゅうりしなければなりません' ke Bentuk Biasa:",
+      "options": [
+        "パソコンを しゅうりしなければならない",
+        "パソコンを しゅうりしなければならなかった",
+        "パソコンを しゅうりしない",
+        "パソコンを しゅうりするだ"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Bentuk biasa dari なりません adalah ならない → しゅうりしなければならない."
+    },
+    {
+      "id": "b20-q35",
+      "type": "multiple_choice",
+      "prompt": "Pilih bentuk lampau santai yang benar dari kata sifat きれい (な-adj):",
+      "options": ["きれいだった", "きれいかった", "きれかった", "きれいでした"],
+      "correctIndex": 0,
+      "pembahasan": "きれい adalah kata sifat な (pengecualian berakhiran い), jadi lampau santainya きれいだった (bukan きれかった!)."
+    },
+    {
+      "id": "b20-q36",
+      "type": "multiple_choice",
+      "prompt": "Ubah 'あめが ふっています' ke Bentuk Biasa percakapan:",
+      "options": ["あめが ふってる", "あめが ふったる", "あめが ふってだ", "あめが ふっているだ"],
+      "correctIndex": 0,
+      "pembahasan": "ふっています → ふっている → disingkat alami menjadi ふってる."
+    },
+    {
+      "id": "b20-q37",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kalimat santai berikut?",
+      "promptJp": "あした ぼくのうちへ あそびに こない？",
+      "options": [
+        "Besok mau main ke rumahku enggak?",
+        "Besok kamu tidak datang ke rumahku ya?",
+        "Kemarin kamu tidak jadi main ke rumahku.",
+        "Besok aku tidak boleh pulang ke rumah."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "こない？ adalah bentuk santai dari きませんか (ajakan akrab: 'mau datang enggak?')."
+    },
+    {
+      "id": "b20-q38",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk Biasa dari 'かんじを よむことが できません':",
+      "options": [
+        "かんじを よむことが できない",
+        "かんじを よむことが できないだ",
+        "かんじを よまないことが できる",
+        "かんじを よむことが できなかった"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "できません (Gol. II) dalam bentuk biasa negatif menjadi できない."
+    },
+    {
+      "id": "b20-q39",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang BENAR untuk menyapa teman akrab tentang hari kemarin?",
+      "options": [
+        "きのうの パーティー、たのしかった？",
+        "きのうの パーティー、たのしいだった？",
+        "きのうの パーティー、たのしかっただ？",
+        "きのうの パーティー、たのしいですか？"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "楽しい (い-adj) lampau santai = たのしかった, cukup tambah intonasi tanya tanpa だ atau か."
+    },
+    {
+      "id": "b20-q40",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari 'はちがつの はじめに'?",
+      "options": ["Pada awal bulan Agustus", "Pada akhir bulan Agustus", "Pada pertengahan Agustus", "Setiap bulan Agustus"],
+      "correctIndex": 0,
+      "pembahasan": "初め (はじめ) berarti awal/permulaan; はちがつの はじめに = pada awal bulan Agustus."
+    },
+    {
+      "id": "b20-q41",
+      "type": "multiple_choice",
+      "prompt": "Pilih pasangan Bentuk Sopan → Bentuk Biasa yang SEMUANYA BENAR:",
+      "options": [
+        "いります→いる · しらべます→しらべる · なおします→なおす",
+        "いります→いりる · しらべます→しらぶ · なおします→なおす",
+        "いります→いる · しらべます→しらべう · なおします→なおする",
+        "いります→いらない · しらべます→しらべる · なおします→なおした"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "要ります (Gol. I) → いる; 調べます (Gol. II) → しらべる; 直します (Gol. I) → なおす."
+    },
+    {
+      "id": "b20-q42",
+      "type": "multiple_choice",
+      "prompt": "Mengapa menguasai Bentuk Biasa (Bab 20) sangat penting sebelum masuk ke Bab 21?",
+      "options": [
+        "Karena pola kompleks seperti ～と思います, ～と言いました, dan anak kalimat wajib memakai Bentuk Biasa.",
+        "Karena mulai Bab 21 Bentuk Sopan tidak pernah dipakai lagi.",
+        "Karena Bentuk Biasa adalah satu-satunya bentuk yang dipakai kepada atasan.",
+        "Karena ujian JLPT tidak menguji Bentuk Sopan sama sekali."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Di Bab 21 ke atas, hampir semua struktur tata bahasa lanjutan menyambung langsung dengan Bentuk Biasa di bagian tengah kalimat."
+    },
+    {
+      "id": "b20-q43",
+      "type": "multiple_choice",
+      "prompt": "Ubah kalimat 'まだ たべていません' ke Bentuk Biasa percakapan:",
+      "options": ["まだ たべてない", "まだ たべない", "まだ たべなかった", "まだ たべてじゃない"],
+      "correctIndex": 0,
+      "pembahasan": "たべていません → たべていない → disingkat akrab menjadi たべてない."
+    },
+    {
+      "id": "b20-q44",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kalimat 'カメラを なおしたよ'?",
+      "options": [
+        "Aku sudah memperbaiki kameranya lho.",
+        "Aku sudah membeli kamera baru lho.",
+        "Aku belum mencari tahu tentang kameranya.",
+        "Kameranya hilang kemarin."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "直します → なおした (lampau santai) + よ = aku sudah memperbaikinya lho."
+    },
+    {
+      "id": "b20-q45",
+      "type": "sentence_order",
+      "prompt": "Susun dalam gaya santai: 'Besok kamu mau pergi ke Tokyo?'",
+      "tokens": ["あした", "とうきょうへ", "いく？"],
+      "correctOrder": ["あした", "とうきょうへ", "いく？"],
+      "pembahasan": "Pertanyaan santai cukup menggunakan Bentuk Kamus dengan intonasi tanya: あした とうきょうへ いく？"
+    },
+    {
+      "id": "b20-q46",
+      "type": "sentence_order",
+      "prompt": "Susun dalam gaya santai: 'Kemarin hujan, jadi aku tidak pergi ke mana-mana.'",
+      "tokens": ["きのうは", "あめだったから、", "どこへも", "いかなかった。"],
+      "correctOrder": ["きのうは", "あめだったから、", "どこへも", "いかなかった。"],
+      "pembahasan": "Kata benda lampau (あめだった) + kata kerja lampau negatif (いかなかった)."
+    },
+    {
+      "id": "b20-q47",
+      "type": "sentence_order",
+      "prompt": "Susun dalam gaya santai: 'Tokyo biaya hidupnya mahal sih, tapi praktis.'",
+      "tokens": ["とうきょうは", "ぶっかが", "たかいけど、", "べんりだ。"],
+      "correctOrder": ["とうきょうは", "ぶっかが", "たかいけど、", "べんりだ。"],
+      "pembahasan": "い-adj + けど + な-adj + だ: とうきょうは ぶっかが たかいけど、べんりだ。"
+    },
+    {
+      "id": "b20-q48",
+      "type": "sentence_order",
+      "prompt": "Susun dalam gaya santai: 'Apakah kamu tahu arti kata ini?'",
+      "tokens": ["この", "ことばの", "いみ、", "しってる？"],
+      "correctOrder": ["この", "ことばの", "いみ、", "しってる？"],
+      "pembahasan": "Percakapan akrab sering melesapkan を dan menyingkat しっている → しってる？"
+    },
+    {
+      "id": "b20-q49",
+      "type": "sentence_order",
+      "prompt": "Susun dalam gaya santai: 'Tidak, aku tidak tahu. Aku cari di kamus ya.'",
+      "tokens": ["ううん、", "しらない。", "じしょで", "しらべるね。"],
+      "correctOrder": ["ううん、", "しらない。", "じしょで", "しらべるね。"],
+      "pembahasan": "ううん (tidak) + しらない (tidak tahu) + じしょで しらべるね (aku cari di kamus ya)."
+    },
+    {
+      "id": "b20-q50",
+      "type": "sentence_order",
+      "prompt": "Susun dalam gaya santai: 'Besok kamu senggang? Ya, senggang kok.'",
+      "tokens": ["あした", "ひま？", "うん、", "ひまだよ。"],
+      "correctOrder": ["あした", "ひま？", "うん、", "ひまだよ。"],
+      "pembahasan": "Pertanyaan membuang だ (ひま？), sedangkan pernyataan tetap memakai だ (ひまだよ)."
+    },
+    {
+      "id": "b20-q51",
+      "type": "sentence_order",
+      "prompt": "Susun dalam gaya santai: 'Tes kemarin tidak terlalu sulit.'",
+      "tokens": ["きのうの", "テストは", "あまり", "むずかしくなかった。"],
+      "correctOrder": ["きのうの", "テストは", "あまり", "むずかしくなかった。"],
+      "pembahasan": "い-adj lampau negatif santai: むずかしくなかった."
+    },
+    {
+      "id": "b20-q52",
+      "type": "sentence_order",
+      "prompt": "Susun dalam gaya santai: 'Apakah butuh visa?'",
+      "tokens": ["ビザが", "いる？"],
+      "correctOrder": ["ビザが", "いる？"],
+      "pembahasan": "要ります memakai partikel が dan Bentuk Kamusnya adalah いる: ビザが いる？"
+    },
+    {
+      "id": "b20-q53",
+      "type": "sentence_order",
+      "prompt": "Susun dalam gaya santai: 'Aku belum makan siang.'",
+      "tokens": ["ぼくは", "まだ", "ひるごはんを", "たべてない。"],
+      "correctOrder": ["ぼくは", "まだ", "ひるごはんを", "たべてない。"],
+      "pembahasan": "たべていません → たべてない: ぼくは まだ ひるごはんを たべてない。"
+    },
+    {
+      "id": "b20-q54",
+      "type": "sentence_order",
+      "prompt": "Susun dalam gaya santai: 'Kakakku bukan karyawan kantor.'",
+      "tokens": ["ぼくの", "あには", "サラリーマン", "じゃない。"],
+      "correctOrder": ["ぼくの", "あには", "サラリーマン", "じゃない。"],
+      "pembahasan": "Kata benda negatif santai memakai じゃない: ぼくの あには サラリーマン じゃない。"
+    },
+    {
+      "id": "b20-q55",
+      "type": "sentence_order",
+      "prompt": "Susun dalam gaya santai: 'Nanti malam aku telepon kamu ya.'",
+      "tokens": ["よる", "きみに", "でんわするね。"],
+      "correctOrder": ["よる", "きみに", "でんわするね。"],
+      "pembahasan": "電話します → でんわする + ね: よる きみに でんわするね。"
+    },
+    {
+      "id": "b20-q56",
+      "type": "sentence_order",
+      "prompt": "Susun dalam gaya santai: 'Aku ingin pergi ke Kyoto di akhir Agustus.'",
+      "tokens": ["はちがつの", "おわりに", "きょうとへ", "いきたい。"],
+      "correctOrder": ["はちがつの", "おわりに", "きょうとへ", "いきたい。"],
+      "pembahasan": "いきたいです → いきたい: はちがつの おわりに きょうとへ いきたい。"
+    },
+    {
+      "id": "b20-q57",
+      "type": "sentence_order",
+      "prompt": "Susun dalam gaya santai: 'Besok mau minum kopi bersama enggak?'",
+      "tokens": ["あした", "いっしょに", "コーヒー", "のまない？"],
+      "correctOrder": ["あした", "いっしょに", "コーヒー", "のまない？"],
+      "pembahasan": "Ajakan santai memakai bentuk ない dengan intonasi tanya: のまない？"
+    },
+    {
+      "id": "b20-q58",
+      "type": "sentence_order",
+      "prompt": "Susun dalam gaya santai: 'Kemarin aku memperbaiki sepedaku.'",
+      "tokens": ["きのう", "じてんしゃを", "しゅうりした。"],
+      "correctOrder": ["きのう", "じてんしゃを", "しゅうりした。"],
+      "pembahasan": "修理しました → しゅうりした: きのう じてんしゃを しゅうりした。"
+    },
+    {
+      "id": "b20-q59",
+      "type": "sentence_order",
+      "prompt": "Susun dalam gaya santai: 'Pesta kemarin sangat menyenangkan.'",
+      "tokens": ["きのうの", "パーティーは", "とても", "たのしかった。"],
+      "correctOrder": ["きのうの", "パーティーは", "とても", "たのしかった。"],
+      "pembahasan": "い-adj lampau positif santai tanpa です: きのうの パーティーは とても たのしかった。"
+    },
+    {
+      "id": "b20-q60",
+      "type": "sentence_order",
+      "prompt": "Susun dalam gaya santai: 'Masakan ini agak pedas sih, tapi enak.'",
+      "tokens": ["この", "りょうりは", "ちょっと", "からいけど、", "おいしい。"],
+      "correctOrder": ["この", "りょうりは", "ちょっと", "からいけど、", "おいしい。"],
+      "pembahasan": "Gabungan い-adj santai dan けど: この りょうりは ちょっと からいけど、おいしい。"
+    }
+  ]
+}

@@ -1,0 +1,1709 @@
+{
+  "bab": 14,
+  "judul": "Meminta Tolong dan Bentuk て",
+  "level": "N5",
+  "ringkasan": "Kuasai perubahan Bentuk て (て形) untuk ketiga golongan kata kerja bahasa Jepang, pola permintaan sopan ～てください, aksi yang sedang berlangsung ～ています, serta menawarkan bantuan ～ましょうか.",
+  "ringkasanCepat": [
+    {
+      "judul": "Bentuk て Golongan I (Bunyi -i sebelum ます)",
+      "rumus": "い・ち・り→って | み・び・に→んで | き→いて | ぎ→いで | し→して",
+      "tips": "Pengecualian WAJIB: 行きます → 行って (BUKAN いいて)!"
+    },
+    {
+      "judul": "Bentuk て Golongan II & III",
+      "rumus": "Gol. II: buang ます + て (食べます→食べて) | Gol. III: します→して, 来ます→来て(きて)",
+      "tips": "Hafalkan Gol. II berbunyi -i yang spesial: 見ます→見て, 起きます→起きて, 借ります→借りて, います→いて."
+    },
+    {
+      "judul": "Meminta Tolong (～てください)",
+      "rumus": "Kata Kerja Bentuk て + ください",
+      "tips": "Artinya 'Tolong ...' atau 'Silakan ...'. Tambahkan すみませんが di awal agar makin sopan."
+    },
+    {
+      "judul": "Sedang Berlangsung (～ています) & Menawarkan (～ましょうか)",
+      "rumus": "V-て + います (sedang ...)  |  V-akar + ましょうか (Bolehkah saya bantu ...?)",
+      "tips": "Contoh: 雨(あめ)が 降(ふ)っています (Sedang turun hujan); 荷物を 持ちましょうか (Mari saya bawakan barangnya?)."
+    }
+  ],
+  "kosakata": [
+    {
+      "id": "b14-v1",
+      "kana": "つけます",
+      "romaji": "tsukemasu",
+      "arti": "menyalakan (lampu / AC)",
+      "jenis": "Kata Kerja (Gol. II)",
+      "pitch": 3
+    },
+    {
+      "id": "b14-v2",
+      "kana": "けします",
+      "kanji": "消します",
+      "romaji": "keshimasu",
+      "arti": "mematikan (lampu / AC)",
+      "jenis": "Kata Kerja (Gol. I)",
+      "pitch": 3
+    },
+    {
+      "id": "b14-v3",
+      "kana": "あけます",
+      "kanji": "開けます",
+      "romaji": "akemasu",
+      "arti": "membuka (pintu / jendela)",
+      "jenis": "Kata Kerja (Gol. II)",
+      "pitch": 3
+    },
+    {
+      "id": "b14-v4",
+      "kana": "しめます",
+      "kanji": "閉めます",
+      "romaji": "shimemasu",
+      "arti": "menutup (pintu / jendela)",
+      "jenis": "Kata Kerja (Gol. II)",
+      "pitch": 3
+    },
+    {
+      "id": "b14-v5",
+      "kana": "いそぎます",
+      "kanji": "急ぎます",
+      "romaji": "isogimasu",
+      "arti": "bergegas / terburu-buru",
+      "jenis": "Kata Kerja (Gol. I)",
+      "pitch": 4
+    },
+    {
+      "id": "b14-v6",
+      "kana": "まちます",
+      "kanji": "待ちます",
+      "romaji": "machimasu",
+      "arti": "menunggu",
+      "jenis": "Kata Kerja (Gol. I)",
+      "pitch": 3
+    },
+    {
+      "id": "b14-v7",
+      "kana": "もちます",
+      "kanji": "持ちます",
+      "romaji": "mochimasu",
+      "arti": "membawa / memegang",
+      "jenis": "Kata Kerja (Gol. I)",
+      "pitch": 3
+    },
+    {
+      "id": "b14-v8",
+      "kana": "てつだいます",
+      "kanji": "手伝います",
+      "romaji": "tetsudaimasu",
+      "arti": "membantu",
+      "jenis": "Kata Kerja (Gol. I)",
+      "pitch": 5
+    },
+    {
+      "id": "b14-v9",
+      "kana": "よびます",
+      "kanji": "呼びます",
+      "romaji": "yobimasu",
+      "arti": "memanggil",
+      "jenis": "Kata Kerja (Gol. I)",
+      "pitch": 3
+    },
+    {
+      "id": "b14-v10",
+      "kana": "はなします",
+      "kanji": "話します",
+      "romaji": "hanashimasu",
+      "arti": "berbicara",
+      "jenis": "Kata Kerja (Gol. I)",
+      "pitch": 4
+    },
+    {
+      "id": "b14-v11",
+      "kana": "つかいます",
+      "kanji": "使います",
+      "romaji": "tsukaimasu",
+      "arti": "menggunakan / memakai",
+      "jenis": "Kata Kerja (Gol. I)",
+      "pitch": 4
+    },
+    {
+      "id": "b14-v12",
+      "kana": "とめます",
+      "kanji": "止めます",
+      "romaji": "tomemasu",
+      "arti": "menghentikan / memarkir",
+      "jenis": "Kata Kerja (Gol. II)",
+      "pitch": 3
+    },
+    {
+      "id": "b14-v13",
+      "kana": "みせます",
+      "kanji": "見せます",
+      "romaji": "misemasu",
+      "arti": "memperlihatkan",
+      "jenis": "Kata Kerja (Gol. II)",
+      "pitch": 3
+    },
+    {
+      "id": "b14-v14",
+      "kana": "すわります",
+      "kanji": "座ります",
+      "romaji": "suwarimasu",
+      "arti": "duduk",
+      "jenis": "Kata Kerja (Gol. I)",
+      "pitch": 4
+    },
+    {
+      "id": "b14-v15",
+      "kana": "たちます",
+      "kanji": "立ちます",
+      "romaji": "tachimasu",
+      "arti": "berdiri",
+      "jenis": "Kata Kerja (Gol. I)",
+      "pitch": 3
+    },
+    {
+      "id": "b14-v16",
+      "kana": "ふります",
+      "kanji": "降ります",
+      "romaji": "furimasu",
+      "arti": "turun (hujan / salju)",
+      "jenis": "Kata Kerja (Gol. I)",
+      "catatan": "Dipakai bersama あめが / ゆきが (あめが ふっています).",
+      "pitch": 3
+    },
+    {
+      "id": "b14-v17",
+      "kana": "エアコン",
+      "romaji": "eakon",
+      "arti": "AC (pendingin ruangan)",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b14-v18",
+      "kana": "ゆっくり",
+      "romaji": "yukkuri",
+      "arti": "perlahan-lahan / santai",
+      "jenis": "Kata Keterangan",
+      "pitch": 3
+    }
+  ],
+  "polaKalimat": [
+    {
+      "id": "b14-p1",
+      "pola": "Perubahan Bentuk て (て形) — 3 Golongan Kata Kerja",
+      "artiSingkat": "Mengubah bentuk ～ます menjadi Bentuk て",
+      "penjelasan": "Golongan I mengubah bunyi sebelum ます (い・ち・り→って; み・び・に→んで; き→いて; ぎ→いで; し→して; khusus 行きます→行って). Golongan II cukup ganti ます→て. Golongan III: します→して, 来ます(きます)→来て(きて).",
+      "catatan": "Bentuk て adalah kunci untuk banyak pola N5–N4 (meminta tolong, izin, larangan, sedang melakukan, merangkai kalimat).",
+      "contoh": [
+        {
+          "id": "b14-p1-c1",
+          "plainJp": "すみませんが、もうすこしゆっくりはなしてください。",
+          "romaji": "Sumimasen ga, mou sukoshi yukkuri hanashite kudasai.",
+          "arti": "Maaf, tolong berbicara sedikit lebih pelan.",
+          "segments": [
+            {
+              "t": "すみませんが、もう"
+            },
+            {
+              "t": "少",
+              "f": "すこ"
+            },
+            {
+              "t": "しゆっくり"
+            },
+            {
+              "t": "話",
+              "f": "はな"
+            },
+            {
+              "t": "して",
+              "role": "pattern",
+              "note": "話します (Gol. I berakhiran し) → 話して."
+            },
+            {
+              "t": "ください",
+              "role": "pattern"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b14-p2",
+      "pola": "Kata Kerja Bentuk て + ください",
+      "artiSingkat": "Tolong ... / Silakan ...",
+      "penjelasan": "Menyampaikan permintaan tolong, instruksi sopan, atau mempersilakan lawan bicara melakukan sesuatu (mis. どうぞ すわってください = Silakan duduk).",
+      "catatan": "Untuk meminta tolong kepada orang yang belum akrab, awali dengan すみませんが ('Maaf mengganggu, tetapi...').",
+      "contoh": [
+        {
+          "id": "b14-p2-c1",
+          "plainJp": "ここにじゅうしょとなまえをかいてください。",
+          "romaji": "Koko ni juusho to namae o kaite kudasai.",
+          "arti": "Tolong tulis alamat dan nama di sini.",
+          "segments": [
+            {
+              "t": "ここに"
+            },
+            {
+              "t": "住所",
+              "f": "じゅうしょ"
+            },
+            {
+              "t": "と",
+              "role": "particle"
+            },
+            {
+              "t": "名前",
+              "f": "なまえ"
+            },
+            {
+              "t": "を",
+              "role": "particle"
+            },
+            {
+              "t": "書",
+              "f": "か"
+            },
+            {
+              "t": "いてください",
+              "role": "pattern",
+              "note": "書きます (き→いて) + ください."
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b14-p3",
+      "pola": "Kata Kerja Bentuk て + います",
+      "artiSingkat": "Sedang melakukan ... (aksi sedang berlangsung)",
+      "penjelasan": "Bentuk て diikuti います menyatakan bahwa suatu kegiatan atau fenomena alam sedang berlangsung saat ini juga.",
+      "catatan": "Kata tanya: いま なにを していますか (Sekarang sedang melakukan apa?).",
+      "contoh": [
+        {
+          "id": "b14-p3-c1",
+          "plainJp": "いまそとはあめがふっています。",
+          "romaji": "Ima soto wa ame ga futte imasu.",
+          "arti": "Sekarang di luar sedang turun hujan.",
+          "segments": [
+            {
+              "t": "今",
+              "f": "いま"
+            },
+            {
+              "t": "外",
+              "f": "そと"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "雨",
+              "f": "あめ"
+            },
+            {
+              "t": "が",
+              "role": "particle"
+            },
+            {
+              "t": "降",
+              "f": "ふ"
+            },
+            {
+              "t": "っています",
+              "role": "pattern",
+              "note": "降ります (り→って) + います = sedang turun."
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b14-p4",
+      "pola": "Kata Kerja (akar ～ます) + ましょうか",
+      "artiSingkat": "Bolehkah saya bantu ...? / Mau saya ...kan?",
+      "penjelasan": "Berbeda dengan ～ましょう (Ayo bersama), menambahkan か di belakangnya (～ましょうか) dipakai untuk menawarkan bantuan kepada orang lain.",
+      "catatan": "Menerima bantuan: ええ、おねがいします. Menolak halus: いいえ、けっこうです.",
+      "contoh": [
+        {
+          "id": "b14-p4-c1",
+          "plainJp": "おもそうですね。にもつをもちましょうか。",
+          "romaji": "Omosou desu ne. Nimotsu o mochimashou ka.",
+          "arti": "Kelihatannya berat ya. Mari saya bawakan barangnya?",
+          "segments": [
+            {
+              "t": "重そうですね。"
+            },
+            {
+              "t": "荷物",
+              "f": "にもつ"
+            },
+            {
+              "t": "を",
+              "role": "particle"
+            },
+            {
+              "t": "持",
+              "f": "も"
+            },
+            {
+              "t": "ちましょうか",
+              "role": "pattern",
+              "note": "Menawarkan bantuan ('mau saya bawakan?')."
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohKalimat": [
+    {
+      "id": "b14-e1",
+      "plainJp": "あついですから、エアコンをつけてください。",
+      "romaji": "Atsui desu kara, eakon o tsukete kudasai.",
+      "arti": "Karena panas, tolong nyalakan AC.",
+      "segments": [
+        {
+          "t": "暑",
+          "f": "あつ"
+        },
+        {
+          "t": "いですから、エアコン"
+        },
+        {
+          "t": "を",
+          "role": "particle"
+        },
+        {
+          "t": "つけてください",
+          "role": "pattern",
+          "note": "つけます (Gol. II) → つけて."
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b14-e2",
+      "plainJp": "ちょっとまってください。いまじゅんびしています。",
+      "romaji": "Chotto matte kudasai. Ima junbi shite imasu.",
+      "arti": "Tolong tunggu sebentar. Sekarang saya sedang bersiap-siap.",
+      "segments": [
+        {
+          "t": "ちょっと"
+        },
+        {
+          "t": "待",
+          "f": "ま"
+        },
+        {
+          "t": "ってください",
+          "role": "pattern",
+          "note": "待ちます (ち→って) → 待って."
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "今",
+          "f": "いま"
+        },
+        {
+          "t": "準備",
+          "f": "じゅんび"
+        },
+        {
+          "t": "しています",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b14-e3",
+      "plainJp": "たなかさんはいまかいぎしつででんわをかけています。",
+      "romaji": "Tanaka-san wa ima kaigishitsu de denwa o kakete imasu.",
+      "arti": "Sdr. Tanaka sekarang sedang menelepon di ruang rapat.",
+      "segments": [
+        {
+          "t": "田中",
+          "f": "たなか"
+        },
+        {
+          "t": "さんは"
+        },
+        {
+          "t": "今",
+          "f": "いま"
+        },
+        {
+          "t": "会議室",
+          "f": "かいぎしつ"
+        },
+        {
+          "t": "で",
+          "role": "particle"
+        },
+        {
+          "t": "電話",
+          "f": "でんわ"
+        },
+        {
+          "t": "をかけています",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b14-e4",
+      "plainJp": "まどをしめましょうか。ええ、おねがいします。",
+      "romaji": "Mado o shimemashou ka. Ee, onegaishimasu.",
+      "arti": "Mau saya tutupkan jendelanya? Ya, tolong ya.",
+      "segments": [
+        {
+          "t": "窓",
+          "f": "まど"
+        },
+        {
+          "t": "を",
+          "role": "particle"
+        },
+        {
+          "t": "閉",
+          "f": "し"
+        },
+        {
+          "t": "めましょうか",
+          "role": "pattern"
+        },
+        {
+          "t": "。ええ、お願いします。"
+        }
+      ]
+    },
+    {
+      "id": "b14-e5",
+      "plainJp": "パスポートをみせてください。",
+      "romaji": "Pasupooto o misete kudasai.",
+      "arti": "Tolong perlihatkan paspor Anda.",
+      "segments": [
+        {
+          "t": "パスポート"
+        },
+        {
+          "t": "を",
+          "role": "particle"
+        },
+        {
+          "t": "見",
+          "f": "み"
+        },
+        {
+          "t": "せてください",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b14-e6",
+      "plainJp": "つぎのかどをみぎへまがってください。",
+      "romaji": "Tsugi no kado o migi e magatte kudasai.",
+      "arti": "Tolong belok ke kanan di sudut berikutnya.",
+      "segments": [
+        {
+          "t": "次",
+          "f": "つぎ"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "角",
+          "f": "かど"
+        },
+        {
+          "t": "を",
+          "role": "particle"
+        },
+        {
+          "t": "右",
+          "f": "みぎ"
+        },
+        {
+          "t": "へ",
+          "role": "particle"
+        },
+        {
+          "t": "曲",
+          "f": "ま"
+        },
+        {
+          "t": "がってください",
+          "role": "pattern",
+          "note": "曲がります (り→って) → 曲がって."
+        },
+        {
+          "t": "。"
+        }
+      ]
+    }
+  ],
+  "percakapan": {
+    "judul": "Menawarkan Bantuan & Memberi Petunjuk",
+    "konteks": "Budi melihat Rina membawa banyak dokumen di lorong kantor dan menawarkan bantuan.",
+    "baris": [
+      {
+        "id": "b14-k1",
+        "speaker": "Budi",
+        "peran": "Rekan Kerja",
+        "side": "left",
+        "plainJp": "リナさん、にもつがおおくてたいへんですね。てつだいましょうか。",
+        "romaji": "Rina-san, nimotsu ga ookute taihen desu ne. Tetsudaimashou ka.",
+        "arti": "Rina, barangnya banyak sekali dan merepotkan ya. Mau saya bantu?",
+        "segments": [
+          {
+            "t": "リナさん、"
+          },
+          {
+            "t": "荷物",
+            "f": "にもつ"
+          },
+          {
+            "t": "が多くて大変ですね。"
+          },
+          {
+            "t": "手伝",
+            "f": "てつだ"
+          },
+          {
+            "t": "いましょうか",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b14-k2",
+        "speaker": "Rina",
+        "peran": "Rekan Kerja",
+        "side": "right",
+        "plainJp": "ありがとうございます。すみませんが、このはこをもってください。",
+        "romaji": "Arigatou gozaimasu. Sumimasen ga, kono hako o motte kudasai.",
+        "arti": "Terima kasih banyak. Maaf merepotkan, tolong bawakan kotak ini.",
+        "segments": [
+          {
+            "t": "ありがとうございます。すみませんが、この"
+          },
+          {
+            "t": "箱",
+            "f": "はこ"
+          },
+          {
+            "t": "を",
+            "role": "particle"
+          },
+          {
+            "t": "持",
+            "f": "も"
+          },
+          {
+            "t": "ってください",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b14-k3",
+        "speaker": "Budi",
+        "peran": "Rekan Kerja",
+        "side": "left",
+        "plainJp": "はい、いいですよ。かいぎしつはいまだれかつかっていますか。",
+        "romaji": "Hai, ii desu yo. Kaigishitsu wa ima dareka tsukatte imasu ka.",
+        "arti": "Baik, dengan senang hati. Apakah ruang rapat sekarang sedang dipakai seseorang?",
+        "segments": [
+          {
+            "t": "はい、いいですよ。"
+          },
+          {
+            "t": "会議室",
+            "f": "かいぎしつ"
+          },
+          {
+            "t": "は今だれか"
+          },
+          {
+            "t": "使",
+            "f": "つか"
+          },
+          {
+            "t": "っていますか",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b14-k4",
+        "speaker": "Rina",
+        "peran": "Rekan Kerja",
+        "side": "right",
+        "plainJp": "いいえ、だれもいません。ドアをあけてください。",
+        "romaji": "Iie, dare mo imasen. Doa o akete kudasai.",
+        "arti": "Tidak, tidak ada siapa pun. Tolong bukakan pintunya.",
+        "segments": [
+          {
+            "t": "いいえ、だれもいません。ドアを"
+          },
+          {
+            "t": "開",
+            "f": "あ"
+          },
+          {
+            "t": "けてください",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b14-k5",
+        "speaker": "Budi",
+        "peran": "Rekan Kerja",
+        "side": "left",
+        "plainJp": "あ、へやがあついですね。エアコンもつけましょうか。",
+        "romaji": "A, heya ga atsui desu ne. Eakon mo tsukemashou ka.",
+        "arti": "Oh, ruangannya panas ya. Mau saya nyalakan AC-nya juga?",
+        "segments": [
+          {
+            "t": "あ、"
+          },
+          {
+            "t": "部屋",
+            "f": "へや"
+          },
+          {
+            "t": "が暑いですね。エアコンも"
+          },
+          {
+            "t": "つけましょうか",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b14-k6",
+        "speaker": "Rina",
+        "peran": "Rekan Kerja",
+        "side": "right",
+        "plainJp": "ええ、おねがいします。ほんとうにたすかりました。",
+        "romaji": "Ee, onegaishimasu. Hontou ni tasukarimashita.",
+        "arti": "Ya, tolong ya. Saya benar-benar terbantu.",
+        "segments": [
+          {
+            "t": "ええ、お願いします。本当に助かりました。"
+          }
+        ]
+      }
+    ]
+  },
+  "kanji": [
+    {
+      "karakter": "開",
+      "arti": "membuka",
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": [
+        "あ(ける)",
+        "ひら(く)"
+      ],
+      "goresan": 12,
+      "tips": "Dua daun gerbang (門) yang dibuka dengan kedua tangan di tengahnya.",
+      "contohKata": [
+        {
+          "kata": "開けます",
+          "baca": "あけます",
+          "arti": "membuka"
+        },
+        {
+          "kata": "開始",
+          "baca": "かいし",
+          "arti": "mulai / pembukaan"
+        }
+      ]
+    },
+    {
+      "karakter": "閉",
+      "arti": "menutup",
+      "onyomi": [
+        "ヘイ"
+      ],
+      "kunyomi": [
+        "し(める)",
+        "と(じる)"
+      ],
+      "goresan": 11,
+      "tips": "Gerbang (門) yang dipalang dari dalam (才).",
+      "contohKata": [
+        {
+          "kata": "閉めます",
+          "baca": "しめます",
+          "arti": "menutup"
+        },
+        {
+          "kata": "閉店",
+          "baca": "へいてん",
+          "arti": "tutup toko"
+        }
+      ]
+    },
+    {
+      "karakter": "待",
+      "arti": "menunggu",
+      "onyomi": [
+        "タイ"
+      ],
+      "kunyomi": [
+        "ま(つ)"
+      ],
+      "goresan": 9,
+      "tips": "Langkah kaki (彳) yang berhenti menunggu di dekat kuil (寺).",
+      "contohKata": [
+        {
+          "kata": "待ちます",
+          "baca": "まちます",
+          "arti": "menunggu"
+        },
+        {
+          "kata": "招待",
+          "baca": "しょうたい",
+          "arti": "undangan"
+        }
+      ]
+    },
+    {
+      "karakter": "持",
+      "arti": "membawa / memegang",
+      "onyomi": [
+        "ジ"
+      ],
+      "kunyomi": [
+        "も(つ)"
+      ],
+      "goresan": 9,
+      "tips": "Tangan (扌) di sebelah 寺: memegang dengan tangan.",
+      "contohKata": [
+        {
+          "kata": "持ちます",
+          "baca": "もちます",
+          "arti": "membawa / memegang"
+        },
+        {
+          "kata": "気持ち",
+          "baca": "きもち",
+          "arti": "perasaan"
+        }
+      ]
+    },
+    {
+      "karakter": "話",
+      "arti": "berbicara / cerita",
+      "onyomi": [
+        "ワ"
+      ],
+      "kunyomi": [
+        "はな(す)",
+        "はなし"
+      ],
+      "goresan": 13,
+      "tips": "Ucapan (言) + lidah (舌): berbicara bertukar cerita.",
+      "contohKata": [
+        {
+          "kata": "話します",
+          "baca": "はなします",
+          "arti": "berbicara"
+        },
+        {
+          "kata": "電話",
+          "baca": "でんわ",
+          "arti": "telepon"
+        }
+      ]
+    }
+  ],
+  "kuis": [
+    {
+      "id": "b14-q1",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て yang BENAR dari まちます (menunggu) adalah…",
+      "options": [
+        "まちて",
+        "まって",
+        "まんで",
+        "まいて"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Golongan I berakhiran ち berubah menjadi って: 待ちます → 待って."
+    },
+    {
+      "id": "b14-q2",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て yang BENAR dari かいます (membeli) adalah…",
+      "options": [
+        "かいて",
+        "かって",
+        "かんで",
+        "かいって"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Golongan I berakhiran い berubah menjadi って: 買います → 買って."
+    },
+    {
+      "id": "b14-q3",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て yang BENAR dari とります (mengambil foto) adalah…",
+      "options": [
+        "とりて",
+        "とって",
+        "とんで",
+        "といて"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Golongan I berakhiran り berubah menjadi って: 撮ります → 撮って."
+    },
+    {
+      "id": "b14-q4",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て yang BENAR dari のみます (minum) adalah…",
+      "options": [
+        "のみて",
+        "のって",
+        "のんで",
+        "のいて"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Golongan I berakhiran み berubah menjadi んで: 飲みます → 飲んで."
+    },
+    {
+      "id": "b14-q5",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て yang BENAR dari よびます (memanggil) adalah…",
+      "options": [
+        "よびて",
+        "よって",
+        "よんで",
+        "よいで"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Golongan I berakhiran び berubah menjadi んで: 呼びます → 呼んで."
+    },
+    {
+      "id": "b14-q6",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て yang BENAR dari かきます (menulis) adalah…",
+      "options": [
+        "かいて",
+        "かって",
+        "かいで",
+        "かきて"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Golongan I berakhiran き berubah menjadi いて: 書きます → 書いて."
+    },
+    {
+      "id": "b14-q7",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て yang BENAR dari いそぎます (bergegas) adalah…",
+      "options": [
+        "いそいて",
+        "いそいで",
+        "いそって",
+        "いそんで"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Golongan I berakhiran ぎ berubah menjadi いで: 急ぎます → 急いで."
+    },
+    {
+      "id": "b14-q8",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て yang BENAR dari はなします (berbicara) adalah…",
+      "options": [
+        "はなして",
+        "はなって",
+        "はないて",
+        "はなんで"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Golongan I berakhiran し berubah menjadi して: 話します → 話して."
+    },
+    {
+      "id": "b14-q9",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て yang BENAR untuk pengecualian 行きます (pergi) adalah…",
+      "options": [
+        "いいて",
+        "いって",
+        "いで",
+        "いきて"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "行きます adalah pengecualian Gol. I: meskipun berakhiran き, bentuk て-nya adalah 行って (いって)."
+    },
+    {
+      "id": "b14-q10",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て yang BENAR dari たべます (makan, Gol. II) adalah…",
+      "options": [
+        "たべて",
+        "たべって",
+        "たべんで",
+        "たべいて"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Golongan II cukup membuang ます lalu menambah て: 食べます → 食べて."
+    },
+    {
+      "id": "b14-q11",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て yang BENAR dari みます (melihat, Gol. II) adalah…",
+      "options": [
+        "みて",
+        "みって",
+        "みんで",
+        "みいて"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "見ます termasuk Golongan II spesial, jadi bentuk て-nya adalah 見て."
+    },
+    {
+      "id": "b14-q12",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て yang BENAR dari きます（来ます = datang, Gol. III）adalah…",
+      "options": [
+        "きて",
+        "きって",
+        "きいて",
+        "こて"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "来ます (きます) termasuk Golongan III dan bentuk て-nya adalah 来て (きて)."
+    },
+    {
+      "id": "b14-q13",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て yang BENAR dari べんきょうします (belajar, Gol. III) adalah…",
+      "options": [
+        "べんきょうして",
+        "べんきょうしって",
+        "べんきょうしいて",
+        "べんきょうすて"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Semua kata kerja ～します (Gol. III) berubah menjadi ～して."
+    },
+    {
+      "id": "b14-q14",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て yang BENAR dari およぎます (berenang) adalah…",
+      "options": [
+        "およいて",
+        "およいで",
+        "およって",
+        "およんで"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "泳ぎます berakhiran ぎ (Gol. I), jadi menjadi 泳いで (およいで)."
+    },
+    {
+      "id": "b14-q15",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て yang BENAR dari あそびます (bermain) adalah…",
+      "options": [
+        "あそって",
+        "あそんで",
+        "あそびて",
+        "あそいて"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "遊びます berakhiran び (Gol. I), jadi menjadi 遊んで (あそんで)."
+    },
+    {
+      "id": "b14-q16",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て yang BENAR dari かります (meminjam, Gol. II) adalah…",
+      "options": [
+        "かりて",
+        "かって",
+        "かりんで",
+        "かりいて"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "借ります adalah Golongan II spesial, jadi bentuk て-nya 借りて (bedakan dengan 買います → 買って)."
+    },
+    {
+      "id": "b14-q17",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て yang BENAR dari おきます (bangun tidur, Gol. II) adalah…",
+      "options": [
+        "おいて",
+        "おきて",
+        "おって",
+        "おんで"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "起きます (bangun) adalah Golongan II spesial → 起きて (おきて)."
+    },
+    {
+      "id": "b14-q18",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi permintaan tolong: 'Tolong tunggu sebentar.'",
+      "promptJp": "ちょっと（　）ください。",
+      "options": [
+        "まちて",
+        "まって",
+        "まんで",
+        "ます"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "待ちます → 待ってください."
+    },
+    {
+      "id": "b14-q19",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Sekarang di luar sedang turun hujan.'",
+      "promptJp": "いま そとは あめが（　）います。",
+      "options": [
+        "ふって",
+        "ふんで",
+        "ふいて",
+        "ふりて"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "降ります (り→って) + います = 降っています (sedang turun)."
+    },
+    {
+      "id": "b14-q20",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi tawaran bantuan: 'Mau saya bawakan tasnya?'",
+      "promptJp": "かばんを（　）。",
+      "options": [
+        "もちましょうか",
+        "もってください",
+        "もっています",
+        "もちませんか"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "～ましょうか digunakan untuk menawarkan bantuan kepada orang lain."
+    },
+    {
+      "id": "b14-q21",
+      "type": "multiple_choice",
+      "prompt": "Lawan kata dari つけます (menyalakan listrik/AC) adalah…",
+      "options": [
+        "けします（消します）",
+        "しめます（閉めます）",
+        "とめます（止めます）",
+        "あけます（開けます）"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "つけます (menyalakan) ↔ けします (mematikan)."
+    },
+    {
+      "id": "b14-q22",
+      "type": "multiple_choice",
+      "prompt": "Lawan kata dari あけます (membuka pintu/jendela) adalah…",
+      "options": [
+        "けします",
+        "しめます（閉めます）",
+        "とめます",
+        "たちます"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "あけます (membuka) ↔ しめます (menutup)."
+    },
+    {
+      "id": "b14-q23",
+      "type": "multiple_choice",
+      "prompt": "Lawan kata dari すわります (duduk) adalah…",
+      "options": [
+        "たちます（立ちます）",
+        "まちます",
+        "もちます",
+        "とめます"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "すわります (duduk) ↔ たちます (berdiri)."
+    },
+    {
+      "id": "b14-q24",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata kerja てつだいます（手伝います）?",
+      "options": [
+        "memanggil",
+        "membantu",
+        "menunggu",
+        "menghentikan"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "手伝います（てつだいます）berarti membantu."
+    },
+    {
+      "id": "b14-q25",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata kerja とめます（止めます）?",
+      "options": [
+        "membuka",
+        "menghentikan / memarkir",
+        "menyalakan",
+        "memanggil"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "止めます（とめます）berarti menghentikan (taksi/mobil) atau memarkir."
+    },
+    {
+      "id": "b14-q26",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata kerja つかいます（使います）?",
+      "options": [
+        "membuat",
+        "menggunakan / memakai",
+        "membeli",
+        "menunggu"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "使います（つかいます）berarti memakai/menggunakan (bentuk て: 使って)."
+    },
+    {
+      "id": "b14-q27",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て yang BENAR dari つかいます (menggunakan) adalah…",
+      "options": [
+        "つかって",
+        "つかいて",
+        "つかんで",
+        "つかいって"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "使います berakhiran い (Gol. I) → 使って."
+    },
+    {
+      "id": "b14-q28",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て yang BENAR dari けします (mematikan) adalah…",
+      "options": [
+        "けって",
+        "けして",
+        "けいで",
+        "けんで"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "消します berakhiran し (Gol. I) → 消して."
+    },
+    {
+      "id": "b14-q29",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て yang BENAR dari しめます (menutup, Gol. II) adalah…",
+      "options": [
+        "しめて",
+        "しめって",
+        "しめんで",
+        "しめいて"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "閉めます adalah Golongan II → 閉めて."
+    },
+    {
+      "id": "b14-q30",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て yang BENAR dari もちます (membawa) adalah…",
+      "options": [
+        "もって",
+        "もちて",
+        "もんで",
+        "もいて"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "持ちます berakhiran ち (Gol. I) → 持って."
+    },
+    {
+      "id": "b14-q31",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「まどを あけましょうか。」 Jika Anda MENERIMA tawaran tersebut, jawabannya adalah…",
+      "options": [
+        "ええ、おねがいします。",
+        "いいえ、あけてください。",
+        "はい、あけました。",
+        "いいえ、あけません。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Jawaban sopan menerima tawaran bantuan ～ましょうか adalah 'ええ、おねがいします'."
+    },
+    {
+      "id": "b14-q32",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「たなかさんは いま なにを していますか。」 Jawaban yang paling tepat adalah…",
+      "options": [
+        "レポートを かいています。",
+        "レポートを かきました。",
+        "レポートを かいてください。",
+        "レポートを かきましょうか。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Pertanyaan 'sedang melakukan apa?' (なにを していますか) dijawab dengan pola ～ています (かいています)."
+    },
+    {
+      "id": "b14-q33",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari ungkapan 'もう いちど いってください'?",
+      "options": [
+        "Tolong katakan sekali lagi.",
+        "Tolong jangan katakan lagi.",
+        "Saya sudah mengatakannya sekali.",
+        "Mari kita katakan bersama."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "もういちど (sekali lagi) + いってください (tolong katakan, dari いいます)."
+    },
+    {
+      "id": "b14-q34",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て dari いいます（言います = berkata）adalah…",
+      "options": [
+        "いいて",
+        "いって",
+        "いんで",
+        "いいてて"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "言います berakhiran い (Gol. I) → 言って (いって)."
+    },
+    {
+      "id": "b14-q35",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata keterangan まっすぐ dalam 'まっすぐ いってください'?",
+      "options": [
+        "belok kiri",
+        "belok kanan",
+        "lurus terus",
+        "berhenti di sini"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "まっすぐ berarti lurus terus."
+    },
+    {
+      "id": "b14-q36",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari 'つぎの しんごうを ひだりへ まがってください'?",
+      "options": [
+        "Tolong berhenti di lampu merah berikutnya.",
+        "Tolong belok kiri di lampu lalu lintas berikutnya.",
+        "Tolong belok kanan di sudut berikutnya.",
+        "Tolong jalan kaki sampai lampu merah."
+      ],
+      "correctIndex": 1,
+      "pembahasan": "しんごう（信号）= lampu lalu lintas; ひだりへ まがってください = tolong belok kiri."
+    },
+    {
+      "id": "b14-q37",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda しお（塩）dalam 'すみませんが、しおを とってください'?",
+      "options": [
+        "gula",
+        "garam",
+        "lada",
+        "kecap"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "しお（塩）= garam; さとう（砂糖）= gula."
+    },
+    {
+      "id": "b14-q38",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 開けます?",
+      "options": [
+        "しめます",
+        "あけます",
+        "つけます",
+        "けします"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "開けます dibaca あけます (membuka)."
+    },
+    {
+      "id": "b14-q39",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 待ちます?",
+      "options": [
+        "もちます",
+        "たちます",
+        "まちます",
+        "よみます"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "待ちます dibaca まちます (menunggu). Bedakan dengan 持ちます (もちます = membawa)."
+    },
+    {
+      "id": "b14-q40",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 話します?",
+      "options": [
+        "はなします",
+        "ききます",
+        "よびます",
+        "いそぎます"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "話します dibaca はなします (berbicara)."
+    },
+    {
+      "id": "b14-q41",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang SALAH perubahan bentuk て-nya?",
+      "options": [
+        "ここに なまえを かいてください。",
+        "でんきを けしてください。",
+        "あした うちへ いいてください。",
+        "どうぞ すわってください。"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Bentuk て dari 行きます adalah 行って (いって), BUKAN いいて."
+    },
+    {
+      "id": "b14-q42",
+      "type": "multiple_choice",
+      "prompt": "Manakah kata kerja yang termasuk Golongan II?",
+      "options": [
+        "あけます (membuka)",
+        "もちます (membawa)",
+        "よびます (memanggil)",
+        "いそぎます (bergegas)"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "あけます (bunyi -e sebelum ます) adalah Golongan II; もちます, よびます, dan いそぎます adalah Golongan I."
+    },
+    {
+      "id": "b14-q43",
+      "type": "multiple_choice",
+      "prompt": "Partikel yang dipakai dengan kata kerja はいります (masuk) adalah…",
+      "promptJp": "きっさてん（　）はいりましょう。",
+      "options": [
+        "に",
+        "を",
+        "で",
+        "が"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "入ります (はいります) menandai tempat tujuan masuk dengan partikel に (きっさてんに はいります)."
+    },
+    {
+      "id": "b14-q44",
+      "type": "multiple_choice",
+      "prompt": "Partikel yang dipakai dengan kata kerja でます (keluar dari tempat) adalah…",
+      "promptJp": "へや（　）でます。",
+      "options": [
+        "を",
+        "に",
+        "へ",
+        "で"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "出ます (でます) menandai titik keluar/berangkat dengan partikel を (へやを でます / うちを でます)."
+    },
+    {
+      "id": "b14-q45",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tolong tunggu sebentar.'",
+      "tokens": [
+        "ください",
+        "まって",
+        "ちょっと"
+      ],
+      "correctOrder": [
+        "ちょっと",
+        "まって",
+        "ください"
+      ],
+      "pembahasan": "ちょっと + まって + ください."
+    },
+    {
+      "id": "b14-q46",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tolong berbicara perlahan.'",
+      "tokens": [
+        "ください",
+        "はなして",
+        "ゆっくり"
+      ],
+      "correctOrder": [
+        "ゆっくり",
+        "はなして",
+        "ください"
+      ],
+      "pembahasan": "ゆっくり + はなして + ください."
+    },
+    {
+      "id": "b14-q47",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Sekarang sedang turun hujan.'",
+      "tokens": [
+        "います",
+        "ふって",
+        "あめが",
+        "いま"
+      ],
+      "correctOrder": [
+        "いま",
+        "あめが",
+        "ふって",
+        "います"
+      ],
+      "pembahasan": "いま + あめが + ふって + います."
+    },
+    {
+      "id": "b14-q48",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tolong nyalakan AC.'",
+      "tokens": [
+        "ください",
+        "つけて",
+        "エアコンを"
+      ],
+      "correctOrder": [
+        "エアコンを",
+        "つけて",
+        "ください"
+      ],
+      "pembahasan": "エアコンを + つけて + ください."
+    },
+    {
+      "id": "b14-q49",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Mau saya bawakan barangnya?'",
+      "tokens": [
+        "もちましょうか",
+        "にもつを",
+        "その"
+      ],
+      "correctOrder": [
+        "その",
+        "にもつを",
+        "もちましょうか"
+      ],
+      "pembahasan": "その + にもつを + もちましょうか."
+    },
+    {
+      "id": "b14-q50",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tolong tulis nama di sini.'",
+      "tokens": [
+        "かいてください",
+        "なまえを",
+        "ここに"
+      ],
+      "correctOrder": [
+        "ここに",
+        "なまえを",
+        "かいてください"
+      ],
+      "pembahasan": "ここに + なまえを + かいてください."
+    },
+    {
+      "id": "b14-q51",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Sdr. Tanaka sedang menelepon sekarang.'",
+      "tokens": [
+        "かけています",
+        "でんわを",
+        "いま",
+        "たなかさんは"
+      ],
+      "correctOrder": [
+        "たなかさんは",
+        "いま",
+        "でんわを",
+        "かけています"
+      ],
+      "pembahasan": "たなかさんは + いま + でんわを + かけています."
+    },
+    {
+      "id": "b14-q52",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tolong perlihatkan paspor Anda.'",
+      "tokens": [
+        "ください",
+        "みせて",
+        "パスポートを"
+      ],
+      "correctOrder": [
+        "パスポートを",
+        "みせて",
+        "ください"
+      ],
+      "pembahasan": "パスポートを + みせて + ください."
+    },
+    {
+      "id": "b14-q53",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tolong belok kanan di sudut berikutnya.'",
+      "tokens": [
+        "まがってください",
+        "みぎへ",
+        "かどを",
+        "つぎの"
+      ],
+      "correctOrder": [
+        "つぎの",
+        "かどを",
+        "みぎへ",
+        "まがってください"
+      ],
+      "pembahasan": "つぎの + かどを + みぎへ + まがってください."
+    },
+    {
+      "id": "b14-q54",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Mau saya tutupkan jendelanya?'",
+      "tokens": [
+        "しめましょうか",
+        "まどを",
+        "さむいですから、"
+      ],
+      "correctOrder": [
+        "さむいですから、",
+        "まどを",
+        "しめましょうか"
+      ],
+      "pembahasan": "さむいですから、 + まどを + しめましょうか."
+    },
+    {
+      "id": "b14-q55",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tolong katakan sekali lagi.'",
+      "tokens": [
+        "いってください",
+        "いちど",
+        "もう"
+      ],
+      "correctOrder": [
+        "もう",
+        "いちど",
+        "いってください"
+      ],
+      "pembahasan": "もう + いちど + いってください."
+    },
+    {
+      "id": "b14-q56",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Silakan duduk di kursi ini.'",
+      "tokens": [
+        "すわってください",
+        "このいすに",
+        "どうぞ"
+      ],
+      "correctOrder": [
+        "どうぞ",
+        "このいすに",
+        "すわってください"
+      ],
+      "pembahasan": "どうぞ + このいすに + すわってください."
+    },
+    {
+      "id": "b14-q57",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tolong matikan lampu.'",
+      "tokens": [
+        "ください",
+        "けして",
+        "でんきを"
+      ],
+      "correctOrder": [
+        "でんきを",
+        "けして",
+        "ください"
+      ],
+      "pembahasan": "でんきを + けして + ください."
+    },
+    {
+      "id": "b14-q58",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Sekarang saya sedang belajar bahasa Jepang.'",
+      "tokens": [
+        "べんきょうしています",
+        "にほんごを",
+        "いま"
+      ],
+      "correctOrder": [
+        "いま",
+        "にほんごを",
+        "べんきょうしています"
+      ],
+      "pembahasan": "いま + にほんごを + べんきょうしています."
+    },
+    {
+      "id": "b14-q59",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tolong hentikan (mobil) di depan stasiun.'",
+      "tokens": [
+        "とめてください",
+        "えきのまえで",
+        "すみませんが、"
+      ],
+      "correctOrder": [
+        "すみませんが、",
+        "えきのまえで",
+        "とめてください"
+      ],
+      "pembahasan": "すみませんが、 + えきのまえで + とめてください."
+    },
+    {
+      "id": "b14-q60",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tolong panggil taksi.'",
+      "tokens": [
+        "ください",
+        "よんで",
+        "タクシーを"
+      ],
+      "correctOrder": [
+        "タクシーを",
+        "よんで",
+        "ください"
+      ],
+      "pembahasan": "呼びます → 呼んで: タクシーを よんで ください."
+    }
+  ]
+}

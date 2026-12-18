@@ -1,0 +1,1838 @@
+{
+  "bab": 6,
+  "judul": "Makan, Minum, dan Mengajak",
+  "level": "N5",
+  "ringkasan": "Pelajari kata kerja transitif harian dengan partikel objek を, penanda lokasi kegiatan dengan で, ajakan sopan ～ませんか, serta respons persetujuan ～ましょう.",
+  "ringkasanCepat": [
+    {
+      "judul": "Objek Kegiatan (を)",
+      "rumus": "Objek + を + Kata Kerja",
+      "tips": "Ditulis を tetapi dibaca 'o'. Dipakai untuk makanan, minuman, bacaan, foto, dll."
+    },
+    {
+      "judul": "Lokasi Aktivitas (で)",
+      "rumus": "Tempat + で + Kata Kerja",
+      "tips": "Bedakan! で untuk tempat melakukan aksi (makan/beli di...), sedangkan へ/に untuk arah pergi."
+    },
+    {
+      "judul": "Mengajak Halus (～ませんか)",
+      "rumus": "Kata Kerja (bentuk ～ます → ～ませんか)",
+      "tips": "Artinya 'Maukah ... bersama?'. Lebih sopan karena memberi ruang lawan bicara menolak."
+    },
+    {
+      "judul": "Ajakan & Menyetujui (～ましょう)",
+      "rumus": "Kata Kerja (bentuk ～ます → ～ましょう)",
+      "tips": "Artinya 'Ayo ...!'. Cocok untuk menjawab ajakan ～ませんか dengan 'ええ、～ましょう'."
+    }
+  ],
+  "kosakata": [
+    {
+      "id": "b6-v1",
+      "kana": "たべます",
+      "kanji": "食べます",
+      "romaji": "tabemasu",
+      "arti": "makan",
+      "jenis": "Kata Kerja",
+      "pitch": 3
+    },
+    {
+      "id": "b6-v2",
+      "kana": "のみます",
+      "kanji": "飲みます",
+      "romaji": "nomimasu",
+      "arti": "minum",
+      "jenis": "Kata Kerja",
+      "pitch": 3
+    },
+    {
+      "id": "b6-v3",
+      "kana": "みます",
+      "kanji": "見ます",
+      "romaji": "mimasu",
+      "arti": "melihat / menonton",
+      "jenis": "Kata Kerja",
+      "pitch": 2
+    },
+    {
+      "id": "b6-v4",
+      "kana": "ききます",
+      "kanji": "聞きます",
+      "romaji": "kikimasu",
+      "arti": "mendengarkan",
+      "jenis": "Kata Kerja",
+      "pitch": 3
+    },
+    {
+      "id": "b6-v5",
+      "kana": "よみます",
+      "kanji": "読みます",
+      "romaji": "yomimasu",
+      "arti": "membaca",
+      "jenis": "Kata Kerja",
+      "pitch": 3
+    },
+    {
+      "id": "b6-v6",
+      "kana": "かきます",
+      "kanji": "書きます",
+      "romaji": "kakimasu",
+      "arti": "menulis / menggambar",
+      "jenis": "Kata Kerja",
+      "pitch": 3
+    },
+    {
+      "id": "b6-v7",
+      "kana": "かいます",
+      "kanji": "買います",
+      "romaji": "kaimasu",
+      "arti": "membeli",
+      "jenis": "Kata Kerja",
+      "pitch": 3
+    },
+    {
+      "id": "b6-v8",
+      "kana": "とります",
+      "kanji": "撮ります",
+      "romaji": "torimasu",
+      "arti": "mengambil (foto)",
+      "jenis": "Kata Kerja",
+      "catatan": "Dipakai bersama しゃしんを (しゃしんをとります).",
+      "pitch": 3
+    },
+    {
+      "id": "b6-v9",
+      "kana": "あいます",
+      "kanji": "会います",
+      "romaji": "aimasu",
+      "arti": "bertemu (seseorang)",
+      "jenis": "Kata Kerja",
+      "catatan": "Orang yang ditemui ditandai partikel に (ともだちにあいます).",
+      "pitch": 3
+    },
+    {
+      "id": "b6-v10",
+      "kana": "ごはん",
+      "romaji": "gohan",
+      "arti": "nasi / makanan",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b6-v11",
+      "kana": "パン",
+      "romaji": "pan",
+      "arti": "roti",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b6-v12",
+      "kana": "みず",
+      "kanji": "水",
+      "romaji": "mizu",
+      "arti": "air putih",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b6-v13",
+      "kana": "おちゃ",
+      "kanji": "お茶",
+      "romaji": "ocha",
+      "arti": "teh (hijau)",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b6-v14",
+      "kana": "コーヒー",
+      "romaji": "koohii",
+      "arti": "kopi",
+      "jenis": "Kata Benda",
+      "pitch": 3
+    },
+    {
+      "id": "b6-v15",
+      "kana": "えいが",
+      "kanji": "映画",
+      "romaji": "eiga",
+      "arti": "film",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b6-v16",
+      "kana": "しゃしん",
+      "kanji": "写真",
+      "romaji": "shashin",
+      "arti": "foto",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b6-v17",
+      "kana": "レストラン",
+      "romaji": "resutoran",
+      "arti": "restoran",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b6-v18",
+      "kana": "いっしょに",
+      "kanji": "一緒に",
+      "romaji": "issho ni",
+      "arti": "bersama-sama",
+      "jenis": "Kata Keterangan",
+      "pitch": 0
+    }
+  ],
+  "polaKalimat": [
+    {
+      "id": "b6-p1",
+      "pola": "Kata Benda (Objek) + を + Kata Kerja Transitif",
+      "artiSingkat": "Melakukan (aksi) terhadap (objek)",
+      "penjelasan": "Partikel を (dibaca 'o') diletakkan tepat setelah benda yang menjadi sasaran langsung kata kerja seperti makan, minum, membaca, melihat, atau membeli.",
+      "catatan": "Kata tanya untuk objek adalah なにを (apa), misalnya なにを食べますか.",
+      "contoh": [
+        {
+          "id": "b6-p1-c1",
+          "plainJp": "わたしはまいあさコーヒーをのみます。",
+          "romaji": "Watashi wa maiasa koohii o nomimasu.",
+          "arti": "Saya minum kopi setiap pagi.",
+          "segments": [
+            {
+              "t": "私",
+              "f": "わたし"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "毎朝",
+              "f": "まいあさ"
+            },
+            {
+              "t": "コーヒー"
+            },
+            {
+              "t": "を",
+              "role": "particle",
+              "note": "Partikel penanda objek langsung (dibaca 'o')."
+            },
+            {
+              "t": "飲",
+              "f": "の"
+            },
+            {
+              "t": "みます",
+              "role": "verb"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b6-p2",
+      "pola": "Tempat + で + Kata Kerja (Aktivitas)",
+      "artiSingkat": "Melakukan kegiatan di (Tempat)",
+      "penjelasan": "Partikel で setelah nama tempat menunjukkan lokasi terjadinya suatu tindakan aktif seperti makan, berbelanja, belajar, atau menonton film.",
+      "catatan": "Jangan tertukar dengan へ (arah pergi). 'Makan di restoran' memakai レストランで食べます.",
+      "contoh": [
+        {
+          "id": "b6-p2-c1",
+          "plainJp": "えきのスーパーでパンをかいました。",
+          "romaji": "Eki no suupaa de pan o kaimashita.",
+          "arti": "Saya membeli roti di supermarket stasiun.",
+          "segments": [
+            {
+              "t": "駅",
+              "f": "えき"
+            },
+            {
+              "t": "の",
+              "role": "particle"
+            },
+            {
+              "t": "スーパー"
+            },
+            {
+              "t": "で",
+              "role": "particle",
+              "note": "Penanda tempat berlangsungnya aktivitas."
+            },
+            {
+              "t": "パン"
+            },
+            {
+              "t": "を",
+              "role": "particle"
+            },
+            {
+              "t": "買",
+              "f": "か"
+            },
+            {
+              "t": "いました",
+              "role": "verb"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b6-p3",
+      "pola": "いっしょに + Kata Kerja (～ませんか)",
+      "artiSingkat": "Maukah ... bersama?",
+      "penjelasan": "Mengubah akhiran ～ます menjadi ～ませんか dipakai untuk mengajak seseorang secara halus dan sopan, sambil menghargai keputusan lawan bicara.",
+      "catatan": "Biasanya didahului いっしょに (bersama-sama) agar terdengar lebih akrab.",
+      "contoh": [
+        {
+          "id": "b6-p3-c1",
+          "plainJp": "いっしょにひるごはんをたべませんか。",
+          "romaji": "Issho ni hirugohan o tabemasen ka.",
+          "arti": "Maukah makan siang bersama?",
+          "segments": [
+            {
+              "t": "一緒",
+              "f": "いっしょ",
+              "note": "Bersama-sama."
+            },
+            {
+              "t": "に",
+              "role": "particle"
+            },
+            {
+              "t": "昼",
+              "f": "ひる"
+            },
+            {
+              "t": "ごはん"
+            },
+            {
+              "t": "を",
+              "role": "particle"
+            },
+            {
+              "t": "食",
+              "f": "た"
+            },
+            {
+              "t": "べませんか",
+              "role": "pattern",
+              "note": "Bentuk ajakan sopan: 'maukah ...?'."
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b6-p4",
+      "pola": "Kata Kerja (～ましょう)",
+      "artiSingkat": "Ayo ...! / Mari kita ...",
+      "penjelasan": "Mengubah ～ます menjadi ～ましょう menyatakan ajakan yang lebih langsung atau jawaban positif untuk menyetujui ajakan ～ませんか.",
+      "catatan": "Sering dipadukan dengan ええ (ya) saat menyetujui: ええ、行きましょう.",
+      "contoh": [
+        {
+          "id": "b6-p4-c1",
+          "plainJp": "ちょっとやすみましょう。",
+          "romaji": "Chotto yasumimashou.",
+          "arti": "Ayo kita istirahat sebentar.",
+          "segments": [
+            {
+              "t": "ちょっと"
+            },
+            {
+              "t": "休",
+              "f": "やす"
+            },
+            {
+              "t": "みましょう",
+              "role": "pattern",
+              "note": "Ajakan positif / persetujuan ('ayo ...')."
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohKalimat": [
+    {
+      "id": "b6-e1",
+      "plainJp": "けさパンとたまごをたべました。",
+      "romaji": "Kesa pan to tamago o tabemashita.",
+      "arti": "Tadi pagi saya makan roti dan telur.",
+      "segments": [
+        {
+          "t": "けさ"
+        },
+        {
+          "t": "パン"
+        },
+        {
+          "t": "と",
+          "role": "particle",
+          "note": "Menghubungkan dua benda ('dan')."
+        },
+        {
+          "t": "たまご"
+        },
+        {
+          "t": "を",
+          "role": "particle"
+        },
+        {
+          "t": "食",
+          "f": "た"
+        },
+        {
+          "t": "べました",
+          "role": "verb"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b6-e2",
+      "plainJp": "わたしはおさけをのみません。",
+      "romaji": "Watashi wa osake o nomimasen.",
+      "arti": "Saya tidak minum minuman beralkohol.",
+      "segments": [
+        {
+          "t": "私",
+          "f": "わたし"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "お酒",
+          "f": "おさけ"
+        },
+        {
+          "t": "を",
+          "role": "particle"
+        },
+        {
+          "t": "飲",
+          "f": "の"
+        },
+        {
+          "t": "みません",
+          "role": "verb"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b6-e3",
+      "plainJp": "としょかんでにほんごのほんをよみます。",
+      "romaji": "Toshokan de Nihongo no hon o yomimasu.",
+      "arti": "Saya membaca buku bahasa Jepang di perpustakaan.",
+      "segments": [
+        {
+          "t": "図書館",
+          "f": "としょかん"
+        },
+        {
+          "t": "で",
+          "role": "particle",
+          "note": "Lokasi terjadinya aktivitas membaca."
+        },
+        {
+          "t": "日本語",
+          "f": "にほんご"
+        },
+        {
+          "t": "の",
+          "role": "particle"
+        },
+        {
+          "t": "本",
+          "f": "ほん"
+        },
+        {
+          "t": "を",
+          "role": "particle"
+        },
+        {
+          "t": "読",
+          "f": "よ"
+        },
+        {
+          "t": "みます",
+          "role": "verb"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b6-e4",
+      "plainJp": "こうえんでしゃしんをとりました。",
+      "romaji": "Kouen de shashin o torimashita.",
+      "arti": "Saya mengambil foto di taman.",
+      "segments": [
+        {
+          "t": "公園",
+          "f": "こうえん"
+        },
+        {
+          "t": "で",
+          "role": "particle"
+        },
+        {
+          "t": "写真",
+          "f": "しゃしん"
+        },
+        {
+          "t": "を",
+          "role": "particle"
+        },
+        {
+          "t": "撮",
+          "f": "と"
+        },
+        {
+          "t": "りました",
+          "role": "verb"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b6-e5",
+      "plainJp": "にちようびにともだちにあいます。",
+      "romaji": "Nichiyoubi ni tomodachi ni aimasu.",
+      "arti": "Pada hari Minggu saya bertemu teman.",
+      "segments": [
+        {
+          "t": "日曜日",
+          "f": "にちようび"
+        },
+        {
+          "t": "に",
+          "role": "particle"
+        },
+        {
+          "t": "友達",
+          "f": "ともだち"
+        },
+        {
+          "t": "に",
+          "role": "particle",
+          "note": "Kata kerja 会います memakai partikel に untuk orang yang ditemui."
+        },
+        {
+          "t": "会",
+          "f": "あ"
+        },
+        {
+          "t": "います",
+          "role": "verb"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b6-e6",
+      "plainJp": "どようびにいっしょにえいがをみませんか。ええ、みましょう。",
+      "romaji": "Doyoubi ni issho ni eiga o mimasen ka. Ee, mimashou.",
+      "arti": "Maukah menonton film bersama hari Sabtu? Ya, ayo nonton.",
+      "segments": [
+        {
+          "t": "土曜日",
+          "f": "どようび"
+        },
+        {
+          "t": "に",
+          "role": "particle"
+        },
+        {
+          "t": "一緒",
+          "f": "いっしょ"
+        },
+        {
+          "t": "に",
+          "role": "particle"
+        },
+        {
+          "t": "映画",
+          "f": "えいが"
+        },
+        {
+          "t": "を",
+          "role": "particle"
+        },
+        {
+          "t": "見",
+          "f": "み"
+        },
+        {
+          "t": "ませんか",
+          "role": "pattern"
+        },
+        {
+          "t": "。ええ、"
+        },
+        {
+          "t": "見",
+          "f": "み"
+        },
+        {
+          "t": "ましょう",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    }
+  ],
+  "percakapan": {
+    "judul": "Mengajak Makan Siang & Minum Kopi",
+    "konteks": "Budi dan Rina beristirahat di kantor menjelang jam makan siang.",
+    "baris": [
+      {
+        "id": "b6-k1",
+        "speaker": "Budi",
+        "peran": "Rekan Kerja",
+        "side": "left",
+        "plainJp": "リナさん、いっしょにひるごはんをたべませんか。",
+        "romaji": "Rina-san, issho ni hirugohan o tabemasen ka.",
+        "arti": "Rina, maukah makan siang bersama?",
+        "segments": [
+          {
+            "t": "リナさん、"
+          },
+          {
+            "t": "一緒",
+            "f": "いっしょ"
+          },
+          {
+            "t": "に",
+            "role": "particle"
+          },
+          {
+            "t": "昼",
+            "f": "ひる"
+          },
+          {
+            "t": "ごはん"
+          },
+          {
+            "t": "を",
+            "role": "particle"
+          },
+          {
+            "t": "食",
+            "f": "た"
+          },
+          {
+            "t": "べませんか",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b6-k2",
+        "speaker": "Rina",
+        "peran": "Rekan Kerja",
+        "side": "right",
+        "plainJp": "ええ、いいですね。どこでたべますか。",
+        "romaji": "Ee, ii desu ne. Doko de tabemasu ka.",
+        "arti": "Ya, ide bagus. Kita makan di mana?",
+        "segments": [
+          {
+            "t": "ええ、いいですね。どこ"
+          },
+          {
+            "t": "で",
+            "role": "particle"
+          },
+          {
+            "t": "食",
+            "f": "た"
+          },
+          {
+            "t": "べますか",
+            "role": "verb"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b6-k3",
+        "speaker": "Budi",
+        "peran": "Rekan Kerja",
+        "side": "left",
+        "plainJp": "えきのまえのレストランでたべましょう。",
+        "romaji": "Eki no mae no resutoran de tabemashou.",
+        "arti": "Ayo makan di restoran depan stasiun.",
+        "segments": [
+          {
+            "t": "駅",
+            "f": "えき"
+          },
+          {
+            "t": "の",
+            "role": "particle"
+          },
+          {
+            "t": "前",
+            "f": "まえ"
+          },
+          {
+            "t": "の",
+            "role": "particle"
+          },
+          {
+            "t": "レストラン"
+          },
+          {
+            "t": "で",
+            "role": "particle"
+          },
+          {
+            "t": "食",
+            "f": "た"
+          },
+          {
+            "t": "べましょう",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b6-k4",
+        "speaker": "Rina",
+        "peran": "Rekan Kerja",
+        "side": "right",
+        "plainJp": "なにをたべますか。わたしはさかなをたべます。",
+        "romaji": "Nani o tabemasu ka. Watashi wa sakana o tabemasu.",
+        "arti": "Mau makan apa? Saya mau makan ikan.",
+        "segments": [
+          {
+            "t": "何",
+            "f": "なに"
+          },
+          {
+            "t": "を",
+            "role": "particle"
+          },
+          {
+            "t": "食",
+            "f": "た"
+          },
+          {
+            "t": "べますか。私",
+            "f": "わたし"
+          },
+          {
+            "t": "は",
+            "role": "particle"
+          },
+          {
+            "t": "魚",
+            "f": "さかな"
+          },
+          {
+            "t": "を",
+            "role": "particle"
+          },
+          {
+            "t": "食",
+            "f": "た"
+          },
+          {
+            "t": "べます",
+            "role": "verb"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b6-k5",
+        "speaker": "Budi",
+        "peran": "Rekan Kerja",
+        "side": "left",
+        "plainJp": "わたしはカレーをたべます。それからコーヒーをのみませんか。",
+        "romaji": "Watashi wa karee o tabemasu. Sorekara koohii o nomimasen ka.",
+        "arti": "Saya makan kari. Setelah itu maukah minum kopi?",
+        "segments": [
+          {
+            "t": "私",
+            "f": "わたし"
+          },
+          {
+            "t": "は",
+            "role": "particle"
+          },
+          {
+            "t": "カレー"
+          },
+          {
+            "t": "を",
+            "role": "particle"
+          },
+          {
+            "t": "食",
+            "f": "た"
+          },
+          {
+            "t": "べます。それからコーヒー"
+          },
+          {
+            "t": "を",
+            "role": "particle"
+          },
+          {
+            "t": "飲",
+            "f": "の"
+          },
+          {
+            "t": "みませんか",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b6-k6",
+        "speaker": "Rina",
+        "peran": "Rekan Kerja",
+        "side": "right",
+        "plainJp": "はい、のみましょう。たのしみですね。",
+        "romaji": "Hai, nomimashou. Tanoshimi desu ne.",
+        "arti": "Iya, ayo minum kopi. Jadi tidak sabar ya.",
+        "segments": [
+          {
+            "t": "はい、"
+          },
+          {
+            "t": "飲",
+            "f": "の"
+          },
+          {
+            "t": "みましょう",
+            "role": "pattern"
+          },
+          {
+            "t": "。たのしみですね。"
+          }
+        ]
+      }
+    ]
+  },
+  "kanji": [
+    {
+      "karakter": "食",
+      "arti": "makan / makanan",
+      "onyomi": [
+        "ショク"
+      ],
+      "kunyomi": [
+        "た(べる)"
+      ],
+      "goresan": 9,
+      "tips": "Atap rumah (人) di atas mangkuk nasi penuh (良).",
+      "contohKata": [
+        {
+          "kata": "食べます",
+          "baca": "たべます",
+          "arti": "makan"
+        },
+        {
+          "kata": "食堂",
+          "baca": "しょくどう",
+          "arti": "kantin / ruang makan"
+        }
+      ]
+    },
+    {
+      "karakter": "飲",
+      "arti": "minum",
+      "onyomi": [
+        "イン"
+      ],
+      "kunyomi": [
+        "の(む)"
+      ],
+      "goresan": 12,
+      "tips": "Radikal makanan di kiri ditambah orang membuka mulut (欠) di kanan.",
+      "contohKata": [
+        {
+          "kata": "飲みます",
+          "baca": "のみます",
+          "arti": "minum"
+        },
+        {
+          "kata": "飲み物",
+          "baca": "のみもの",
+          "arti": "minuman"
+        }
+      ]
+    },
+    {
+      "karakter": "見",
+      "arti": "melihat",
+      "onyomi": [
+        "ケン"
+      ],
+      "kunyomi": [
+        "み(る)"
+      ],
+      "goresan": 7,
+      "tips": "Mata (目) yang berjalan dengan dua kaki (儿) untuk melihat sekeliling.",
+      "contohKata": [
+        {
+          "kata": "見ます",
+          "baca": "みます",
+          "arti": "melihat / menonton"
+        },
+        {
+          "kata": "花見",
+          "baca": "はなみ",
+          "arti": "melihat bunga sakura"
+        }
+      ]
+    },
+    {
+      "karakter": "買",
+      "arti": "membeli",
+      "onyomi": [
+        "バイ"
+      ],
+      "kunyomi": [
+        "か(う)"
+      ],
+      "goresan": 12,
+      "tips": "Jaring (罒) di atas kerang/uang kuno (貝): menukar uang untuk membeli.",
+      "contohKata": [
+        {
+          "kata": "買います",
+          "baca": "かいます",
+          "arti": "membeli"
+        },
+        {
+          "kata": "買い物",
+          "baca": "かいもの",
+          "arti": "belanja"
+        }
+      ]
+    },
+    {
+      "karakter": "読",
+      "arti": "membaca",
+      "onyomi": [
+        "ドク"
+      ],
+      "kunyomi": [
+        "よ(む)"
+      ],
+      "goresan": 14,
+      "tips": "Radikal ucapan (言) di kiri ditambah 売 di kanan.",
+      "contohKata": [
+        {
+          "kata": "読みます",
+          "baca": "よみます",
+          "arti": "membaca"
+        },
+        {
+          "kata": "読書",
+          "baca": "どくしょ",
+          "arti": "membaca buku"
+        }
+      ]
+    }
+  ],
+  "kuis": [
+    {
+      "id": "b6-q1",
+      "type": "multiple_choice",
+      "prompt": "Partikel manakah yang tepat untuk menandai objek makanan?",
+      "promptJp": "まいあさ パン（　）たべます。",
+      "options": [
+        "を",
+        "で",
+        "へ",
+        "に"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Objek langsung dari kata kerja 食べます (makan) ditandai dengan partikel を (dibaca 'o')."
+    },
+    {
+      "id": "b6-q2",
+      "type": "multiple_choice",
+      "prompt": "Pilih partikel yang tepat untuk lokasi aktivitas berbelanja:",
+      "promptJp": "スーパー（　）りんごをかいました。",
+      "options": [
+        "へ",
+        "で",
+        "を",
+        "が"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Lokasi tempat terjadinya kegiatan aktif (membeli) menggunakan partikel で."
+    },
+    {
+      "id": "b6-q3",
+      "type": "multiple_choice",
+      "prompt": "Ungkapan ajakan sopan 'Maukah minum kopi bersama?' adalah…",
+      "options": [
+        "コーヒーをのみませんか。",
+        "コーヒーをのみましたか。",
+        "コーヒーをのみますか。",
+        "コーヒーをのみませんでしたか。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Bentuk ～ませんか dipakai untuk mengajak seseorang secara halus dan sopan."
+    },
+    {
+      "id": "b6-q4",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana cara menyetujui ajakan 'いっしょにえいがをみませんか'?",
+      "options": [
+        "ええ、みましょう。",
+        "いいえ、みました。",
+        "ええ、みません。",
+        "はい、みますでした。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Jawaban persetujuan yang alami untuk ajakan ～ませんか adalah 'ええ、～ましょう'."
+    },
+    {
+      "id": "b6-q5",
+      "type": "multiple_choice",
+      "prompt": "Partikel yang dipakai dengan kata kerja 会います (bertemu seseorang) adalah…",
+      "promptJp": "あした ともだち（　）あいます。",
+      "options": [
+        "を",
+        "で",
+        "に",
+        "へ"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Kata kerja 会います (bertemu) secara khusus menggunakan partikel に untuk menandai orang yang ditemui."
+    },
+    {
+      "id": "b6-q6",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata kerja とります（撮ります）dalam konteks しゃしんをとります?",
+      "options": [
+        "membeli foto",
+        "melihat foto",
+        "mengambil foto",
+        "menulis foto"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "写真（しゃしん）を撮ります berarti mengambil foto / memotret."
+    },
+    {
+      "id": "b6-q7",
+      "type": "multiple_choice",
+      "prompt": "Kata tanya yang benar untuk menanyakan 'Minum apa?' adalah…",
+      "promptJp": "（　）をのみますか。",
+      "options": [
+        "なに",
+        "だれ",
+        "どこ",
+        "いつ"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "なに (apa) dipasangkan dengan を menjadi なにをのみますか (minum apa?)."
+    },
+    {
+      "id": "b6-q8",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana mengatakan 'Saya tidak membaca apa pun'?",
+      "options": [
+        "なにもよみません。",
+        "なにをよみません。",
+        "なにもよみます。",
+        "どこもよみません。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Kata tanya + も + bentuk negatif (なにも～ません) berarti 'tidak ... apa pun'."
+    },
+    {
+      "id": "b6-q9",
+      "type": "multiple_choice",
+      "prompt": "Pilih pasangan kata kerja yang tepat untuk おんがく (musik):",
+      "promptJp": "へやで おんがくを（　）。",
+      "options": [
+        "ききます",
+        "よみます",
+        "かきます",
+        "たべます"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Mendengarkan musik dalam bahasa Jepang adalah おんがくをききます (聞きます)."
+    },
+    {
+      "id": "b6-q10",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kalimat 'きのう レストランで ばんごはんを たべました'?",
+      "options": [
+        "Besok saya akan makan malam di restoran.",
+        "Kemarin saya makan malam di restoran.",
+        "Kemarin saya tidak makan di restoran.",
+        "Ayo makan malam di restoran kemarin."
+      ],
+      "correctIndex": 1,
+      "pembahasan": "きのう (kemarin) + レストランで (di restoran) + 食べました (sudah makan)."
+    },
+    {
+      "id": "b6-q11",
+      "type": "multiple_choice",
+      "prompt": "Kata kerja yang berarti 'menulis' adalah…",
+      "options": [
+        "ききます",
+        "よみます",
+        "かきます",
+        "かいます"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "かきます（書きます）berarti menulis (misalnya てがみをかきます = menulis surat)."
+    },
+    {
+      "id": "b6-q12",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Di mana Anda membeli sepatu itu?'",
+      "promptJp": "（　）そのくつをかいましたか。",
+      "options": [
+        "どこで",
+        "どこへ",
+        "だれで",
+        "なにで"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Untuk menanyakan tempat terjadinya aktivitas membeli, gunakan どこで (di mana)."
+    },
+    {
+      "id": "b6-q13",
+      "type": "multiple_choice",
+      "prompt": "Arti dari kata keterangan いっしょに adalah…",
+      "options": [
+        "sendirian",
+        "sebentar",
+        "bersama-sama",
+        "selalu"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "いっしょに（一緒に）berarti bersama-sama, sering dipakai saat mengajak orang lain."
+    },
+    {
+      "id": "b6-q14",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan yang benar untuk Kanji 食べます?",
+      "options": [
+        "のみます",
+        "たべます",
+        "みます",
+        "かいます"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Kanji 食 dalam 食べます dibaca たべます (makan)."
+    },
+    {
+      "id": "b6-q15",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan yang benar untuk Kanji 買います?",
+      "options": [
+        "かきます",
+        "ききます",
+        "かいます",
+        "あいます"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "買います dibaca かいます (membeli). Bedakan dengan 書きます (かきます = menulis)."
+    },
+    {
+      "id": "b6-q16",
+      "type": "multiple_choice",
+      "prompt": "Pilih kalimat yang tata bahasanya BENAR untuk 'Saya menonton film di rumah':",
+      "options": [
+        "うちでえいがをみます。",
+        "うちをえいがでみます。",
+        "うちへえいがをみます。",
+        "うちでえいがへみます。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "うちで (di rumah, lokasi aktivitas) + えいがを (film, objek) + みます (menonton)."
+    },
+    {
+      "id": "b6-q17",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari ungkapan 'ちょっと やすみましょう'?",
+      "options": [
+        "Saya sudah beristirahat.",
+        "Saya tidak mau istirahat.",
+        "Ayo kita istirahat sebentar.",
+        "Di mana kita istirahat?"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "ちょっと (sebentar) + やすみましょう (ayo istirahat)."
+    },
+    {
+      "id": "b6-q18",
+      "type": "multiple_choice",
+      "prompt": "Partikel yang tepat untuk dua objek setara ('roti dan susu'):",
+      "promptJp": "パン（　）ぎゅうにゅうをかいます。",
+      "options": [
+        "を",
+        "と",
+        "で",
+        "へ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Partikel と menghubungkan dua kata benda yang berarti 'dan' (パンとぎゅうにゅう)."
+    },
+    {
+      "id": "b6-q19",
+      "type": "multiple_choice",
+      "prompt": "Manakah yang BUKAN termasuk kata benda minuman?",
+      "options": [
+        "おちゃ",
+        "みず",
+        "コーヒー",
+        "えいが"
+      ],
+      "correctIndex": 3,
+      "pembahasan": "えいが（映画）berarti film, sedangkan おちゃ (teh), みず (air), dan コーヒー (kopi) adalah minuman."
+    },
+    {
+      "id": "b6-q20",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Tadi pagi saya tidak makan apa-apa.'",
+      "promptJp": "けさ（　）たべませんでした。",
+      "options": [
+        "なにも",
+        "なにを",
+        "だれも",
+        "いつも"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "なにも + kata kerja negatif lampau (たべませんでした) berarti 'tidak makan apa pun'."
+    },
+    {
+      "id": "b6-q21",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata kerja よみます（読みます）?",
+      "options": [
+        "menulis",
+        "membaca",
+        "mendengar",
+        "membeli"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "よみます（読みます）berarti membaca (misalnya しんぶんをよみます = membaca koran)."
+    },
+    {
+      "id": "b6-q22",
+      "type": "multiple_choice",
+      "prompt": "Kapan kita menggunakan partikel で dibandingkan へ setelah nama tempat?",
+      "options": [
+        "で untuk lokasi aktivitas, へ untuk arah perpindahan",
+        "で untuk arah pergi, へ untuk makan",
+        "Keduanya selalu boleh ditukar",
+        "で hanya dipakai di kalimat negatif"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "で menandai tempat aksi berlangsung (としょかんでべんきょうします), sedangkan へ menandai arah tujuan pergi/datang/pulang."
+    },
+    {
+      "id": "b6-q23",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya minum air.'",
+      "tokens": [
+        "のみます",
+        "みず",
+        "わたしは",
+        "を"
+      ],
+      "correctOrder": [
+        "わたしは",
+        "みず",
+        "を",
+        "のみます"
+      ],
+      "pembahasan": "Struktur dasar: Topik (わたしは) + Objek (みずを) + Kata Kerja (のみます)."
+    },
+    {
+      "id": "b6-q24",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya membaca buku di perpustakaan.'",
+      "tokens": [
+        "よみます",
+        "ほんを",
+        "としょかんで",
+        "わたしは"
+      ],
+      "correctOrder": [
+        "わたしは",
+        "としょかんで",
+        "ほんを",
+        "よみます"
+      ],
+      "pembahasan": "Urutan alami: Topik + Lokasi (としょかんで) + Objek (ほんを) + Kata Kerja (よみます)."
+    },
+    {
+      "id": "b6-q25",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Maukah makan siang bersama?'",
+      "tokens": [
+        "たべませんか",
+        "ひるごはんを",
+        "いっしょに"
+      ],
+      "correctOrder": [
+        "いっしょに",
+        "ひるごはんを",
+        "たべませんか"
+      ],
+      "pembahasan": "Kata keterangan いっしょに diletakkan di awal sebelum objek dan ajakan ～ませんか."
+    },
+    {
+      "id": "b6-q26",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya mengambil foto di taman.'",
+      "tokens": [
+        "とりました",
+        "しゃしんを",
+        "こうえんで"
+      ],
+      "correctOrder": [
+        "こうえんで",
+        "しゃしんを",
+        "とりました"
+      ],
+      "pembahasan": "Tempat aktivitas (こうえんで) + objek (しゃしんを) + kata kerja lampau (とりました)."
+    },
+    {
+      "id": "b6-q27",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Ayo menonton film di rumah.'",
+      "tokens": [
+        "みましょう",
+        "うちで",
+        "えいがを"
+      ],
+      "correctOrder": [
+        "うちで",
+        "えいがを",
+        "みましょう"
+      ],
+      "pembahasan": "うちで (di rumah) + えいがを (film) + みましょう (ayo menonton)."
+    },
+    {
+      "id": "b6-q28",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Kemarin saya membeli roti di supermarket.'",
+      "tokens": [
+        "かいました",
+        "パンを",
+        "きのう",
+        "スーパーで"
+      ],
+      "correctOrder": [
+        "きのう",
+        "スーパーで",
+        "パンを",
+        "かいました"
+      ],
+      "pembahasan": "Waktu (きのう) + Tempat (スーパーで) + Objek (パンを) + Kata Kerja (かいました)."
+    },
+    {
+      "id": "b6-q29",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya bertemu teman di stasiun.'",
+      "tokens": [
+        "あいます",
+        "えきで",
+        "ともだちに"
+      ],
+      "correctOrder": [
+        "えきで",
+        "ともだちに",
+        "あいます"
+      ],
+      "pembahasan": "Lokasi pertemuan pakai で (えきで), sedangkan orang yang ditemui pakai に (ともだちに)."
+    },
+    {
+      "id": "b6-q30",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tadi pagi saya tidak minum kopi.'",
+      "tokens": [
+        "のみませんでした",
+        "けさ",
+        "コーヒーを"
+      ],
+      "correctOrder": [
+        "けさ",
+        "コーヒーを",
+        "のみませんでした"
+      ],
+      "pembahasan": "Waktu (けさ) + Objek (コーヒーを) + bentuk negatif lampau (のみませんでした)."
+    },
+    {
+      "id": "b6-q31",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「あした なにを しますか。」 B:「ともだちと テニスを（　）。」",
+      "options": [
+        "します",
+        "たべます",
+        "よみます",
+        "のみます"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Untuk olahraga/permainan seperti テニス (tenis) atau サッカー (sepak bola), gunakan kata kerja します."
+    },
+    {
+      "id": "b6-q32",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari frasa 'たばこを すいます'?",
+      "options": [
+        "membeli rokok",
+        "merokok (menghisap rokok)",
+        "menjual rokok",
+        "membuang rokok"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "すいます（吸います）berarti menghisap; たばこをすいます = merokok."
+    },
+    {
+      "id": "b6-q33",
+      "type": "multiple_choice",
+      "prompt": "Manakah pasangan kata kerja yang BENAR untuk てがみ (surat)?",
+      "options": [
+        "てがみを かきます",
+        "てがみを のみます",
+        "てがみを たべます",
+        "てがみを あいます"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Menulis surat = てがみをかきます (atau membaca surat = てがみをよみます)."
+    },
+    {
+      "id": "b6-q34",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang SALAH penggunaan partikelnya?",
+      "options": [
+        "デパートで シャツを かいました。",
+        "へやで テレビを みます。",
+        "にわに しゃしんを とりました。",
+        "こうえんで ともだちに あいました。"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Lokasi tempat mengambil foto (aktivitas) wajib memakai partikel で (にわで), bukan に."
+    },
+    {
+      "id": "b6-q35",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang SALAH penggunaan partikelnya untuk kata kerja 会います (bertemu)?",
+      "options": [
+        "えきで ともだちに あいました。",
+        "えきで ともだちを あいました。",
+        "カフェで コーヒーを のみました。",
+        "レストランで ひるごはんを たべました。"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Kata kerja 会います (bertemu) memakai partikel に untuk orang, BUKAN を."
+    },
+    {
+      "id": "b6-q36",
+      "type": "multiple_choice",
+      "prompt": "Apa perbedaan nuansa antara 'いっしょに いきませんか' dan 'いっしょに いきましょう'?",
+      "options": [
+        "～ませんか lebih halus/menanyakan kesediaan, ～ましょう lebih langsung ('Ayo!')",
+        "～ませんか bentuk lampau, ～ましょう masa depan",
+        "～ませんか artinya menolak, ～ましょう bertanya",
+        "Tidak ada perbedaan sama sekali"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "～ませんか memberi ruang lawan bicara mempertimbangkan, sedangkan ～ましょう mengajak langsung atau menyetujui."
+    },
+    {
+      "id": "b6-q37",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata keterangan ときどき?",
+      "options": [
+        "selalu",
+        "kadang-kadang",
+        "tidak pernah",
+        "setiap hari"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "ときどき berarti kadang-kadang (mis. ときどき えいがを みます)."
+    },
+    {
+      "id": "b6-q38",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata keterangan いつも?",
+      "options": [
+        "kadang-kadang",
+        "selalu",
+        "sebentar",
+        "bersama-sama"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "いつも berarti selalu (mis. いつも ここで ひるごはんを たべます)."
+    },
+    {
+      "id": "b6-q39",
+      "type": "multiple_choice",
+      "prompt": "Kata penghubung それから dalam cerita rangkaian kegiatan berarti…",
+      "options": [
+        "tetapi",
+        "setelah itu / lalu",
+        "karena itu",
+        "walaupun"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "それから berarti 'setelah itu / kemudian' untuk menyambung kegiatan berikutnya."
+    },
+    {
+      "id": "b6-q40",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda やさい（野菜）?",
+      "options": [
+        "buah-buahan",
+        "sayuran",
+        "daging",
+        "ikan"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "やさい（野菜）berarti sayuran."
+    },
+    {
+      "id": "b6-q41",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda くだもの（果物）?",
+      "options": [
+        "sayuran",
+        "buah-buahan",
+        "minuman",
+        "roti"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "くだもの（果物）berarti buah-buahan."
+    },
+    {
+      "id": "b6-q42",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda にく（肉）?",
+      "options": [
+        "ikan",
+        "daging",
+        "telur",
+        "nasi"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "にく（肉）berarti daging."
+    },
+    {
+      "id": "b6-q43",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda さかな（魚）?",
+      "options": [
+        "daging",
+        "telur",
+        "ikan",
+        "susu"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "さかな（魚）berarti ikan."
+    },
+    {
+      "id": "b6-q44",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda ぎゅうにゅう（牛乳）?",
+      "options": [
+        "teh hijau",
+        "air putih",
+        "susu sapi",
+        "jus jeruk"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "ぎゅうにゅう（牛乳 / ミルク）berarti susu sapi."
+    },
+    {
+      "id": "b6-q45",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda しゅくだい（宿題）?",
+      "options": [
+        "laporan kantor",
+        "pekerjaan rumah (PR)",
+        "surat kabar",
+        "foto kenangan"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "しゅくだい（宿題）berarti PR (しゅくだいを します = mengerjakan PR)."
+    },
+    {
+      "id": "b6-q46",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 飲みます?",
+      "options": [
+        "たべます",
+        "のみます",
+        "よみます",
+        "みます"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "飲みます dibaca のみます (minum)."
+    },
+    {
+      "id": "b6-q47",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 読みます?",
+      "options": [
+        "かきます",
+        "ききます",
+        "よみます",
+        "とります"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "読みます dibaca よみます (membaca)."
+    },
+    {
+      "id": "b6-q48",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 写真?",
+      "options": [
+        "えいが",
+        "しゃしん",
+        "しんぶん",
+        "てがみ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "写真 dibaca しゃしん (foto)."
+    },
+    {
+      "id": "b6-q49",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「あした じゅうじに えきで あいましょう。」 B:「はい、（　）。」 (Baik, saya mengerti.)",
+      "options": [
+        "わかりました",
+        "たべました",
+        "かいました",
+        "よみました"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "わかりました ('Baik, saya mengerti / siap') adalah respons alami saat menyepakati janji."
+    },
+    {
+      "id": "b6-q50",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「まいにち どこで ひるごはんを たべますか。」 Jawaban yang tepat adalah…",
+      "options": [
+        "かいしゃの しょくどうで たべます。",
+        "かいしゃの しょくどうへ たべます。",
+        "かいしゃの しょくどうを たべます。",
+        "かいしゃの しょくどうが たべます。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Tempat makan (aktivitas) selalu memakai partikel で (しょくどうで)."
+    },
+    {
+      "id": "b6-q51",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari 'ときどき としょかんで しゅくだいを します'?",
+      "options": [
+        "Saya selalu mengerjakan PR di rumah.",
+        "Kadang-kadang saya mengerjakan PR di perpustakaan.",
+        "Saya tidak pernah pergi ke perpustakaan.",
+        "Ayo kerjakan PR di perpustakaan."
+      ],
+      "correctIndex": 1,
+      "pembahasan": "ときどき (kadang-kadang) + としょかんで (di perpustakaan) + しゅくだいをします (mengerjakan PR)."
+    },
+    {
+      "id": "b6-q52",
+      "type": "multiple_choice",
+      "prompt": "Ungkapan sopan ketika baru mendengar kabar menarik dari teman ('Wah, bagus sekali ya!') adalah…",
+      "options": [
+        "いいですね。",
+        "ちがいますね。",
+        "まだですね。",
+        "だれですか。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "いいですね sering dipakai merespons ide atau ajakan positif ('Bagus ya!')."
+    },
+    {
+      "id": "b6-q53",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Setiap pagi saya minum susu.'",
+      "tokens": [
+        "のみます",
+        "ぎゅうにゅうを",
+        "まいあさ"
+      ],
+      "correctOrder": [
+        "まいあさ",
+        "ぎゅうにゅうを",
+        "のみます"
+      ],
+      "pembahasan": "Waktu (まいあさ) + Objek (ぎゅうにゅうを) + Kata Kerja (のみます)."
+    },
+    {
+      "id": "b6-q54",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Kadang-kadang saya mendengarkan musik di kamar.'",
+      "tokens": [
+        "ききます",
+        "おんがくを",
+        "へやで",
+        "ときどき"
+      ],
+      "correctOrder": [
+        "ときどき",
+        "へやで",
+        "おんがくを",
+        "ききます"
+      ],
+      "pembahasan": "ときどき + Lokasi (へやで) + Objek (おんがくを) + ききます."
+    },
+    {
+      "id": "b6-q55",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Kemarin saya mengerjakan PR di rumah.'",
+      "tokens": [
+        "しました",
+        "しゅくだいを",
+        "うちで",
+        "きのう"
+      ],
+      "correctOrder": [
+        "きのう",
+        "うちで",
+        "しゅくだいを",
+        "しました"
+      ],
+      "pembahasan": "きのう + うちで + しゅくだいを + しました."
+    },
+    {
+      "id": "b6-q56",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya membeli sayuran dan buah di supermarket.'",
+      "tokens": [
+        "かいました",
+        "くだものを",
+        "やさいと",
+        "スーパーで"
+      ],
+      "correctOrder": [
+        "スーパーで",
+        "やさいと",
+        "くだものを",
+        "かいました"
+      ],
+      "pembahasan": "スーパーで + やさいと くだものを + かいました."
+    },
+    {
+      "id": "b6-q57",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Maukah bermain tenis bersama besok?'",
+      "tokens": [
+        "しませんか",
+        "テニスを",
+        "いっしょに",
+        "あした"
+      ],
+      "correctOrder": [
+        "あした",
+        "いっしょに",
+        "テニスを",
+        "しませんか"
+      ],
+      "pembahasan": "あした + いっしょに + テニスを + しませんか."
+    },
+    {
+      "id": "b6-q58",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya selalu membaca koran di pagi hari.'",
+      "tokens": [
+        "よみます",
+        "しんぶんを",
+        "あさ",
+        "いつも"
+      ],
+      "correctOrder": [
+        "あさ",
+        "いつも",
+        "しんぶんを",
+        "よみます"
+      ],
+      "pembahasan": "あさ + いつも + しんぶんを + よみます."
+    },
+    {
+      "id": "b6-q59",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Ayo minum teh di restoran ini.'",
+      "tokens": [
+        "のみましょう",
+        "おちゃを",
+        "このレストランで"
+      ],
+      "correctOrder": [
+        "このレストランで",
+        "おちゃを",
+        "のみましょう"
+      ],
+      "pembahasan": "Lokasi (このレストランで) + Objek (おちゃを) + のみましょう."
+    },
+    {
+      "id": "b6-q60",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya menulis surat di kamar.'",
+      "tokens": [
+        "かきます",
+        "てがみを",
+        "へやで"
+      ],
+      "correctOrder": [
+        "へやで",
+        "てがみを",
+        "かきます"
+      ],
+      "pembahasan": "へやで + てがみを + かきます."
+    }
+  ]
+}

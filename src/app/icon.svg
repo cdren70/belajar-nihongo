@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="16" fill="#1e3d62"/>
+  <text
+    x="31"
+    y="45"
+    text-anchor="middle"
+    font-family="'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic UI', sans-serif"
+    font-size="34"
+    font-weight="700"
+    fill="#faf9f6"
+  >日</text>
+  <circle cx="51" cy="13" r="6" fill="#d9b88c"/>
+</svg>

@@ -1,0 +1,1817 @@
+{
+  "bab": 1,
+  "judul": "Perkenalan Diri",
+  "level": "N5",
+  "ringkasan": "Pelajari cara memperkenalkan nama, kebangsaan, profesi, dan usia secara sopan menggunakan pola dasar kalimat kata benda (～は～です).",
+  "kosakata": [
+    {
+      "id": "b1-v1",
+      "kana": "わたし",
+      "kanji": "私",
+      "romaji": "watashi",
+      "arti": "saya",
+      "jenis": "Pronomina",
+      "catatan": "Bentuk sopan standar yang aman digunakan dalam segala situasi.",
+      "pitch": 0
+    },
+    {
+      "id": "b1-v2",
+      "kana": "あなた",
+      "romaji": "anata",
+      "arti": "Anda",
+      "jenis": "Pronomina",
+      "catatan": "Jika sudah tahu nama lawan bicara, lebih sopan memanggil nama + さん.",
+      "pitch": 2
+    },
+    {
+      "id": "b1-v3",
+      "kana": "あのひと",
+      "kanji": "あの人",
+      "romaji": "ano hito",
+      "arti": "orang itu / dia",
+      "jenis": "Pronomina",
+      "catatan": "Bentuk lebih hormatnya adalah あのかた (ano kata).",
+      "pitch": 2
+    },
+    {
+      "id": "b1-v4",
+      "kana": "みなさん",
+      "kanji": "皆さん",
+      "romaji": "minasan",
+      "arti": "Anda sekalian / hadirin",
+      "jenis": "Pronomina",
+      "pitch": 2
+    },
+    {
+      "id": "b1-v5",
+      "kana": "～さん",
+      "romaji": "~san",
+      "arti": "Sdr. / Bapak / Ibu",
+      "jenis": "Akhiran",
+      "catatan": "Jangan pernah memakai さん untuk nama diri sendiri."
+    },
+    {
+      "id": "b1-v6",
+      "kana": "～じん",
+      "kanji": "～人",
+      "romaji": "~jin",
+      "arti": "orang (kebangsaan)",
+      "jenis": "Akhiran",
+      "catatan": "Contoh: インドネシア人 (orang Indonesia), 日本人 (orang Jepang)."
+    },
+    {
+      "id": "b1-v7",
+      "kana": "せんせい",
+      "kanji": "先生",
+      "romaji": "sensei",
+      "arti": "guru / pengajar / dokter",
+      "jenis": "Kata Benda",
+      "catatan": "Dipakai untuk menyebut guru orang lain; untuk profesi diri sendiri gunakan きょうし.",
+      "pitch": 3
+    },
+    {
+      "id": "b1-v8",
+      "kana": "きょうし",
+      "kanji": "教師",
+      "romaji": "kyoushi",
+      "arti": "guru / pengajar (profesi sendiri)",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b1-v9",
+      "kana": "がくせい",
+      "kanji": "学生",
+      "romaji": "gakusei",
+      "arti": "pelajar / mahasiswa",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b1-v10",
+      "kana": "かいしゃいん",
+      "kanji": "会社員",
+      "romaji": "kaishain",
+      "arti": "pegawai perusahaan",
+      "jenis": "Kata Benda",
+      "pitch": 3
+    },
+    {
+      "id": "b1-v11",
+      "kana": "ぎんこういん",
+      "kanji": "銀行員",
+      "romaji": "ginkouin",
+      "arti": "pegawai bank",
+      "jenis": "Kata Benda",
+      "pitch": 3
+    },
+    {
+      "id": "b1-v12",
+      "kana": "いしゃ",
+      "kanji": "医者",
+      "romaji": "isha",
+      "arti": "dokter",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b1-v13",
+      "kana": "エンジニア",
+      "romaji": "enjinia",
+      "arti": "insinyur / teknisi",
+      "jenis": "Kata Benda",
+      "pitch": 3
+    },
+    {
+      "id": "b1-v14",
+      "kana": "だいがく",
+      "kanji": "大学",
+      "romaji": "daigaku",
+      "arti": "universitas",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b1-v15",
+      "kana": "びょういん",
+      "kanji": "病院",
+      "romaji": "byouin",
+      "arti": "rumah sakit",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b1-v16",
+      "kana": "だれ",
+      "kanji": "誰",
+      "romaji": "dare",
+      "arti": "siapa",
+      "jenis": "Kata Tanya",
+      "catatan": "Bentuk lebih sopannya adalah どなた (donata).",
+      "pitch": 1
+    },
+    {
+      "id": "b1-v17",
+      "kana": "～さい",
+      "kanji": "～歳",
+      "romaji": "~sai",
+      "arti": "berumur ... tahun",
+      "jenis": "Akhiran",
+      "catatan": "Umur 20 tahun dibaca khusus: はたち (hatachi)."
+    },
+    {
+      "id": "b1-v18",
+      "kana": "なんさい",
+      "kanji": "何歳",
+      "romaji": "nansai",
+      "arti": "umur berapa",
+      "jenis": "Kata Tanya",
+      "catatan": "Bentuk sopan untuk bertanya usia: おいくつ (oikutsu).",
+      "pitch": 1
+    }
+  ],
+  "polaKalimat": [
+    {
+      "id": "b1-p1",
+      "pola": "N₁ は N₂ です",
+      "artiSingkat": "N₁ adalah N₂ (kalimat positif sopan)",
+      "penjelasan": "Partikel は (ditulis 'ha' tetapi dibaca 'wa') menandai topik pembicaraan. Kata です di akhir kalimat menegaskan pernyataan secara sopan.",
+      "catatan": "Di bahasa Jepang, predikat selalu berada di akhir kalimat.",
+      "contoh": [
+        {
+          "id": "b1-p1-c1",
+          "plainJp": "わたしはブディです。",
+          "romaji": "Watashi wa Budi desu.",
+          "arti": "Saya adalah Budi.",
+          "segments": [
+            {
+              "t": "私",
+              "f": "わたし",
+              "role": "noun",
+              "note": "Pronomina sopan 'saya'."
+            },
+            {
+              "t": "は",
+              "role": "particle",
+              "note": "Partikel topik kalimat, dibaca 'wa'."
+            },
+            {
+              "t": "ブディ"
+            },
+            {
+              "t": "です",
+              "role": "pattern",
+              "note": "Penutup kalimat positif sopan."
+            },
+            {
+              "t": "。"
+            }
+          ]
+        },
+        {
+          "id": "b1-p1-c2",
+          "plainJp": "わたしはインドネシアじんです。",
+          "romaji": "Watashi wa Indoneshia-jin desu.",
+          "arti": "Saya orang Indonesia.",
+          "segments": [
+            {
+              "t": "私",
+              "f": "わたし"
+            },
+            {
+              "t": "は",
+              "role": "particle",
+              "note": "Penanda topik: 'saya'."
+            },
+            {
+              "t": "インドネシア"
+            },
+            {
+              "t": "人",
+              "f": "じん",
+              "role": "noun",
+              "note": "Akhiran kebangsaan: 'orang ...'."
+            },
+            {
+              "t": "です",
+              "role": "pattern",
+              "note": "Kopula sopan."
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-p2",
+      "pola": "N₁ は N₂ じゃありません（ではありません）",
+      "artiSingkat": "N₁ bukan N₂ (kalimat negatif sopan)",
+      "penjelasan": "Gunakan じゃありません dalam percakapan sehari-hari dan ではありません untuk situasi resmi atau tulisan.",
+      "contoh": [
+        {
+          "id": "b1-p2-c1",
+          "plainJp": "リナさんはがくせいじゃありません。",
+          "romaji": "Rina-san wa gakusei ja arimasen.",
+          "arti": "Sdr. Rina bukan mahasiswa.",
+          "segments": [
+            {
+              "t": "リナさん"
+            },
+            {
+              "t": "は",
+              "role": "particle",
+              "note": "Menandai Rina sebagai topik kalimat."
+            },
+            {
+              "t": "学生",
+              "f": "がくせい"
+            },
+            {
+              "t": "じゃありません",
+              "role": "pattern",
+              "note": "Bentuk negatif sopan dari です ('bukan')."
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-p3",
+      "pola": "Kalimat + か",
+      "artiSingkat": "Kalimat tanya (Apakah ...?)",
+      "penjelasan": "Cukup tambahkan partikel か di akhir kalimat sopan tanpa perlu mengubah urutan kata. Ucapkan dengan intonasi naik di akhir.",
+      "catatan": "Dalam tulisan Jepang baku, tanda tanya (?) biasanya tidak wajib karena partikel か sudah berfungsi sebagai penanda pertanyaan.",
+      "contoh": [
+        {
+          "id": "b1-p3-c1",
+          "plainJp": "たなかさんはエンジニアですか。",
+          "romaji": "Tanaka-san wa enjinia desu ka.",
+          "arti": "Apakah Sdr. Tanaka seorang insinyur?",
+          "segments": [
+            {
+              "t": "田中",
+              "f": "たなか"
+            },
+            {
+              "t": "さん"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "エンジニア"
+            },
+            {
+              "t": "ですか",
+              "role": "pattern",
+              "note": "ですか mengubah pernyataan menjadi pertanyaan sopan."
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-p4",
+      "pola": "N も ／ N₁ の N₂",
+      "artiSingkat": "N juga / N₂ milik atau bagian dari N₁",
+      "penjelasan": "Partikel も menggantikan は ketika predikatnya sama dengan pernyataan sebelumnya ('juga'). Partikel の menghubungkan dua kata benda untuk menyatakan afiliasi, institusi, atau kepemilikan.",
+      "contoh": [
+        {
+          "id": "b1-p4-c1",
+          "plainJp": "アンディさんもかいしゃいんです。",
+          "romaji": "Andi-san mo kaishain desu.",
+          "arti": "Sdr. Andi juga pegawai perusahaan.",
+          "segments": [
+            {
+              "t": "アンディさん"
+            },
+            {
+              "t": "も",
+              "role": "particle",
+              "note": "Partikel 'juga', menggantikan posisi は."
+            },
+            {
+              "t": "会社員",
+              "f": "かいしゃいん"
+            },
+            {
+              "t": "です",
+              "role": "pattern"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        },
+        {
+          "id": "b1-p4-c2",
+          "plainJp": "わたしはジャカルタだいがくのがくせいです。",
+          "romaji": "Watashi wa Jakaruta daigaku no gakusei desu.",
+          "arti": "Saya mahasiswa Universitas Jakarta.",
+          "segments": [
+            {
+              "t": "私",
+              "f": "わたし"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "ジャカルタ"
+            },
+            {
+              "t": "大学",
+              "f": "だいがく"
+            },
+            {
+              "t": "の",
+              "role": "particle",
+              "note": "Menyatakan afiliasi institusi (mahasiswa dari ...)."
+            },
+            {
+              "t": "学生",
+              "f": "がくせい"
+            },
+            {
+              "t": "です",
+              "role": "pattern"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohKalimat": [
+    {
+      "id": "b1-e1",
+      "plainJp": "あなたはぎんこういんですか。はい、ぎんこういんです。",
+      "romaji": "Anata wa ginkouin desu ka. Hai, ginkouin desu.",
+      "arti": "Apakah Anda pegawai bank? Ya, saya pegawai bank.",
+      "segments": [
+        {
+          "t": "あなた"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "銀行員",
+          "f": "ぎんこういん"
+        },
+        {
+          "t": "ですか",
+          "role": "pattern"
+        },
+        {
+          "t": "。はい、"
+        },
+        {
+          "t": "銀行員",
+          "f": "ぎんこういん"
+        },
+        {
+          "t": "です",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b1-e2",
+      "plainJp": "サリさんはいしゃですか。いいえ、いしゃじゃありません。きょうしです。",
+      "romaji": "Sari-san wa isha desu ka. Iie, isha ja arimasen. Kyoushi desu.",
+      "arti": "Apakah Sdr. Sari dokter? Bukan, bukan dokter. Beliau seorang guru.",
+      "segments": [
+        {
+          "t": "サリさん"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "医者",
+          "f": "いしゃ"
+        },
+        {
+          "t": "ですか",
+          "role": "pattern"
+        },
+        {
+          "t": "。いいえ、"
+        },
+        {
+          "t": "医者",
+          "f": "いしゃ"
+        },
+        {
+          "t": "じゃありません",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "教師",
+          "f": "きょうし"
+        },
+        {
+          "t": "です",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b1-e3",
+      "plainJp": "あのかたはどなたですか。さとうせんせいです。",
+      "romaji": "Ano kata wa donata desu ka. Satou-sensei desu.",
+      "arti": "Siapakah beliau? Beliau adalah Guru Sato.",
+      "segments": [
+        {
+          "t": "あの"
+        },
+        {
+          "t": "方",
+          "f": "かた"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "どなた"
+        },
+        {
+          "t": "ですか",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "佐藤",
+          "f": "さとう"
+        },
+        {
+          "t": "先生",
+          "f": "せんせい"
+        },
+        {
+          "t": "です",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b1-e4",
+      "plainJp": "ブディさんはなんさいですか。にじゅうごさいです。",
+      "romaji": "Budi-san wa nansai desu ka. Nijuugo-sai desu.",
+      "arti": "Berapa umur Sdr. Budi? Umur 25 tahun.",
+      "segments": [
+        {
+          "t": "ブディさん"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "何歳",
+          "f": "なんさい"
+        },
+        {
+          "t": "ですか",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "25歳",
+          "f": "にじゅうごさい"
+        },
+        {
+          "t": "です",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b1-e5",
+      "plainJp": "さくらびょういんのいしゃです。",
+      "romaji": "Sakura byouin no isha desu.",
+      "arti": "(Beliau) adalah dokter dari Rumah Sakit Sakura.",
+      "segments": [
+        {
+          "t": "さくら"
+        },
+        {
+          "t": "病院",
+          "f": "びょういん"
+        },
+        {
+          "t": "の",
+          "role": "particle"
+        },
+        {
+          "t": "医者",
+          "f": "いしゃ"
+        },
+        {
+          "t": "です",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b1-e6",
+      "plainJp": "やまださんもにほんじんですか。はい、そうです。",
+      "romaji": "Yamada-san mo Nihon-jin desu ka. Hai, sou desu.",
+      "arti": "Apakah Sdr. Yamada juga orang Jepang? Ya, betul.",
+      "segments": [
+        {
+          "t": "山田",
+          "f": "やまだ"
+        },
+        {
+          "t": "さん"
+        },
+        {
+          "t": "も",
+          "role": "particle"
+        },
+        {
+          "t": "日本人",
+          "f": "にほんじん"
+        },
+        {
+          "t": "ですか",
+          "role": "pattern"
+        },
+        {
+          "t": "。はい、そう"
+        },
+        {
+          "t": "です",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    }
+  ],
+  "percakapan": {
+    "judul": "Hari Pertama di Divisi Baru",
+    "konteks": "Budi, insinyur asal Indonesia, berkenalan dengan Sato di kantor cabang Tokyo.",
+    "baris": [
+      {
+        "id": "b1-k1",
+        "speaker": "Sato",
+        "peran": "Ketua Tim",
+        "side": "left",
+        "plainJp": "おはようございます。みなさん、こちらはブディさんです。",
+        "romaji": "Ohayou gozaimasu. Minasan, kochira wa Budi-san desu.",
+        "arti": "Selamat pagi. Semuanya, ini adalah Sdr. Budi.",
+        "segments": [
+          {
+            "t": "おはようございます。"
+          },
+          {
+            "t": "皆",
+            "f": "みな"
+          },
+          {
+            "t": "さん、こちら"
+          },
+          {
+            "t": "は",
+            "role": "particle"
+          },
+          {
+            "t": "ブディさん"
+          },
+          {
+            "t": "です",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b1-k2",
+        "speaker": "Budi",
+        "peran": "Insinyur Baru",
+        "side": "right",
+        "plainJp": "はじめまして。ブディです。インドネシアからきました。",
+        "romaji": "Hajimemashite. Budi desu. Indoneshia kara kimashita.",
+        "arti": "Perkenalkan. Saya Budi. Saya datang dari Indonesia.",
+        "segments": [
+          {
+            "t": "はじめまして。ブディ"
+          },
+          {
+            "t": "です",
+            "role": "pattern"
+          },
+          {
+            "t": "。インドネシアから"
+          },
+          {
+            "t": "来",
+            "f": "き"
+          },
+          {
+            "t": "ました。"
+          }
+        ]
+      },
+      {
+        "id": "b1-k3",
+        "speaker": "Budi",
+        "peran": "Insinyur Baru",
+        "side": "right",
+        "plainJp": "どうぞよろしくおねがいします。",
+        "romaji": "Douzo yoroshiku onegaishimasu.",
+        "arti": "Mohon bimbingan dan kerja samanya.",
+        "segments": [
+          {
+            "t": "どうぞよろしくお"
+          },
+          {
+            "t": "願",
+            "f": "ねが"
+          },
+          {
+            "t": "いします。"
+          }
+        ]
+      },
+      {
+        "id": "b1-k4",
+        "speaker": "Sato",
+        "peran": "Ketua Tim",
+        "side": "left",
+        "plainJp": "さとうです。どうぞよろしくおねがいします。",
+        "romaji": "Satou desu. Douzo yoroshiku onegaishimasu.",
+        "arti": "Saya Sato. Senang bekerja sama dengan Anda.",
+        "segments": [
+          {
+            "t": "佐藤",
+            "f": "さとう"
+          },
+          {
+            "t": "です",
+            "role": "pattern"
+          },
+          {
+            "t": "。どうぞよろしくお"
+          },
+          {
+            "t": "願",
+            "f": "ねが"
+          },
+          {
+            "t": "いします。"
+          }
+        ]
+      },
+      {
+        "id": "b1-k5",
+        "speaker": "Sato",
+        "peran": "Ketua Tim",
+        "side": "left",
+        "plainJp": "ブディさんもエンジニアですか。",
+        "romaji": "Budi-san mo enjinia desu ka.",
+        "arti": "Apakah Sdr. Budi juga seorang insinyur?",
+        "segments": [
+          {
+            "t": "ブディさん"
+          },
+          {
+            "t": "も",
+            "role": "particle"
+          },
+          {
+            "t": "エンジニア"
+          },
+          {
+            "t": "ですか",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b1-k6",
+        "speaker": "Budi",
+        "peran": "Insinyur Baru",
+        "side": "right",
+        "plainJp": "はい、ソフトウェアのエンジニアです。",
+        "romaji": "Hai, sofutowea no enjinia desu.",
+        "arti": "Ya, saya insinyur perangkat lunak.",
+        "segments": [
+          {
+            "t": "はい、ソフトウェア"
+          },
+          {
+            "t": "の",
+            "role": "particle"
+          },
+          {
+            "t": "エンジニア"
+          },
+          {
+            "t": "です",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      }
+    ]
+  },
+  "kanji": [
+    {
+      "karakter": "私",
+      "arti": "saya / pribadi",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "わたし",
+        "わたくし"
+      ],
+      "goresan": 7,
+      "tips": "Bagian kiri berarti padi (禾) dan kanan berarti milik sendiri (ム) — sesuatu yang bersifat pribadi.",
+      "contohKata": [
+        {
+          "kata": "私",
+          "baca": "わたし",
+          "arti": "saya"
+        },
+        {
+          "kata": "私立",
+          "baca": "しりつ",
+          "arti": "swasta"
+        }
+      ]
+    },
+    {
+      "karakter": "人",
+      "arti": "orang / manusia",
+      "onyomi": [
+        "ジン",
+        "ニン"
+      ],
+      "kunyomi": [
+        "ひと"
+      ],
+      "goresan": 2,
+      "tips": "Bentuknya menyerupai dua kaki orang yang sedang berjalan.",
+      "contohKata": [
+        {
+          "kata": "日本人",
+          "baca": "にほんじん",
+          "arti": "orang Jepang"
+        },
+        {
+          "kata": "あの人",
+          "baca": "あのひと",
+          "arti": "orang itu"
+        }
+      ]
+    },
+    {
+      "karakter": "日",
+      "arti": "hari / matahari",
+      "onyomi": [
+        "ニチ",
+        "ジツ"
+      ],
+      "kunyomi": [
+        "ひ",
+        "か"
+      ],
+      "goresan": 4,
+      "tips": "Berasal dari gambar bulatan matahari dengan satu titik di tengah.",
+      "contohKata": [
+        {
+          "kata": "日本",
+          "baca": "にほん",
+          "arti": "Jepang"
+        },
+        {
+          "kata": "毎日",
+          "baca": "まいにち",
+          "arti": "setiap hari"
+        }
+      ]
+    },
+    {
+      "karakter": "本",
+      "arti": "buku / asal / akar",
+      "onyomi": [
+        "ホン"
+      ],
+      "kunyomi": [
+        "もと"
+      ],
+      "goresan": 5,
+      "tips": "Kanji pohon (木) diberi satu garis di bawah untuk menandai bagian akar/asal.",
+      "contohKata": [
+        {
+          "kata": "日本",
+          "baca": "にほん",
+          "arti": "Jepang (asal matahari)"
+        },
+        {
+          "kata": "本",
+          "baca": "ほん",
+          "arti": "buku"
+        }
+      ]
+    },
+    {
+      "karakter": "学",
+      "arti": "belajar / ilmu",
+      "onyomi": [
+        "ガク"
+      ],
+      "kunyomi": [
+        "まな（ぶ）"
+      ],
+      "goresan": 8,
+      "tips": "Anak (子) di bawah atap sekolah (冖) dengan tiga percikan cahaya ilmu di atasnya.",
+      "contohKata": [
+        {
+          "kata": "学生",
+          "baca": "がくせい",
+          "arti": "pelajar / mahasiswa"
+        },
+        {
+          "kata": "大学",
+          "baca": "だいがく",
+          "arti": "universitas"
+        }
+      ]
+    }
+  ],
+  "kuis": [
+    {
+      "id": "b1-q1",
+      "type": "multiple_choice",
+      "prompt": "Partikel yang tepat untuk melengkapi kalimat 'Saya adalah pegawai bank' adalah...",
+      "promptJp": "わたし（　）ぎんこういんです。",
+      "options": [
+        "は",
+        "の",
+        "か",
+        "を"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Partikel は (dibaca 'wa') menandai topik kalimat dalam pola N₁ は N₂ です."
+    },
+    {
+      "id": "b1-q2",
+      "type": "multiple_choice",
+      "prompt": "Manakah bentuk negatif sopan yang benar untuk 'Sdr. Andi bukan dokter'?",
+      "promptJp": "アンディさんはいしゃ（　）。",
+      "options": [
+        "です",
+        "じゃありません",
+        "ですか",
+        "もです"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Bentuk negatif sopan dari です adalah じゃありません (atau ではありません)."
+    },
+    {
+      "id": "b1-q3",
+      "type": "multiple_choice",
+      "prompt": "Budi adalah mahasiswa. Rina JUGA mahasiswa. Partikel apa yang tepat?",
+      "promptJp": "リナさん（　）がくせいです。",
+      "options": [
+        "は",
+        "の",
+        "も",
+        "か"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Partikel も berarti 'juga' dan menggantikan posisi partikel は."
+    },
+    {
+      "id": "b1-q4",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca usia 20 tahun yang khusus dalam bahasa Jepang adalah...",
+      "options": [
+        "にじゅうさい",
+        "はたち",
+        "ふたつ",
+        "はつか"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Usia 20 tahun dibaca khusus はたち (hatachi), sedangkan はつか adalah tanggal 20."
+    },
+    {
+      "id": "b1-q5",
+      "type": "multiple_choice",
+      "prompt": "Partikel apa yang tepat untuk menghubungkan universitas dan mahasiswa ('mahasiswa Universitas Jakarta')?",
+      "promptJp": "ジャカルタだいがく（　）がくせいです。",
+      "options": [
+        "は",
+        "も",
+        "の",
+        "か"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Partikel の menghubungkan dua kata benda untuk menyatakan afiliasi atau institusi."
+    },
+    {
+      "id": "b1-q6",
+      "type": "multiple_choice",
+      "prompt": "Bentuk kata tanya 'siapa' yang lebih sopan dari だれ adalah...",
+      "options": [
+        "おいくつ",
+        "どなた",
+        "どちら",
+        "なんさい"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "どなた adalah bentuk sopan dari だれ ('siapa')."
+    },
+    {
+      "id": "b1-q7",
+      "type": "multiple_choice",
+      "prompt": "Bentuk pertanyaan usia yang paling sopan untuk orang yang lebih tua adalah...",
+      "options": [
+        "なんさいですか",
+        "だれですか",
+        "おいくつですか",
+        "どこですか"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "おいくつですか adalah bentuk halus dan sopan dari なんさいですか."
+    },
+    {
+      "id": "b1-q8",
+      "type": "multiple_choice",
+      "prompt": "Untuk menyebut profesi 'guru' milik diri sendiri, kata yang tepat adalah...",
+      "options": [
+        "せんせい",
+        "きょうし",
+        "がくせい",
+        "いしゃ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "きょうし dipakai untuk menyebut profesi guru diri sendiri; せんせい dipakai untuk menghormati guru orang lain."
+    },
+    {
+      "id": "b1-q9",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata かいしゃいん (会社員)?",
+      "promptJp": "かいしゃいん",
+      "options": [
+        "Pegawai bank",
+        "Pegawai perusahaan",
+        "Insinyur",
+        "Mahasiswa"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "会社員 (かいしゃいん) berarti pegawai perusahaan."
+    },
+    {
+      "id": "b1-q10",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata びょういん (病院)?",
+      "promptJp": "びょういん",
+      "options": [
+        "Universitas",
+        "Perusahaan",
+        "Rumah sakit",
+        "Bank"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "病院 (びょういん) berarti rumah sakit."
+    },
+    {
+      "id": "b1-q11",
+      "type": "multiple_choice",
+      "prompt": "Akhiran untuk menyatakan kebangsaan (mis. 'orang Indonesia') adalah...",
+      "options": [
+        "～さん",
+        "～さい",
+        "～じん",
+        "～くん"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "～人 (～じん) diletakkan setelah nama negara untuk menyatakan kebangsaan."
+    },
+    {
+      "id": "b1-q12",
+      "type": "multiple_choice",
+      "prompt": "Manakah aturan pemakaian akhiran ～さん yang BENAR?",
+      "options": [
+        "Dipakai di belakang nama diri sendiri saat perkenalan",
+        "Dipakai di belakang nama orang lain sebagai tanda hormat",
+        "Dipakai di belakang nama negara",
+        "Dipakai di belakang angka umur"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "～さん hanya dipakai untuk menghormati nama orang lain, tidak pernah untuk nama diri sendiri."
+    },
+    {
+      "id": "b1-q13",
+      "type": "multiple_choice",
+      "prompt": "Ungkapan yang diucapkan pertama kali saat berkenalan dengan seseorang adalah...",
+      "options": [
+        "さようなら",
+        "はじめまして",
+        "すみません",
+        "おやすみなさい"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "はじめまして berarti 'Perkenalkan' / 'Senang pertama kali bertemu'."
+    },
+    {
+      "id": "b1-q14",
+      "type": "multiple_choice",
+      "prompt": "Partikel di akhir kalimat sopan yang berfungsi mengubah pernyataan menjadi pertanyaan adalah...",
+      "options": [
+        "は",
+        "も",
+        "の",
+        "か"
+      ],
+      "correctIndex": 3,
+      "pembahasan": "Menambahkan か di akhir kalimat (mis. ～ですか) menjadikannya kalimat tanya."
+    },
+    {
+      "id": "b1-q15",
+      "type": "multiple_choice",
+      "prompt": "Bentuk lebih hormat dari あのひと (orang itu) adalah...",
+      "options": [
+        "あのかた",
+        "みなさん",
+        "わたし",
+        "あなた"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "あの方 (あのかた) adalah bentuk sopan/hormat dari あの人 (あのひと)."
+    },
+    {
+      "id": "b1-q16",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana cara membaca Kanji 学生?",
+      "options": [
+        "せんせい",
+        "だいがく",
+        "がくせい",
+        "かいしゃ"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "学生 dibaca がくせい (gakusei), artinya pelajar atau mahasiswa."
+    },
+    {
+      "id": "b1-q17",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana cara membaca Kanji 日本人?",
+      "options": [
+        "にほんほん",
+        "にほんじん",
+        "にちひと",
+        "ひほんじん"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "日本人 dibaca にほんじん (Nihonjin), artinya orang Jepang."
+    },
+    {
+      "id": "b1-q18",
+      "type": "multiple_choice",
+      "prompt": "Apa arti Kanji 私?",
+      "options": [
+        "Guru",
+        "Saya",
+        "Orang",
+        "Universitas"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "私 (わたし) berarti 'saya'."
+    },
+    {
+      "id": "b1-q19",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana cara membaca Kanji 大学?",
+      "options": [
+        "だいがく",
+        "たいがく",
+        "おおがく",
+        "がくせい"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "大学 dibaca だいがく (daigaku), artinya universitas."
+    },
+    {
+      "id": "b1-q20",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi percakapan: A: 'たなかさんはいしゃですか。' B: 'いいえ、（　）。エンジニアです。'",
+      "options": [
+        "いしゃです",
+        "いしゃじゃありません",
+        "エンジニアじゃありません",
+        "いしゃですか"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Karena jawabannya いいえ (bukan) dan profesinya insinyur, maka 'bukan dokter' = いしゃじゃありません."
+    },
+    {
+      "id": "b1-q21",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata みなさん (皆さん)?",
+      "promptJp": "みなさん",
+      "options": [
+        "Orang itu",
+        "Anda sekalian / semuanya",
+        "Keluarga saya",
+        "Guru saya"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "皆さん (みなさん) digunakan untuk menyapa hadirin / Anda sekalian secara sopan."
+    },
+    {
+      "id": "b1-q22",
+      "type": "multiple_choice",
+      "prompt": "Kalimat 'わたしはインドネシアじんです。' berarti...",
+      "promptJp": "わたしはインドネシアじんです。",
+      "options": [
+        "Saya tinggal di Indonesia.",
+        "Saya bukan orang Indonesia.",
+        "Saya orang Indonesia.",
+        "Apakah Anda orang Indonesia?"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "インドネシアじん = orang Indonesia, sehingga kalimatnya berarti 'Saya orang Indonesia.'"
+    },
+    {
+      "id": "b1-q23",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi kalimat: 'Saya adalah mahasiswa Universitas Tokyo.'",
+      "tokens": [
+        "です",
+        "がくせい",
+        "とうきょうだいがく",
+        "の",
+        "は",
+        "わたし"
+      ],
+      "correctOrder": [
+        "わたし",
+        "は",
+        "とうきょうだいがく",
+        "の",
+        "がくせい",
+        "です"
+      ],
+      "pembahasan": "Urutannya: [Topik: わたしは] + [Institusi の Profesi: とうきょうだいがくのがくせい] + [です]."
+    },
+    {
+      "id": "b1-q24",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi pertanyaan: 'Apakah Sdr. Sato orang Jepang?'",
+      "tokens": [
+        "ですか",
+        "にほんじん",
+        "さとうさん",
+        "は"
+      ],
+      "correctOrder": [
+        "さとうさん",
+        "は",
+        "にほんじん",
+        "ですか"
+      ],
+      "pembahasan": "Kalimat tanya sopan dibentuk dengan menambahkan か tepat di belakang です."
+    },
+    {
+      "id": "b1-q25",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi kalimat: 'Sdr. Rina bukan mahasiswa.'",
+      "tokens": [
+        "じゃありません",
+        "がくせい",
+        "は",
+        "リナさん"
+      ],
+      "correctOrder": [
+        "リナさん",
+        "は",
+        "がくせい",
+        "じゃありません"
+      ],
+      "pembahasan": "Pola negatif kata benda: [N₁ は] + [N₂] + [じゃありません]."
+    },
+    {
+      "id": "b1-q26",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi kalimat: 'Sdr. Andi juga pegawai perusahaan.'",
+      "tokens": [
+        "です",
+        "かいしゃいん",
+        "も",
+        "アンディさん"
+      ],
+      "correctOrder": [
+        "アンディさん",
+        "も",
+        "かいしゃいん",
+        "です"
+      ],
+      "pembahasan": "Partikel も ('juga') menggantikan は tepat setelah topik アンディさん."
+    },
+    {
+      "id": "b1-q27",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi pertanyaan: 'Berapakah umur Sdr. Budi?'",
+      "tokens": [
+        "ですか",
+        "なんさい",
+        "は",
+        "ブディさん"
+      ],
+      "correctOrder": [
+        "ブディさん",
+        "は",
+        "なんさい",
+        "ですか"
+      ],
+      "pembahasan": "Untuk menanyakan umur: [Nama は] + [なんさい] + [ですか]."
+    },
+    {
+      "id": "b1-q28",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi pertanyaan sopan: 'Siapakah beliau?'",
+      "tokens": [
+        "ですか",
+        "どなた",
+        "は",
+        "あのかた"
+      ],
+      "correctOrder": [
+        "あのかた",
+        "は",
+        "どなた",
+        "ですか"
+      ],
+      "pembahasan": "あのかた ('beliau') berpasangan sopan dengan どなた ('siapa')."
+    },
+    {
+      "id": "b1-q29",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi kalimat: '(Beliau) adalah dokter Rumah Sakit Sakura.'",
+      "tokens": [
+        "です",
+        "いしゃ",
+        "の",
+        "さくらびょういん"
+      ],
+      "correctOrder": [
+        "さくらびょういん",
+        "の",
+        "いしゃ",
+        "です"
+      ],
+      "pembahasan": "Institusi diletakkan sebelum の, diikuti profesi: さくらびょういんのいしゃです."
+    },
+    {
+      "id": "b1-q30",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi kalimat: 'Saya adalah insinyur perangkat lunak.'",
+      "tokens": [
+        "です",
+        "エンジニア",
+        "の",
+        "ソフトウェア",
+        "は",
+        "わたし"
+      ],
+      "correctOrder": [
+        "わたし",
+        "は",
+        "ソフトウェア",
+        "の",
+        "エンジニア",
+        "です"
+      ],
+      "pembahasan": "Topik わたしは diikuti keterangan bidang ソフトウェアのエンジニア dan ditutup です."
+    },
+    {
+      "id": "b1-q31",
+      "type": "multiple_choice",
+      "prompt": "Dialog singkat — A:「はじめまして。ブディです。」 Jawaban paling tepat dari B adalah…",
+      "options": [
+        "どうぞ よろしく おねがいします。",
+        "さようなら。",
+        "ありがとうございます。",
+        "すみません、わかりません。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Setelah memperkenalkan diri dengan はじめまして, ungkapan penutup standar adalah どうぞよろしくおねがいします."
+    },
+    {
+      "id": "b1-q32",
+      "type": "multiple_choice",
+      "prompt": "Cara sopan menanyakan nama lawan bicara ('Siapakah nama Anda?') adalah…",
+      "options": [
+        "おなまえは？",
+        "だれですか。",
+        "なんさいですか。",
+        "どなたですか。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "おなまえは？ (atau おなまえは なんですか) adalah cara paling umum dan sopan menanyakan nama."
+    },
+    {
+      "id": "b1-q33",
+      "type": "multiple_choice",
+      "prompt": "Bentuk yang lebih sopan dari だれ (siapa) adalah…",
+      "options": [
+        "どちら",
+        "どなた",
+        "なに",
+        "どこ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "どなた adalah bentuk sopan dari だれ (mis. あのかたは どなたですか)."
+    },
+    {
+      "id": "b1-q34",
+      "type": "multiple_choice",
+      "prompt": "Bentuk yang lebih sopan dari あのひと (orang itu) adalah…",
+      "options": [
+        "あのかた",
+        "あのひとさん",
+        "あそこ",
+        "あれ"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "あのかた (beliau / orang tersebut) adalah bentuk sopan dari あのひと."
+    },
+    {
+      "id": "b1-q35",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca usia '20 tahun' yang benar dan khusus dalam bahasa Jepang adalah…",
+      "options": [
+        "にじゅっさい",
+        "はたち",
+        "にじゅうさい",
+        "ふたつ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Usia 20 tahun memiliki bacaan khusus yaitu はたち (二十歳)."
+    },
+    {
+      "id": "b1-q36",
+      "type": "multiple_choice",
+      "prompt": "Bacaan yang benar untuk usia '8 tahun' (8歳) adalah…",
+      "options": [
+        "はちさい",
+        "はっさい",
+        "やっさい",
+        "はっつ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Angka 8 + 歳 mengalami bunyi ganda (sokuon) menjadi はっさい."
+    },
+    {
+      "id": "b1-q37",
+      "type": "multiple_choice",
+      "prompt": "Bacaan yang benar untuk usia '10 tahun' (10歳) adalah…",
+      "options": [
+        "じゅうさい",
+        "じゅっさい",
+        "とおさい",
+        "じゅうっさい"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "10歳 dibaca じゅっさい (atau じっさい)."
+    },
+    {
+      "id": "b1-q38",
+      "type": "multiple_choice",
+      "prompt": "Bacaan yang benar untuk usia '1 tahun' (1歳) adalah…",
+      "options": [
+        "いちさい",
+        "いっさい",
+        "ひとつ",
+        "いっかい"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "1歳 mengalami perubahan bunyi menjadi いっさい."
+    },
+    {
+      "id": "b1-q39",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang SALAH secara etika bahasa Jepang?",
+      "options": [
+        "わたしは かいしゃいんです。",
+        "わたしは ブディさんです。",
+        "たなかさんは ぎんこういんです。",
+        "ミラーさんは アメリカじんです。"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Akhiran ～さん TIDAK pernah dipakai untuk nama diri sendiri (gunakan わたしは ブディです)."
+    },
+    {
+      "id": "b1-q40",
+      "type": "multiple_choice",
+      "prompt": "Pilih kalimat yang BENAR untuk 'Sdr. Sato juga pegawai bank':",
+      "options": [
+        "さとうさんは も ぎんこういんです。",
+        "さとうさんも ぎんこういんです。",
+        "さとうさんを ぎんこういんです。",
+        "さとうさんの ぎんこういんです。"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Partikel も ('juga') menggantikan は, bukan digabung bersama は."
+    },
+    {
+      "id": "b1-q41",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「サントスさんは せんせいですか。」 B:「いいえ、（　）。」",
+      "options": [
+        "せんせいです",
+        "せんせいじゃありません",
+        "せんせいもです",
+        "せんせいかです"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Jawaban negatif setelah いいえ ditutup dengan じゃありません."
+    },
+    {
+      "id": "b1-q42",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata けんきゅうしゃ（研究者）?",
+      "options": [
+        "dokter",
+        "peneliti",
+        "insinyur",
+        "pegawai bank"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "けんきゅうしゃ（研究者）berarti peneliti."
+    },
+    {
+      "id": "b1-q43",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata びょういん（病院）?",
+      "options": [
+        "universitas",
+        "perusahaan",
+        "rumah sakit",
+        "bank"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "びょういん（病院）berarti rumah sakit."
+    },
+    {
+      "id": "b1-q44",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata だいがく（大学）?",
+      "options": [
+        "sekolah dasar",
+        "universitas",
+        "perusahaan",
+        "kantor"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "だいがく（大学）berarti universitas / perguruan tinggi."
+    },
+    {
+      "id": "b1-q45",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 先生?",
+      "options": [
+        "がくせい",
+        "せんせい",
+        "かいしゃいん",
+        "ぎんこういん"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "先生 dibaca せんせい (guru / dosen / pengajar)."
+    },
+    {
+      "id": "b1-q46",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 学生?",
+      "options": [
+        "せんせい",
+        "がくせい",
+        "だいがく",
+        "いしゃ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "学生 dibaca がくせい (pelajar / mahasiswa)."
+    },
+    {
+      "id": "b1-q47",
+      "type": "multiple_choice",
+      "prompt": "Akhiran ～じん（人）di belakang nama negara menyatakan…",
+      "options": [
+        "bahasa negara tersebut",
+        "kewarganegaraan / orang dari negara tersebut",
+        "ibu kota negara tersebut",
+        "makanan khas negara tersebut"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Nama Negara + じん berarti warga negara tersebut (contoh: インドネシアじん = orang Indonesia)."
+    },
+    {
+      "id": "b1-q48",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana mengatakan 'Saya pegawai perusahaan IMC'?",
+      "options": [
+        "わたしは IMCの しゃいんです。",
+        "わたしは IMCを しゃいんです。",
+        "わたしは IMCへ しゃいんです。",
+        "わたしは IMCに しゃいんです。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Nama perusahaan + の + しゃいん menyatakan afiliasi/tempat bekerja."
+    },
+    {
+      "id": "b1-q49",
+      "type": "multiple_choice",
+      "prompt": "Ragam sangat formal dari じゃありません yang sering dipakai di tulisan resmi adalah…",
+      "options": [
+        "ではありません",
+        "ではないでした",
+        "じゃです",
+        "ありませんか"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "ではありません adalah bentuk formal tertulis dari じゃありません."
+    },
+    {
+      "id": "b1-q50",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「しつれいですが、おなまえは？」 Kata しつれいですが berarti…",
+      "options": [
+        "Terima kasih banyak",
+        "Permisi / maaf lancang bertanya",
+        "Selamat pagi",
+        "Sampai jumpa lagi"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "しつれいですが adalah pembuka sopan sebelum menanyakan informasi pribadi seperti nama atau usia."
+    },
+    {
+      "id": "b1-q51",
+      "type": "multiple_choice",
+      "prompt": "Manakah profesi yang tepat untuk bekerja di びょういん (rumah sakit)?",
+      "options": [
+        "いしゃ（医者）",
+        "ぎんこういん（銀行員）",
+        "きょうし（教師）",
+        "だいがくせい（大学生）"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "いしゃ（医者）berarti dokter yang bekerja di rumah sakit."
+    },
+    {
+      "id": "b1-q52",
+      "type": "multiple_choice",
+      "prompt": "Saat menyebut profesi diri sendiri sebagai guru, kata yang lebih tepat dipakai dibanding せんせい adalah…",
+      "options": [
+        "きょうし（教師）",
+        "がくせい（学生）",
+        "あのかた",
+        "どなた"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "せんせい mengandung rasa hormat ke orang lain; untuk menyebut profesi diri sendiri digunakan きょうし."
+    },
+    {
+      "id": "b1-q53",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Sdr. Sato bukan dokter.'",
+      "tokens": [
+        "じゃありません",
+        "さとうさんは",
+        "いしゃ"
+      ],
+      "correctOrder": [
+        "さとうさんは",
+        "いしゃ",
+        "じゃありません"
+      ],
+      "pembahasan": "Topik (さとうさんは) + Kata Benda (いしゃ) + Negatif (じゃありません)."
+    },
+    {
+      "id": "b1-q54",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Apakah beliau Sdr. Yamada?'",
+      "tokens": [
+        "ですか",
+        "やまださん",
+        "あのかたは"
+      ],
+      "correctOrder": [
+        "あのかたは",
+        "やまださん",
+        "ですか"
+      ],
+      "pembahasan": "Topik sopan (あのかたは) + Nama (やまださん) + ですか."
+    },
+    {
+      "id": "b1-q55",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Rina juga mahasiswa.'",
+      "tokens": [
+        "です",
+        "がくせい",
+        "リナさんも"
+      ],
+      "correctOrder": [
+        "リナさんも",
+        "がくせい",
+        "です"
+      ],
+      "pembahasan": "Partikel も menggantikan は: リナさんも がくせい です."
+    },
+    {
+      "id": "b1-q56",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya adalah guru di sekolah Sakura.'",
+      "tokens": [
+        "きょうしです",
+        "さくらがっこうの",
+        "わたしは"
+      ],
+      "correctOrder": [
+        "わたしは",
+        "さくらがっこうの",
+        "きょうしです"
+      ],
+      "pembahasan": "Topik (わたしは) + Afiliasi の (さくらがっこうの) + Profesi (きょうしです)."
+    },
+    {
+      "id": "b1-q57",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Berapa usia Sdr. Budi?'",
+      "tokens": [
+        "ですか",
+        "なんさい",
+        "ブディさんは"
+      ],
+      "correctOrder": [
+        "ブディさんは",
+        "なんさい",
+        "ですか"
+      ],
+      "pembahasan": "Topik (ブディさんは) + なんさい + ですか."
+    },
+    {
+      "id": "b1-q58",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Permisi, siapakah beliau?'",
+      "tokens": [
+        "どなたですか",
+        "あのかたは",
+        "すみません、"
+      ],
+      "correctOrder": [
+        "すみません、",
+        "あのかたは",
+        "どなたですか"
+      ],
+      "pembahasan": "Pembuka sopan (すみません、) + あのかたは + どなたですか."
+    },
+    {
+      "id": "b1-q59",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya berusia 20 tahun.'",
+      "tokens": [
+        "です",
+        "はたち",
+        "わたしは"
+      ],
+      "correctOrder": [
+        "わたしは",
+        "はたち",
+        "です"
+      ],
+      "pembahasan": "Usia 20 tahun memakai bacaan khusus はたち + です."
+    },
+    {
+      "id": "b1-q60",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Sdr. Tanaka adalah pegawai bank.'",
+      "tokens": [
+        "です",
+        "ぎんこういん",
+        "たなかさんは"
+      ],
+      "correctOrder": [
+        "たなかさんは",
+        "ぎんこういん",
+        "です"
+      ],
+      "pembahasan": "Topik (たなかさんは) + Profesi (ぎんこういん) + です."
+    }
+  ],
+  "ringkasanCepat": [
+    {
+      "judul": "Kalimat Positif (は～です)",
+      "rumus": "N₁ は N₂ です",
+      "tips": "Partikel は ditulis 'ha' tapi dibaca 'wa'. Dipakai menyatakan identitas, profesi, atau asal."
+    },
+    {
+      "judul": "Kalimat Negatif (じゃありません)",
+      "rumus": "N₁ は N₂ じゃありません",
+      "tips": "Bentuk negatif sopan ('bukan ...'). Ragam sangat formalnya では ありません."
+    },
+    {
+      "judul": "Kalimat Tanya (～ですか)",
+      "rumus": "N₁ は N₂ ですか",
+      "tips": "Cukup tambahkan か di akhir kalimat tanpa mengubah urutan kata."
+    },
+    {
+      "judul": "Partikel も & の",
+      "rumus": "N₁ も N₂ です  |  N₁ の N₂",
+      "tips": "も berarti 'juga' (menggantikan は). の menghubungkan dua kata benda (asal/kepemilikan)."
+    }
+  ]
+}

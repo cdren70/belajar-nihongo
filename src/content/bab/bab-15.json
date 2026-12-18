@@ -1,0 +1,1749 @@
+{
+  "bab": 15,
+  "judul": "Izin, Larangan, dan Keadaan",
+  "level": "N5",
+  "ringkasan": "Pelajari cara meminta dan memberi izin (～てもいいです), menyatakan larangan (～てはいけません), menggunakan ～ています untuk status/pekerjaan/tempat tinggal, serta pengecualian 知っています vs 知りません.",
+  "ringkasanCepat": [
+    {
+      "judul": "Meminta & Memberi Izin (～てもいいですか)",
+      "rumus": "Kata Kerja Bentuk て + もいいですか",
+      "tips": "Menjawab izin: ええ、いいですよ (Ya, boleh). Menolak halus: すみません、ちょっと…."
+    },
+    {
+      "judul": "Larangan Tegas (～てはいけません)",
+      "rumus": "Kata Kerja Bentuk て + はいけません",
+      "tips": "Artinya 'Tidak boleh ...'. Dipakai untuk aturan umum (museum, rumah sakit, kelas), bukan ke atasan."
+    },
+    {
+      "judul": "～ています untuk Status & Pekerjaan",
+      "rumus": "結婚しています (sudah menikah) | 住んでいます (tinggal) | 働いています (bekerja)",
+      "tips": "Selain 'sedang melakukan' (Bab 14), ～ています juga menyatakan keadaan tetap atau profesi/aktivitas rutin."
+    },
+    {
+      "judul": "Tahu vs Tidak Tahu (知っています / 知りません)",
+      "rumus": "Positif: しっています (tahu)  |  Negatif: しりません (tidak tahu)",
+      "tips": "Jebakan klasik JLPT N5! Negatif dari しっています adalah しりません, BUKAN しっていません!"
+    }
+  ],
+  "kosakata": [
+    {
+      "id": "b15-v1",
+      "kana": "おきます",
+      "kanji": "置きます",
+      "romaji": "okimasu",
+      "arti": "meletakkan / menaruh",
+      "jenis": "Kata Kerja (Gol. I)",
+      "catatan": "Bentuk て: おいて (bedakan dengan 起きます = bangun → おきて!).",
+      "pitch": 3
+    },
+    {
+      "id": "b15-v2",
+      "kana": "つくります",
+      "kanji": "作ります",
+      "romaji": "tsukurimasu",
+      "arti": "membuat / memproduksi",
+      "jenis": "Kata Kerja (Gol. I)",
+      "pitch": 4
+    },
+    {
+      "id": "b15-v3",
+      "kana": "うります",
+      "kanji": "売ります",
+      "romaji": "urimasu",
+      "arti": "menjual",
+      "jenis": "Kata Kerja (Gol. I)",
+      "pitch": 3
+    },
+    {
+      "id": "b15-v4",
+      "kana": "しります",
+      "kanji": "知ります",
+      "romaji": "shirimasu",
+      "arti": "mengetahui / mengenal",
+      "jenis": "Kata Kerja (Gol. I)",
+      "catatan": "Tahu = しっています; tidak tahu = しりません.",
+      "pitch": 3
+    },
+    {
+      "id": "b15-v5",
+      "kana": "すみます",
+      "kanji": "住みます",
+      "romaji": "sumimasu",
+      "arti": "tinggal / bermukim",
+      "jenis": "Kata Kerja (Gol. I)",
+      "catatan": "Tempat tinggal ditandai partikel に: とうきょうに すんでいます.",
+      "pitch": 3
+    },
+    {
+      "id": "b15-v6",
+      "kana": "けんきゅうします",
+      "kanji": "研究します",
+      "romaji": "kenkyuu shimasu",
+      "arti": "meneliti",
+      "jenis": "Kata Kerja (Gol. III)",
+      "pitch": 5
+    },
+    {
+      "id": "b15-v7",
+      "kana": "しりょう",
+      "kanji": "資料",
+      "romaji": "shiryou",
+      "arti": "bahan / data / materi referensi",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b15-v8",
+      "kana": "カタログ",
+      "romaji": "katarogu",
+      "arti": "katalog",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b15-v9",
+      "kana": "じこくひょう",
+      "kanji": "時刻表",
+      "romaji": "jikokuhyou",
+      "arti": "jadwal keberangkatan (kereta/bus)",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b15-v10",
+      "kana": "ふく",
+      "kanji": "服",
+      "romaji": "fuku",
+      "arti": "pakaian / baju",
+      "jenis": "Kata Benda",
+      "pitch": 2
+    },
+    {
+      "id": "b15-v11",
+      "kana": "せいひん",
+      "kanji": "製品",
+      "romaji": "seihin",
+      "arti": "produk (hasil pabrik)",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b15-v12",
+      "kana": "ソフト",
+      "romaji": "sofuto",
+      "arti": "perangkat lunak (software)",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b15-v13",
+      "kana": "せんもん",
+      "kanji": "専門",
+      "romaji": "senmon",
+      "arti": "jurusan / bidang keahlian",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b15-v14",
+      "kana": "はいしゃ",
+      "kanji": "歯医者",
+      "romaji": "haisha",
+      "arti": "dokter gigi",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b15-v15",
+      "kana": "どくしん",
+      "kanji": "独身",
+      "romaji": "dokushin",
+      "arti": "lajang / belum menikah",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b15-v16",
+      "kana": "おもいだします",
+      "kanji": "思い出します",
+      "romaji": "omoidashimasu",
+      "arti": "teringat kembali",
+      "jenis": "Kata Kerja (Gol. I)",
+      "pitch": 5
+    },
+    {
+      "id": "b15-v17",
+      "kana": "ごかぞく",
+      "kanji": "ご家族",
+      "romaji": "gokazoku",
+      "arti": "keluarga (orang lain, sopan)",
+      "jenis": "Kata Benda",
+      "pitch": 2
+    },
+    {
+      "id": "b15-v18",
+      "kana": "いらっしゃいます",
+      "romaji": "irasshaimasu",
+      "arti": "ada / berada (bentuk hormat dari います)",
+      "jenis": "Kata Kerja (Hormat)",
+      "pitch": 5
+    }
+  ],
+  "polaKalimat": [
+    {
+      "id": "b15-p1",
+      "pola": "Kata Kerja Bentuk て + もいいですか",
+      "artiSingkat": "Bolehkah saya ...? / Anda boleh ...",
+      "penjelasan": "Menambahkan もいいですか di belakang Bentuk て dipakai untuk meminta izin secara sopan. Untuk memberi izin, jawab 'ええ、いいですよ' atau 'はい、～てもいいです'.",
+      "catatan": "Jika Bentuk て berakhiran で (mis. 飲んで, 読んで), tetap berubah menjadi でもいいですか (飲んでもいいですか).",
+      "contoh": [
+        {
+          "id": "b15-p1-c1",
+          "plainJp": "ここでしゃしんをとってもいいですか。",
+          "romaji": "Koko de shashin o totte mo ii desu ka.",
+          "arti": "Bolehkah saya mengambil foto di sini?",
+          "segments": [
+            {
+              "t": "ここで"
+            },
+            {
+              "t": "写真",
+              "f": "しゃしん"
+            },
+            {
+              "t": "を",
+              "role": "particle"
+            },
+            {
+              "t": "撮",
+              "f": "と"
+            },
+            {
+              "t": "ってもいいですか",
+              "role": "pattern",
+              "note": "Bentuk て + もいいですか (meminta izin)."
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b15-p2",
+      "pola": "Kata Kerja Bentuk て + はいけません",
+      "artiSingkat": "Tidak boleh ... (larangan)",
+      "penjelasan": "Bentuk て diikuti はいけません (dibaca 'wa ikemasen') menyatakan larangan atau peraturan. Jika Bentuk て berakhiran で, menjadi ではいけません (mis. 入ってはいけません / 飲んではいけません).",
+      "catatan": "Untuk menolak permintaan izin dari atasan/tamu secara halus, gunakan 'すみません、ちょっと…' alih-alih ～てはいけません.",
+      "contoh": [
+        {
+          "id": "b15-p2-c1",
+          "plainJp": "ここでたばこをすってはいけません。",
+          "romaji": "Koko de tabako o sutte wa ikemasen.",
+          "arti": "Tidak boleh merokok di sini.",
+          "segments": [
+            {
+              "t": "ここでたばこ"
+            },
+            {
+              "t": "を",
+              "role": "particle"
+            },
+            {
+              "t": "吸",
+              "f": "す"
+            },
+            {
+              "t": "ってはいけません",
+              "role": "pattern",
+              "note": "Bentuk て + はいけません (larangan)."
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b15-p3",
+      "pola": "Kata Kerja Bentuk て + います (Keadaan, Status, & Pekerjaan)",
+      "artiSingkat": "Status yang masih berlanjut / pekerjaan / tempat tinggal",
+      "penjelasan": "Selain aksi yang sedang terjadi saat ini (Bab 14), pola ～ています juga menyatakan keadaan hasil aksi yang menetap (結婚しています = sudah menikah, 住んでいます = tinggal di, 持っています = punya) serta pekerjaan atau produk perusahaan.",
+      "catatan": "Tempat tinggal memakai partikel に: オオサカに 住んでいます (Tinggal di Osaka).",
+      "contoh": [
+        {
+          "id": "b15-p3-c1",
+          "plainJp": "わたしはきょうとにすんでいます。",
+          "romaji": "Watashi wa Kyouto ni sunde imasu.",
+          "arti": "Saya tinggal di Kyoto.",
+          "segments": [
+            {
+              "t": "私",
+              "f": "わたし"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "京都",
+              "f": "きょうと"
+            },
+            {
+              "t": "に",
+              "role": "particle",
+              "note": "Tempat tinggal dengan 住んでいます selalu memakai に."
+            },
+            {
+              "t": "住",
+              "f": "す"
+            },
+            {
+              "t": "んでいます",
+              "role": "pattern",
+              "note": "住みます (み→んで) + います = tinggal di."
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b15-p4",
+      "pola": "知っています（tahu） vs 知りません（tidak tahu）",
+      "artiSingkat": "Mengetahui / mengenal vs Tidak mengetahui",
+      "penjelasan": "Untuk menyatakan bahwa Anda tahu atau mengenal seseorang/sesuatu, gunakan bentuk keadaan しっています. Namun untuk bentuk negatif ('tidak tahu'), JANGAN memakai しっていません—wajib gunakan しりません!",
+      "catatan": "Contoh: しやくしょの でんわばんごうを しっていますか。→ いいえ、しりません.",
+      "contoh": [
+        {
+          "id": "b15-p4-c1",
+          "plainJp": "たなかさんのじゅうしょをしっていますか。いいえ、しりません。",
+          "romaji": "Tanaka-san no juusho o shitte imasu ka. Iie, shirimasen.",
+          "arti": "Apakah Anda tahu alamat Sdr. Tanaka? Tidak, saya tidak tahu.",
+          "segments": [
+            {
+              "t": "田中",
+              "f": "たなか"
+            },
+            {
+              "t": "さんの"
+            },
+            {
+              "t": "住所",
+              "f": "じゅうしょ"
+            },
+            {
+              "t": "を",
+              "role": "particle"
+            },
+            {
+              "t": "知",
+              "f": "し"
+            },
+            {
+              "t": "っていますか",
+              "role": "pattern"
+            },
+            {
+              "t": "。いいえ、"
+            },
+            {
+              "t": "知",
+              "f": "し"
+            },
+            {
+              "t": "りません",
+              "role": "pattern",
+              "note": "Negatif dari 知っています WAJIB 知りません!"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohKalimat": [
+    {
+      "id": "b15-e1",
+      "plainJp": "このカタログをもらってもいいですか。ええ、どうぞ。",
+      "romaji": "Kono katarogu o moratte mo ii desu ka. Ee, douzo.",
+      "arti": "Bolehkah saya mengambil katalog ini? Ya, silakan.",
+      "segments": [
+        {
+          "t": "このカタログ"
+        },
+        {
+          "t": "を",
+          "role": "particle"
+        },
+        {
+          "t": "もらってもいいですか",
+          "role": "pattern"
+        },
+        {
+          "t": "。ええ、どうぞ。"
+        }
+      ]
+    },
+    {
+      "id": "b15-e2",
+      "plainJp": "びじゅつかんでしゃしんをとってはいけません。",
+      "romaji": "Bijutsukan de shashin o totte wa ikemasen.",
+      "arti": "Di museum seni tidak boleh mengambil foto.",
+      "segments": [
+        {
+          "t": "美術館",
+          "f": "びじゅつかん"
+        },
+        {
+          "t": "で",
+          "role": "particle"
+        },
+        {
+          "t": "写真",
+          "f": "しゃしん"
+        },
+        {
+          "t": "を",
+          "role": "particle"
+        },
+        {
+          "t": "撮",
+          "f": "と"
+        },
+        {
+          "t": "ってはいけません",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b15-e3",
+      "plainJp": "あにはけっこんしています。おとうとはどくしんです。",
+      "romaji": "Ani wa kekkon shite imasu. Otouto wa dokushin desu.",
+      "arti": "Kakak laki-laki saya sudah menikah. Adik laki-laki saya masih lajang.",
+      "segments": [
+        {
+          "t": "兄",
+          "f": "あに"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "結婚",
+          "f": "けっこん"
+        },
+        {
+          "t": "しています",
+          "role": "pattern",
+          "note": "Status saat ini ('sudah menikah')."
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "弟",
+          "f": "おとうと"
+        },
+        {
+          "t": "は"
+        },
+        {
+          "t": "独身",
+          "f": "どくしん"
+        },
+        {
+          "t": "です。"
+        }
+      ]
+    },
+    {
+      "id": "b15-e4",
+      "plainJp": "わたしのだいがくでけいざいをけんきゅうしています。",
+      "romaji": "Watashi no daigaku de keizai o kenkyuu shite imasu.",
+      "arti": "Saya meneliti bidang ekonomi di universitas saya.",
+      "segments": [
+        {
+          "t": "私",
+          "f": "わたし"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "大学",
+          "f": "だいがく"
+        },
+        {
+          "t": "で",
+          "role": "particle"
+        },
+        {
+          "t": "経済",
+          "f": "けいざい"
+        },
+        {
+          "t": "を",
+          "role": "particle"
+        },
+        {
+          "t": "研究",
+          "f": "けんきゅう"
+        },
+        {
+          "t": "しています",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b15-e5",
+      "plainJp": "あのスーパーではいろいろなくだものをうっています。",
+      "romaji": "Ano suupaa de wa iroiro na kudamono o utte imasu.",
+      "arti": "Di supermarket itu dijual berbagai macam buah-buahan.",
+      "segments": [
+        {
+          "t": "あのスーパーではいろいろな"
+        },
+        {
+          "t": "果物",
+          "f": "くだもの"
+        },
+        {
+          "t": "を",
+          "role": "particle"
+        },
+        {
+          "t": "売",
+          "f": "う"
+        },
+        {
+          "t": "っています",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b15-e6",
+      "plainJp": "このかいしゃはコンピューターのソフトをつくっています。",
+      "romaji": "Kono kaisha wa konpyuutaa no sofuto o tsukutte imasu.",
+      "arti": "Perusahaan ini memproduksi perangkat lunak komputer.",
+      "segments": [
+        {
+          "t": "この"
+        },
+        {
+          "t": "会社",
+          "f": "かいしゃ"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "コンピューターのソフト"
+        },
+        {
+          "t": "を",
+          "role": "particle"
+        },
+        {
+          "t": "作",
+          "f": "つく"
+        },
+        {
+          "t": "っています",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    }
+  ],
+  "percakapan": {
+    "judul": "Bertanya Tentang Keluarga & Aturan di Museum",
+    "konteks": "Sari dan Sato berbincang sambil mengantre masuk ke pameran seni di akhir pekan.",
+    "baris": [
+      {
+        "id": "b15-k1",
+        "speaker": "Sari",
+        "peran": "Pengunjung",
+        "side": "left",
+        "plainJp": "さとうさん、このなかでしょくじをしてもいいですか。",
+        "romaji": "Satou-san, kono naka de shokuji o shite mo ii desu ka.",
+        "arti": "Sato, bolehkah kita makan di dalam ruangan ini?",
+        "segments": [
+          {
+            "t": "佐藤",
+            "f": "さとう"
+          },
+          {
+            "t": "さん、この"
+          },
+          {
+            "t": "中",
+            "f": "なか"
+          },
+          {
+            "t": "で"
+          },
+          {
+            "t": "食事",
+            "f": "しょくじ"
+          },
+          {
+            "t": "を"
+          },
+          {
+            "t": "してもいいですか",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b15-k2",
+        "speaker": "Sato",
+        "peran": "Senior",
+        "side": "right",
+        "plainJp": "いいえ、ここではたべてはいけません。いっかいのカフェでたべましょう。",
+        "romaji": "Iie, koko de wa tabete wa ikemasen. Ikkai no kafe de tabemashou.",
+        "arti": "Tidak, di sini tidak boleh makan. Ayo makan di kafe lantai satu saja.",
+        "segments": [
+          {
+            "t": "いいえ、ここでは"
+          },
+          {
+            "t": "食",
+            "f": "た"
+          },
+          {
+            "t": "べてはいけません",
+            "role": "pattern"
+          },
+          {
+            "t": "。一階のカフェで食べましょう。"
+          }
+        ]
+      },
+      {
+        "id": "b15-k3",
+        "speaker": "Sari",
+        "peran": "Pengunjung",
+        "side": "left",
+        "plainJp": "わかりました。あの、このパンフレットをもらってもいいですか。",
+        "romaji": "Wakarimashita. Ano, kono panfuretto o moratte mo ii desu ka.",
+        "arti": "Baik, saya mengerti. Anu, bolehkah saya mengambil brosur ini?",
+        "segments": [
+          {
+            "t": "わかりました。あの、このパンフレットを"
+          },
+          {
+            "t": "もらってもいいですか",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b15-k4",
+        "speaker": "Sato",
+        "peran": "Senior",
+        "side": "right",
+        "plainJp": "ええ、いいですよ。ところで、サリさんのごかぞくはどちらにいらっしゃいますか。",
+        "romaji": "Ee, ii desu yo. Tokorode, Sari-san no gokazoku wa dochira ni irasshaimasu ka.",
+        "arti": "Ya, boleh. Ngomong-ngomong, keluarga Sari tinggal di mana?",
+        "segments": [
+          {
+            "t": "ええ、いいですよ。ところで、サリさんの"
+          },
+          {
+            "t": "ご家族",
+            "f": "ごかぞく"
+          },
+          {
+            "t": "はどちらに"
+          },
+          {
+            "t": "いらっしゃいますか",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b15-k5",
+        "speaker": "Sari",
+        "peran": "Pengunjung",
+        "side": "left",
+        "plainJp": "りょうしんはバンドンにすんでいます。あねはびょういんではたらいています。",
+        "romaji": "Ryoushin wa Bandon ni sunde imasu. Ane wa byouin de hataraite imasu.",
+        "arti": "Orang tua saya tinggal di Bandung. Kakak perempuan saya bekerja di rumah sakit.",
+        "segments": [
+          {
+            "t": "両親",
+            "f": "りょうしん"
+          },
+          {
+            "t": "はバンドン"
+          },
+          {
+            "t": "に",
+            "role": "particle"
+          },
+          {
+            "t": "住",
+            "f": "す"
+          },
+          {
+            "t": "んでいます",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          },
+          {
+            "t": "姉",
+            "f": "あね"
+          },
+          {
+            "t": "は病院で"
+          },
+          {
+            "t": "働",
+            "f": "はたら"
+          },
+          {
+            "t": "いています",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b15-k6",
+        "speaker": "Sato",
+        "peran": "Senior",
+        "side": "right",
+        "plainJp": "そうですか。おねえさんはけっこんしていますか。いいえ、まだどくしんです。",
+        "romaji": "Sou desu ka. Oneesan wa kekkon shite imasu ka. Iie, mada dokushin desu.",
+        "arti": "Oh begitu. Apakah kakak perempuan Anda sudah menikah? Belum, masih lajang.",
+        "segments": [
+          {
+            "t": "そうですか。お姉さんは"
+          },
+          {
+            "t": "結婚",
+            "f": "けっこん"
+          },
+          {
+            "t": "していますか",
+            "role": "pattern"
+          },
+          {
+            "t": "。いいえ、まだ"
+          },
+          {
+            "t": "独身",
+            "f": "どくしん"
+          },
+          {
+            "t": "です。"
+          }
+        ]
+      }
+    ]
+  },
+  "kanji": [
+    {
+      "karakter": "知",
+      "arti": "mengetahui",
+      "onyomi": [
+        "チ"
+      ],
+      "kunyomi": [
+        "し(る)"
+      ],
+      "goresan": 8,
+      "tips": "Anak panah (矢) yang tepat sasaran keluar dari ucapan mulut (口) = pengetahuan.",
+      "contohKata": [
+        {
+          "kata": "知っています",
+          "baca": "しっています",
+          "arti": "tahu / mengenal"
+        },
+        {
+          "kata": "知識",
+          "baca": "ちしき",
+          "arti": "pengetahuan"
+        }
+      ]
+    },
+    {
+      "karakter": "住",
+      "arti": "tinggal / bermukim",
+      "onyomi": [
+        "ジュウ"
+      ],
+      "kunyomi": [
+        "す(む)"
+      ],
+      "goresan": 7,
+      "tips": "Orang (亻) yang menjadi tuan rumah (主) di tempat tinggalnya.",
+      "contohKata": [
+        {
+          "kata": "住んでいます",
+          "baca": "すんでいます",
+          "arti": "tinggal di"
+        },
+        {
+          "kata": "住所",
+          "baca": "じゅうしょ",
+          "arti": "alamat"
+        }
+      ]
+    },
+    {
+      "karakter": "作",
+      "arti": "membuat",
+      "onyomi": [
+        "サク",
+        "サ"
+      ],
+      "kunyomi": [
+        "つく(る)"
+      ],
+      "goresan": 7,
+      "tips": "Orang (亻) yang merakit potongan bahan menjadi karya baru.",
+      "contohKata": [
+        {
+          "kata": "作ります",
+          "baca": "つくります",
+          "arti": "membuat"
+        },
+        {
+          "kata": "作文",
+          "baca": "さくぶん",
+          "arti": "karangan / esai"
+        }
+      ]
+    },
+    {
+      "karakter": "売",
+      "arti": "menjual",
+      "onyomi": [
+        "バイ"
+      ],
+      "kunyomi": [
+        "う(る)"
+      ],
+      "goresan": 7,
+      "tips": "Pedagang (士) di atas meja dagangan (冖 + 儿) menawarkan barang.",
+      "contohKata": [
+        {
+          "kata": "売ります",
+          "baca": "うります",
+          "arti": "menjual"
+        },
+        {
+          "kata": "売り場",
+          "baca": "うりば",
+          "arti": "konter penjualan"
+        }
+      ]
+    },
+    {
+      "karakter": "置",
+      "arti": "meletakkan / menaruh",
+      "onyomi": [
+        "チ"
+      ],
+      "kunyomi": [
+        "お(く)"
+      ],
+      "goresan": 13,
+      "tips": "Meletakkan sesuatu dengan lurus dan rapi (直) di dalam rak/kotak (罒).",
+      "contohKata": [
+        {
+          "kata": "置きます",
+          "baca": "おきます",
+          "arti": "meletakkan"
+        },
+        {
+          "kata": "位置",
+          "baca": "いち",
+          "arti": "posisi / letak"
+        }
+      ]
+    }
+  ],
+  "kuis": [
+    {
+      "id": "b15-q1",
+      "type": "multiple_choice",
+      "prompt": "Pola yang benar untuk meminta izin ('Bolehkah saya mengambil foto?') adalah…",
+      "promptJp": "しゃしんを とって（　）。",
+      "options": [
+        "もいいですか",
+        "はいけません",
+        "ください",
+        "いますか"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Bentuk て + もいいですか dipakai untuk meminta izin secara sopan."
+    },
+    {
+      "id": "b15-q2",
+      "type": "multiple_choice",
+      "prompt": "Pola yang benar untuk larangan ('Tidak boleh masuk ke sini') adalah…",
+      "promptJp": "ここに はいって（　）。",
+      "options": [
+        "もいいです",
+        "はいけません",
+        "ください",
+        "います"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Bentuk て + はいけません berarti 'tidak boleh ...'."
+    },
+    {
+      "id": "b15-q3",
+      "type": "multiple_choice",
+      "prompt": "Jawaban negatif yang BENAR untuk 'たなかさんの でんわばんごうを しっていますか' adalah…",
+      "options": [
+        "いいえ、しっていません。",
+        "いいえ、しりません。",
+        "いいえ、しらないですでした。",
+        "いいえ、しってはいけません。"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Pengecualian wajib JLPT N5: negatif dari 知っています adalah 知りません (BUKAN 知っていません)!"
+    },
+    {
+      "id": "b15-q4",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat izin dengan kata kerja yang bentuk て-nya berakhiran で (のみます → のんで):",
+      "promptJp": "ここで みずを（　）いいですか。",
+      "options": [
+        "のんでも",
+        "のんても",
+        "のみても",
+        "のっても"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Karena のみます → のんで, bentuk izinnya adalah のんでもいいですか."
+    },
+    {
+      "id": "b15-q5",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi larangan dengan kata kerja よびます (memanggil → よんで):",
+      "promptJp": "おおきい こえで ひとを（　）いけません。",
+      "options": [
+        "よんでは",
+        "よんては",
+        "よびては",
+        "よっては"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "呼びます → 呼んで, sehingga bentuk larangannya 呼んではいけません."
+    },
+    {
+      "id": "b15-q6",
+      "type": "multiple_choice",
+      "prompt": "Partikel yang dipakai sebelum 住んでいます (tinggal di…) adalah…",
+      "promptJp": "わたしは おおさか（　）すんでいます。",
+      "options": [
+        "で",
+        "に",
+        "を",
+        "へ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Kata kerja 住みます / 住んでいます selalu menandai lokasi tempat tinggal dengan partikel に."
+    },
+    {
+      "id": "b15-q7",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て yang BENAR dari おきます（置きます = meletakkan, Gol. I）adalah…",
+      "options": [
+        "おきて",
+        "おいて",
+        "おって",
+        "おんで"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "置きます (meletakkan) adalah Golongan I (き→いて) → 置いて (おいて). Bedakan dengan 起きます (bangun, Gol. II) → 起きて!"
+    },
+    {
+      "id": "b15-q8",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て yang BENAR dari つくります（作ります = membuat）adalah…",
+      "options": [
+        "つくりて",
+        "つくって",
+        "つくんで",
+        "つくいて"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "作ります adalah Golongan I berakhiran り → 作って (つくって)."
+    },
+    {
+      "id": "b15-q9",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て yang BENAR dari うります（売ります = menjual）adalah…",
+      "options": [
+        "うりて",
+        "うって",
+        "うんで",
+        "ういて"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "売ります berakhiran り (Gol. I) → 売って (うって)."
+    },
+    {
+      "id": "b15-q10",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て yang BENAR dari すみます（住みます = tinggal）adalah…",
+      "options": [
+        "すみって",
+        "すんで",
+        "すみて",
+        "すいて"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "住みます berakhiran み (Gol. I) → 住んで (すんで)."
+    },
+    {
+      "id": "b15-q11",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て yang BENAR dari しります（知ります = tahu）adalah…",
+      "options": [
+        "しって",
+        "しりて",
+        "しんで",
+        "しいて"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "知ります adalah Golongan I berakhiran り → 知って (しって)."
+    },
+    {
+      "id": "b15-q12",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana mengatakan 'Saya punya mobil' menggunakan pola keadaan ～ています?",
+      "options": [
+        "わたしは くるまを もっています。",
+        "わたしは くるまを もちます。",
+        "わたしは くるまを もってはいけません。",
+        "わたしは くるまを もってください。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "持っています menyatakan status kepemilikan yang sedang berlangsung ('memiliki / membawa')."
+    },
+    {
+      "id": "b15-q13",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana mengatakan 'Kakak saya sudah menikah'?",
+      "options": [
+        "あには けっこんします。",
+        "あには けっこんしています。",
+        "あには けっこんしてもいいです。",
+        "あには けっこんしてはいけません。"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "結婚しています menyatakan status saat ini bahwa seseorang sudah menikah."
+    },
+    {
+      "id": "b15-q14",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda どくしん（独身）?",
+      "options": [
+        "sudah menikah",
+        "lajang / belum menikah",
+        "mahasiswa",
+        "dokter gigi"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "どくしん（独身）berarti lajang / belum menikah."
+    },
+    {
+      "id": "b15-q15",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda はいしゃ（歯医者）?",
+      "options": [
+        "dokter umum",
+        "dokter gigi",
+        "apoteker",
+        "perawat"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "歯 (gigi) + 医者 (dokter) = はいしゃ (dokter gigi)."
+    },
+    {
+      "id": "b15-q16",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda じこくひょう（時刻表）?",
+      "options": [
+        "katalog belanja",
+        "jadwal keberangkatan kereta/bus",
+        "buku panduan wisata",
+        "daftar harga"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "じこくひょう（時刻表）berarti tabel jadwal keberangkatan transportasi."
+    },
+    {
+      "id": "b15-q17",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda しりょう（資料）?",
+      "options": [
+        "bahan / dokumen referensi",
+        "perangkat lunak",
+        "pakaian",
+        "produk pabrik"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "しりょう（資料）berarti bahan/materi/dokumen data."
+    },
+    {
+      "id": "b15-q18",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda せいひん（製品）?",
+      "options": [
+        "jurusan kuliah",
+        "produk buatan pabrik",
+        "katalog",
+        "dokter"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "せいひん（製品）berarti produk hasil manufaktur/perusahaan."
+    },
+    {
+      "id": "b15-q19",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda せんもん（専門）?",
+      "options": [
+        "hobi",
+        "jurusan / bidang spesialisasi",
+        "pekerjaan sampingan",
+        "alamat"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "せんもん（専門）berarti bidang keahlian atau jurusan studi."
+    },
+    {
+      "id": "b15-q20",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata kerja おもいだします（思い出します）?",
+      "options": [
+        "melupakan",
+        "teringat kembali",
+        "meneliti",
+        "meletakkan"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "思い出します（おもいだします）berarti teringat kembali."
+    },
+    {
+      "id": "b15-q21",
+      "type": "multiple_choice",
+      "prompt": "Kata kerja hormat (sopan) untuk います saat menanyakan keberadaan keluarga orang lain adalah…",
+      "promptJp": "ごかぞくは どちらに（　）。",
+      "options": [
+        "いらっしゃいますか",
+        "ありますか",
+        "すんでいますか",
+        "しっていますか"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "いらっしゃいます adalah bentuk hormat dari います (berada)."
+    },
+    {
+      "id": "b15-q22",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「ここに かばんを おいてもいいですか。」 B memberi izin dengan ramah:",
+      "options": [
+        "ええ、いいですよ。",
+        "いいえ、おいてください。",
+        "はい、しりません。",
+        "いいえ、おいてもいいです。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "ええ、いいですよ ('Ya, silakan / boleh kok') adalah jawaban memberi izin yang ramah."
+    },
+    {
+      "id": "b15-q23",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「この じしょを かりてもいいですか。」 B menolak dengan halus (tidak kasar):",
+      "options": [
+        "すみません、いま つかっていますから、ちょっと…。",
+        "かりてはいけませんよ！",
+        "いいえ、しりません。",
+        "はい、かりてはいけません。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Menolak permintaan izin teman/atasan secara halus sebaiknya memberi alasan + ちょっと…."
+    },
+    {
+      "id": "b15-q24",
+      "type": "multiple_choice",
+      "prompt": "Apa perbedaan makna 置きます (おきます) vs 起きます (おきます)?",
+      "options": [
+        "置きます = meletakkan (Gol. I → おいて), 起きます = bangun tidur (Gol. II → おきて)",
+        "置きます = bangun tidur, 起きます = meletakkan",
+        "Keduanya memiliki bentuk て yang sama",
+        "Keduanya Golongan III"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Meskipun cara bacanya sama (おきます), 置きます = Gol. I (おいて) dan 起きます = Gol. II (おきて)."
+    },
+    {
+      "id": "b15-q25",
+      "type": "multiple_choice",
+      "prompt": "Partikel untuk tempat meletakkan benda dengan 置きます adalah…",
+      "promptJp": "つくえの うえ（　）ほんを おいてください。",
+      "options": [
+        "に",
+        "で",
+        "を",
+        "へ"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Titik tujuan tempat benda diletakkan memakai partikel に (つくえのうえに おきます)."
+    },
+    {
+      "id": "b15-q26",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kalimat 'ミラーさんは IMCで はたらいています'?",
+      "options": [
+        "Sdr. Miller sedang berlibur di IMC.",
+        "Sdr. Miller bekerja di perusahaan IMC.",
+        "Sdr. Miller tinggal di IMC.",
+        "Sdr. Miller tidak mengenal IMC."
+      ],
+      "correctIndex": 1,
+      "pembahasan": "～で はたらいています menyatakan pekerjaan atau tempat seseorang bekerja secara tetap."
+    },
+    {
+      "id": "b15-q27",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kalimat 'あのみせでは やすい ふくを うっています'?",
+      "options": [
+        "Di toko itu menjual pakaian murah.",
+        "Di toko itu tidak boleh membeli pakaian.",
+        "Saya membuat pakaian murah di toko itu.",
+        "Bolehkah melihat pakaian di toko itu?"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "うっています menyatakan barang apa yang secara rutin dijual di sebuah toko."
+    },
+    {
+      "id": "b15-q28",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang SALAH secara tata bahasa?",
+      "options": [
+        "ここに くるまを とめてはいけません。",
+        "このへやに はいってもいいですか。",
+        "いいえ、わたしは しっていません。",
+        "あねは ぎんこうで はたらいています。"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Bentuk negatif dari 知っています WAJIB 知りません, tidak boleh 知っていません."
+    },
+    {
+      "id": "b15-q29",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang BENAR untuk menanyakan pekerjaan seseorang secara sopan?",
+      "options": [
+        "おしごとは なんですか。",
+        "なにを しっていますか。",
+        "どこに おいてもいいですか。",
+        "なにを うってはいけませんか。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "おしごとは なんですか ('Apa pekerjaan Anda?') adalah cara sopan menanyakan profesi."
+    },
+    {
+      "id": "b15-q30",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana cara sopan bertanya 'Bolehkah saya melihat jadwal kereta ini?'",
+      "options": [
+        "この じこくひょうを みてもいいですか。",
+        "この じこくひょうを みてはいけません。",
+        "この じこくひょうを しっていますか。",
+        "この じこくひょうに すんでいますか。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "見ます → 見てもいいですか ('Bolehkah saya melihat?')."
+    },
+    {
+      "id": "b15-q31",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 住んでいます?",
+      "options": [
+        "しっています",
+        "すんでいます",
+        "つくっています",
+        "うっています"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "住んでいます dibaca すんでいます (tinggal di)."
+    },
+    {
+      "id": "b15-q32",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 知っています?",
+      "options": [
+        "すんでいます",
+        "しっています",
+        "おいています",
+        "もっています"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "知っています dibaca しっています (tahu / mengenal)."
+    },
+    {
+      "id": "b15-q33",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 作ります?",
+      "options": [
+        "うります",
+        "つくります",
+        "おきます",
+        "しります"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "作ります dibaca つくります (membuat / memproduksi)."
+    },
+    {
+      "id": "b15-q34",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 売ります?",
+      "options": [
+        "つくります",
+        "うります",
+        "すみます",
+        "おきます"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "売ります dibaca うります (menjual)."
+    },
+    {
+      "id": "b15-q35",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 置きます?",
+      "options": [
+        "おきます",
+        "きます",
+        "みます",
+        "いきます"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "置きます dibaca おきます (meletakkan)."
+    },
+    {
+      "id": "b15-q36",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Tidak boleh memarkir mobil di depan rumah sakit.'",
+      "promptJp": "びょういんの まえに くるまを（　）。",
+      "options": [
+        "とめてはいけません",
+        "とめてもいいです",
+        "とまってはいけません",
+        "とめますはいけません"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "止めます (memarkir, Gol. II) → 止めてはいけません."
+    },
+    {
+      "id": "b15-q37",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Bolehkah saya duduk di sini?'",
+      "promptJp": "ここに（　）いいですか。",
+      "options": [
+        "すわっても",
+        "すわりても",
+        "すわんでも",
+        "すわいても"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "座ります (り→って) + もいいですか = 座ってもいいですか."
+    },
+    {
+      "id": "b15-q38",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Bolehkah saya pulang sekarang?'",
+      "promptJp": "もう うちへ（　）いいですか。",
+      "options": [
+        "かえっても",
+        "かえりても",
+        "かえんでも",
+        "かえいても"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "帰ります (Gol. I berakhiran り) → 帰ってもいいですか."
+    },
+    {
+      "id": "b15-q39",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Di perpustakaan tidak boleh berbicara dengan suara keras.'",
+      "promptJp": "としょかんで おおきい こえで（　）。",
+      "options": [
+        "はなしてはいけません",
+        "はなしてもいいです",
+        "はなってはいけません",
+        "はないてはいけません"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "話します (し→して) + はいけません = 話してはいけません."
+    },
+    {
+      "id": "b15-q40",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kalimat 'わたしは こうこうで えいごを おしえています'?",
+      "options": [
+        "Saya mengajar bahasa Inggris di SMA.",
+        "Saya belajar bahasa Inggris di SMA.",
+        "Saya tidak boleh mengajar di SMA.",
+        "Saya ingin pergi ke SMA."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "おしえています menyatakan profesi/kegiatan mengajar yang sedang dijalani."
+    },
+    {
+      "id": "b15-q41",
+      "type": "multiple_choice",
+      "prompt": "Kata benda untuk 'pakaian / baju' adalah…",
+      "options": [
+        "ふく（服）",
+        "せいひん（製品）",
+        "しりょう（資料）",
+        "ソフト"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "ふく（服）berarti pakaian / baju."
+    },
+    {
+      "id": "b15-q42",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang BENAR menggunakan しっています / しりません?",
+      "options": [
+        "A:「あのひとを しっていますか。」 B:「はい、しっています。」",
+        "A:「あのひとを しりますか。」 B:「いいえ、しっていません。」",
+        "A:「あのひとが しっていますか。」 B:「はい、しります。」",
+        "A:「あのひとを しっていますか。」 B:「いいえ、しっていません。」"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Tanya & positif memakai しっています (dengan objek を); negatif memakai しりません."
+    },
+    {
+      "id": "b15-q43",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て + もいいですか dari つかいます (menggunakan) adalah…",
+      "options": [
+        "つかってもいいですか",
+        "つかいってもいいですか",
+        "つかいてもいいですか",
+        "つかでもいいですか"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "使います (い→って) + もいいですか = 使ってもいいですか."
+    },
+    {
+      "id": "b15-q44",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て + はいけません dari みます (melihat, mis. 'tidak boleh melihat kamus saat ujian') adalah…",
+      "options": [
+        "みてはいけません",
+        "みってはいけません",
+        "みんではいけません",
+        "みいてはいけません"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "見ます (Gol. II) → 見てはいけません."
+    },
+    {
+      "id": "b15-q45",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Bolehkah saya mengambil foto di sini?'",
+      "tokens": [
+        "とってもいいですか",
+        "しゃしんを",
+        "ここで"
+      ],
+      "correctOrder": [
+        "ここで",
+        "しゃしんを",
+        "とってもいいですか"
+      ],
+      "pembahasan": "ここで + しゃしんを + とってもいいですか."
+    },
+    {
+      "id": "b15-q46",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tidak boleh merokok di sini.'",
+      "tokens": [
+        "すってはいけません",
+        "たばこを",
+        "ここで"
+      ],
+      "correctOrder": [
+        "ここで",
+        "たばこを",
+        "すってはいけません"
+      ],
+      "pembahasan": "ここで + たばこを + すってはいけません."
+    },
+    {
+      "id": "b15-q47",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya tinggal di Tokyo.'",
+      "tokens": [
+        "すんでいます",
+        "とうきょうに",
+        "わたしは"
+      ],
+      "correctOrder": [
+        "わたしは",
+        "とうきょうに",
+        "すんでいます"
+      ],
+      "pembahasan": "わたしは + とうきょうに (pakai に) + すんでいます."
+    },
+    {
+      "id": "b15-q48",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Apakah Anda tahu nomor telepon Sdr. Tanaka?'",
+      "tokens": [
+        "しっていますか",
+        "でんわばんごうを",
+        "たなかさんの"
+      ],
+      "correctOrder": [
+        "たなかさんの",
+        "でんわばんごうを",
+        "しっていますか"
+      ],
+      "pembahasan": "たなかさんの + でんわばんごうを + しっていますか."
+    },
+    {
+      "id": "b15-q49",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Bolehkah saya duduk di sini?'",
+      "tokens": [
+        "いいですか",
+        "すわっても",
+        "ここに"
+      ],
+      "correctOrder": [
+        "ここに",
+        "すわっても",
+        "いいですか"
+      ],
+      "pembahasan": "ここに + すわっても + いいですか."
+    },
+    {
+      "id": "b15-q50",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tidak boleh masuk ke ruangan ini.'",
+      "tokens": [
+        "はいってはいけません",
+        "このへやに",
+        "すみません、"
+      ],
+      "correctOrder": [
+        "すみません、",
+        "このへやに",
+        "はいってはいけません"
+      ],
+      "pembahasan": "すみません、 + このへやに + はいってはいけません."
+    },
+    {
+      "id": "b15-q51",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Bolehkah saya menggunakan komputer ini?'",
+      "tokens": [
+        "つかってもいいですか",
+        "パソコンを",
+        "この"
+      ],
+      "correctOrder": [
+        "この",
+        "パソコンを",
+        "つかってもいいですか"
+      ],
+      "pembahasan": "この + パソコンを + つかってもいいですか."
+    },
+    {
+      "id": "b15-q52",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Kakak laki-laki saya sudah menikah.'",
+      "tokens": [
+        "しています",
+        "けっこん",
+        "あには"
+      ],
+      "correctOrder": [
+        "あには",
+        "けっこん",
+        "しています"
+      ],
+      "pembahasan": "あには + けっこん + しています."
+    },
+    {
+      "id": "b15-q53",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Perusahaan ini membuat perangkat lunak.'",
+      "tokens": [
+        "つくっています",
+        "ソフトを",
+        "このかいしゃは"
+      ],
+      "correctOrder": [
+        "このかいしゃは",
+        "ソフトを",
+        "つくっています"
+      ],
+      "pembahasan": "このかいしゃは + ソフトを + つくっています."
+    },
+    {
+      "id": "b15-q54",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya memiliki kamus bahasa Jepang.'",
+      "tokens": [
+        "もっています",
+        "じしょを",
+        "にほんごの",
+        "わたしは"
+      ],
+      "correctOrder": [
+        "わたしは",
+        "にほんごの",
+        "じしょを",
+        "もっています"
+      ],
+      "pembahasan": "わたしは + にほんごの + じしょを + もっています."
+    },
+    {
+      "id": "b15-q55",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tolong letakkan tas di atas meja.'",
+      "tokens": [
+        "おいてください",
+        "かばんを",
+        "つくえのうえに"
+      ],
+      "correctOrder": [
+        "つくえのうえに",
+        "かばんを",
+        "おいてください"
+      ],
+      "pembahasan": "つくえのうえに + かばんを + おいてください."
+    },
+    {
+      "id": "b15-q56",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Bolehkah saya mengambil katalog ini?'",
+      "tokens": [
+        "もらってもいいですか",
+        "カタログを",
+        "この"
+      ],
+      "correctOrder": [
+        "この",
+        "カタログを",
+        "もらってもいいですか"
+      ],
+      "pembahasan": "この + カタログを + もらってもいいですか."
+    },
+    {
+      "id": "b15-q57",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tidak boleh memarkir mobil di depan sekolah.'",
+      "tokens": [
+        "とめてはいけません",
+        "くるまを",
+        "がっこうのまえに"
+      ],
+      "correctOrder": [
+        "がっこうのまえに",
+        "くるまを",
+        "とめてはいけません"
+      ],
+      "pembahasan": "がっこうのまえに + くるまを + とめてはいけません."
+    },
+    {
+      "id": "b15-q58",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya meneliti ekonomi di universitas.'",
+      "tokens": [
+        "けんきゅうしています",
+        "けいざいを",
+        "だいがくで"
+      ],
+      "correctOrder": [
+        "だいがくで",
+        "けいざいを",
+        "けんきゅうしています"
+      ],
+      "pembahasan": "だいがくで + けいざいを + けんきゅうしています."
+    },
+    {
+      "id": "b15-q59",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Di toko itu menjual pakaian murah.'",
+      "tokens": [
+        "うっています",
+        "やすいふくを",
+        "あのみせでは"
+      ],
+      "correctOrder": [
+        "あのみせでは",
+        "やすいふくを",
+        "うっています"
+      ],
+      "pembahasan": "あのみせでは + やすいふくを + うっています."
+    },
+    {
+      "id": "b15-q60",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Bolehkah saya pulang sekarang?'",
+      "tokens": [
+        "いいですか",
+        "かえっても",
+        "もう"
+      ],
+      "correctOrder": [
+        "もう",
+        "かえっても",
+        "いいですか"
+      ],
+      "pembahasan": "もう + かえっても + いいですか."
+    }
+  ]
+}

@@ -1,0 +1,1112 @@
+{
+  "bab": 24,
+  "judul": "Memberi dan Menerima Bantuan",
+  "level": "N5",
+  "ringkasan": "Pelajari perbedaan penting antara あげます dan くれます (memberi kepada saya/keluarga saya), serta tiga pola memberi dan menerima kebaikan/bantuan (～てあげます, ～てもらいます, ～てくれます) beserta nuansa kesopanannya.",
+  "ringkasanCepat": [
+    {
+      "judul": "くれます vs あげます (Arah Pemberian)",
+      "rumus": "Orang lain → Saya/Keluarga: くれます  |  Saya → Orang lain / Orang lain → Orang lain: あげます",
+      "tips": "Jebakan wajib JLPT N5: Jika penerimanya わたし (atau keluarga saya), JANGAN pakai あげます—wajib くれます!"
+    },
+    {
+      "judul": "Membantu Orang Lain (～てあげます)",
+      "rumus": "V Bentuk て + あげます (Pelaku は Penerima に ...)",
+      "tips": "Artinya 'melakukan ... untuk orang lain'. Hati-hati: hindari menawarkan langsung dengan ～てあげましょう kepada atasan/orang lebih tua (gunakan ～ましょうか)."
+    },
+    {
+      "judul": "Dibantu Orang Lain (～てもらいます)",
+      "rumus": "V Bentuk て + もらいます (Penerima は Pelaku に/から ...)",
+      "tips": "Subjeknya adalah penerima (biasanya わたし). Contoh: やまださんに じゅうしょを おしえて もらいました (Saya diajari alamat oleh Pak Yamada)."
+    },
+    {
+      "judul": "Orang Lain Membantu Saya (～てくれます)",
+      "rumus": "V Bentuk て + くれます (Pelaku は/が [わたしに] ...)",
+      "tips": "Subjeknya adalah orang yang berbuat baik kepada saya/keluarga saya, disertai rasa terima kasih. 'わたしに' sering boleh dilesapkan."
+    }
+  ],
+  "kosakata": [
+    {
+      "id": "b24-v1",
+      "kana": "くれます",
+      "romaji": "kuremasu",
+      "arti": "memberi (kepada saya / keluarga saya)",
+      "jenis": "Kata Kerja (Gol. II)",
+      "catatan": "Bentuk kamus: くれる; Bentuk た: くれた.",
+      "pitch": 3
+    },
+    {
+      "id": "b24-v2",
+      "kana": "つれていきます",
+      "kanji": "連れて行きます",
+      "romaji": "tsurete ikimasu",
+      "arti": "mengajak / membawa pergi (orang / hewan)",
+      "jenis": "Kata Kerja (Gol. I)",
+      "catatan": "Untuk benda mati gunakan もっていきます (Bab 17).",
+      "pitch": 6
+    },
+    {
+      "id": "b24-v3",
+      "kana": "つれてきます",
+      "kanji": "連れて来ます",
+      "romaji": "tsurete kimasu",
+      "arti": "membawa datang (orang / hewan)",
+      "jenis": "Kata Kerja (Gol. III)",
+      "pitch": 5
+    },
+    {
+      "id": "b24-v4",
+      "kana": "おくります",
+      "kanji": "送ります",
+      "romaji": "okurimasu",
+      "arti": "mengantar (orang sampai tujuan) / mengirim",
+      "jenis": "Kata Kerja (Gol. I)",
+      "catatan": "Contoh: えきまで おくって くれました (mengantar saya sampai stasiun).",
+      "pitch": 4
+    },
+    {
+      "id": "b24-v5",
+      "kana": "しょうかいします",
+      "kanji": "紹介します",
+      "romaji": "shoukai shimasu",
+      "arti": "memperkenalkan",
+      "jenis": "Kata Kerja (Gol. III)",
+      "pitch": 6
+    },
+    {
+      "id": "b24-v6",
+      "kana": "あんないします",
+      "kanji": "案内します",
+      "romaji": "annai shimasu",
+      "arti": "memandu / mengantar berkeliling",
+      "jenis": "Kata Kerja (Gol. III)",
+      "pitch": 6
+    },
+    {
+      "id": "b24-v7",
+      "kana": "せつめいします",
+      "kanji": "説明します",
+      "romaji": "setsumei shimasu",
+      "arti": "menjelaskan",
+      "jenis": "Kata Kerja (Gol. III)",
+      "pitch": 6
+    },
+    {
+      "id": "b24-v8",
+      "kana": "いれます",
+      "kanji": "淹れます",
+      "romaji": "iremasu",
+      "arti": "menyeduh (kopi / teh)",
+      "jenis": "Kata Kerja (Gol. II)",
+      "catatan": "Contoh: コーヒーを いれて くれました (menyeduhkan kopi untuk saya).",
+      "pitch": 3
+    },
+    {
+      "id": "b24-v9",
+      "kana": "おじいさん",
+      "romaji": "ojiisan",
+      "arti": "kakek",
+      "jenis": "Kata Benda",
+      "pitch": 2
+    },
+    {
+      "id": "b24-v10",
+      "kana": "おばあさん",
+      "romaji": "obaasan",
+      "arti": "nenek",
+      "jenis": "Kata Benda",
+      "pitch": 2
+    },
+    {
+      "id": "b24-v11",
+      "kana": "じゅんび",
+      "kanji": "準備",
+      "romaji": "junbi",
+      "arti": "persiapan",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b24-v12",
+      "kana": "いみ",
+      "kanji": "意味",
+      "romaji": "imi",
+      "arti": "arti / makna",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b24-v13",
+      "kana": "おかし",
+      "kanji": "お菓子",
+      "romaji": "okashi",
+      "arti": "camilan / kue kering / permen",
+      "jenis": "Kata Benda",
+      "pitch": 2
+    },
+    {
+      "id": "b24-v14",
+      "kana": "ぜんぶ",
+      "kanji": "全部",
+      "romaji": "zenbu",
+      "arti": "semuanya / seluruhnya",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b24-v15",
+      "kana": "じぶんで",
+      "kanji": "自分で",
+      "romaji": "jibun de",
+      "arti": "sendiri / oleh diri sendiri",
+      "jenis": "Frasa Keterangan",
+      "pitch": 0
+    },
+    {
+      "id": "b24-v16",
+      "kana": "ほかに",
+      "kanji": "他に",
+      "romaji": "hoka ni",
+      "arti": "selain itu / yang lainnya",
+      "jenis": "Kata Keterangan",
+      "pitch": 0
+    },
+    {
+      "id": "b24-v17",
+      "kana": "ひっこし",
+      "kanji": "引っ越し",
+      "romaji": "hikkoshi",
+      "arti": "pindahan rumah",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b24-v18",
+      "kana": "ははのひ",
+      "kanji": "母の日",
+      "romaji": "haha no hi",
+      "arti": "Hari Ibu",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    }
+  ],
+  "polaKalimat": [
+    {
+      "id": "b24-p1",
+      "pola": "くれます (Memberi kepada Saya / Keluarga Saya)",
+      "artiSingkat": "Orang lain memberi sesuatu kepada saya atau keluarga saya",
+      "penjelasan": "Di Bab 7 kita belajar あげます untuk 'memberi'. Namun ketika orang lain memberi kepada わたし atau anggota keluarga saya (mis. adik saya), bahasa Jepang WAJIB memakai くれます agar sudut pandang pembicara tepat.",
+      "catatan": "SALAH: さとうさんは わたしに はなを あげました. BENAR: さとうさんは わたしに はなを くれました.",
+      "contoh": [
+        {
+          "id": "b24-p1-c1",
+          "plainJp": "さとうさんはたんじょうびにわたしにネクタイをくれました。",
+          "romaji": "Satou-san wa tanjoubi ni watashi ni nekutai o kuremashita.",
+          "arti": "Pak Sato memberi saya dasi pada hari ulang tahun.",
+          "segments": [
+            { "t": "佐藤", "f": "さとう" },
+            { "t": "さんは誕生日に私にネクタイを" },
+            { "t": "くれました", "role": "pattern", "note": "Penerima adalah わたし, jadi wajib くれました." },
+            { "t": "。" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b24-p2",
+      "pola": "Kata Kerja Bentuk て + あげます",
+      "artiSingkat": "Melakukan suatu kebaikan / bantuan untuk orang lain",
+      "penjelasan": "Pola ini digunakan ketika saya melakukan sesuatu untuk orang lain, atau orang lain melakukan sesuatu untuk pihak ketiga. Penerima bantuan ditandai partikel に.",
+      "catatan": "Catatan sopan santun: jangan menawarkan bantuan ke atasan/orang lebih tua dengan ～てあげましょうか (terdengar sombong); pakailah ～ましょうか (Bab 14).",
+      "contoh": [
+        {
+          "id": "b24-p2-c1",
+          "plainJp": "わたしはきむらさんにほんをかしてあげました。",
+          "romaji": "Watashi wa Kimura-san ni hon o kashite agemashita.",
+          "arti": "Saya meminjamkan buku untuk Sdr. Kimura.",
+          "segments": [
+            { "t": "私は木村さん" },
+            { "t": "に", "role": "particle" },
+            { "t": "本を" },
+            { "t": "貸", "f": "か" },
+            { "t": "してあげました", "role": "pattern", "note": "V Bentuk て + あげます." },
+            { "t": "。" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b24-p3",
+      "pola": "Kata Kerja Bentuk て + もらいます",
+      "artiSingkat": "Menerima bantuan / dibantu oleh orang lain",
+      "penjelasan": "Pola ini memposisikan PENERIMA bantuan (biasanya わたし) sebagai subjek (は), dan orang yang membantu ditandai partikel に (atau から). Sangat sering dipakai untuk mengekspresikan rasa syukur atas bantuan yang diterima.",
+      "catatan": "Contoh: わたしは やまださんに レポートを なおして もらいました (Saya dikoreksikan laporan oleh Pak Yamada).",
+      "contoh": [
+        {
+          "id": "b24-p3-c1",
+          "plainJp": "わたしはやまださんにきょうとをあんないしてもらいました。",
+          "romaji": "Watashi wa Yamada-san ni Kyouto o annai shite moraimashita.",
+          "arti": "Saya dipandu berkeliling Kyoto oleh Pak Yamada.",
+          "segments": [
+            { "t": "私は山田さん" },
+            { "t": "に", "role": "particle", "note": "Pelaku bantuan ditandai に." },
+            { "t": "京都を" },
+            { "t": "案内", "f": "あんない" },
+            { "t": "してもらいました", "role": "pattern", "note": "V Bentuk て + もらいます." },
+            { "t": "。" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b24-p4",
+      "pola": "Kata Kerja Bentuk て + くれます",
+      "artiSingkat": "Orang lain dengan baik hati melakukan ... untuk saya/keluarga saya",
+      "penjelasan": "Berbeda dengan ～てもらいます yang subjeknya adalah penerima, pada ～てくれます subjeknya (は/が) adalah ORANG YANG MEMBANTU saya atau keluarga saya. Frasa 'わたしに' sering boleh dilesapkan karena sudah tersirat oleh くれます.",
+      "catatan": "Jika ingin menanyakan 'Siapa yang melakukan ... untukmu?', gunakan が: だれが じてんしゃを しゅうりして くれましたか → あにが しゅうりして くれました.",
+      "contoh": [
+        {
+          "id": "b24-p4-c1",
+          "plainJp": "たなかさんはえきまでくるまでおくってくれました。",
+          "romaji": "Tanaka-san wa eki made kuruma de okutte kuremashita.",
+          "arti": "Pak Tanaka mengantar saya sampai stasiun dengan mobil.",
+          "segments": [
+            { "t": "田中", "f": "たなか" },
+            { "t": "さんは駅まで車で" },
+            { "t": "送", "f": "おく" },
+            { "t": "ってくれました", "role": "pattern", "note": "Subjek adalah pemberi bantuan (Tanaka) kepada saya." },
+            { "t": "。" }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohKalimat": [
+    {
+      "id": "b24-e1",
+      "plainJp": "ははのひにわたしはははにうたをうたってあげました。",
+      "romaji": "Haha no hi ni watashi wa haha ni uta o utatte agemashita.",
+      "arti": "Pada Hari Ibu saya menyanyikan lagu untuk ibu.",
+      "segments": [
+        { "t": "母の日", "f": "ははのひ" },
+        { "t": "に私は母に歌を" },
+        { "t": "歌", "f": "うた" },
+        { "t": "ってあげました", "role": "pattern" },
+        { "t": "。" }
+      ]
+    },
+    {
+      "id": "b24-e2",
+      "plainJp": "わたしはせんせいにこのことばのいみをせつめいしてもらいました。",
+      "romaji": "Watashi wa sensei ni kono kotoba no imi o setsumei shite moraimashita.",
+      "arti": "Saya dijelaskan arti kata ini oleh guru.",
+      "segments": [
+        { "t": "私は先生にこの言葉の" },
+        { "t": "意味", "f": "いみ" },
+        { "t": "を" },
+        { "t": "説明", "f": "せつめい" },
+        { "t": "してもらいました", "role": "pattern" },
+        { "t": "。" }
+      ]
+    },
+    {
+      "id": "b24-e3",
+      "plainJp": "あねはわたしにおいしいコーヒーをいれてくれました。",
+      "romaji": "Ane wa watashi ni oishii koohii o irete kuremashita.",
+      "arti": "Kakak perempuan saya menyeduhkan kopi enak untuk saya.",
+      "segments": [
+        { "t": "姉は私に美味しいコーヒーを" },
+        { "t": "淹", "f": "い" },
+        { "t": "れてくれました", "role": "pattern" },
+        { "t": "。" }
+      ]
+    },
+    {
+      "id": "b24-e4",
+      "plainJp": "ひっこしのじゅんびはぜんぶじぶんでしましたか。いいえ、ともだちがてつだってくれました。",
+      "romaji": "Hikkoshi no junbi wa zenbu jibun de shimashita ka. Iie, tomodachi ga tetsudatte kuremashita.",
+      "arti": "Apakah persiapan pindahan semuanya dikerjakan sendiri? Tidak, teman saya membantu saya.",
+      "segments": [
+        { "t": "引っ越し", "f": "ひっこし" },
+        { "t": "の" },
+        { "t": "準備", "f": "じゅんび" },
+        { "t": "は" },
+        { "t": "全部", "f": "ぜんぶ" },
+        { "t": "自分", "f": "じぶん" },
+        { "t": "でしましたか。いいえ、友達が" },
+        { "t": "手伝", "f": "てつだ" },
+        { "t": "ってくれました", "role": "pattern" },
+        { "t": "。" }
+      ]
+    },
+    {
+      "id": "b24-e5",
+      "plainJp": "おじいさんはいもうとにおかしをくれました。",
+      "romaji": "Ojiisan wa imouto ni okashi o kuremashita.",
+      "arti": "Kakek memberikan camilan kepada adik perempuan saya.",
+      "segments": [
+        { "t": "おじいさんは妹に" },
+        { "t": "お菓子", "f": "おかし" },
+        { "t": "を" },
+        { "t": "くれました", "role": "pattern", "note": "Adik saya termasuk keluarga sendiri → くれました." },
+        { "t": "。" }
+      ]
+    },
+    {
+      "id": "b24-e6",
+      "plainJp": "ともだちがわたしをゆうめいなレストランへつれていってくれました。",
+      "romaji": "Tomodachi ga watashi o yuumei na resutoran e tsurete itte kuremashita.",
+      "arti": "Teman saya mengajak/mengantar saya pergi ke restoran terkenal.",
+      "segments": [
+        { "t": "友達が私を有名なレストランへ" },
+        { "t": "連", "f": "つ" },
+        { "t": "れて行ってくれました", "role": "pattern" },
+        { "t": "。" }
+      ]
+    }
+  ],
+  "percakapan": {
+    "judul": "Bantuan Saat Pindahan Rumah",
+    "konteks": "Sari menanyakan kabar pindahan rumah baru Budi dan siapa saja yang membantu persiapannya.",
+    "baris": [
+      {
+        "id": "b24-k1",
+        "speaker": "Sari",
+        "peran": "Teman",
+        "side": "left",
+        "plainJp": "ブディさん、ひっこしはおわりましたか。じゅんびはたいへんだったでしょう？",
+        "romaji": "Budi-san, hikkoshi wa owarimashita ka. Junbi wa taihen datta deshou?",
+        "arti": "Budi, apakah pindahannya sudah selesai? Persiapannya pasti berat, kan?",
+        "segments": [
+          { "t": "ブディさん、" },
+          { "t": "引っ越し", "f": "ひっこし" },
+          { "t": "は終わりましたか。" },
+          { "t": "準備", "f": "じゅんび" },
+          { "t": "は大変だったでしょう？" }
+        ]
+      },
+      {
+        "id": "b24-k2",
+        "speaker": "Budi",
+        "peran": "Teman",
+        "side": "right",
+        "plainJp": "はい、きのうおわりました。でも、ぜんぶじぶんでしたんじゃないんですよ。",
+        "romaji": "Hai, kinou owarimashita. Demo, zenbu jibun de shita n ja nai n desu yo.",
+        "arti": "Ya, kemarin selesai. Tapi bukan saya kerjakan semuanya sendiri lho.",
+        "segments": [
+          { "t": "はい、昨日終わりました。でも、" },
+          { "t": "全部", "f": "ぜんぶ" },
+          { "t": "自分", "f": "じぶん" },
+          { "t": "でしたんじゃないんですよ。" }
+        ]
+      },
+      {
+        "id": "b24-k3",
+        "speaker": "Sari",
+        "peran": "Teman",
+        "side": "left",
+        "plainJp": "へえ、だれがてつだってくれたんですか。",
+        "romaji": "Hee, dare ga tetsudatte kureta n desu ka.",
+        "arti": "Wah, siapa yang membantu kamu?",
+        "segments": [
+          { "t": "へえ、誰が" },
+          { "t": "手伝", "f": "てつだ" },
+          { "t": "ってくれた", "role": "pattern" },
+          { "t": "んですか。" }
+        ]
+      },
+      {
+        "id": "b24-k4",
+        "speaker": "Budi",
+        "peran": "Teman",
+        "side": "right",
+        "plainJp": "たなかさんがくるまでにもつをはこんでくれました。それに、さとうさんにおいしいおかしをもらいました。",
+        "romaji": "Tanaka-san ga kuruma de nimotsu o hakonde kuremashita. Sore ni, Satou-san ni oishii okashi o moraimashita.",
+        "arti": "Pak Tanaka membantu mengangkut barang dengan mobil. Selain itu, saya diberi camilan enak oleh Pak Sato.",
+        "segments": [
+          { "t": "田中さんが車で荷物を" },
+          { "t": "運", "f": "はこ" },
+          { "t": "んでくれました", "role": "pattern" },
+          { "t": "。それに、佐藤さんに美味しい" },
+          { "t": "お菓子", "f": "おかし" },
+          { "t": "をもらいました。" }
+        ]
+      },
+      {
+        "id": "b24-k5",
+        "speaker": "Sari",
+        "peran": "Teman",
+        "side": "left",
+        "plainJp": "みなさんとてもやさしいですね！ほかにだれかてつだってくれましたか。",
+        "romaji": "Minasan totemo yasashii desu ne! Hoka ni dareka tetsudatte kuremashita ka.",
+        "arti": "Semuanya sangat baik hati ya! Selain itu apakah ada orang lain yang membantu?",
+        "segments": [
+          { "t": "皆さんとても優しいですね！" },
+          { "t": "他", "f": "ほか" },
+          { "t": "に誰か" },
+          { "t": "手伝", "f": "てつだ" },
+          { "t": "ってくれましたか", "role": "pattern" },
+          { "t": "。" }
+        ]
+      },
+      {
+        "id": "b24-k6",
+        "speaker": "Budi",
+        "peran": "Teman",
+        "side": "right",
+        "plainJp": "ええ、リナさんにカーテンをつけてもらいました。こんどみんなにインドネシアりょうりをつくってあげたいです。",
+        "romaji": "Ee, Rina-san ni kaaten o tsukete moraimashita. Kondo minna ni Indoneshia ryouri o tsukutte agetai desu.",
+        "arti": "Ya, saya dibantu Rina memasang tirai. Lain kali saya ingin memasakkan masakan Indonesia untuk semuanya.",
+        "segments": [
+          { "t": "ええ、リナさんにカーテンをつけて" },
+          { "t": "もらいました", "role": "pattern" },
+          { "t": "。今度みんなにインドネシア料理を" },
+          { "t": "作", "f": "つく" },
+          { "t": "ってあげたいです", "role": "pattern" },
+          { "t": "。" }
+        ]
+      }
+    ]
+  },
+  "kanji": [
+    {
+      "karakter": "案",
+      "arti": "panduan / rencana / meja",
+      "onyomi": ["アン"],
+      "kunyomi": [],
+      "goresan": 10,
+      "tips": "Tenang/aman (安) di atas meja kayu (木) = rencana atau panduan yang tertata.",
+      "contohKata": [
+        { "kata": "案内します", "baca": "あんないします", "arti": "memandu / mengantar keliling" },
+        { "kata": "案内書", "baca": "あんないしょ", "arti": "buku panduan" }
+      ]
+    },
+    {
+      "karakter": "説",
+      "arti": "menjelaskan / teori",
+      "onyomi": ["セツ"],
+      "kunyomi": ["と(く)"],
+      "goresan": 14,
+      "tips": "Kata-kata (言) yang disampaikan hingga lawan bicara mengerti dengan jelas (兌).",
+      "contohKata": [
+        { "kata": "説明します", "baca": "せつめいします", "arti": "menjelaskan" },
+        { "kata": "小説", "baca": "しょうせつ", "arti": "novel" }
+      ]
+    },
+    {
+      "karakter": "明",
+      "arti": "terang / jelas",
+      "onyomi": ["メイ", "ミョウ"],
+      "kunyomi": ["あか(るい)"],
+      "goresan": 8,
+      "tips": "Matahari (日) dan bulan (月) bersinar bersama = terang benderang dan jelas.",
+      "contohKata": [
+        { "kata": "明るい", "baca": "あかるい", "arti": "terang / ceria" },
+        { "kata": "説明", "baca": "せつめい", "arti": "penjelasan" }
+      ]
+    },
+    {
+      "karakter": "全",
+      "arti": "semua / seluruh",
+      "onyomi": ["ゼン"],
+      "kunyomi": ["まった(く)"],
+      "goresan": 6,
+      "tips": "Atap (人) yang menaungi permata/raja (王) secara utuh dan menyeluruh.",
+      "contohKata": [
+        { "kata": "全部", "baca": "ぜんぶ", "arti": "semuanya / seluruhnya" },
+        { "kata": "安全", "baca": "あんぜん", "arti": "aman" }
+      ]
+    },
+    {
+      "karakter": "自",
+      "arti": "diri sendiri",
+      "onyomi": ["ジ", "シ"],
+      "kunyomi": ["みずか(ら)"],
+      "goresan": 6,
+      "tips": "Bentuk hidung — di Jepang orang menunjuk hidung sendiri ketika menyebut 'diri sendiri'.",
+      "contohKata": [
+        { "kata": "自分で", "baca": "じぶんで", "arti": "sendiri / oleh diri sendiri" },
+        { "kata": "自転車", "baca": "じてんしゃ", "arti": "sepeda" }
+      ]
+    }
+  ],
+  "kuis": [
+    {
+      "id": "b24-q1",
+      "type": "multiple_choice",
+      "prompt": "Pilih kata kerja yang WAJIB dipakai saat orang lain memberi hadiah kepada SAYA:",
+      "promptJp": "ミラーさんは わたしに プレゼントを（　）。",
+      "options": ["くれました", "あげました", "もらいました", "しました"],
+      "correctIndex": 0,
+      "pembahasan": "Jika pemberinya orang lain dan penerimanya わたし (atau keluarga saya), wajib memakai くれます → くれました."
+    },
+    {
+      "id": "b24-q2",
+      "type": "multiple_choice",
+      "prompt": "Pilih kata kerja yang tepat saat orang lain memberi camilan kepada ADIK SAYA:",
+      "promptJp": "たなかさんは わたしの おとうとに おかしを（　）。",
+      "options": ["くれました", "あげました", "もらいました", "かしました"],
+      "correctIndex": 0,
+      "pembahasan": "Adik saya (おとうと) termasuk lingkup keluarga pembicara (内), sehingga pemberian dari orang luar tetap memakai くれました."
+    },
+    {
+      "id": "b24-q3",
+      "type": "multiple_choice",
+      "prompt": "Pilih pola yang tepat untuk 'Saya meminjamkan buku untuk Sdr. Sato':",
+      "promptJp": "わたしは さとうさんに ほんを（　）。",
+      "options": ["かしてあげました", "かしてくれました", "かしてもらいました", "かりてあげました"],
+      "correctIndex": 0,
+      "pembahasan": "Subjek adalah わたし yang berbuat baik kepada さとうさん → Bentuk て + あげました (かしてあげました)."
+    },
+    {
+      "id": "b24-q4",
+      "type": "multiple_choice",
+      "prompt": "Pilih pola yang tepat untuk 'Saya diajari bahasa Jepang oleh Bu Yamada':",
+      "promptJp": "わたしは やまだせんせいに にほんごを（　）。",
+      "options": ["おしえてもらいました", "おしえてあげました", "おしえてくれました", "ならってあげました"],
+      "correctIndex": 0,
+      "pembahasan": "Karena subjeknya わたし (penerima bantuan) dan pelakunya やまだせんせいに, wajib memakai ～てもらいました."
+    },
+    {
+      "id": "b24-q5",
+      "type": "multiple_choice",
+      "prompt": "Pilih pola yang tepat untuk 'Pak Tanaka memandu saya berkeliling Tokyo':",
+      "promptJp": "たなかさんは わたしに とうきょうを（　）。",
+      "options": ["あんないしてくれました", "あんないしてあげました", "あんないしてもらいました", "あんないしましたか"],
+      "correctIndex": 0,
+      "pembahasan": "Subjeknya adalah pemberi bantuan (たなかさんは) dan penerimanya わたし → ～てくれました."
+    },
+    {
+      "id": "b24-q6",
+      "type": "multiple_choice",
+      "prompt": "Pilih kalimat yang memiliki MAKNA SAMA dengan 'わたしは さとうさんに しゃしんを とってもらいました':",
+      "options": [
+        "さとうさんは わたしの しゃしんを とってくれました。",
+        "わたしは さとうさんの しゃしんを とってあげました。",
+        "さとうさんは わたしに しゃしんを とってもらいました。",
+        "さとうさんは わたしの しゃしんを とってあげました。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "'Saya difotokan oleh Sato' (～てもらいました) setara maknanya dengan 'Sato memotret saya' (～てくれました)."
+    },
+    {
+      "id": "b24-q7",
+      "type": "multiple_choice",
+      "prompt": "Pilih partikel yang tepat untuk pertanyaan 'Siapa yang memperbaiki sepedamu?'",
+      "promptJp": "だれ（　）じてんしゃを しゅうりして くれましたか。",
+      "options": ["が", "は", "に", "を"],
+      "correctIndex": 0,
+      "pembahasan": "Kata tanya subjek (だれ) selalu ditandai partikel が, bukan は: だれが しゅうりして くれましたか."
+    },
+    {
+      "id": "b24-q8",
+      "type": "multiple_choice",
+      "prompt": "Pilih partikel yang tepat untuk pelaku bantuan dalam kalimat ～てもらいます:",
+      "promptJp": "わたしは あね（　）セーターを つくってもらいました。",
+      "options": ["に", "が", "を", "へ"],
+      "correctIndex": 0,
+      "pembahasan": "Dalam pola ～てもらいます, orang yang melakukan bantuan ditandai partikel に (atau から)."
+    },
+    {
+      "id": "b24-q9",
+      "type": "multiple_choice",
+      "prompt": "Mana ungkapan yang PALING SOPAN untuk menawarkan bantuan membawakan tas kepada guru?",
+      "options": [
+        "せんせい、にもつを もちましょうか。",
+        "せんせい、にもつを もってあげましょうか。",
+        "せんせい、にもつを もってくれますか。",
+        "せんせい、にもつを もってもらいましょうか。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "～てあげましょうか terdengar menggurui bila diucapkan kepada atasan/guru; gunakan ～ましょうか (Bab 14)."
+    },
+    {
+      "id": "b24-q10",
+      "type": "multiple_choice",
+      "prompt": "Apa perbedaan antara もっていきます (Bab 17) dan つれていきます (Bab 24)?",
+      "options": [
+        "もっていきます untuk benda mati; つれていきます untuk orang atau hewan.",
+        "もっていきます untuk orang; つれていきます untuk benda mati.",
+        "もっていきます berarti datang; つれていきます berarti pulang.",
+        "Keduanya sama persis dan bisa ditukar kapan saja."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "持って行きます membawa benda (tas/payung); 連れて行きます mengajak/membawa pergi orang atau hewan peliharaan."
+    },
+    {
+      "id": "b24-q11",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata kerja あんないします (案内します)?",
+      "options": ["Memandu / mengantar berkeliling", "Memperkenalkan", "Menjelaskan", "Menyeduh kopi"],
+      "correctIndex": 0,
+      "pembahasan": "案内します (あんないします) berarti memandu/menunjukkan tempat (mis. まちを あんないします)."
+    },
+    {
+      "id": "b24-q12",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata kerja せつめいします (説明します)?",
+      "options": ["Menjelaskan", "Memandu", "Memperkenalkan", "Mengirim"],
+      "correctIndex": 0,
+      "pembahasan": "説明します (せつめいします) berarti menjelaskan (mis. つかいかたを せつめいします)."
+    },
+    {
+      "id": "b24-q13",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata kerja しょうかいします (紹介します)?",
+      "options": ["Memperkenalkan", "Menjelaskan", "Mempersiapkan", "Mengantar pulang"],
+      "correctIndex": 0,
+      "pembahasan": "紹介します (しょうかいします) berarti memperkenalkan orang atau tempat."
+    },
+    {
+      "id": "b24-q14",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari frasa じぶんで (自分で)?",
+      "options": ["Sendiri / oleh diri sendiri", "Semuanya", "Selain itu", "Dengan teman"],
+      "correctIndex": 0,
+      "pembahasan": "自分で (じぶんで) berarti melakukan sesuatu sendiri tanpa bantuan orang lain."
+    },
+    {
+      "id": "b24-q15",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda じゅんび (準備)?",
+      "options": ["Persiapan", "Pindahan rumah", "Camilan", "Makna / arti"],
+      "correctIndex": 0,
+      "pembahasan": "準備 (じゅんび) berarti persiapan (mis. りょこうの じゅんび)."
+    },
+    {
+      "id": "b24-q16",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda ひっこし (引っ越し)?",
+      "options": ["Pindahan rumah", "Persiapan", "Hari Ibu", "Kunjungan belajar"],
+      "correctIndex": 0,
+      "pembahasan": "引っ越し (ひっこし) berarti pindahan tempat tinggal."
+    },
+    {
+      "id": "b24-q17",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda おかし (お菓子)?",
+      "options": ["Camilan / kue kering / permen", "Bekal makan siang", "Minuman hangat", "Buah-buahan"],
+      "correctIndex": 0,
+      "pembahasan": "お菓子 (おかし) mencakup kue kering, snack, dan permen."
+    },
+    {
+      "id": "b24-q18",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda ぜんぶ (全部)?",
+      "options": ["Semuanya / seluruhnya", "Sebagian", "Selain itu", "Sendiri"],
+      "correctIndex": 0,
+      "pembahasan": "全部 (ぜんぶ) berarti seluruhnya / semuanya."
+    },
+    {
+      "id": "b24-q19",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata keterangan ほかに (他に)?",
+      "options": ["Selain itu / yang lainnya", "Semuanya", "Sendiri", "Sebentar lagi"],
+      "correctIndex": 0,
+      "pembahasan": "他に (ほかに) dipakai saat menanyakan atau menambahkan hal lain (ほかに なにか ありますか)."
+    },
+    {
+      "id": "b24-q20",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan yang benar untuk Kanji 案内します dan 説明します?",
+      "options": ["あんないします · せつめいします", "せつめいします · あんないします", "しょうかいします · せつめいします", "じゅんびします · あんないします"],
+      "correctIndex": 0,
+      "pembahasan": "案内します = あんないします (memandu) dan 説明します = せつめいします (menjelaskan)."
+    },
+    {
+      "id": "b24-q21",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan yang benar untuk Kanji 全部 dan 自分で?",
+      "options": ["ぜんぶ · じぶんで", "じぶんで · ぜんぶ", "いみ · じぶんで", "ぜんぶ · ほかに"],
+      "correctIndex": 0,
+      "pembahasan": "全部 = ぜんぶ (semuanya) dan 自分で = じぶんで (sendiri)."
+    },
+    {
+      "id": "b24-q22",
+      "type": "multiple_choice",
+      "prompt": "Pilih pasangan kata yang benar untuk 'kakek' dan 'nenek':",
+      "options": ["おじいさん · おばあさん", "おじさん · おばさん", "おにいさん · おねえさん", "おとうさん · おかあさん"],
+      "correctIndex": 0,
+      "pembahasan": "おじいさん (vokal panjang い) = kakek; おばあさん (vokal panjang あ) = nenek. (おじさん/おばさん = paman/bibi)."
+    },
+    {
+      "id": "b24-q23",
+      "type": "multiple_choice",
+      "prompt": "Pilih kalimat yang SALAH secara tata bahasa Jepang:",
+      "options": [
+        "ともだちは わたしに プレゼントを あげました。",
+        "ともだちは わたしに プレゼントを くれました。",
+        "わたしは ともだちから プレゼントを もらいました。",
+        "わたしは ともだちに プレゼントを あげました。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Pemberian kepada わたし TIDAK boleh menggunakan あげました; wajib くれました."
+    },
+    {
+      "id": "b24-q24",
+      "type": "multiple_choice",
+      "prompt": "Pilih kata kerja yang tepat untuk 'mengantar teman sampai stasiun dengan mobil':",
+      "promptJp": "あめが ふっていましたから、ちちが えきまで くるまで（　）。",
+      "options": ["おくってくれました", "おくってあげました", "もってきてくれました", "つれてきました"],
+      "correctIndex": 0,
+      "pembahasan": "送ります (おくります) berarti mengantar seseorang hingga tujuan; karena ayah melakukannya untuk saya → おくってくれました."
+    },
+    {
+      "id": "b24-q25",
+      "type": "multiple_choice",
+      "prompt": "Pilih kata kerja yang tepat untuk 'menyeduhkan kopi untuk saya':",
+      "promptJp": "リナさんが わたしに コーヒーを（　）。",
+      "options": ["いれてくれました", "いれてあげました", "いれてもらいました", "のんでくれました"],
+      "correctIndex": 0,
+      "pembahasan": "淹れます (いれます) = menyeduh kopi/teh; subjeknya Rina membantu saya → いれてくれました."
+    },
+    {
+      "id": "b24-q26",
+      "type": "multiple_choice",
+      "prompt": "Pilih kata kerja yang tepat untuk 'Saya membawa adik pergi ke kebun binatang':",
+      "promptJp": "にちようびに おとうとを どうぶつえんへ（　）。",
+      "options": ["つれていってあげました", "もっていってあげました", "つれていってくれました", "もってきてあげました"],
+      "correctIndex": 0,
+      "pembahasan": "Mengajak/membawa orang pergi = 連れて行きます (つれていってあげました)."
+    },
+    {
+      "id": "b24-q27",
+      "type": "multiple_choice",
+      "prompt": "Pilih kalimat yang benar untuk 'Saya diperkenalkan teman baru oleh Sdr. Budi':",
+      "options": [
+        "わたしは ブディさんに あたらしい ともだちを しょうかいしてもらいました。",
+        "わたしは ブディさんに あたらしい ともだちを しょうかいしてあげました。",
+        "わたしは ブディさんに あたらしい ともだちを しょうかいしてくれました。",
+        "ブディさんは わたしに あたらしい ともだちを しょうかいしてもらいました。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Subjek adalah わたし (penerima) dan pelaku adalah ブディさんに → しょうかいしてもらいました."
+    },
+    {
+      "id": "b24-q28",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kalimat berikut?",
+      "promptJp": "ははが まいあさ おべんとうを つくってくれます。",
+      "options": [
+        "Ibu membuatkan bekal makan siang untuk saya setiap pagi.",
+        "Saya membuatkan bekal makan siang untuk ibu setiap pagi.",
+        "Ibu menyuruh saya membeli bekal setiap pagi.",
+        "Saya membuat bekal sendiri setiap pagi."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Subjek ははが + つくってくれます = ibu melakukannya dengan penuh kasih untuk saya."
+    },
+    {
+      "id": "b24-q29",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk Biasa (Kamus & Lampau) dari くれます:",
+      "options": ["くれる · くれた", "くりる · くりた", "くる · きた", "くれう · くれった"],
+      "correctIndex": 0,
+      "pembahasan": "くれます adalah kata kerja Golongan II → Bentuk Kamus くれる, Bentuk た くれた."
+    },
+    {
+      "id": "b24-q30",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi frasa modifikasi kata benda 'sepatu yang diberikan ayah kepada saya':",
+      "promptJp": "これは ちちが（　）くつです。",
+      "options": ["くれた", "あげた", "もらった", "くれます"],
+      "correctIndex": 0,
+      "pembahasan": "Karena subjeknya ちちが (ayah memberi kepada saya), Bentuk た-nya adalah くれた → ちちが くれた くつ."
+    },
+    {
+      "id": "b24-q31",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat 'Pada Hari Ibu, saya membelikan bunga untuk ibu':",
+      "promptJp": "ははのひに ははに はなを（　）。",
+      "options": ["かってあげました", "かってくれました", "かってもらいました", "かってきました"],
+      "correctIndex": 0,
+      "pembahasan": "Saya yang berbuat baik membelikan bunga untuk ibu → かってあげました."
+    },
+    {
+      "id": "b24-q32",
+      "type": "multiple_choice",
+      "prompt": "Pilih jawaban yang alami untuk 'この ケーキは じぶんで つくりましたか':",
+      "options": [
+        "いいえ、あねが つくってくれました。",
+        "いいえ、あねが つくってあげました。",
+        "いいえ、あねが つくってもらいました。",
+        "はい、あねが つくってくれました。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Jika tidak membuat sendiri melainkan dibuatkan oleh kakak, jawab いいえ、あねが つくってくれました."
+    },
+    {
+      "id": "b24-q33",
+      "type": "multiple_choice",
+      "prompt": "Pilih kalimat yang tepat untuk 'Saya dikoreksikan tulisan bahasa Jepang oleh Pak Yamada':",
+      "options": [
+        "わたしは やまださんに にほんごの さくぶんを なおしてもらいました。",
+        "わたしは やまださんに にほんごの さくぶんを なおしてあげました。",
+        "わたしは やまださんに にほんごの さくぶんを なおしてくれました。",
+        "やまださんは わたしに にほんごの さくぶんを なおしてもらいました。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Subjek わたし + pelaku やまださんに + なおしてもらいました."
+    },
+    {
+      "id": "b24-q34",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kalimat 'おじいさんは いつも むかしの はなしを してくれます'?",
+      "options": [
+        "Kakek selalu menceritakan kisah zaman dahulu untuk saya.",
+        "Saya selalu menceritakan kisah zaman dahulu untuk kakek.",
+        "Kakek tidak pernah mau bercerita kepada siapa pun.",
+        "Saya menjelaskan kisah zaman dahulu kepada kakek."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "おじいさんは + はなしを してくれます = kakek berbuat baik bercerita untuk saya."
+    },
+    {
+      "id": "b24-q35",
+      "type": "multiple_choice",
+      "prompt": "Pilih partikel yang tepat untuk kalimat 'Mengajak teman datang ke rumah':",
+      "promptJp": "あした ともだち（　）うちへ つれてきます。",
+      "options": ["を", "に", "で", "が"],
+      "correctIndex": 0,
+      "pembahasan": "Orang yang diajak/dibawa datang dengan 連れて来ます ditandai partikel を."
+    },
+    {
+      "id": "b24-q36",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat 'Apakah Anda mau menjelaskan cara pakainya kepada saya?':",
+      "promptJp": "すみません、つかいかたを（　）くれませんか。",
+      "options": ["せつめいして", "せつめいする", "せつめいした", "せつめいします"],
+      "correctIndex": 0,
+      "pembahasan": "Pola ～てくれます memakai Bentuk て (せつめいして + くれませんか = maukah menjelaskan untuk saya?)."
+    },
+    {
+      "id": "b24-q37",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kalimat berikut?",
+      "promptJp": "わたしは たなかさんに まちがいを おしえてもらいました。",
+      "options": [
+        "Saya diberi tahu kesalahannya oleh Pak Tanaka.",
+        "Saya memberi tahu kesalahan Pak Tanaka.",
+        "Pak Tanaka belajar dari kesalahan saya.",
+        "Saya tidak mengerti penjelasan Pak Tanaka."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "おしえてもらいました = diberi tahu / diajari oleh Pak Tanaka."
+    },
+    {
+      "id": "b24-q38",
+      "type": "multiple_choice",
+      "prompt": "Kapan kita boleh melesapkan 'わたしに' dalam kalimat ～てくれます?",
+      "options": [
+        "Hampir selalu boleh, karena kata くれます sendiri sudah menunjukkan penerimanya adalah saya.",
+        "Tidak pernah boleh; わたしに wajib selalu diucapkan.",
+        "Hanya boleh dalam kalimat lampau negatif.",
+        "Hanya boleh jika subjeknya adalah benda mati."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Karena くれます secara inheren menunjuk arah kepada pembicara, 'わたしに' biasanya tidak perlu disebut berulang."
+    },
+    {
+      "id": "b24-q39",
+      "type": "multiple_choice",
+      "prompt": "Pilih pasangan kata kerja untuk 'membawa pergi (orang)' dan 'membawa datang (orang)':",
+      "options": [
+        "つれていきます · つれてきます",
+        "もっていきます · もってきます",
+        "つれてきます · つれていきます",
+        "おくります · かえします"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "連れて行きます = membawa pergi orang; 連れて来ます = membawa datang orang."
+    },
+    {
+      "id": "b24-q40",
+      "type": "multiple_choice",
+      "prompt": "Pilih kalimat yang benar untuk 'Saya mengerjakan seluruh PR sendirian':",
+      "options": [
+        "しゅくだいは ぜんぶ じぶんで しました。",
+        "しゅくだいは ぜんぶ ほかに しました。",
+        "しゅくだいは じぶんで くれました。",
+        "しゅくだいは ぜんぶ じぶんに あげました。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "全部 (ぜんぶ = semuanya) + 自分で (じぶんで = sendiri) + しました."
+    },
+    {
+      "id": "b24-q41",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari 'おばあさんに てがみを かいてあげました'?",
+      "options": [
+        "Saya menuliskan surat untuk nenek.",
+        "Nenek menuliskan surat untuk saya.",
+        "Saya menerima surat dari nenek.",
+        "Nenek membacakan surat untuk saya."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "かいてあげました = melakukan kebaikan menulis surat untuk nenek."
+    },
+    {
+      "id": "b24-q42",
+      "type": "multiple_choice",
+      "prompt": "Pilih kalimat yang benar untuk 'Selain Sari, siapa lagi yang datang?'",
+      "options": [
+        "サリさんの ほかに だれが きましたか。",
+        "サリさんの ぜんぶ だれが きましたか。",
+        "サリさんの じぶんで だれが きましたか。",
+        "サリさんの いみに だれが きましたか。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "N の ほかに = selain N (サリさんの ほかに = selain Sari)."
+    },
+    {
+      "id": "b24-q43",
+      "type": "multiple_choice",
+      "prompt": "Pilih kata yang tepat untuk melengkapi 'Arti kanji ini apa?'",
+      "promptJp": "この かんじの（　）を せつめいして もらいました。",
+      "options": ["いみ", "ひっこし", "おかし", "じゅんび"],
+      "correctIndex": 0,
+      "pembahasan": "意味 (いみ) berarti arti/makna."
+    },
+    {
+      "id": "b24-q44",
+      "type": "multiple_choice",
+      "prompt": "Pilih kalimat yang BENAR ketika orang lain (A) membantu orang lain (B) (keduanya bukan keluarga saya):",
+      "options": [
+        "さとうさんは ミラーさんに ほんを かしてあげました。",
+        "さとうさんは ミラーさんに ほんを かしてくれました。",
+        "ミラーさんは さとうさんに ほんを かしてあげました。",
+        "さとうさんは ミラーさんを ほんを かしてもらいました。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Saat pihak ketiga (Sato) membantu pihak ketiga lain (Miller), gunakan ～てあげました (bukan ～てくれました)."
+    },
+    {
+      "id": "b24-q45",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Pak Sato memberi saya dasi.'",
+      "tokens": ["さとうさんは", "わたしに", "ネクタイを", "くれました。"],
+      "correctOrder": ["さとうさんは", "わたしに", "ネクタイを", "くれました。"],
+      "pembahasan": "Pemberian kepada わたし wajib memakai くれました: さとうさんは わたしに ネクタイを くれました。"
+    },
+    {
+      "id": "b24-q46",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya meminjamkan buku untuk Sdr. Kimura.'",
+      "tokens": ["わたしは", "きむらさんに", "ほんを", "かしてあげました。"],
+      "correctOrder": ["わたしは", "きむらさんに", "ほんを", "かしてあげました。"],
+      "pembahasan": "V Bentuk て + あげました: わたしは きむらさんに ほんを かしてあげました。"
+    },
+    {
+      "id": "b24-q47",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya dipandu berkeliling Kyoto oleh Pak Yamada.'",
+      "tokens": ["わたしは", "やまださんに", "きょうとを", "あんないして", "もらいました。"],
+      "correctOrder": ["わたしは", "やまださんに", "きょうとを", "あんないして", "もらいました。"],
+      "pembahasan": "Penerima (わたしは) + pelaku (やまださんに) + あんないして もらいました."
+    },
+    {
+      "id": "b24-q48",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Pak Tanaka mengantar saya sampai stasiun.'",
+      "tokens": ["たなかさんは", "えきまで", "おくって", "くれました。"],
+      "correctOrder": ["たなかさんは", "えきまで", "おくって", "くれました。"],
+      "pembahasan": "Subjek adalah pemberi bantuan (たなかさんは) + おくって くれました."
+    },
+    {
+      "id": "b24-q49",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Kakak perempuan menyeduhkan kopi untuk saya.'",
+      "tokens": ["あねは", "コーヒーを", "いれて", "くれました。"],
+      "correctOrder": ["あねは", "コーヒーを", "いれて", "くれました。"],
+      "pembahasan": "あねは コーヒーを いれて くれました。"
+    },
+    {
+      "id": "b24-q50",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya dijelaskan arti kata ini oleh guru.'",
+      "tokens": ["わたしは", "せんせいに", "いみを", "せつめいして", "もらいました。"],
+      "correctOrder": ["わたしは", "せんせいに", "いみを", "せつめいして", "もらいました。"],
+      "pembahasan": "わたしは せんせいに いみを せつめいして もらいました。"
+    },
+    {
+      "id": "b24-q51",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Kakek memberi camilan kepada adik saya.'",
+      "tokens": ["おじいさんは", "いもうとに", "おかしを", "くれました。"],
+      "correctOrder": ["おじいさんは", "いもうとに", "おかしを", "くれました。"],
+      "pembahasan": "Penerima adalah keluarga saya (いもうとに), sehingga memakai くれました."
+    },
+    {
+      "id": "b24-q52",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Teman membantu persiapan pindahan saya.'",
+      "tokens": ["ともだちが", "ひっこしの", "じゅんびを", "てつだって", "くれました。"],
+      "correctOrder": ["ともだちが", "ひっこしの", "じゅんびを", "てつだって", "くれました。"],
+      "pembahasan": "ともだちが ひっこしの じゅんびを てつだって くれました。"
+    },
+    {
+      "id": "b24-q53",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Pada Hari Ibu saya membelikan bunga untuk ibu.'",
+      "tokens": ["ははのひに", "ははに", "はなを", "かってあげました。"],
+      "correctOrder": ["ははのひに", "ははに", "はなを", "かってあげました。"],
+      "pembahasan": "ははのひに ははに はなを かってあげました。"
+    },
+    {
+      "id": "b24-q54",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Siapa yang memperbaiki sepedamu?'",
+      "tokens": ["だれが", "じてんしゃを", "なおして", "くれましたか。"],
+      "correctOrder": ["だれが", "じてんしゃを", "なおして", "くれましたか。"],
+      "pembahasan": "Kata tanya subjek memakai が: だれが じてんしゃを なおして くれましたか。"
+    },
+    {
+      "id": "b24-q55",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya diperkenalkan teman oleh Budi.'",
+      "tokens": ["わたしは", "ブディさんに", "ともだちを", "しょうかいして", "もらいました。"],
+      "correctOrder": ["わたしは", "ブディさんに", "ともだちを", "しょうかいして", "もらいました。"],
+      "pembahasan": "わたしは ブディさんに ともだちを しょうかいして もらいました。"
+    },
+    {
+      "id": "b24-q56",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya mengerjakan semuanya sendiri.'",
+      "tokens": ["わたしは", "ぜんぶ", "じぶんで", "しました。"],
+      "correctOrder": ["わたしは", "ぜんぶ", "じぶんで", "しました。"],
+      "pembahasan": "わたしは ぜんぶ じぶんで しました。"
+    },
+    {
+      "id": "b24-q57",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Teman mengajak saya pergi ke restoran.'",
+      "tokens": ["ともだちが", "わたしを", "レストランへ", "つれていって", "くれました。"],
+      "correctOrder": ["ともだちが", "わたしを", "レストランへ", "つれていって", "くれました。"],
+      "pembahasan": "連れて行きます → つれていって くれました."
+    },
+    {
+      "id": "b24-q58",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya dikoreksikan tulisan bahasa Jepang oleh guru.'",
+      "tokens": ["わたしは", "せんせいに", "にほんごを", "なおして", "もらいました。"],
+      "correctOrder": ["わたしは", "せんせいに", "にほんごを", "なおして", "もらいました。"],
+      "pembahasan": "わたしは せんせいに にほんごを なおして もらいました。"
+    },
+    {
+      "id": "b24-q59",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya membawa adik laki-laki pergi ke taman.'",
+      "tokens": ["わたしは", "おとうとを", "こうえんへ", "つれていって", "あげました。"],
+      "correctOrder": ["わたしは", "おとうとを", "こうえんへ", "つれていって", "あげました。"],
+      "pembahasan": "わたしは おとうとを こうえんへ つれていって あげました。"
+    },
+    {
+      "id": "b24-q60",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Ini adalah jam yang diberikan ibu kepada saya.'",
+      "tokens": ["これは", "ははが", "くれた", "とけいです。"],
+      "correctOrder": ["これは", "ははが", "くれた", "とけいです。"],
+      "pembahasan": "Gabungan Bab 22 & 24: これは ははが くれた とけいです。"
+    }
+  ]
+}

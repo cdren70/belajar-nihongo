@@ -1,0 +1,1738 @@
+{
+  "bab": 11,
+  "judul": "Menghitung dan Jangka Waktu",
+  "level": "N5",
+  "ringkasan": "Pelajari satuan hitung umum (ひとつ・ふたつ…), menghitung orang (ひとり・ふたり…), barang tipis/mesin, durasi waktu (～時間・～週間・～か月・～年), frekuensi (～に～回), serta biaya/waktu tempuh (～かかります).",
+  "ringkasanCepat": [
+    {
+      "judul": "Satuan Hitung Umum (1–10)",
+      "rumus": "ひとつ・ふたつ・みっつ・よっつ・いつつ・むっつ・ななつ・やっつ・ここのつ・とお",
+      "tips": "Kata tanyanya adalah いくつ. Dipakai untuk benda umum (apel, kursi, kado, dll.)."
+    },
+    {
+      "judul": "Menghitung Orang & Benda Khusus",
+      "rumus": "Orang: ひとり・ふたり・さんにん  |  Tipis: ～まい  |  Mesin/Kendaraan: ～だい",
+      "tips": "Kata bantu bilangan diletakkan SEBELUM kata kerja, TANPA partikel を/に di belakang angkanya!"
+    },
+    {
+      "judul": "Durasi & Waktu Tempuh",
+      "rumus": "～じかん (jam) ・ ～しゅうかん (minggu) ・ ～かげつ (bulan) ・ ～ねん (tahun) + かかります",
+      "tips": "どのくらい かかりますか = Membutuhkan waktu / biaya berapa lama?"
+    },
+    {
+      "judul": "Frekuensi (… kali dalam …)",
+      "rumus": "Jangka Waktu + に + Angka + かい (回) + Kata Kerja",
+      "tips": "Contoh: いっしゅうかんに にかい テニスを します (Main tenis 2 kali dalam seminggu)."
+    }
+  ],
+  "kosakata": [
+    {
+      "id": "b11-v1",
+      "kana": "ひとつ",
+      "kanji": "一つ",
+      "romaji": "hitotsu",
+      "arti": "satu buah",
+      "jenis": "Satuan Hitung",
+      "pitch": 2
+    },
+    {
+      "id": "b11-v2",
+      "kana": "ふたつ",
+      "kanji": "二つ",
+      "romaji": "futatsu",
+      "arti": "dua buah",
+      "jenis": "Satuan Hitung",
+      "pitch": 3
+    },
+    {
+      "id": "b11-v3",
+      "kana": "みっつ",
+      "kanji": "三つ",
+      "romaji": "mittsu",
+      "arti": "tiga buah",
+      "jenis": "Satuan Hitung",
+      "pitch": 3
+    },
+    {
+      "id": "b11-v4",
+      "kana": "いくつ",
+      "romaji": "ikutsu",
+      "arti": "berapa buah / berapa usia",
+      "jenis": "Kata Tanya",
+      "pitch": 1
+    },
+    {
+      "id": "b11-v5",
+      "kana": "ひとり",
+      "kanji": "一人",
+      "romaji": "hitori",
+      "arti": "satu orang",
+      "jenis": "Satuan Hitung",
+      "pitch": 2
+    },
+    {
+      "id": "b11-v6",
+      "kana": "ふたり",
+      "kanji": "二人",
+      "romaji": "futari",
+      "arti": "dua orang",
+      "jenis": "Satuan Hitung",
+      "pitch": 3
+    },
+    {
+      "id": "b11-v7",
+      "kana": "なんにん",
+      "kanji": "何人",
+      "romaji": "nannin",
+      "arti": "berapa orang",
+      "jenis": "Kata Tanya",
+      "pitch": 1
+    },
+    {
+      "id": "b11-v8",
+      "kana": "かかります",
+      "romaji": "kakarimasu",
+      "arti": "membutuhkan (waktu / biaya)",
+      "jenis": "Kata Kerja",
+      "pitch": 4
+    },
+    {
+      "id": "b11-v9",
+      "kana": "やすみます",
+      "kanji": "休みます",
+      "romaji": "yasumimasu",
+      "arti": "libur / absen (dari kantor/sekolah)",
+      "jenis": "Kata Kerja",
+      "catatan": "Pakai を untuk tempat yang ditinggalkan absen: かいしゃを やすみます.",
+      "pitch": 4
+    },
+    {
+      "id": "b11-v10",
+      "kana": "りんご",
+      "romaji": "ringo",
+      "arti": "apel",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b11-v11",
+      "kana": "みかん",
+      "romaji": "mikan",
+      "arti": "jeruk mandarin",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b11-v12",
+      "kana": "サンドイッチ",
+      "romaji": "sandoitchi",
+      "arti": "roti lapis (sandwich)",
+      "jenis": "Kata Benda",
+      "pitch": 4
+    },
+    {
+      "id": "b11-v13",
+      "kana": "アイスクリーム",
+      "romaji": "aisukuriimu",
+      "arti": "es krim",
+      "jenis": "Kata Benda",
+      "pitch": 5
+    },
+    {
+      "id": "b11-v14",
+      "kana": "ふうとう",
+      "kanji": "封筒",
+      "romaji": "fuutou",
+      "arti": "amplop",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b11-v15",
+      "kana": "りょうしん",
+      "kanji": "両親",
+      "romaji": "ryoushin",
+      "arti": "kedua orang tua",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b11-v16",
+      "kana": "きょうだい",
+      "kanji": "兄弟",
+      "romaji": "kyoudai",
+      "arti": "saudara kandung",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b11-v17",
+      "kana": "ぜんぶで",
+      "kanji": "全部で",
+      "romaji": "zenbu de",
+      "arti": "semuanya (total)",
+      "jenis": "Ungkapan",
+      "pitch": 1
+    },
+    {
+      "id": "b11-v18",
+      "kana": "どのくらい",
+      "romaji": "dono kurai",
+      "arti": "kira-kira berapa lama / banyak",
+      "jenis": "Kata Tanya",
+      "pitch": 0
+    }
+  ],
+  "polaKalimat": [
+    {
+      "id": "b11-p1",
+      "pola": "Benda を + Kata Bantu Bilangan + Kata Kerja",
+      "artiSingkat": "Melakukan aksi terhadap sejumlah (N) benda",
+      "penjelasan": "Kata bantu bilangan (ひとつ, ふたり, さんまい, にだい, dll.) diletakkan langsung di depan kata kerja tanpa partikel tambahan.",
+      "catatan": "Pilih satuan sesuai bentuk: ～まい (benda tipis: kertas, prangko, kemeja), ～だい (mesin/kendaraan: mobil, laptop, sepeda).",
+      "contoh": [
+        {
+          "id": "b11-p1-c1",
+          "plainJp": "りんごをよっつかいました。",
+          "romaji": "Ringo o yottsu kaimashita.",
+          "arti": "Saya membeli empat buah apel.",
+          "segments": [
+            {
+              "t": "りんご"
+            },
+            {
+              "t": "を",
+              "role": "particle"
+            },
+            {
+              "t": "四",
+              "f": "よっ"
+            },
+            {
+              "t": "つ",
+              "role": "pattern",
+              "note": "Kata bilangan diletakkan langsung sebelum kata kerja tanpa partikel."
+            },
+            {
+              "t": "買",
+              "f": "か"
+            },
+            {
+              "t": "いました",
+              "role": "verb"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b11-p2",
+      "pola": "Jangka Waktu (～じかん・～しゅうかん・～かげつ・～ねん) + Kata Kerja",
+      "artiSingkat": "Melakukan kegiatan selama (durasi)",
+      "penjelasan": "Durasi waktu tidak memakai partikel に. Gunakan どのくらい untuk menanyakan lama durasi, dan ぐらい setelah angka untuk arti 'kira-kira'.",
+      "catatan": "Bedakan 4がつ (bulan April) dengan 4かげつ (selama 4 bulan)!",
+      "contoh": [
+        {
+          "id": "b11-p2-c1",
+          "plainJp": "にほんごをさんかげつぐらいべんきょうしました。",
+          "romaji": "Nihongo o sankagetsu gurai benkyou shimashita.",
+          "arti": "Saya sudah belajar bahasa Jepang kira-kira selama 3 bulan.",
+          "segments": [
+            {
+              "t": "日本語",
+              "f": "にほんご"
+            },
+            {
+              "t": "を",
+              "role": "particle"
+            },
+            {
+              "t": "三か月",
+              "f": "さんかげつ",
+              "role": "pattern",
+              "note": "Durasi bulan memakai ～かげつ (tanpa に)."
+            },
+            {
+              "t": "ぐらい"
+            },
+            {
+              "t": "勉強",
+              "f": "べんきょう"
+            },
+            {
+              "t": "しました",
+              "role": "verb"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b11-p3",
+      "pola": "Jangka Waktu + に + Angka + かい（回）+ Kata Kerja",
+      "artiSingkat": "Melakukan kegiatan (N) kali dalam (jangka waktu)",
+      "penjelasan": "Partikel に setelah jangka waktu menyatakan frekuensi atau rata-rata berapa kali suatu kegiatan dilakukan dalam periode tertentu.",
+      "catatan": "Bacaan penting: 1回 (いっかい), 6回 (ろっかい), 8回 (はっかい), 10回 (じゅっかい).",
+      "contoh": [
+        {
+          "id": "b11-p3-c1",
+          "plainJp": "いっしゅうかんににかいスポーツをします。",
+          "romaji": "Isshuukan ni nikai supootsu o shimasu.",
+          "arti": "Saya berolahraga dua kali dalam seminggu.",
+          "segments": [
+            {
+              "t": "一週間",
+              "f": "いっしゅうかん"
+            },
+            {
+              "t": "に",
+              "role": "particle",
+              "note": "Menandai periode frekuensi ('dalam satu minggu')."
+            },
+            {
+              "t": "二回",
+              "f": "にかい",
+              "role": "pattern"
+            },
+            {
+              "t": "スポーツ"
+            },
+            {
+              "t": "を",
+              "role": "particle"
+            },
+            {
+              "t": "します",
+              "role": "verb"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b11-p4",
+      "pola": "Tempat から Tempat まで + Durasi / Biaya + かかります",
+      "artiSingkat": "Membutuhkan waktu / biaya sebesar ... dari A ke B",
+      "penjelasan": "Kata kerja かかります menyatakan berapa lama waktu tempuh atau berapa besar biaya yang diperlukan untuk melakukan sesuatu.",
+      "catatan": "Untuk bertanya: どのくらい かかりますか (berapa lama?) atau いくら かかりますか (berapa biayanya?).",
+      "contoh": [
+        {
+          "id": "b11-p4-c1",
+          "plainJp": "うちからえきまであるいてじゅっぷんかかります。",
+          "romaji": "Uchi kara eki made aruite juppun kakarimasu.",
+          "arti": "Dari rumah ke stasiun berjalan kaki membutuhkan waktu 10 menit.",
+          "segments": [
+            {
+              "t": "うち"
+            },
+            {
+              "t": "から",
+              "role": "particle"
+            },
+            {
+              "t": "駅",
+              "f": "えき"
+            },
+            {
+              "t": "まで",
+              "role": "particle"
+            },
+            {
+              "t": "歩",
+              "f": "ある"
+            },
+            {
+              "t": "いて"
+            },
+            {
+              "t": "十分",
+              "f": "じゅっぷん"
+            },
+            {
+              "t": "かかります",
+              "role": "pattern",
+              "note": "Membutuhkan waktu/biaya."
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohKalimat": [
+    {
+      "id": "b11-e1",
+      "plainJp": "きょうしつにがくせいがはちにんいます。",
+      "romaji": "Kyoushitsu ni gakusei ga hachinin imasu.",
+      "arti": "Di ruang kelas ada delapan orang pelajar.",
+      "segments": [
+        {
+          "t": "教室",
+          "f": "きょうしつ"
+        },
+        {
+          "t": "に",
+          "role": "particle"
+        },
+        {
+          "t": "学生",
+          "f": "がくせい"
+        },
+        {
+          "t": "が",
+          "role": "particle"
+        },
+        {
+          "t": "八人",
+          "f": "はちにん",
+          "role": "pattern"
+        },
+        {
+          "t": "います",
+          "role": "verb"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b11-e2",
+      "plainJp": "はちじゅうえんのきってをごまいください。",
+      "romaji": "Hachijuuen no kitte o gomai kudasai.",
+      "arti": "Tolong beri saya lima lembar prangko seharga 80 yen.",
+      "segments": [
+        {
+          "t": "80円"
+        },
+        {
+          "t": "の",
+          "role": "particle"
+        },
+        {
+          "t": "切手",
+          "f": "きって"
+        },
+        {
+          "t": "を",
+          "role": "particle"
+        },
+        {
+          "t": "五枚",
+          "f": "ごまい",
+          "role": "pattern",
+          "note": "～まい dipakai untuk benda tipis (prangko, kertas, piring)."
+        },
+        {
+          "t": "ください。"
+        }
+      ]
+    },
+    {
+      "id": "b11-e3",
+      "plainJp": "かいしゃにパソコンがじゅうだいあります。",
+      "romaji": "Kaisha ni pasokon ga juudai arimasu.",
+      "arti": "Di kantor ada sepuluh unit komputer.",
+      "segments": [
+        {
+          "t": "会社",
+          "f": "かいしゃ"
+        },
+        {
+          "t": "に",
+          "role": "particle"
+        },
+        {
+          "t": "パソコン"
+        },
+        {
+          "t": "が",
+          "role": "particle"
+        },
+        {
+          "t": "十台",
+          "f": "じゅうだい",
+          "role": "pattern",
+          "note": "～だい dipakai untuk mesin & kendaraan."
+        },
+        {
+          "t": "あります。"
+        }
+      ]
+    },
+    {
+      "id": "b11-e4",
+      "plainJp": "わたしはきょうだいがさんにんいます。",
+      "romaji": "Watashi wa kyoudai ga sannin imasu.",
+      "arti": "Saya memiliki tiga saudara kandung.",
+      "segments": [
+        {
+          "t": "私",
+          "f": "わたし"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "兄弟",
+          "f": "きょうだい"
+        },
+        {
+          "t": "が",
+          "role": "particle"
+        },
+        {
+          "t": "三人",
+          "f": "さんにん",
+          "role": "pattern"
+        },
+        {
+          "t": "います。"
+        }
+      ]
+    },
+    {
+      "id": "b11-e5",
+      "plainJp": "いっかげつにいっかいりょうしんにでんわをかけます。",
+      "romaji": "Ikkagetsu ni ikkai ryoushin ni denwa o kakemasu.",
+      "arti": "Saya menelepon orang tua sekali dalam sebulan.",
+      "segments": [
+        {
+          "t": "一か月",
+          "f": "いっかげつ"
+        },
+        {
+          "t": "に",
+          "role": "particle"
+        },
+        {
+          "t": "一回",
+          "f": "いっかい",
+          "role": "pattern"
+        },
+        {
+          "t": "両親",
+          "f": "りょうしん"
+        },
+        {
+          "t": "に",
+          "role": "particle"
+        },
+        {
+          "t": "電話",
+          "f": "でんわ"
+        },
+        {
+          "t": "をかけます。"
+        }
+      ]
+    },
+    {
+      "id": "b11-e6",
+      "plainJp": "とうきょうからおおさかまでしんかんせんでにじかんはんかかります。",
+      "romaji": "Toukyou kara Oosaka made Shinkansen de nijikan han kakarimasu.",
+      "arti": "Dari Tokyo ke Osaka naik Shinkansen membutuhkan waktu 2,5 jam.",
+      "segments": [
+        {
+          "t": "東京",
+          "f": "とうきょう"
+        },
+        {
+          "t": "から",
+          "role": "particle"
+        },
+        {
+          "t": "大阪",
+          "f": "おおさか"
+        },
+        {
+          "t": "まで",
+          "role": "particle"
+        },
+        {
+          "t": "新幹線",
+          "f": "しんかんせん"
+        },
+        {
+          "t": "で",
+          "role": "particle"
+        },
+        {
+          "t": "二時間半",
+          "f": "にじかんはん",
+          "role": "pattern"
+        },
+        {
+          "t": "かかります",
+          "role": "verb"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    }
+  ],
+  "percakapan": {
+    "judul": "Mengirim Paket di Kantor Pos",
+    "konteks": "Andi ingin mengirim paket kecil dan membeli prangko di kantor pos.",
+    "baris": [
+      {
+        "id": "b11-k1",
+        "speaker": "Andi",
+        "peran": "Pengirim",
+        "side": "left",
+        "plainJp": "すみません、このにもつをインドネシアへおくりたいです。",
+        "romaji": "Sumimasen, kono nimotsu o Indoneshia e okuritai desu.",
+        "arti": "Permisi, saya ingin mengirim paket ini ke Indonesia.",
+        "segments": [
+          {
+            "t": "すみません、この"
+          },
+          {
+            "t": "荷物",
+            "f": "にもつ"
+          },
+          {
+            "t": "を",
+            "role": "particle"
+          },
+          {
+            "t": "インドネシアへ"
+          },
+          {
+            "t": "送",
+            "f": "おく"
+          },
+          {
+            "t": "りたいです。"
+          }
+        ]
+      },
+      {
+        "id": "b11-k2",
+        "speaker": "Petugas",
+        "peran": "Petugas Pos",
+        "side": "right",
+        "plainJp": "はい。ふなびんですか、こうくうびんですか。",
+        "romaji": "Hai. Funabin desu ka, koukuubin desu ka.",
+        "arti": "Baik. Lewat kapal laut atau pos udara?",
+        "segments": [
+          {
+            "t": "はい。"
+          },
+          {
+            "t": "船便",
+            "f": "ふなびん"
+          },
+          {
+            "t": "ですか、"
+          },
+          {
+            "t": "航空便",
+            "f": "こうくうびん"
+          },
+          {
+            "t": "ですか。"
+          }
+        ]
+      },
+      {
+        "id": "b11-k3",
+        "speaker": "Andi",
+        "peran": "Pengirim",
+        "side": "left",
+        "plainJp": "こうくうびんでどのくらいかかりますか。",
+        "romaji": "Koukuubin de dono kurai kakarimasu ka.",
+        "arti": "Kalau lewat pos udara butuh waktu berapa lama?",
+        "segments": [
+          {
+            "t": "航空便",
+            "f": "こうくうびん"
+          },
+          {
+            "t": "で",
+            "role": "particle"
+          },
+          {
+            "t": "どのくらい",
+            "role": "pattern"
+          },
+          {
+            "t": "かかりますか",
+            "role": "verb"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b11-k4",
+        "speaker": "Petugas",
+        "peran": "Petugas Pos",
+        "side": "right",
+        "plainJp": "いっしゅうかんぐらいかかります。りょうきんはにせんえんです。",
+        "romaji": "Isshuukan gurai kakarimasu. Ryoukin wa nisen-en desu.",
+        "arti": "Kira-kira butuh satu minggu. Biayanya 2.000 yen.",
+        "segments": [
+          {
+            "t": "一週間",
+            "f": "いっしゅうかん",
+            "role": "pattern"
+          },
+          {
+            "t": "ぐらいかかります。"
+          },
+          {
+            "t": "料金",
+            "f": "りょうきん"
+          },
+          {
+            "t": "は",
+            "role": "particle"
+          },
+          {
+            "t": "2,000円です。"
+          }
+        ]
+      },
+      {
+        "id": "b11-k5",
+        "speaker": "Andi",
+        "peran": "Pengirim",
+        "side": "left",
+        "plainJp": "じゃ、こうくうびんでおねがいします。それからはがきをさんまいください。",
+        "romaji": "Ja, koukuubin de onegaishimasu. Sorekara hagaki o sanmai kudasai.",
+        "arti": "Kalau begitu lewat pos udara saja. Lalu tolong 3 lembar kartu pos.",
+        "segments": [
+          {
+            "t": "じゃ、"
+          },
+          {
+            "t": "航空便",
+            "f": "こうくうびん"
+          },
+          {
+            "t": "でお願いします。それからはがきを"
+          },
+          {
+            "t": "三枚",
+            "f": "さんまい",
+            "role": "pattern"
+          },
+          {
+            "t": "ください。"
+          }
+        ]
+      },
+      {
+        "id": "b11-k6",
+        "speaker": "Petugas",
+        "peran": "Petugas Pos",
+        "side": "right",
+        "plainJp": "はい、ぜんぶでにせんにひゃくえんです。",
+        "romaji": "Hai, zenbu de nisen nihyaku-en desu.",
+        "arti": "Baik, semuanya total 2.200 yen.",
+        "segments": [
+          {
+            "t": "はい、"
+          },
+          {
+            "t": "全部で",
+            "f": "ぜんぶで",
+            "role": "pattern"
+          },
+          {
+            "t": "2,200円です。"
+          }
+        ]
+      }
+    ]
+  },
+  "kanji": [
+    {
+      "karakter": "一",
+      "arti": "satu",
+      "onyomi": [
+        "イチ",
+        "イツ"
+      ],
+      "kunyomi": [
+        "ひと(つ)"
+      ],
+      "goresan": 1,
+      "tips": "Satu garis mendatar sederhana.",
+      "contohKata": [
+        {
+          "kata": "一つ",
+          "baca": "ひとつ",
+          "arti": "satu buah"
+        },
+        {
+          "kata": "一人",
+          "baca": "ひとり",
+          "arti": "satu orang"
+        }
+      ]
+    },
+    {
+      "karakter": "二",
+      "arti": "dua",
+      "onyomi": [
+        "ニ"
+      ],
+      "kunyomi": [
+        "ふた(つ)"
+      ],
+      "goresan": 2,
+      "tips": "Dua garis mendatar bertumpuk.",
+      "contohKata": [
+        {
+          "kata": "二つ",
+          "baca": "ふたつ",
+          "arti": "dua buah"
+        },
+        {
+          "kata": "二人",
+          "baca": "ふたり",
+          "arti": "dua orang"
+        }
+      ]
+    },
+    {
+      "karakter": "週",
+      "arti": "minggu (pekan)",
+      "onyomi": [
+        "シュウ"
+      ],
+      "kunyomi": [],
+      "goresan": 11,
+      "tips": "Siklus berputar (周) yang berjalan terus (辶) setiap 7 hari.",
+      "contohKata": [
+        {
+          "kata": "一週間",
+          "baca": "いっしゅうかん",
+          "arti": "satu minggu (durasi)"
+        },
+        {
+          "kata": "毎週",
+          "baca": "まいしゅう",
+          "arti": "setiap minggu"
+        }
+      ]
+    },
+    {
+      "karakter": "年",
+      "arti": "tahun",
+      "onyomi": [
+        "ネン"
+      ],
+      "kunyomi": [
+        "とし"
+      ],
+      "goresan": 6,
+      "tips": "Tangkai padi yang dipanen sekali dalam setahun.",
+      "contohKata": [
+        {
+          "kata": "一年",
+          "baca": "いちねん",
+          "arti": "satu tahun"
+        },
+        {
+          "kata": "来年",
+          "baca": "らいねん",
+          "arti": "tahun depan"
+        }
+      ]
+    },
+    {
+      "karakter": "回",
+      "arti": "kali / berputar",
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": [
+        "まわ(る)"
+      ],
+      "goresan": 6,
+      "tips": "Kotak kecil di dalam kotak besar: putaran berulang.",
+      "contohKata": [
+        {
+          "kata": "一回",
+          "baca": "いっかい",
+          "arti": "satu kali"
+        },
+        {
+          "kata": "何回",
+          "baca": "なんかい",
+          "arti": "berapa kali"
+        }
+      ]
+    }
+  ],
+  "kuis": [
+    {
+      "id": "b11-q1",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca '4 buah' dalam satuan hitung umum adalah…",
+      "options": [
+        "みっつ",
+        "よっつ",
+        "いつつ",
+        "むっつ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "1–5: ひとつ, ふたつ, みっつ, よっつ, いつつ."
+    },
+    {
+      "id": "b11-q2",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca '6 buah' dalam satuan hitung umum adalah…",
+      "options": [
+        "いつつ",
+        "むっつ",
+        "ななつ",
+        "やっつ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "6–10: むっつ, ななつ, やっつ, ここのつ, とお."
+    },
+    {
+      "id": "b11-q3",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca '8 buah' dalam satuan hitung umum adalah…",
+      "options": [
+        "ななつ",
+        "やっつ",
+        "ここのつ",
+        "よっつ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "8 buah dibaca やっつ (bedakan dengan よっつ = 4 buah)."
+    },
+    {
+      "id": "b11-q4",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca '9 buah' dalam satuan hitung umum adalah…",
+      "options": [
+        "ここのつ",
+        "とお",
+        "くつ",
+        "ななつ"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "9 buah = ここのつ; 10 buah = とお."
+    },
+    {
+      "id": "b11-q5",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca '10 buah' dalam satuan hitung umum adalah…",
+      "options": [
+        "じゅうつ",
+        "とお",
+        "ここのつ",
+        "いつつ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "10 buah memiliki bacaan khusus とお (tanpa つ)."
+    },
+    {
+      "id": "b11-q6",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca '2 orang' (二人) yang benar adalah…",
+      "options": [
+        "ににん",
+        "ふたり",
+        "ふたつ",
+        "ひとり"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "1 orang = ひとり, 2 orang = ふたり; mulai 3 orang ke atas baru memakai ～にん (さんにん)."
+    },
+    {
+      "id": "b11-q7",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca '4 orang' (四人) yang benar adalah…",
+      "options": [
+        "よんにん",
+        "よにん",
+        "しにん",
+        "よっにん"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "4 orang dibaca よにん (tanpa 'n' ganda)."
+    },
+    {
+      "id": "b11-q8",
+      "type": "multiple_choice",
+      "prompt": "Kata bantu bilangan yang tepat untuk benda tipis (kertas, prangko, kemeja) adalah…",
+      "options": [
+        "～だい",
+        "～まい",
+        "～にん",
+        "～かい"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "～まい（枚）dipakai menghitung benda tipis dan pipih."
+    },
+    {
+      "id": "b11-q9",
+      "type": "multiple_choice",
+      "prompt": "Kata bantu bilangan yang tepat untuk mesin & kendaraan (mobil, laptop, sepeda) adalah…",
+      "options": [
+        "～まい",
+        "～だい",
+        "～にん",
+        "～つ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "～だい（台）dipakai untuk mesin, perangkat elektronik, dan kendaraan."
+    },
+    {
+      "id": "b11-q10",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Di meja ada 3 lembar prangko.'",
+      "promptJp": "つくえの うえに きってが（　）あります。",
+      "options": [
+        "さんだい",
+        "さんまい",
+        "さんにん",
+        "さんかい"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Prangko (きって) adalah benda tipis sehingga memakai さんまい."
+    },
+    {
+      "id": "b11-q11",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Di depan rumah ada 2 unit mobil.'",
+      "promptJp": "うちの まえに くるまが（　）あります。",
+      "options": [
+        "にまい",
+        "にだい",
+        "ふたり",
+        "にかい"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Mobil (くるま) memakai satuan mesin/kendaraan にだい."
+    },
+    {
+      "id": "b11-q12",
+      "type": "multiple_choice",
+      "prompt": "Partikel yang dipakai dalam pola frekuensi '2 kali dalam 1 minggu':",
+      "promptJp": "いっしゅうかん（　）にかい テニスを します。",
+      "options": [
+        "で",
+        "を",
+        "に",
+        "へ"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Jangka waktu + に + jumlah kali menyatakan frekuensi."
+    },
+    {
+      "id": "b11-q13",
+      "type": "multiple_choice",
+      "prompt": "Kata kerja yang berarti 'membutuhkan (waktu atau biaya)' adalah…",
+      "promptJp": "えきまで じゅっぷん（　）。",
+      "options": [
+        "かります",
+        "かかります",
+        "かきます",
+        "かいます"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "かかります menyatakan durasi waktu atau biaya yang diperlukan."
+    },
+    {
+      "id": "b11-q14",
+      "type": "multiple_choice",
+      "prompt": "Kata tanya untuk menanyakan 'berapa lama' waktu tempuh adalah…",
+      "promptJp": "とうきょうまで（　）かかりますか。",
+      "options": [
+        "どのくらい",
+        "なんにん",
+        "なんまい",
+        "だれ"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "どのくらい かかりますか menanyakan perkiraan lama waktu (atau jumlah biaya)."
+    },
+    {
+      "id": "b11-q15",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca durasi '1 minggu' (1週間) yang tepat adalah…",
+      "options": [
+        "いちしゅうかん",
+        "いっしゅうかん",
+        "ひとしゅうかん",
+        "いしゅうかん"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "1週間 mengalami bunyi ganda menjadi いっしゅうかん."
+    },
+    {
+      "id": "b11-q16",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca durasi '1 bulan' (1か月) yang tepat adalah…",
+      "options": [
+        "いちかげつ",
+        "いっかげつ",
+        "いちがつ",
+        "ひとかげつ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Durasi 1 bulan dibaca いっかげつ (bedakan dengan いちがつ = bulan Januari)."
+    },
+    {
+      "id": "b11-q17",
+      "type": "multiple_choice",
+      "prompt": "Perbedaan antara 4がつ dan 4かげつ adalah…",
+      "options": [
+        "4がつ = bulan April, 4かげつ = durasi 4 bulan",
+        "4がつ = 4 bulan, 4かげつ = bulan April",
+        "Keduanya berarti 4 minggu",
+        "4かげつ berarti tanggal 4"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "～がつ untuk nama bulan kalender; ～かげつ untuk jangka waktu/durasi bulan."
+    },
+    {
+      "id": "b11-q18",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca durasi '4 jam' (4時間) yang tepat adalah…",
+      "options": [
+        "よんじかん",
+        "よじかん",
+        "しじかん",
+        "よっじかん"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "4時間 dibaca よじかん (sama seperti 4時 = よじ)."
+    },
+    {
+      "id": "b11-q19",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari ungkapan ぜんぶで（全部で）?",
+      "options": [
+        "hanya satu",
+        "semuanya / total keseluruhan",
+        "sebagian saja",
+        "kira-kira"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "ぜんぶで berarti 'total semuanya' (mis. ぜんぶで 500えんです)."
+    },
+    {
+      "id": "b11-q20",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari akhiran だけ dalam 'やすみは にちようびだけです'?",
+      "options": [
+        "juga",
+        "hanya / saja",
+        "sampai",
+        "kira-kira"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "だけ berarti 'hanya / cuma' (Hari libur hanya hari Minggu saja)."
+    },
+    {
+      "id": "b11-q21",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda りょうしん（両親）?",
+      "options": [
+        "saudara kandung",
+        "kedua orang tua",
+        "kakek dan nenek",
+        "teman dekat"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "りょうしん（両親）berarti kedua orang tua (ayah dan ibu)."
+    },
+    {
+      "id": "b11-q22",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda きょうだい（兄弟）?",
+      "options": [
+        "orang tua",
+        "saudara kandung (kakak/adik)",
+        "keluarga besar",
+        "rekan kantor"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "きょうだい（兄弟）berarti saudara kandung."
+    },
+    {
+      "id": "b11-q23",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang BENAR peletakan kata bilangannya?",
+      "options": [
+        "りんごを いつつ かいました。",
+        "りんごを いつつを かいました。",
+        "いつつ りんごを かいました。",
+        "りんごが いつつを かいました。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Kata bilangan diletakkan setelah objek + partikel, langsung sebelum kata kerja tanpa partikel tambahan."
+    },
+    {
+      "id": "b11-q24",
+      "type": "multiple_choice",
+      "prompt": "Partikel yang benar untuk 'absen dari perusahaan':",
+      "promptJp": "きのう かいしゃ（　）やすみました。",
+      "options": [
+        "を",
+        "に",
+        "で",
+        "へ"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Saat やすみます berarti absen/tidak masuk sekolah atau kantor, tempatnya ditandai partikel を."
+    },
+    {
+      "id": "b11-q25",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda ふなびん（船便）di kantor pos?",
+      "options": [
+        "pos udara",
+        "pos laut (lewat kapal)",
+        "pos kilat",
+        "kartu pos"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "ふなびん（船便）= pos laut; こうくうびん（航空便）= pos udara."
+    },
+    {
+      "id": "b11-q26",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda ふうとう（封筒）?",
+      "options": [
+        "prangko",
+        "kartu pos",
+        "amplop",
+        "paket"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "ふうとう（封筒）berarti amplop surat."
+    },
+    {
+      "id": "b11-q27",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda はがき?",
+      "options": [
+        "amplop",
+        "kartu pos",
+        "prangko",
+        "surat kabar"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "はがき berarti kartu pos."
+    },
+    {
+      "id": "b11-q28",
+      "type": "multiple_choice",
+      "prompt": "Kata tanya untuk menanyakan jumlah benda tipis (kertas/prangko) adalah…",
+      "options": [
+        "なんまい",
+        "なんだい",
+        "なんにん",
+        "なんかい"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "なんまい = berapa lembar; なんだい = berapa unit; なんにん = berapa orang; なんかい = berapa kali."
+    },
+    {
+      "id": "b11-q29",
+      "type": "multiple_choice",
+      "prompt": "Kata tanya untuk menanyakan 'berapa kali' adalah…",
+      "options": [
+        "なんまい",
+        "なんかい",
+        "なんだい",
+        "いくつ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "なんかい（何回）berarti berapa kali."
+    },
+    {
+      "id": "b11-q30",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca '1 kali' (1回) yang tepat adalah…",
+      "options": [
+        "いちかい",
+        "いっかい",
+        "ひとかい",
+        "いがい"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "1回 dibaca いっかい (6回 = ろっかい, 8回 = はっかい, 10回 = じゅっかい)."
+    },
+    {
+      "id": "b11-q31",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca durasi '6 bulan' (6か月) yang tepat adalah…",
+      "options": [
+        "ろくかげつ",
+        "ろっかげつ",
+        "むかげつ",
+        "ろくがつ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "6か月 dibaca ろっかげつ (10か月 = じゅっかげつ)."
+    },
+    {
+      "id": "b11-q32",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca durasi '10 minggu' (10週間) yang tepat adalah…",
+      "options": [
+        "じゅうしゅうかん",
+        "じゅっしゅうかん",
+        "とおしゅうかん",
+        "じゅしゅうかん"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "10週間 dibaca じゅっしゅうかん."
+    },
+    {
+      "id": "b11-q33",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca '1 hari (durasi)' dan '2 hari (durasi)' secara berurutan adalah…",
+      "options": [
+        "いちにち ・ ふつか",
+        "ついたち ・ ふたつ",
+        "ひとり ・ ふたり",
+        "いっかい ・ にかい"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Durasi 1 hari = いちにち (sedangkan tanggal 1 = ついたち); 2 hari = ふつか."
+    },
+    {
+      "id": "b11-q34",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata ぐらい setelah angka waktu (mis. にじかんぐらい)?",
+      "options": [
+        "tepat / persis",
+        "kira-kira / sekitar",
+        "hanya",
+        "lebih dari"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Angka + ぐらい menyatakan perkiraan ('kira-kira 2 jam')."
+    },
+    {
+      "id": "b11-q35",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「ごかぞくは なんにんですか。」 Jawaban yang paling tepat adalah…",
+      "options": [
+        "よにんです。",
+        "よっつです。",
+        "よんだいです。",
+        "よんまいです。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Menanyakan jumlah anggota keluarga dijawab dengan satuan orang (よにん = 4 orang)."
+    },
+    {
+      "id": "b11-q36",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「みかんを いくつ かいましたか。」 Jawaban yang tepat adalah…",
+      "options": [
+        "むっつ かいました。",
+        "ろくにん かいました。",
+        "ろくだい かいました。",
+        "ろくかい かいました。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Pertanyaan いくつ untuk buah (みかん) dijawab dengan satuan umum (むっつ = 6 buah)."
+    },
+    {
+      "id": "b11-q37",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「がいこくじんの しゃいんは なんにん いますか。」 B:「（　）だけ います。」 (Hanya 1 orang.)",
+      "options": [
+        "ひとり",
+        "ひとつ",
+        "いちまい",
+        "いちだい"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Untuk manusia, 1 orang = ひとり (ひとりだけ います = hanya ada 1 orang)."
+    },
+    {
+      "id": "b11-q38",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 一週間?",
+      "options": [
+        "いちしゅうかん",
+        "いっしゅうかん",
+        "いちねんかん",
+        "いっかげつ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "一週間 dibaca いっしゅうかん (satu minggu)."
+    },
+    {
+      "id": "b11-q39",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 何人?",
+      "options": [
+        "いくつ",
+        "なんにん",
+        "なんまい",
+        "なんかい"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "何人 dibaca なんにん (berapa orang)."
+    },
+    {
+      "id": "b11-q40",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kalimat 'くにで にねん にほんごを べんきょうしました'?",
+      "options": [
+        "Di negara asal saya belajar bahasa Jepang selama 2 tahun.",
+        "Saya pergi ke Jepang 2 kali.",
+        "Di negara asal saya punya 2 guru bahasa Jepang.",
+        "Dari negara asal butuh 2 jam."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "くにで (di negara asal) + にねん (selama 2 tahun) + にほんごを べんきょうしました."
+    },
+    {
+      "id": "b11-q41",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang SALAH secara tata bahasa?",
+      "options": [
+        "まいにち いちじかん べんきょうします。",
+        "まいにち いちじかんに べんきょうします。",
+        "いっしゅうかんに さんかい プールへ いきます。",
+        "うちから がっこうまで にじゅっぷん かかります。"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Durasi waktu (いちじかん) TIDAK memakai partikel に."
+    },
+    {
+      "id": "b11-q42",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Totalnya semua adalah 1.500 yen.'",
+      "promptJp": "（　）せんごひゃくえんです。",
+      "options": [
+        "ぜんぶで",
+        "どのくらい",
+        "なんまい",
+        "ひとり"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "ぜんぶで berarti total keseluruhan."
+    },
+    {
+      "id": "b11-q43",
+      "type": "multiple_choice",
+      "prompt": "Jika Anda membeli 1 buah sandwich dan 2 cangkir kopi, satuan yang tepat untuk sandwich adalah…",
+      "options": [
+        "ひとつ",
+        "ひとり",
+        "いちまい",
+        "いちだい"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Makanan seperti サンドイッチ atau アイスクリーム dihitung dengan satuan umum ひとつ, ふたつ."
+    },
+    {
+      "id": "b11-q44",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari ungkapan 'いい おてんきですね' saat menyapa di kantor pos?",
+      "options": [
+        "Cuacanya bagus ya.",
+        "Biayanya mahal ya.",
+        "Waktunya lama ya.",
+        "Paketnya berat ya."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "おてんき（お天気）= cuaca; いいおてんきですね = Cuaca yang cerah/bagus ya."
+    },
+    {
+      "id": "b11-q45",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya membeli 3 buah apel.'",
+      "tokens": [
+        "かいました",
+        "みっつ",
+        "りんごを"
+      ],
+      "correctOrder": [
+        "りんごを",
+        "みっつ",
+        "かいました"
+      ],
+      "pembahasan": "Objek (りんごを) + Satuan (みっつ) + Kata Kerja (かいました)."
+    },
+    {
+      "id": "b11-q46",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Di ruang kelas ada 5 orang pelajar.'",
+      "tokens": [
+        "います",
+        "ごにん",
+        "がくせいが",
+        "きょうしつに"
+      ],
+      "correctOrder": [
+        "きょうしつに",
+        "がくせいが",
+        "ごにん",
+        "います"
+      ],
+      "pembahasan": "きょうしつに + がくせいが + ごにん + います."
+    },
+    {
+      "id": "b11-q47",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya berolahraga 2 kali dalam seminggu.'",
+      "tokens": [
+        "します",
+        "スポーツを",
+        "にかい",
+        "いっしゅうかんに"
+      ],
+      "correctOrder": [
+        "いっしゅうかんに",
+        "にかい",
+        "スポーツを",
+        "します"
+      ],
+      "pembahasan": "Periode に (いっしゅうかんに) + Frekuensi (にかい) + スポーツを します."
+    },
+    {
+      "id": "b11-q48",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Dari rumah ke stasiun butuh 15 menit.'",
+      "tokens": [
+        "かかります",
+        "じゅうごふん",
+        "えきまで",
+        "うちから"
+      ],
+      "correctOrder": [
+        "うちから",
+        "えきまで",
+        "じゅうごふん",
+        "かかります"
+      ],
+      "pembahasan": "うちから + えきまで + じゅうごふん + かかります."
+    },
+    {
+      "id": "b11-q49",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tolong 5 lembar prangko 80 yen.'",
+      "tokens": [
+        "ください",
+        "ごまい",
+        "きってを",
+        "80えんの"
+      ],
+      "correctOrder": [
+        "80えんの",
+        "きってを",
+        "ごまい",
+        "ください"
+      ],
+      "pembahasan": "80えんの + きってを + ごまい + ください."
+    },
+    {
+      "id": "b11-q50",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya sudah belajar bahasa Jepang selama 6 bulan.'",
+      "tokens": [
+        "べんきょうしました",
+        "ろっかげつ",
+        "にほんごを"
+      ],
+      "correctOrder": [
+        "にほんごを",
+        "ろっかげつ",
+        "べんきょうしました"
+      ],
+      "pembahasan": "にほんごを + ろっかげつ (tanpa に) + べんきょうしました."
+    },
+    {
+      "id": "b11-q51",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya punya 2 saudara kandung.'",
+      "tokens": [
+        "います",
+        "ふたり",
+        "きょうだいが",
+        "わたしは"
+      ],
+      "correctOrder": [
+        "わたしは",
+        "きょうだいが",
+        "ふたり",
+        "います"
+      ],
+      "pembahasan": "わたしは + きょうだいが + ふたり + います."
+    },
+    {
+      "id": "b11-q52",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Di kantor ada 10 unit komputer.'",
+      "tokens": [
+        "あります",
+        "じゅうだい",
+        "パソコンが",
+        "かいしゃに"
+      ],
+      "correctOrder": [
+        "かいしゃに",
+        "パソコンが",
+        "じゅうだい",
+        "あります"
+      ],
+      "pembahasan": "かいしゃに + パソコンが + じゅうだい + あります."
+    },
+    {
+      "id": "b11-q53",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Kira-kira butuh waktu berapa lama naik pesawat?'",
+      "tokens": [
+        "かかりますか",
+        "どのくらい",
+        "ひこうきで"
+      ],
+      "correctOrder": [
+        "ひこうきで",
+        "どのくらい",
+        "かかりますか"
+      ],
+      "pembahasan": "ひこうきで + どのくらい + かかりますか."
+    },
+    {
+      "id": "b11-q54",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Hari libur hanya hari Minggu saja.'",
+      "tokens": [
+        "だけです",
+        "にちようび",
+        "やすみは"
+      ],
+      "correctOrder": [
+        "やすみは",
+        "にちようび",
+        "だけです"
+      ],
+      "pembahasan": "やすみは + にちようび + だけです."
+    },
+    {
+      "id": "b11-q55",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Kemarin saya absen dari sekolah.'",
+      "tokens": [
+        "やすみました",
+        "がっこうを",
+        "きのう"
+      ],
+      "correctOrder": [
+        "きのう",
+        "がっこうを",
+        "やすみました"
+      ],
+      "pembahasan": "きのう + がっこうを + やすみました."
+    },
+    {
+      "id": "b11-q56",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Total semuanya 3.000 yen.'",
+      "tokens": [
+        "さんぜんえんです",
+        "ぜんぶで",
+        "はい、"
+      ],
+      "correctOrder": [
+        "はい、",
+        "ぜんぶで",
+        "さんぜんえんです"
+      ],
+      "pembahasan": "はい、 + ぜんぶで + さんぜんえんです."
+    },
+    {
+      "id": "b11-q57",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Dalam sebulan saya menonton film 3 kali.'",
+      "tokens": [
+        "みます",
+        "えいがを",
+        "さんかい",
+        "いっかげつに"
+      ],
+      "correctOrder": [
+        "いっかげつに",
+        "さんかい",
+        "えいがを",
+        "みます"
+      ],
+      "pembahasan": "いっかげつに + さんかい + えいがを + みます."
+    },
+    {
+      "id": "b11-q58",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Setiap hari saya tidur kira-kira 7 jam.'",
+      "tokens": [
+        "ねます",
+        "しちじかんぐらい",
+        "まいにち"
+      ],
+      "correctOrder": [
+        "まいにち",
+        "しちじかんぐらい",
+        "ねます"
+      ],
+      "pembahasan": "まいにち + しちじかんぐらい + ねます."
+    },
+    {
+      "id": "b11-q59",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Di taman ada 1 orang anak.'",
+      "tokens": [
+        "います",
+        "ひとり",
+        "こどもが",
+        "こうえんに"
+      ],
+      "correctOrder": [
+        "こうえんに",
+        "こどもが",
+        "ひとり",
+        "います"
+      ],
+      "pembahasan": "こうえんに + こどもが + ひとり + います."
+    },
+    {
+      "id": "b11-q60",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tolong 2 lembar kartu pos.'",
+      "tokens": [
+        "ください",
+        "にまい",
+        "はがきを"
+      ],
+      "correctOrder": [
+        "はがきを",
+        "にまい",
+        "ください"
+      ],
+      "pembahasan": "はがきを + にまい + ください."
+    }
+  ]
+}

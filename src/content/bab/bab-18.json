@@ -1,0 +1,1131 @@
+{
+  "bab": 18,
+  "judul": "Kemampuan, Hobi, dan Bentuk Kamus",
+  "level": "N5",
+  "ringkasan": "Pelajari cara membentuk Kata Kerja Bentuk Kamus (辞書形), menyatakan kemampuan atau kemungkinan (～ことができます), menyebutkan hobi (わたしの しゅみは ～ことです), serta menyatakan urutan waktu 'sebelum ...' (～まえに).",
+  "ringkasanCepat": [
+    {
+      "judul": "Rumus Bentuk Kamus (辞書形)",
+      "rumus": "Gol. I: baris い→う  |  Gol. II: ます→る  |  します→する・きます→くる",
+      "tips": "Contoh Gol. I: かきます→かく, かいます→かう, まちます→まつ, はなします→はなす."
+    },
+    {
+      "judul": "Kemampuan / Bisa (～ことができます)",
+      "rumus": "Kata Benda / V Bentuk Kamus + こと + ができます",
+      "tips": "Dipakai untuk keahlian (ピアノを ひくことが できます) maupun kemungkinan situasi (カードで はらうことが できます)."
+    },
+    {
+      "judul": "Menyebutkan Hobi (しゅみは ～ことです)",
+      "rumus": "わたしの しゅみは + Kata Benda / V Bentuk Kamus + こと です",
+      "tips": "Menambahkan こと mengubah kata kerja menjadi 'hal/kegiatan ...' (mis. りょうりを つくること)."
+    },
+    {
+      "judul": "Sebelum ... (～まえに)",
+      "rumus": "V1 Bentuk Kamus / N の / Durasi Waktu + まえに、V2ます",
+      "tips": "Jebakan JLPT N5: V1 di depan まえに SELALU Bentuk Kamus walaupun V2 berbentuk lampau (ねる まえに ほんを よみました)!"
+    }
+  ],
+  "kosakata": [
+    {
+      "id": "b18-v1",
+      "kana": "できます",
+      "romaji": "dekimasu",
+      "arti": "bisa / mampu / dapat",
+      "jenis": "Kata Kerja (Gol. II)",
+      "catatan": "Objek kemampuan ditandai partikel が: にほんごが できます.",
+      "pitch": 3
+    },
+    {
+      "id": "b18-v2",
+      "kana": "あらいます",
+      "kanji": "洗います",
+      "romaji": "araimasu",
+      "arti": "mencuci (tangan/piring/mobil)",
+      "jenis": "Kata Kerja (Gol. I)",
+      "catatan": "Bentuk kamus: あらう.",
+      "pitch": 4
+    },
+    {
+      "id": "b18-v3",
+      "kana": "ひきます",
+      "kanji": "弾きます",
+      "romaji": "hikimasu",
+      "arti": "memainkan (piano / gitar / alat musik petik)",
+      "jenis": "Kata Kerja (Gol. I)",
+      "catatan": "Bentuk kamus: ひく. Contoh: ピアノを ひきます.",
+      "pitch": 3
+    },
+    {
+      "id": "b18-v4",
+      "kana": "うたいます",
+      "kanji": "歌います",
+      "romaji": "utaimasu",
+      "arti": "bernyanyi",
+      "jenis": "Kata Kerja (Gol. I)",
+      "catatan": "Bentuk kamus: うたう.",
+      "pitch": 4
+    },
+    {
+      "id": "b18-v5",
+      "kana": "あつめます",
+      "kanji": "集めます",
+      "romaji": "atsumemasu",
+      "arti": "mengumpulkan / mengoleksi",
+      "jenis": "Kata Kerja (Gol. II)",
+      "catatan": "Bentuk kamus: あつめる.",
+      "pitch": 4
+    },
+    {
+      "id": "b18-v6",
+      "kana": "すてます",
+      "kanji": "捨てます",
+      "romaji": "sutemasu",
+      "arti": "membuang",
+      "jenis": "Kata Kerja (Gol. II)",
+      "catatan": "Bentuk kamus: すてる.",
+      "pitch": 3
+    },
+    {
+      "id": "b18-v7",
+      "kana": "かえます",
+      "kanji": "換えます",
+      "romaji": "kaemasu",
+      "arti": "menukar (mata uang)",
+      "jenis": "Kata Kerja (Gol. II)",
+      "catatan": "Contoh: ドルを えんに かえます (menukar dolar ke yen).",
+      "pitch": 3
+    },
+    {
+      "id": "b18-v8",
+      "kana": "うんてんします",
+      "kanji": "運転します",
+      "romaji": "unten shimasu",
+      "arti": "menyetir / mengemudi",
+      "jenis": "Kata Kerja (Gol. III)",
+      "catatan": "Bentuk kamus: うんてんする.",
+      "pitch": 6
+    },
+    {
+      "id": "b18-v9",
+      "kana": "よやくします",
+      "kanji": "予約します",
+      "romaji": "yoyaku shimasu",
+      "arti": "memesan / melakukan reservasi",
+      "jenis": "Kata Kerja (Gol. III)",
+      "pitch": 5
+    },
+    {
+      "id": "b18-v10",
+      "kana": "けんがくします",
+      "kanji": "見学します",
+      "romaji": "kengaku shimasu",
+      "arti": "berkunjung untuk belajar / studi tur",
+      "jenis": "Kata Kerja (Gol. III)",
+      "pitch": 6
+    },
+    {
+      "id": "b18-v11",
+      "kana": "ピアノ",
+      "romaji": "piano",
+      "arti": "piano",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b18-v12",
+      "kana": "げんきん",
+      "kanji": "現金",
+      "romaji": "genkin",
+      "arti": "uang tunai",
+      "jenis": "Kata Benda",
+      "pitch": 3
+    },
+    {
+      "id": "b18-v13",
+      "kana": "しゅみ",
+      "kanji": "趣味",
+      "romaji": "shumi",
+      "arti": "hobi",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b18-v14",
+      "kana": "にっき",
+      "kanji": "日記",
+      "romaji": "nikki",
+      "arti": "buku harian / diari",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b18-v15",
+      "kana": "しゃちょう",
+      "kanji": "社長",
+      "romaji": "shachou",
+      "arti": "direktur utama / presiden direktur",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b18-v16",
+      "kana": "ぶちょう",
+      "kanji": "部長",
+      "romaji": "buchou",
+      "arti": "kepala departemen / manajer divisi",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b18-v17",
+      "kana": "どうぶつ",
+      "kanji": "動物",
+      "romaji": "doubutsu",
+      "arti": "hewan / binatang",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b18-v18",
+      "kana": "なかなか",
+      "romaji": "nakanaka",
+      "arti": "tidak mudah / sulit sekali (diikuti negatif)",
+      "jenis": "Kata Keterangan",
+      "catatan": "Selalu berpasangan dengan bentuk negatif: なかなか できません.",
+      "pitch": 0
+    }
+  ],
+  "polaKalimat": [
+    {
+      "id": "b18-p1",
+      "pola": "Pembentukan Bentuk Kamus (辞書形)",
+      "artiSingkat": "Bentuk dasar kata kerja seperti yang tercantum di kamus",
+      "penjelasan": "Golongan I: ubah bunyi baris い sebelum ます menjadi baris う (かきます→かく, のみます→のむ, かいます→かう, まちます→まつ). Golongan II: ganti ます menjadi る (たべます→たべる, みます→みる). Golongan III: します→する dan きます→くる.",
+      "catatan": "Semua Bentuk Kamus kata kerja bahasa Jepang selalu berakhiran vokal 'u' (う, く, ぐ, す, つ, ぬ, ぶ, む, る).",
+      "contoh": [
+        {
+          "id": "b18-p1-c1",
+          "plainJp": "うたいますはうたう、すてますはすてる、きますはくるです。",
+          "romaji": "Utaimasu wa utau, sutemasu wa suteru, kimasu wa kuru desu.",
+          "arti": "Utaimasu menjadi utau, sutemasu menjadi suteru, dan kimasu menjadi kuru.",
+          "segments": [
+            { "t": "歌", "f": "うた" },
+            { "t": "いますは" },
+            { "t": "歌", "f": "うた" },
+            { "t": "う", "role": "pattern" },
+            { "t": "、" },
+            { "t": "捨", "f": "す" },
+            { "t": "てますは" },
+            { "t": "捨", "f": "す" },
+            { "t": "てる", "role": "pattern" },
+            { "t": "、" },
+            { "t": "来", "f": "き" },
+            { "t": "ますは" },
+            { "t": "来", "f": "く" },
+            { "t": "る", "role": "pattern" },
+            { "t": "です。" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b18-p2",
+      "pola": "Kata Benda / V Bentuk Kamus + こと + ができます",
+      "artiSingkat": "Bisa / mampu melakukan ...",
+      "penjelasan": "Gunakan 'N ができます' untuk kemampuan berupa kata benda (うんてん, ピアノ, にほんご). Untuk kata kerja, ubah ke Bentuk Kamus lalu tambahkan こと agar berfungsi seperti kata benda, kemudian ikuti dengan ができます.",
+      "catatan": "Bisa juga menyatakan kemungkinan kondisi, mis. ここで カードを つかうことが できます (Di sini bisa memakai kartu).",
+      "contoh": [
+        {
+          "id": "b18-p2-c1",
+          "plainJp": "わたしはくるまをうんてんすることができます。",
+          "romaji": "Watashi wa kuruma o unten suru koto ga dekimasu.",
+          "arti": "Saya bisa menyetir mobil.",
+          "segments": [
+            { "t": "私", "f": "わたし" },
+            { "t": "は", "role": "particle" },
+            { "t": "車", "f": "くるま" },
+            { "t": "を", "role": "particle" },
+            { "t": "運転", "f": "うんてん" },
+            { "t": "することができます", "role": "pattern", "note": "V Bentuk Kamus + ことができます." },
+            { "t": "。" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b18-p3",
+      "pola": "わたしの しゅみは N / V Bentuk Kamus + こと です",
+      "artiSingkat": "Hobi saya adalah ...",
+      "penjelasan": "Untuk menjelaskan hobi secara spesifik menggunakan tindakan (bukan hanya kata benda seperti おんがく), ubah kata kerja ke Bentuk Kamus lalu tambahkan こと sebelum です.",
+      "catatan": "Bandingkan: わたしの しゅみは えいがです (film) vs わたしの しゅみは えいがを みることです (menonton film).",
+      "contoh": [
+        {
+          "id": "b18-p3-c1",
+          "plainJp": "わたしのしゅみはふるいきってをあつめることです。",
+          "romaji": "Watashi no shumi wa furui kitte o atsumeru koto desu.",
+          "arti": "Hobi saya adalah mengoleksi perangko kuno.",
+          "segments": [
+            { "t": "私", "f": "わたし" },
+            { "t": "の" },
+            { "t": "趣味", "f": "しゅみ" },
+            { "t": "は", "role": "particle" },
+            { "t": "古", "f": "ふる" },
+            { "t": "い" },
+            { "t": "切手", "f": "きって" },
+            { "t": "を", "role": "particle" },
+            { "t": "集", "f": "あつ" },
+            { "t": "めることです", "role": "pattern", "note": "V Bentuk Kamus + ことです." },
+            { "t": "。" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b18-p4",
+      "pola": "V1 Bentuk Kamus / N の / Durasi + まえに、V2ます",
+      "artiSingkat": "Sebelum V1 / sebelum N / ... yang lalu, melakukan V2",
+      "penjelasan": "Kata まえに memiliki tiga pasangan: (1) Kata Kerja langsung dalam Bentuk Kamus (ねる まえに), (2) Kata Benda dengan の (しょくじの まえに), dan (3) Durasi waktu tanpa の (さんねん まえに = 3 tahun yang lalu). Ingat: V1 sebelum まえに selalu Bentuk Kamus meskipun V2 terjadi di masa lampau.",
+      "catatan": "Tambahan penting: なかなか + bentuk negatif = tidak mudah/jarang (にほんでは なかなか うまを みることが できません); ぜひ = pasti/sangat ingin (ぜひ いきたいです).",
+      "contoh": [
+        {
+          "id": "b18-p4-c1",
+          "plainJp": "ねるまえに、まいばんにっきをかきます。",
+          "romaji": "Neru mae ni, maiban nikki o kakimasu.",
+          "arti": "Sebelum tidur, saya menulis buku harian setiap malam.",
+          "segments": [
+            { "t": "寝", "f": "ね" },
+            { "t": "るまえに", "role": "pattern", "note": "V Bentuk Kamus + まえに = sebelum." },
+            { "t": "、" },
+            { "t": "毎晩", "f": "まいばん" },
+            { "t": "日記", "f": "にっき" },
+            { "t": "を", "role": "particle" },
+            { "t": "書", "f": "か" },
+            { "t": "きます。" }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohKalimat": [
+    {
+      "id": "b18-e1",
+      "plainJp": "サリさんはピアノをひくことができます。",
+      "romaji": "Sari-san wa piano o hiku koto ga dekimasu.",
+      "arti": "Sari bisa bermain piano.",
+      "segments": [
+        { "t": "サリさんはピアノを" },
+        { "t": "弾", "f": "ひ" },
+        { "t": "くことができます", "role": "pattern" },
+        { "t": "。" }
+      ]
+    },
+    {
+      "id": "b18-e2",
+      "plainJp": "このみせではげんきんではらうことができますか。",
+      "romaji": "Kono mise de wa genkin de harau koto ga dekimasu ka.",
+      "arti": "Apakah di toko ini bisa membayar dengan uang tunai?",
+      "segments": [
+        { "t": "この" },
+        { "t": "店", "f": "みせ" },
+        { "t": "では" },
+        { "t": "現金", "f": "げんきん" },
+        { "t": "で", "role": "particle" },
+        { "t": "払", "f": "はら" },
+        { "t": "うことができますか", "role": "pattern" },
+        { "t": "。" }
+      ]
+    },
+    {
+      "id": "b18-e3",
+      "plainJp": "しょくじのまえに、てをきれいにあらいましょう。",
+      "romaji": "Shokuji no mae ni, te o kirei ni araimashou.",
+      "arti": "Sebelum makan, mari mencuci tangan dengan bersih.",
+      "segments": [
+        { "t": "食事", "f": "しょくじ" },
+        { "t": "のまえに", "role": "pattern", "note": "Kata benda + の + まえに." },
+        { "t": "、" },
+        { "t": "手", "f": "て" },
+        { "t": "をきれいに" },
+        { "t": "洗", "f": "あら" },
+        { "t": "いましょう。" }
+      ]
+    },
+    {
+      "id": "b18-e4",
+      "plainJp": "にねんまえににほんへきました。",
+      "romaji": "Ninen mae ni Nihon e kimashita.",
+      "arti": "Saya datang ke Jepang dua tahun yang lalu.",
+      "segments": [
+        { "t": "2年", "f": "にねん" },
+        { "t": "まえに", "role": "pattern", "note": "Durasi waktu + まえに (tanpa の)." },
+        { "t": "日本", "f": "にほん" },
+        { "t": "へ" },
+        { "t": "来", "f": "き" },
+        { "t": "ました。" }
+      ]
+    },
+    {
+      "id": "b18-e5",
+      "plainJp": "しゅっぱつするまえに、ホテルをよやくしました。",
+      "romaji": "Shuppatsu suru mae ni, hoteru o yoyaku shimashita.",
+      "arti": "Sebelum berangkat, saya sudah memesan hotel.",
+      "segments": [
+        { "t": "出発", "f": "しゅっぱつ" },
+        { "t": "するまえに", "role": "pattern", "note": "Tetap bentuk kamus する walau kalimat akhirnya lampau." },
+        { "t": "、ホテルを" },
+        { "t": "予約", "f": "よやく" },
+        { "t": "しました。" }
+      ]
+    },
+    {
+      "id": "b18-e6",
+      "plainJp": "いそがしいですから、なかなかほんをよむことができません。",
+      "romaji": "Isogashii desu kara, nakanaka hon o yomu koto ga dekimasen.",
+      "arti": "Karena sibuk, saya sulit sekali meluangkan waktu untuk membaca buku.",
+      "segments": [
+        { "t": "忙", "f": "いそが" },
+        { "t": "しいですから、" },
+        { "t": "なかなか", "role": "pattern", "note": "Selalu berpasangan dengan bentuk negatif." },
+        { "t": "本", "f": "ほん" },
+        { "t": "を" },
+        { "t": "読", "f": "よ" },
+        { "t": "むことができません", "role": "pattern" },
+        { "t": "。" }
+      ]
+    }
+  ],
+  "percakapan": {
+    "judul": "Berbincang Tentang Hobi & Kebiasaan",
+    "konteks": "Andi dan Rina mengobrol saat jam istirahat kantor tentang hobi masing-masing dan rencana akhir pekan.",
+    "baris": [
+      {
+        "id": "b18-k1",
+        "speaker": "Andi",
+        "peran": "Karyawan",
+        "side": "left",
+        "plainJp": "リナさんのしゅみはなんですか。",
+        "romaji": "Rina-san no shumi wa nan desu ka.",
+        "arti": "Rina, hobimu apa?",
+        "segments": [
+          { "t": "リナさんの" },
+          { "t": "趣味", "f": "しゅみ" },
+          { "t": "は何ですか。" }
+        ]
+      },
+      {
+        "id": "b18-k2",
+        "speaker": "Rina",
+        "peran": "Rekan Kerja",
+        "side": "right",
+        "plainJp": "わたしのしゅみはピアノをひくことです。それに、にほんのうたをうたうこともすきです。",
+        "romaji": "Watashi no shumi wa piano o hiku koto desu. Sore ni, Nihon no uta o utau koto mo suki desu.",
+        "arti": "Hobi saya bermain piano. Selain itu, saya juga suka menyanyikan lagu Jepang.",
+        "segments": [
+          { "t": "私", "f": "わたし" },
+          { "t": "の" },
+          { "t": "趣味", "f": "しゅみ" },
+          { "t": "はピアノを" },
+          { "t": "弾", "f": "ひ" },
+          { "t": "くことです", "role": "pattern" },
+          { "t": "。それに、日本の" },
+          { "t": "歌", "f": "うた" },
+          { "t": "を" },
+          { "t": "歌", "f": "うた" },
+          { "t": "うことも" },
+          { "t": "好", "f": "す" },
+          { "t": "きです。" }
+        ]
+      },
+      {
+        "id": "b18-k3",
+        "speaker": "Andi",
+        "peran": "Karyawan",
+        "side": "left",
+        "plainJp": "すごいですね。いつれんしゅうしますか。",
+        "romaji": "Sugoi desu ne. Itsu renshuu shimasu ka.",
+        "arti": "Hebat ya! Kapan kamu berlatih?",
+        "segments": [
+          { "t": "すごいですね。いつ練習しますか。" }
+        ]
+      },
+      {
+        "id": "b18-k4",
+        "speaker": "Rina",
+        "peran": "Rekan Kerja",
+        "side": "right",
+        "plainJp": "しごとのあとで、ねるまえにさんじゅっぷんぐらいひきます。アンディさんは？",
+        "romaji": "Shigoto no ato de, neru mae ni sanjuppun gurai hikimasu. Andi-san wa?",
+        "arti": "Sepulang kerja, sebelum tidur saya bermain sekitar 30 menit. Kalau Andi?",
+        "segments": [
+          { "t": "仕事", "f": "しごと" },
+          { "t": "のあとで、" },
+          { "t": "寝", "f": "ね" },
+          { "t": "るまえに", "role": "pattern" },
+          { "t": "30分ぐらい" },
+          { "t": "弾", "f": "ひ" },
+          { "t": "きます。アンディさんは？" }
+        ]
+      },
+      {
+        "id": "b18-k5",
+        "speaker": "Andi",
+        "peran": "Karyawan",
+        "side": "left",
+        "plainJp": "わたしはしゃしんをとることです。でも、さいきんいそがしくて、なかなかとることができません。",
+        "romaji": "Watashi wa shashin o toru koto desu. Demo, saikin isogashikute, nakanaka toru koto ga dekimasen.",
+        "arti": "Kalau saya memotret. Tapi belakangan ini sibuk sehingga sulit sekali memotret.",
+        "segments": [
+          { "t": "私", "f": "わたし" },
+          { "t": "は" },
+          { "t": "写真", "f": "しゃしん" },
+          { "t": "を" },
+          { "t": "撮", "f": "と" },
+          { "t": "ることです", "role": "pattern" },
+          { "t": "。でも、最近忙しくて、" },
+          { "t": "なかなか", "role": "pattern" },
+          { "t": "撮", "f": "と" },
+          { "t": "ることができません", "role": "pattern" },
+          { "t": "。" }
+        ]
+      },
+      {
+        "id": "b18-k6",
+        "speaker": "Rina",
+        "peran": "Rekan Kerja",
+        "side": "right",
+        "plainJp": "そうですか。つぎのやすみに、どうぶつえんへしゃしんをとりにいきませんか。ぜひいきましょう。",
+        "romaji": "Sou desu ka. Tsugi no yasumi ni, doubutsuen e shashin o tori ni ikimasen ka. Zehi ikimashou.",
+        "arti": "Oh begitu. Di hari libur berikutnya, maukah pergi memotret ke kebun binatang? Ayo pasti kita pergi!",
+        "segments": [
+          { "t": "そうですか。次の休みに、" },
+          { "t": "動物園", "f": "どうぶつえん" },
+          { "t": "へ写真を撮りに行きませんか。" },
+          { "t": "ぜひ", "role": "pattern" },
+          { "t": "行きましょう。" }
+        ]
+      }
+    ]
+  },
+  "kanji": [
+    {
+      "karakter": "歌",
+      "arti": "lagu / bernyanyi",
+      "onyomi": ["カ"],
+      "kunyomi": ["うた", "うた(う)"],
+      "goresan": 14,
+      "tips": "Dua bentuk 'boleh' (可) di kiri bersama orang membuka mulut (欠) di kanan = bernyanyi.",
+      "contohKata": [
+        { "kata": "歌います", "baca": "うたいます", "arti": "bernyanyi" },
+        { "kata": "歌手", "baca": "かしゅ", "arti": "penyanyi" }
+      ]
+    },
+    {
+      "karakter": "洗",
+      "arti": "mencuci",
+      "onyomi": ["セン"],
+      "kunyomi": ["あら(う)"],
+      "goresan": 9,
+      "tips": "Air (氵) di kiri dan 'terlebih dahulu' (先) di kanan — mencuci tangan dulu sebelum makan.",
+      "contohKata": [
+        { "kata": "洗います", "baca": "あらいます", "arti": "mencuci" },
+        { "kata": "洗濯", "baca": "せんたく", "arti": "mencuci pakaian" }
+      ]
+    },
+    {
+      "karakter": "集",
+      "arti": "mengumpulkan / berkumpul",
+      "onyomi": ["シュウ"],
+      "kunyomi": ["あつ(める)", "あつ(まる)"],
+      "goresan": 12,
+      "tips": "Burung (隹) yang hinggap berkumpul di atas pohon (木).",
+      "contohKata": [
+        { "kata": "集めます", "baca": "あつめます", "arti": "mengumpulkan / mengoleksi" },
+        { "kata": "集合", "baca": "しゅうごう", "arti": "berkumpul bersama" }
+      ]
+    },
+    {
+      "karakter": "動",
+      "arti": "bergerak",
+      "onyomi": ["ドウ"],
+      "kunyomi": ["うご(く)"],
+      "goresan": 11,
+      "tips": "Benda berat (重) yang didorong dengan tenaga (力) sehingga bergerak.",
+      "contohKata": [
+        { "kata": "動物", "baca": "どうぶつ", "arti": "hewan / binatang" },
+        { "kata": "運動", "baca": "うんどう", "arti": "olahraga" }
+      ]
+    },
+    {
+      "karakter": "社",
+      "arti": "perusahaan / kuil Shinto",
+      "onyomi": ["シャ"],
+      "kunyomi": ["やしろ"],
+      "goresan": 7,
+      "tips": "Altar suci (礻) dan tanah (土) — tempat masyarakat atau organisasi berkumpul.",
+      "contohKata": [
+        { "kata": "社長", "baca": "しゃちょう", "arti": "direktur utama" },
+        { "kata": "会社", "baca": "かいしゃ", "arti": "perusahaan" }
+      ]
+    }
+  ],
+  "kuis": [
+    {
+      "id": "b18-q1",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk Kamus (辞書形) yang benar dari kata kerja あらいます (洗います = mencuci):",
+      "options": ["あらう", "あらる", "あらいる", "あらす"],
+      "correctIndex": 0,
+      "pembahasan": "洗います adalah Gol. I berakhiran い → diubah ke baris う menjadi あらう."
+    },
+    {
+      "id": "b18-q2",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk Kamus yang benar dari kata kerja まちます (待ちます = menunggu):",
+      "options": ["まつ", "まちる", "ます", "まう"],
+      "correctIndex": 0,
+      "pembahasan": "待ちます adalah Gol. I berakhiran ち → diubah ke baris う menjadi つ → まつ."
+    },
+    {
+      "id": "b18-q3",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk Kamus yang benar dari kata kerja あつめます (集めます = mengumpulkan):",
+      "options": ["あつめる", "あつむ", "あつめう", "あつまる"],
+      "correctIndex": 0,
+      "pembahasan": "集めます adalah Gol. II (akhiran え sebelum ます), cukup ubah ます → る menjadi あつめる."
+    },
+    {
+      "id": "b18-q4",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk Kamus yang benar dari kata kerja きます (来ます = datang):",
+      "options": ["くる", "きる", "く", "こる"],
+      "correctIndex": 0,
+      "pembahasan": "来ます (Gol. III) bentuk kamusnya adalah くる. (Jangan tertukar dengan 着ます = memakai baju → きる)."
+    },
+    {
+      "id": "b18-q5",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk Kamus yang benar dari うんてんします (運転します = menyetir):",
+      "options": ["うんてんする", "うんてんす", "うんてんしる", "うんてんさる"],
+      "correctIndex": 0,
+      "pembahasan": "Semua kata kerja Gol. III berakhiran します berubah menjadi する → うんてんする."
+    },
+    {
+      "id": "b18-q6",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk Kamus yang benar dari はなします (話します = berbicara):",
+      "options": ["はなす", "はなする", "はなしる", "はなる"],
+      "correctIndex": 0,
+      "pembahasan": "話します adalah Gol. I berakhiran し → diubah ke baris う menjadi す → はなす."
+    },
+    {
+      "id": "b18-q7",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk Kamus yang benar dari およぎます (泳ぎます = berenang):",
+      "options": ["およぐ", "およく", "およぎる", "およむ"],
+      "correctIndex": 0,
+      "pembahasan": "泳ぎます (Gol. I, ぎ → ぐ) berubah menjadi およぐ."
+    },
+    {
+      "id": "b18-q8",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk Kamus yang benar dari かります (借ります = meminjam):",
+      "options": ["かりる", "かる", "かりう", "かう"],
+      "correctIndex": 0,
+      "pembahasan": "借ります adalah kata kerja Golongan II, sehingga Bentuk Kamusnya adalah かりる."
+    },
+    {
+      "id": "b18-q9",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat kemampuan 'Saya bisa membaca kanji':",
+      "promptJp": "わたしは かんじを（　）ことができます。",
+      "options": ["よむ", "よみます", "よんで", "よんだ"],
+      "correctIndex": 0,
+      "pembahasan": "Pola ～ことができます mewajibkan kata kerja dalam Bentuk Kamus (よみます → よむ)."
+    },
+    {
+      "id": "b18-q10",
+      "type": "multiple_choice",
+      "prompt": "Pilih partikel yang benar sebelum できます:",
+      "promptJp": "ミラーさんは にほんご（　）できます。",
+      "options": ["が", "を", "に", "で"],
+      "correctIndex": 0,
+      "pembahasan": "Kata kerja できます menandai kemampuan atau objek yang dikuasai dengan partikel が."
+    },
+    {
+      "id": "b18-q11",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat hobi 'Hobi saya adalah memasak masakan Indonesia':",
+      "promptJp": "わたしの しゅみは インドネシアりょうりを（　）です。",
+      "options": ["つくること", "つくりますこと", "つくってこと", "つくりこと"],
+      "correctIndex": 0,
+      "pembahasan": "Untuk menjadikan kata kerja sebagai kata benda hobi, gunakan Bentuk Kamus + こと → つくることです."
+    },
+    {
+      "id": "b18-q12",
+      "type": "multiple_choice",
+      "prompt": "Pilih bentuk yang tepat sebelum まえに meski kata kerja belakangnya lampau:",
+      "promptJp": "にほんへ（　）まえに、にほんごを べんきょうしました。",
+      "options": ["くる", "きた", "きて", "きます"],
+      "correctIndex": 0,
+      "pembahasan": "Kata kerja di depan まえに SELALU berbentuk Kamus (くる) walaupun kalimat akhirnya lampau (べんきょうしました)."
+    },
+    {
+      "id": "b18-q13",
+      "type": "multiple_choice",
+      "prompt": "Pilih penghubung yang tepat antara Kata Benda dan まえに:",
+      "promptJp": "しょくじ（　）まえに、てを あらいます。",
+      "options": ["の", "に", "を", "で"],
+      "correctIndex": 0,
+      "pembahasan": "Jika sebelum まえに berupa Kata Benda acara/kegiatan (しょくじ, かいぎ, りょこう), wajib dihubungkan dengan の."
+    },
+    {
+      "id": "b18-q14",
+      "type": "multiple_choice",
+      "prompt": "Pilih kalimat yang benar untuk 'Saya membeli sepeda ini 3 tahun yang lalu':",
+      "options": [
+        "さんねん まえに この じてんしゃを かいました。",
+        "さんねんの まえに この じてんしゃを かいました。",
+        "さんねんに まえに この じてんしゃを かいました。",
+        "さんねんを まえに この じてんしゃを かいました。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Durasi waktu (さんねん, いっかげつ, にじかん) langsung diikuti まえに TANPA partikel の."
+    },
+    {
+      "id": "b18-q15",
+      "type": "multiple_choice",
+      "prompt": "Pilih kata keterangan yang tepat untuk melengkapi kalimat negatif berikut:",
+      "promptJp": "とうきょうでは（　）うまを みることが できません。",
+      "options": ["なかなか", "ぜひ", "とても", "だいたい"],
+      "correctIndex": 0,
+      "pembahasan": "なかなか yang diikuti bentuk negatif (できません) berarti 'tidak mudah / sulit sekali'."
+    },
+    {
+      "id": "b18-q16",
+      "type": "multiple_choice",
+      "prompt": "Pilih kata keterangan yang tepat untuk menyatakan harapan/ajakan kuat 'sangat ingin / pasti':",
+      "promptJp": "らいねん（　）きょうとへ いきたいです。",
+      "options": ["ぜひ", "なかなか", "あまり", "ぜんぜん"],
+      "correctIndex": 0,
+      "pembahasan": "ぜひ selalu berpasangan dengan keinginan (～たいです) atau ajakan/permintaan (～ましょう / ～てください)."
+    },
+    {
+      "id": "b18-q17",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata kerja ひきます (弾きます)?",
+      "options": [
+        "Memainkan alat musik petik / piano",
+        "Menarik uang di ATM",
+        "Menggambar ilustrasi",
+        "Mencuci piring"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "弾きます (ひきます) khusus digunakan untuk memainkan piano, gitar, biola, dan alat musik petik/tuts."
+    },
+    {
+      "id": "b18-q18",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata kerja かえます (換えます)?",
+      "options": ["Menukar (uang)", "Mengembalikan barang", "Membeli barang", "Membuang sampah"],
+      "correctIndex": 0,
+      "pembahasan": "換えます berarti menukar (mata uang), mis. ドルを えんに かえます."
+    },
+    {
+      "id": "b18-q19",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata kerja けんがくします (見学します)?",
+      "options": [
+        "Berkunjung untuk belajar / studi tur",
+        "Melakukan reservasi hotel",
+        "Mengemudi kendaraan",
+        "Mengoleksi barang antik"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "見学します berarti mengunjungi suatu tempat (pabrik, museum, sekolah) untuk mengamati dan belajar."
+    },
+    {
+      "id": "b18-q20",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari げんきん (現金)?",
+      "options": ["Uang tunai", "Kartu kredit", "Buku tabungan", "Diskon"],
+      "correctIndex": 0,
+      "pembahasan": "現金 (げんきん) berarti uang tunai (cash)."
+    },
+    {
+      "id": "b18-q21",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari にっき (日記)?",
+      "options": ["Buku harian", "Kamus", "Jadwal kereta", "Majalah mingguan"],
+      "correctIndex": 0,
+      "pembahasan": "日記 (にっき) terdiri dari 日 (hari) + 記 (catatan) = buku harian."
+    },
+    {
+      "id": "b18-q22",
+      "type": "multiple_choice",
+      "prompt": "Apa perbedaan arti antara しゃちょう (社長) dan ぶちょう (部長)?",
+      "options": [
+        "しゃちょう = direktur utama; ぶちょう = kepala departemen",
+        "しゃちょう = kepala departemen; ぶちょう = direktur utama",
+        "しゃちょう = karyawan baru; ぶちょう = pelanggan",
+        "Keduanya berarti guru sekolah"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "社長 (しゃちょう) adalah pimpinan tertinggi perusahaan, sedangkan 部長 (ぶちょう) adalah kepala divisi/departemen."
+    },
+    {
+      "id": "b18-q23",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan yang tepat untuk Kanji 動物?",
+      "options": ["どうぶつ", "しょくぶつ", "うごもの", "かぶつ"],
+      "correctIndex": 0,
+      "pembahasan": "動物 dibaca どうぶつ, artinya hewan/binatang."
+    },
+    {
+      "id": "b18-q24",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan yang tepat untuk Kanji 洗います?",
+      "options": ["あらいます", "うたいます", "ひきます", "かえます"],
+      "correctIndex": 0,
+      "pembahasan": "洗います dibaca あらいます, artinya mencuci."
+    },
+    {
+      "id": "b18-q25",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan yang tepat untuk Kanji 集めます?",
+      "options": ["あつめます", "すてます", "かえます", "おぼえます"],
+      "correctIndex": 0,
+      "pembahasan": "集めます dibaca あつめます, artinya mengumpulkan/mengoleksi."
+    },
+    {
+      "id": "b18-q26",
+      "type": "multiple_choice",
+      "prompt": "Lawan kata dari あつめます (mengumpulkan) yang sesuai konteks membuang barang adalah ...",
+      "options": ["すてます", "あらいます", "うたいます", "よやくします"],
+      "correctIndex": 0,
+      "pembahasan": "捨てます (すてます) berarti membuang, kontras dengan 集めます (mengumpulkan)."
+    },
+    {
+      "id": "b18-q27",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk Kamus yang benar dari すてます (捨てます = membuang):",
+      "options": ["すてる", "すつ", "すてう", "すたう"],
+      "correctIndex": 0,
+      "pembahasan": "捨てます adalah kata kerja Gol. II → すてる."
+    },
+    {
+      "id": "b18-q28",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk Kamus yang benar dari あそびます (遊びます = bermain):",
+      "options": ["あそぶ", "あそびる", "あそむ", "あそう"],
+      "correctIndex": 0,
+      "pembahasan": "遊びます (Gol. I, び → ぶ) berubah menjadi あそぶ."
+    },
+    {
+      "id": "b18-q29",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk Kamus yang benar dari しにます (死にます = mati/meninggal):",
+      "options": ["しぬ", "しにる", "しむ", "しる"],
+      "correctIndex": 0,
+      "pembahasan": "死にます adalah satu-satunya kata kerja Gol. I berakhiran に → ぬ → しぬ."
+    },
+    {
+      "id": "b18-q30",
+      "type": "multiple_choice",
+      "prompt": "Pilih kalimat yang benar untuk 'Di sini tidak bisa menggunakan kartu kredit':",
+      "options": [
+        "ここでは カードを つかうことが できません。",
+        "ここでは カードを つかってことが できません。",
+        "ここでは カードを つかいますことが できません。",
+        "ここでは カードを つかうを できません。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Bentuk Kamus (つかう) + ことが できません."
+    },
+    {
+      "id": "b18-q31",
+      "type": "multiple_choice",
+      "prompt": "Manakah arti paling tepat dari kalimat berikut?",
+      "promptJp": "りょこうの まえに、ドルを えんに かえました。",
+      "options": [
+        "Sebelum berwisata, saya menukar dolar ke yen.",
+        "Setelah berwisata, saya menukar yen ke dolar.",
+        "Saat berwisata, saya bisa membayar dengan dolar.",
+        "Sebelum berwisata, saya lupa membawa uang yen."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "りょこうの まえに = sebelum berwisata; ドルを えんに かえました = menukar dolar ke yen."
+    },
+    {
+      "id": "b18-q32",
+      "type": "multiple_choice",
+      "prompt": "Pilih jawaban yang alami untuk pertanyaan 'どのぐらい およぐことが できますか':",
+      "options": [
+        "ごじゅうメートルぐらい およぐことが できます。",
+        "きのう プールで およぎました。",
+        "わたしの しゅみは どようびです。",
+        "はい、ごじゅうえん できます。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "どのぐらい menanyakan tingkat/sejauh mana kemampuan ('Bisa berenang sejauh mana?' → 'Sekitar 50 meter')."
+    },
+    {
+      "id": "b18-q33",
+      "type": "multiple_choice",
+      "prompt": "Pilih kalimat yang benar untuk 'Saya bisa menulis 100 kanji':",
+      "options": [
+        "かんじを ひゃく かくことが できます。",
+        "かんじを ひゃく かいてことが できます。",
+        "かんじを ひゃく かくを できます。",
+        "かんじを ひゃく かかないことが できます。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "書きます → かく + ことが できます: かんじを ひゃく かくことが できます."
+    },
+    {
+      "id": "b18-q34",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kalimat berikut?",
+      "promptJp": "あした こうじょうを けんがくすることが できます。",
+      "options": [
+        "Besok bisa berkunjung/studi tur ke pabrik.",
+        "Besok pabriknya tutup sehingga tidak bisa masuk.",
+        "Besok saya harus bekerja di pabrik.",
+        "Besok saya akan memesan tiket pabrik."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "見学することができます = bisa melakukan kunjungan belajar/studi tur."
+    },
+    {
+      "id": "b18-q35",
+      "type": "multiple_choice",
+      "prompt": "Pilih kata kerja yang tepat untuk 'memesan meja di restoran':",
+      "promptJp": "レストランを（　）まえに、みんなに ききます。",
+      "options": ["よやくする", "すてる", "あらう", "うたう"],
+      "correctIndex": 0,
+      "pembahasan": "予約します (よやくします = memesan/reservasi) dalam Bentuk Kamus menjadi よやくする."
+    },
+    {
+      "id": "b18-q36",
+      "type": "multiple_choice",
+      "prompt": "Kalimat mana yang SALAH secara tata bahasa?",
+      "options": [
+        "ねた まえに、はを みがきました。",
+        "ねる まえに、はを みがきました。",
+        "かいぎの まえに、しりょうを コピーしました。",
+        "いっしゅうかん まえに、その えいがを みました。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Di depan まえに tidak boleh memakai Bentuk た (ねた); wajib Bentuk Kamus (ねる まえに)."
+    },
+    {
+      "id": "b18-q37",
+      "type": "multiple_choice",
+      "prompt": "Pilih pasangan Bentuk ます → Bentuk Kamus yang SEMUANYA BENAR:",
+      "options": [
+        "かえます→かえる · うたいます→うたう · きます→くる",
+        "かえます→かえう · うたいます→うたる · きます→きる",
+        "かえます→かえる · うたいます→うたう · きます→きる",
+        "かえます→かう · うたいます→うたう · きます→くる"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "換えます (Gol. II) → かえる; 歌います (Gol. I) → うたう; 来ます (Gol. III) → くる."
+    },
+    {
+      "id": "b18-q38",
+      "type": "multiple_choice",
+      "prompt": "Pilih kata yang tepat untuk melengkapi 'Apakah Anda bisa menyetir mobil?'",
+      "promptJp": "くるまの（　）が できますか。",
+      "options": ["うんてん", "にっき", "げんきん", "しゅみ"],
+      "correctIndex": 0,
+      "pembahasan": "運転 (うんてん) adalah kata benda 'mengemudi', sehingga bisa langsung dipakai sebagai くるまの うんてんが できますか."
+    },
+    {
+      "id": "b18-q39",
+      "type": "multiple_choice",
+      "prompt": "Pilih partikel yang tepat untuk kalimat 'Menukar yen ke rupiah':",
+      "promptJp": "くうこうで えんを ルピア（　）かえます。",
+      "options": ["に", "で", "から", "へ"],
+      "correctIndex": 0,
+      "pembahasan": "Hasil penukaran mata uang ditandai dengan partikel に: えんを ルピアに かえます."
+    },
+    {
+      "id": "b18-q40",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan yang benar untuk Kanji 歌います dan 社長?",
+      "options": ["うたいます · しゃちょう", "あらいます · ぶちょう", "うたいます · ぶちょう", "ひきます · しゃちょう"],
+      "correctIndex": 0,
+      "pembahasan": "歌います = うたいます (bernyanyi), dan 社長 = しゃちょう (direktur utama)."
+    },
+    {
+      "id": "b18-q41",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk Kamus yang benar dari はいります (入ります = masuk):",
+      "options": ["はいる", "はいりる", "はいう", "はす"],
+      "correctIndex": 0,
+      "pembahasan": "入ります adalah Gol. I berakhiran り → る → はいる."
+    },
+    {
+      "id": "b18-q42",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk Kamus yang benar dari みます (見ます = melihat):",
+      "options": ["みる", "みう", "む", "みす"],
+      "correctIndex": 0,
+      "pembahasan": "見ます adalah Gol. II → みる."
+    },
+    {
+      "id": "b18-q43",
+      "type": "multiple_choice",
+      "prompt": "Manakah penggunaan kata なかなか yang BENAR?",
+      "options": [
+        "にほんごの かんじは なかなか おぼえることが できません。",
+        "にほんごの かんじは なかなか おぼえることが できます。",
+        "あした なかなか きょうとへ いきます。",
+        "なかなか コーヒーを ください。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Dalam makna 'sulit / tidak kunjung', なかなか harus diikuti kalimat negatif (できません / きません)."
+    },
+    {
+      "id": "b18-q44",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kalimat berikut?",
+      "promptJp": "ゴミを すてる まえに、ぶんべつしなければなりません。",
+      "options": [
+        "Sebelum membuang sampah, harus memilahnya terlebih dahulu.",
+        "Setelah membuang sampah, saya akan pulang.",
+        "Saya suka mengoleksi sampah di rumah.",
+        "Di sini tidak boleh membuang sampah."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "ゴミを すてる まえに = sebelum membuang sampah; しなければなりません = harus."
+    },
+    {
+      "id": "b18-q45",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya bisa berbicara bahasa Jepang.'",
+      "tokens": ["わたしは", "にほんごを", "はなすことが", "できます。"],
+      "correctOrder": ["わたしは", "にほんごを", "はなすことが", "できます。"],
+      "pembahasan": "V Bentuk Kamus + ことが できます: わたしは にほんごを はなすことが できます。"
+    },
+    {
+      "id": "b18-q46",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Hobi saya adalah menonton film.'",
+      "tokens": ["わたしの", "しゅみは", "えいがを", "みること", "です。"],
+      "correctOrder": ["わたしの", "しゅみは", "えいがを", "みること", "です。"],
+      "pembahasan": "Pola hobi: わたしの しゅみは + V Bentuk Kamus + こと です."
+    },
+    {
+      "id": "b18-q47",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Sebelum tidur, saya menulis buku harian.'",
+      "tokens": ["ねる", "まえに、", "にっきを", "かきます。"],
+      "correctOrder": ["ねる", "まえに、", "にっきを", "かきます。"],
+      "pembahasan": "V Bentuk Kamus + まえに: ねる まえに、にっきを かきます。"
+    },
+    {
+      "id": "b18-q48",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Sebelum makan, silakan mencuci tangan.'",
+      "tokens": ["しょくじの", "まえに、", "てを", "あらって", "ください。"],
+      "correctOrder": ["しょくじの", "まえに、", "てを", "あらって", "ください。"],
+      "pembahasan": "Kata benda + の + まえに: しょくじの まえに、てを あらって ください。"
+    },
+    {
+      "id": "b18-q49",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya datang ke Jepang tiga tahun yang lalu.'",
+      "tokens": ["さんねん", "まえに", "にほんへ", "きました。"],
+      "correctOrder": ["さんねん", "まえに", "にほんへ", "きました。"],
+      "pembahasan": "Durasi waktu + まえに (tanpa の): さんねん まえに にほんへ きました。"
+    },
+    {
+      "id": "b18-q50",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Sari bisa bermain piano.'",
+      "tokens": ["サリさんは", "ピアノを", "ひくことが", "できます。"],
+      "correctOrder": ["サリさんは", "ピアノを", "ひくことが", "できます。"],
+      "pembahasan": "弾きます → ひく + ことが できます: サリさんは ピアノを ひくことが できます。"
+    },
+    {
+      "id": "b18-q51",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Hobi Budi adalah mengoleksi perangko.'",
+      "tokens": ["ブディさんの", "しゅみは", "きってを", "あつめること", "です。"],
+      "correctOrder": ["ブディさんの", "しゅみは", "きってを", "あつめること", "です。"],
+      "pembahasan": "集めます → あつめる + こと です."
+    },
+    {
+      "id": "b18-q52",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Apakah di sini bisa membayar dengan uang tunai?'",
+      "tokens": ["ここで", "げんきんで", "はらうことが", "できますか。"],
+      "correctOrder": ["ここで", "げんきんで", "はらうことが", "できますか。"],
+      "pembahasan": "払います → はらう + ことが できますか."
+    },
+    {
+      "id": "b18-q53",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Sebelum berwisata, saya memesan hotel.'",
+      "tokens": ["りょこうの", "まえに、", "ホテルを", "よやく", "しました。"],
+      "correctOrder": ["りょこうの", "まえに、", "ホテルを", "よやく", "しました。"],
+      "pembahasan": "りょこうの まえに、ホテルを よやく しました。"
+    },
+    {
+      "id": "b18-q54",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Andi bisa menyetir mobil.'",
+      "tokens": ["アンディさんは", "くるまを", "うんてんする", "ことが", "できます。"],
+      "correctOrder": ["アンディさんは", "くるまを", "うんてんする", "ことが", "できます。"],
+      "pembahasan": "運転します → うんてんする + ことが できます."
+    },
+    {
+      "id": "b18-q55",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Karena sibuk, sulit sekali bisa beristirahat.'",
+      "tokens": ["いそがしいですから、", "なかなか", "やすむことが", "できません。"],
+      "correctOrder": ["いそがしいですから、", "なかなか", "やすむことが", "できません。"],
+      "pembahasan": "なかなか diikuti bentuk negatif: なかなか やすむことが できません."
+    },
+    {
+      "id": "b18-q56",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Sebelum datang ke Jepang, saya belajar hiragana.'",
+      "tokens": ["にほんへ", "くる", "まえに、", "ひらがなを", "べんきょうしました。"],
+      "correctOrder": ["にほんへ", "くる", "まえに、", "ひらがなを", "べんきょうしました。"],
+      "pembahasan": "Di depan まえに wajib Bentuk Kamus (くる): にほんへ くる まえに、ひらがなを べんきょうしました。"
+    },
+    {
+      "id": "b18-q57",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Di bandara saya bisa menukar dolar ke yen.'",
+      "tokens": ["くうこうで", "ドルを", "えんに", "かえることが", "できます。"],
+      "correctOrder": ["くうこうで", "ドルを", "えんに", "かえることが", "できます。"],
+      "pembahasan": "換えます → かえる + ことが できます."
+    },
+    {
+      "id": "b18-q58",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Hobi kakak perempuan saya adalah menyanyikan lagu.'",
+      "tokens": ["あねの", "しゅみは", "うたを", "うたうこと", "です。"],
+      "correctOrder": ["あねの", "しゅみは", "うたを", "うたうこと", "です。"],
+      "pembahasan": "歌います → うたう + こと です."
+    },
+    {
+      "id": "b18-q59",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tahun depan saya pasti ingin pergi ke Hokkaido.'",
+      "tokens": ["らいねん", "ぜひ", "ほっかいどうへ", "いきたいです。"],
+      "correctOrder": ["らいねん", "ぜひ", "ほっかいどうへ", "いきたいです。"],
+      "pembahasan": "ぜひ berpasangan dengan ～たいです: らいねん ぜひ ほっかいどうへ いきたいです。"
+    },
+    {
+      "id": "b18-q60",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Apakah bisa studi tur ke pabrik ini?'",
+      "tokens": ["この", "こうじょうを", "けんがくする", "ことが", "できますか。"],
+      "correctOrder": ["この", "こうじょうを", "けんがくする", "ことが", "できますか。"],
+      "pembahasan": "見学します → けんがくする + ことが できますか."
+    }
+  ]
+}

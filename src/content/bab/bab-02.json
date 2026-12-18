@@ -1,0 +1,1794 @@
+{
+  "bab": 2,
+  "judul": "Benda di Sekitar Kita",
+  "level": "N5",
+  "ringkasan": "Pelajari kata tunjuk benda (これ・それ・あれ dan この・その・あの), cara menanyakan kepemilikan benda, serta memilih di antara dua pilihan.",
+  "kosakata": [
+    {
+      "id": "b2-v1",
+      "kana": "これ",
+      "romaji": "kore",
+      "arti": "ini (dekat pembicara)",
+      "jenis": "Kata Tunjuk",
+      "pitch": 0
+    },
+    {
+      "id": "b2-v2",
+      "kana": "それ",
+      "romaji": "sore",
+      "arti": "itu (dekat lawan bicara)",
+      "jenis": "Kata Tunjuk",
+      "pitch": 0
+    },
+    {
+      "id": "b2-v3",
+      "kana": "あれ",
+      "romaji": "are",
+      "arti": "itu (jauh dari keduanya)",
+      "jenis": "Kata Tunjuk",
+      "pitch": 0
+    },
+    {
+      "id": "b2-v4",
+      "kana": "この～",
+      "romaji": "kono ~",
+      "arti": "... ini (wajib diikuti kata benda)",
+      "jenis": "Kata Tunjuk"
+    },
+    {
+      "id": "b2-v5",
+      "kana": "その～",
+      "romaji": "sono ~",
+      "arti": "... itu (dekat lawan bicara)",
+      "jenis": "Kata Tunjuk"
+    },
+    {
+      "id": "b2-v6",
+      "kana": "あの～",
+      "romaji": "ano ~",
+      "arti": "... itu (jauh dari keduanya)",
+      "jenis": "Kata Tunjuk"
+    },
+    {
+      "id": "b2-v7",
+      "kana": "ほん",
+      "kanji": "本",
+      "romaji": "hon",
+      "arti": "buku",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b2-v8",
+      "kana": "じしょ",
+      "kanji": "辞書",
+      "romaji": "jisho",
+      "arti": "kamus",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b2-v9",
+      "kana": "ざっし",
+      "kanji": "雑誌",
+      "romaji": "zasshi",
+      "arti": "majalah",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b2-v10",
+      "kana": "しんぶん",
+      "kanji": "新聞",
+      "romaji": "shinbun",
+      "arti": "koran",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b2-v11",
+      "kana": "ノート",
+      "romaji": "nooto",
+      "arti": "buku catatan",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b2-v12",
+      "kana": "めいし",
+      "kanji": "名刺",
+      "romaji": "meishi",
+      "arti": "kartu nama",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b2-v13",
+      "kana": "えんぴつ",
+      "kanji": "鉛筆",
+      "romaji": "enpitsu",
+      "arti": "pensil",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b2-v14",
+      "kana": "かぎ",
+      "kanji": "鍵",
+      "romaji": "kagi",
+      "arti": "kunci",
+      "jenis": "Kata Benda",
+      "pitch": 2
+    },
+    {
+      "id": "b2-v15",
+      "kana": "とけい",
+      "kanji": "時計",
+      "romaji": "tokei",
+      "arti": "jam / arloji",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b2-v16",
+      "kana": "かさ",
+      "kanji": "傘",
+      "romaji": "kasa",
+      "arti": "payung",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b2-v17",
+      "kana": "かばん",
+      "romaji": "kaban",
+      "arti": "tas",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b2-v18",
+      "kana": "なん",
+      "kanji": "何",
+      "romaji": "nan",
+      "arti": "apa",
+      "jenis": "Kata Tanya",
+      "pitch": 1
+    }
+  ],
+  "polaKalimat": [
+    {
+      "id": "b2-p1",
+      "pola": "これ ／ それ ／ あれ は N です",
+      "artiSingkat": "Ini / Itu adalah N",
+      "penjelasan": "これ・それ・あれ berdiri sendiri sebagai kata benda (tidak boleh langsung diikuti kata benda lain). Gunakan これ untuk benda di dekat pembicara, それ di dekat lawan bicara, dan あれ yang jauh dari keduanya.",
+      "contoh": [
+        {
+          "id": "b2-p1-c1",
+          "plainJp": "これはにほんごのじしょです。",
+          "romaji": "Kore wa Nihongo no jisho desu.",
+          "arti": "Ini adalah kamus bahasa Jepang.",
+          "segments": [
+            {
+              "t": "これ",
+              "role": "pattern",
+              "note": "Kata tunjuk berdiri sendiri ('ini', dekat pembicara)."
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "日本語",
+              "f": "にほんご"
+            },
+            {
+              "t": "の",
+              "role": "particle",
+              "note": "Menjelaskan isi/jenis dari kamus."
+            },
+            {
+              "t": "辞書",
+              "f": "じしょ"
+            },
+            {
+              "t": "です",
+              "role": "pattern"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-p2",
+      "pola": "この ／ その ／ あの + N₁ は N₂ です",
+      "artiSingkat": "N₁ ini / itu adalah N₂",
+      "penjelasan": "Berbeda dari これ・それ・あれ, bentuk この・その・あの WAJIB langsung diikuti kata benda di belakangnya.",
+      "catatan": "Salah: このは本です. Benar: この本はわたしのです.",
+      "contoh": [
+        {
+          "id": "b2-p2-c1",
+          "plainJp": "そのかさはリナさんのです。",
+          "romaji": "Sono kasa wa Rina-san no desu.",
+          "arti": "Payung itu adalah milik Sdr. Rina.",
+          "segments": [
+            {
+              "t": "その",
+              "role": "pattern",
+              "note": "Harus langsung diikuti kata benda (かさ)."
+            },
+            {
+              "t": "傘",
+              "f": "かさ"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "リナさん"
+            },
+            {
+              "t": "の",
+              "role": "particle",
+              "note": "の di sini menyingkat 'リナさんのかさ' (milik Rina)."
+            },
+            {
+              "t": "です",
+              "role": "pattern"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-p3",
+      "pola": "そうです ／ そうじゃありません（ちがいます）",
+      "artiSingkat": "Ya, benar / Bukan begitu",
+      "penjelasan": "Untuk menjawab pertanyaan kata benda ya/tidak secara ringkas, gunakan はい、そうです (Ya, betul) atau いいえ、そうじゃありません / いいえ、ちがいます (Bukan, keliru).",
+      "contoh": [
+        {
+          "id": "b2-p3-c1",
+          "plainJp": "それはかぎですか。いいえ、ちがいます。",
+          "romaji": "Sore wa kagi desu ka. Iie, chigaimasu.",
+          "arti": "Apakah itu kunci? Bukan, bukan itu.",
+          "segments": [
+            {
+              "t": "それ",
+              "role": "pattern"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "鍵",
+              "f": "かぎ"
+            },
+            {
+              "t": "ですか",
+              "role": "pattern"
+            },
+            {
+              "t": "。いいえ、"
+            },
+            {
+              "t": "違",
+              "f": "ちが"
+            },
+            {
+              "t": "います。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-p4",
+      "pola": "Kalimat₁ か、Kalimat₂ か",
+      "artiSingkat": "Apakah ... atau ...? (pertanyaan pilihan)",
+      "penjelasan": "Menanyakan pilihan di antara dua kemungkinan. Jawablah langsung dengan pilihan yang benar tanpa memakai はい atau いいえ.",
+      "contoh": [
+        {
+          "id": "b2-p4-c1",
+          "plainJp": "これは「あ」ですか、「お」ですか。「あ」です。",
+          "romaji": "Kore wa 'a' desu ka, 'o' desu ka. 'A' desu.",
+          "arti": "Ini huruf 'a' atau 'o'? Huruf 'a'.",
+          "segments": [
+            {
+              "t": "これ"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "「あ」"
+            },
+            {
+              "t": "ですか",
+              "role": "pattern",
+              "note": "Pilihan pertama."
+            },
+            {
+              "t": "、「お」"
+            },
+            {
+              "t": "ですか",
+              "role": "pattern",
+              "note": "Pilihan kedua."
+            },
+            {
+              "t": "。「あ」です。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohKalimat": [
+    {
+      "id": "b2-e1",
+      "plainJp": "それはなんですか。めいしです。",
+      "romaji": "Sore wa nan desu ka. Meishi desu.",
+      "arti": "Apa itu? Kartu nama.",
+      "segments": [
+        {
+          "t": "それ",
+          "role": "pattern"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "何",
+          "f": "なん"
+        },
+        {
+          "t": "ですか",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "名刺",
+          "f": "めいし"
+        },
+        {
+          "t": "です",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b2-e2",
+      "plainJp": "あれはなんのざっしですか。くるまのざっしです。",
+      "romaji": "Are wa nan no zasshi desu ka. Kuruma no zasshi desu.",
+      "arti": "Itu majalah tentang apa? Majalah mobil.",
+      "segments": [
+        {
+          "t": "あれ",
+          "role": "pattern"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "何",
+          "f": "なん"
+        },
+        {
+          "t": "の",
+          "role": "particle"
+        },
+        {
+          "t": "雑誌",
+          "f": "ざっし"
+        },
+        {
+          "t": "ですか",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "車",
+          "f": "くるま"
+        },
+        {
+          "t": "の",
+          "role": "particle"
+        },
+        {
+          "t": "雑誌",
+          "f": "ざっし"
+        },
+        {
+          "t": "です",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b2-e3",
+      "plainJp": "このかばんはだれのですか。わたしのです。",
+      "romaji": "Kono kaban wa dare no desu ka. Watashi no desu.",
+      "arti": "Tas ini milik siapa? Milik saya.",
+      "segments": [
+        {
+          "t": "この",
+          "role": "pattern"
+        },
+        {
+          "t": "かばん"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "誰",
+          "f": "だれ"
+        },
+        {
+          "t": "の",
+          "role": "particle"
+        },
+        {
+          "t": "ですか",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "私",
+          "f": "わたし"
+        },
+        {
+          "t": "の",
+          "role": "particle"
+        },
+        {
+          "t": "です",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b2-e4",
+      "plainJp": "それはえんぴつですか、ボールペンですか。ボールペンです。",
+      "romaji": "Sore wa enpitsu desu ka, boorupen desu ka. Boorupen desu.",
+      "arti": "Itu pensil atau pulpen? Pulpen.",
+      "segments": [
+        {
+          "t": "それ"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "鉛筆",
+          "f": "えんぴつ"
+        },
+        {
+          "t": "ですか",
+          "role": "pattern"
+        },
+        {
+          "t": "、ボールペン"
+        },
+        {
+          "t": "ですか",
+          "role": "pattern"
+        },
+        {
+          "t": "。ボールペンです。"
+        }
+      ]
+    },
+    {
+      "id": "b2-e5",
+      "plainJp": "あのとけいはやまださんのですか。はい、そうです。",
+      "romaji": "Ano tokei wa Yamada-san no desu ka. Hai, sou desu.",
+      "arti": "Apakah jam itu milik Sdr. Yamada? Ya, benar.",
+      "segments": [
+        {
+          "t": "あの",
+          "role": "pattern"
+        },
+        {
+          "t": "時計",
+          "f": "とけい"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "山田",
+          "f": "やまだ"
+        },
+        {
+          "t": "さん"
+        },
+        {
+          "t": "の",
+          "role": "particle"
+        },
+        {
+          "t": "ですか",
+          "role": "pattern"
+        },
+        {
+          "t": "。はい、そうです。"
+        }
+      ]
+    },
+    {
+      "id": "b2-e6",
+      "plainJp": "これはほんのきもちです。どうぞ。",
+      "romaji": "Kore wa hon no kimochi desu. Douzo.",
+      "arti": "Ini sekadar tanda terima kasih (bingkisan kecil). Silakan.",
+      "segments": [
+        {
+          "t": "これ"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "ほんの"
+        },
+        {
+          "t": "気持",
+          "f": "きも"
+        },
+        {
+          "t": "ち"
+        },
+        {
+          "t": "です",
+          "role": "pattern"
+        },
+        {
+          "t": "。どうぞ。"
+        }
+      ]
+    }
+  ],
+  "percakapan": {
+    "judul": "Menyapa Tetangga Baru",
+    "konteks": "Andi yang baru pindah apartemen memberikan oleh-oleh kopi Indonesia kepada tetangganya, Tanaka.",
+    "baris": [
+      {
+        "id": "b2-k1",
+        "speaker": "Andi",
+        "peran": "Tetangga Baru",
+        "side": "left",
+        "plainJp": "こんにちは。となりのアンディです。これからおせわになります。",
+        "romaji": "Konnichiwa. Tonari no Andi desu. Kore kara osewa ni narimasu.",
+        "arti": "Halo. Saya Andi dari kamar sebelah. Mohon bantuannya mulai sekarang.",
+        "segments": [
+          {
+            "t": "こんにちは。"
+          },
+          {
+            "t": "隣",
+            "f": "となり"
+          },
+          {
+            "t": "の",
+            "role": "particle"
+          },
+          {
+            "t": "アンディ"
+          },
+          {
+            "t": "です",
+            "role": "pattern"
+          },
+          {
+            "t": "。これからお"
+          },
+          {
+            "t": "世話",
+            "f": "せわ"
+          },
+          {
+            "t": "になります。"
+          }
+        ]
+      },
+      {
+        "id": "b2-k2",
+        "speaker": "Tanaka",
+        "peran": "Tetangga",
+        "side": "right",
+        "plainJp": "こちらこそよろしくおねがいします。",
+        "romaji": "Kochira koso yoroshiku onegaishimasu.",
+        "arti": "Sama-sama, senang bertetangga dengan Anda.",
+        "segments": [
+          {
+            "t": "こちらこそよろしくお"
+          },
+          {
+            "t": "願",
+            "f": "ねが"
+          },
+          {
+            "t": "いします。"
+          }
+        ]
+      },
+      {
+        "id": "b2-k3",
+        "speaker": "Andi",
+        "peran": "Tetangga Baru",
+        "side": "left",
+        "plainJp": "あのう、これ、ほんのきもちです。どうぞ。",
+        "romaji": "Anou, kore, hon no kimochi desu. Douzo.",
+        "arti": "Permisi, ini sedikit bingkisan. Silakan diterima.",
+        "segments": [
+          {
+            "t": "あのう、"
+          },
+          {
+            "t": "これ",
+            "role": "pattern"
+          },
+          {
+            "t": "、ほんの"
+          },
+          {
+            "t": "気持",
+            "f": "きも"
+          },
+          {
+            "t": "ち"
+          },
+          {
+            "t": "です",
+            "role": "pattern"
+          },
+          {
+            "t": "。どうぞ。"
+          }
+        ]
+      },
+      {
+        "id": "b2-k4",
+        "speaker": "Tanaka",
+        "peran": "Tetangga",
+        "side": "right",
+        "plainJp": "どうもありがとうございます。これはなんですか。",
+        "romaji": "Doumo arigatou gozaimasu. Kore wa nan desu ka.",
+        "arti": "Terima kasih banyak. Apakah ini?",
+        "segments": [
+          {
+            "t": "どうもありがとうございます。"
+          },
+          {
+            "t": "これ",
+            "role": "pattern"
+          },
+          {
+            "t": "は",
+            "role": "particle"
+          },
+          {
+            "t": "何",
+            "f": "なん"
+          },
+          {
+            "t": "ですか",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b2-k5",
+        "speaker": "Andi",
+        "peran": "Tetangga Baru",
+        "side": "left",
+        "plainJp": "インドネシアのコーヒーです。",
+        "romaji": "Indoneshia no koohii desu.",
+        "arti": "Ini kopi dari Indonesia.",
+        "segments": [
+          {
+            "t": "インドネシア"
+          },
+          {
+            "t": "の",
+            "role": "particle"
+          },
+          {
+            "t": "コーヒー"
+          },
+          {
+            "t": "です",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b2-k6",
+        "speaker": "Tanaka",
+        "peran": "Tetangga",
+        "side": "right",
+        "plainJp": "わあ、うれしいです。どうもありがとうございます。",
+        "romaji": "Waa, ureshii desu. Doumo arigatou gozaimasu.",
+        "arti": "Wah, saya senang sekali. Terima kasih banyak.",
+        "segments": [
+          {
+            "t": "わあ、うれしいです。どうもありがとうございます。"
+          }
+        ]
+      }
+    ]
+  },
+  "kanji": [
+    {
+      "karakter": "語",
+      "arti": "bahasa / kata",
+      "onyomi": [
+        "ゴ"
+      ],
+      "kunyomi": [
+        "かた（る）"
+      ],
+      "goresan": 14,
+      "tips": "Bagian kiri 'ucapan' (言) ditambah 五 (lima) dan 口 (mulut): bahasa yang dituturkan banyak orang.",
+      "contohKata": [
+        {
+          "kata": "日本語",
+          "baca": "にほんご",
+          "arti": "bahasa Jepang"
+        },
+        {
+          "kata": "英語",
+          "baca": "えいご",
+          "arti": "bahasa Inggris"
+        }
+      ]
+    },
+    {
+      "karakter": "車",
+      "arti": "mobil / kendaraan beroda",
+      "onyomi": [
+        "シャ"
+      ],
+      "kunyomi": [
+        "くるま"
+      ],
+      "goresan": 7,
+      "tips": "Tampak atas kereta beroda dua dengan poros di tengahnya.",
+      "contohKata": [
+        {
+          "kata": "車",
+          "baca": "くるま",
+          "arti": "mobil"
+        },
+        {
+          "kata": "電車",
+          "baca": "でんしゃ",
+          "arti": "kereta listrik"
+        }
+      ]
+    },
+    {
+      "karakter": "電",
+      "arti": "listrik",
+      "onyomi": [
+        "デン"
+      ],
+      "kunyomi": [],
+      "goresan": 13,
+      "tips": "Hujan (雨) di bagian atas disertai kilatan petir di bagian bawah.",
+      "contohKata": [
+        {
+          "kata": "電話",
+          "baca": "でんわ",
+          "arti": "telepon"
+        },
+        {
+          "kata": "電気",
+          "baca": "でんき",
+          "arti": "listrik / lampu"
+        }
+      ]
+    },
+    {
+      "karakter": "話",
+      "arti": "berbicara / cerita",
+      "onyomi": [
+        "ワ"
+      ],
+      "kunyomi": [
+        "はな（す）",
+        "はなし"
+      ],
+      "goresan": 13,
+      "tips": "Ucapan (言) dan lidah (舌) berpadu menjadi percakapan.",
+      "contohKata": [
+        {
+          "kata": "会話",
+          "baca": "かいわ",
+          "arti": "percakapan"
+        },
+        {
+          "kata": "電話",
+          "baca": "でんわ",
+          "arti": "telepon"
+        }
+      ]
+    },
+    {
+      "karakter": "名",
+      "arti": "nama / terkenal",
+      "onyomi": [
+        "メイ",
+        "ミョウ"
+      ],
+      "kunyomi": [
+        "な"
+      ],
+      "goresan": 6,
+      "tips": "Sore/malam (夕) ditambah mulut (口): saat hari gelap, orang menyebut nama untuk saling mengenali.",
+      "contohKata": [
+        {
+          "kata": "名前",
+          "baca": "なまえ",
+          "arti": "nama"
+        },
+        {
+          "kata": "名刺",
+          "baca": "めいし",
+          "arti": "kartu nama"
+        }
+      ]
+    }
+  ],
+  "kuis": [
+    {
+      "id": "b2-q1",
+      "type": "multiple_choice",
+      "prompt": "Pilih kata tunjuk yang tepat di depan kata benda 'buku' (dekat pembicara):",
+      "promptJp": "（　）ほんはわたしのです。",
+      "options": [
+        "これ",
+        "この",
+        "それ",
+        "あれ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Di depan kata benda (ほん), wajib memakai この・その・あの, bukan これ・それ・あれ."
+    },
+    {
+      "id": "b2-q2",
+      "type": "multiple_choice",
+      "prompt": "Benda berada di tangan lawan bicara Anda. Kata tunjuk berdiri sendiri yang tepat adalah...",
+      "promptJp": "（　）はなんですか。",
+      "options": [
+        "これ",
+        "それ",
+        "あれ",
+        "その"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "それ menunjuk benda yang dekat lawan bicara dan berdiri sendiri sebelum は."
+    },
+    {
+      "id": "b2-q3",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana jawaban yang benar untuk pertanyaan pilihan berikut?",
+      "promptJp": "それはノートですか、じしょですか。",
+      "options": [
+        "はい、ノートです。",
+        "いいえ、じしょです。",
+        "ノートです。",
+        "そうです。"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Pertanyaan pilihan (～ですか、～ですか) dijawab langsung dengan pilihannya tanpa はい/いいえ."
+    },
+    {
+      "id": "b2-q4",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kalimat bahasa Jepang di bawah ini?",
+      "promptJp": "このかぎはだれのですか。",
+      "options": [
+        "Kunci ini buatan mana?",
+        "Kunci ini milik siapa?",
+        "Di mana kunci ini?",
+        "Apakah ini kunci Anda?"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "だれのですか berarti 'milik siapa?'."
+    },
+    {
+      "id": "b2-q5",
+      "type": "multiple_choice",
+      "prompt": "Benda terletak jauh dari pembicara maupun lawan bicara. Kata tunjuk di depan kata benda 'payung' yang tepat adalah...",
+      "promptJp": "（　）かさはたなかさんのです。",
+      "options": [
+        "あれ",
+        "あの",
+        "それ",
+        "この"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "あの dipakai untuk benda yang jauh dari keduanya dan langsung diikuti kata benda (かさ)."
+    },
+    {
+      "id": "b2-q6",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi jawaban singkat: A: 'それはじしょですか。' B: 'はい、（　）。'",
+      "options": [
+        "ちがいます",
+        "そうです",
+        "そうじゃありません",
+        "なんですか"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Untuk menyetujui pertanyaan kata benda secara ringkas, gunakan はい、そうです ('Ya, betul')."
+    },
+    {
+      "id": "b2-q7",
+      "type": "multiple_choice",
+      "prompt": "Manakah jawaban negatif yang benar untuk 'それはとけいですか。'?",
+      "options": [
+        "いいえ、そうです。",
+        "はい、ちがいます。",
+        "いいえ、ちがいます。",
+        "はい、そうじゃありません。"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "いいえ、ちがいます berarti 'Bukan, bukan itu' (atau いいえ、そうじゃありません)."
+    },
+    {
+      "id": "b2-q8",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata じしょ (辞書)?",
+      "promptJp": "じしょ",
+      "options": [
+        "Majalah",
+        "Koran",
+        "Kamus",
+        "Buku catatan"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "辞書 (じしょ) berarti kamus."
+    },
+    {
+      "id": "b2-q9",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata しんぶん (新聞)?",
+      "promptJp": "しんぶん",
+      "options": [
+        "Koran / surat kabar",
+        "Kartu nama",
+        "Majalah",
+        "Buku teks"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "新聞 (しんぶん) berarti koran / surat kabar."
+    },
+    {
+      "id": "b2-q10",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata めいし (名刺)?",
+      "promptJp": "めいし",
+      "options": [
+        "Pensil",
+        "Kunci",
+        "Kartu nama",
+        "Tas"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "名刺 (めいし) berarti kartu nama."
+    },
+    {
+      "id": "b2-q11",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata かぎ (鍵)?",
+      "promptJp": "かぎ",
+      "options": [
+        "Payung",
+        "Jam tangan",
+        "Kunci",
+        "Sepatu"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "鍵 (かぎ) berarti kunci."
+    },
+    {
+      "id": "b2-q12",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata とけい (時計)?",
+      "promptJp": "とけい",
+      "options": [
+        "Jam / arloji",
+        "Telepon",
+        "Koran",
+        "Buku catatan"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "時計 (とけい) berarti jam dinding maupun jam tangan."
+    },
+    {
+      "id": "b2-q13",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat untuk menyatakan 'Ini adalah buku tentang bahasa Jepang':",
+      "promptJp": "これはにほんご（　）ほんです。",
+      "options": [
+        "は",
+        "も",
+        "の",
+        "か"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Partikel の digunakan untuk menjelaskan isi atau topik sebuah buku/majalah (N₁ の N₂)."
+    },
+    {
+      "id": "b2-q14",
+      "type": "multiple_choice",
+      "prompt": "Kalimat manakah yang secara tata bahasa SALAH?",
+      "options": [
+        "これはわたしのです。",
+        "このほんはわたしのです。",
+        "このはわたしのです。",
+        "それはほんじゃありません。"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "この tidak boleh berdiri sendiri sebelum は; harus selalu diikuti kata benda (mis. このほんは)."
+    },
+    {
+      "id": "b2-q15",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana menanyakan 'Itu majalah tentang apa?' dalam bahasa Jepang?",
+      "options": [
+        "それはだれのざっしですか。",
+        "それはなんのざっしですか。",
+        "それはどこですか。",
+        "それはいくらですか。"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "なんの + Kata Benda digunakan untuk menanyakan isi/jenis benda tersebut."
+    },
+    {
+      "id": "b2-q16",
+      "type": "multiple_choice",
+      "prompt": "Apa arti ungkapan 'これはほんのきもちです。' saat menyerahkan bingkisan?",
+      "promptJp": "これはほんのきもちです。",
+      "options": [
+        "Ini adalah buku milik saya.",
+        "Ini sekadar tanda terima kasih / bingkisan kecil.",
+        "Ini kopi yang sangat mahal.",
+        "Tolong kembalikan buku ini."
+      ],
+      "correctIndex": 1,
+      "pembahasan": "ほんのきもちです adalah ungkapan merendah khas Jepang ketika memberikan oleh-oleh atau hadiah."
+    },
+    {
+      "id": "b2-q17",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana cara membaca Kanji 日本語?",
+      "options": [
+        "にほんじん",
+        "にほんご",
+        "にほんほん",
+        "にちご"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "日本語 dibaca にほんご (Nihongo), artinya bahasa Jepang."
+    },
+    {
+      "id": "b2-q18",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana cara membaca Kanji 電話?",
+      "options": [
+        "でんしゃ",
+        "でんき",
+        "でんわ",
+        "かいわ"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "電話 dibaca でんわ (denwa), artinya telepon."
+    },
+    {
+      "id": "b2-q19",
+      "type": "multiple_choice",
+      "prompt": "Apa arti Kanji 車?",
+      "options": [
+        "Kereta listrik",
+        "Mobil",
+        "Rumah",
+        "Bahasa"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "車 (くるま) berarti mobil (sedangkan 電車 = kereta listrik)."
+    },
+    {
+      "id": "b2-q20",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana cara membaca Kanji 名前?",
+      "options": [
+        "めいし",
+        "なまえ",
+        "まえな",
+        "なご"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "名前 dibaca なまえ (namae), artinya nama."
+    },
+    {
+      "id": "b2-q21",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata えんぴつ (鉛筆)?",
+      "promptJp": "えんぴつ",
+      "options": [
+        "Pulpen",
+        "Pensil",
+        "Penghapus",
+        "Penggaris"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "鉛筆 (えんぴつ) berarti pensil."
+    },
+    {
+      "id": "b2-q22",
+      "type": "multiple_choice",
+      "prompt": "Pada kalimat 'このかばんはわたしのです。', kata apa yang disingkat oleh partikel の sebelum です?",
+      "options": [
+        "わたし",
+        "かばん",
+        "この",
+        "です"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "わたしのです merupakan bentuk singkat dari わたしのかばんです agar tidak mengulang kata かばん."
+    },
+    {
+      "id": "b2-q23",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi kalimat: 'Ini adalah majalah komputer.'",
+      "tokens": [
+        "です",
+        "ざっし",
+        "の",
+        "コンピュータ",
+        "は",
+        "これ"
+      ],
+      "correctOrder": [
+        "これ",
+        "は",
+        "コンピュータ",
+        "の",
+        "ざっし",
+        "です"
+      ],
+      "pembahasan": "Strukturnya: [Topik: これは] + [Isi の Benda: コンピュータのざっし] + [です]."
+    },
+    {
+      "id": "b2-q24",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi kalimat: 'Payung itu (jauh) milik Sdr. Sari.'",
+      "tokens": [
+        "です",
+        "の",
+        "サリさん",
+        "は",
+        "かさ",
+        "あの"
+      ],
+      "correctOrder": [
+        "あの",
+        "かさ",
+        "は",
+        "サリさん",
+        "の",
+        "です"
+      ],
+      "pembahasan": "あの menempel langsung pada かさ, lalu は サリさんのです."
+    },
+    {
+      "id": "b2-q25",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi kalimat: 'Ini adalah kamus bahasa Jepang.'",
+      "tokens": [
+        "です",
+        "じしょ",
+        "の",
+        "にほんご",
+        "は",
+        "これ"
+      ],
+      "correctOrder": [
+        "これ",
+        "は",
+        "にほんご",
+        "の",
+        "じしょ",
+        "です"
+      ],
+      "pembahasan": "にほんごのじしょ berarti 'kamus bahasa Jepang'."
+    },
+    {
+      "id": "b2-q26",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi pertanyaan: 'Tas ini milik siapa?'",
+      "tokens": [
+        "ですか",
+        "の",
+        "だれ",
+        "は",
+        "かばん",
+        "この"
+      ],
+      "correctOrder": [
+        "この",
+        "かばん",
+        "は",
+        "だれ",
+        "の",
+        "ですか"
+      ],
+      "pembahasan": "このかばんは ('tas ini') + だれのですか ('milik siapa?')."
+    },
+    {
+      "id": "b2-q27",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi kalimat: 'Kunci itu (dekat lawan bicara) milik saya.'",
+      "tokens": [
+        "です",
+        "の",
+        "わたし",
+        "は",
+        "かぎ",
+        "その"
+      ],
+      "correctOrder": [
+        "その",
+        "かぎ",
+        "は",
+        "わたし",
+        "の",
+        "です"
+      ],
+      "pembahasan": "その dipakai untuk benda dekat lawan bicara di depan kata benda かぎ."
+    },
+    {
+      "id": "b2-q28",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi pertanyaan: 'Itu (jauh) majalah tentang apa?'",
+      "tokens": [
+        "ですか",
+        "ざっし",
+        "の",
+        "なん",
+        "は",
+        "あれ"
+      ],
+      "correctOrder": [
+        "あれ",
+        "は",
+        "なん",
+        "の",
+        "ざっし",
+        "ですか"
+      ],
+      "pembahasan": "あれは ('itu') + なんのざっしですか ('majalah tentang apa?')."
+    },
+    {
+      "id": "b2-q29",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi kalimat: 'Ini adalah kopi dari Indonesia.'",
+      "tokens": [
+        "です",
+        "コーヒー",
+        "の",
+        "インドネシア",
+        "は",
+        "これ"
+      ],
+      "correctOrder": [
+        "これ",
+        "は",
+        "インドネシア",
+        "の",
+        "コーヒー",
+        "です"
+      ],
+      "pembahasan": "インドネシアのコーヒー berarti 'kopi dari Indonesia'."
+    },
+    {
+      "id": "b2-q30",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi kalimat: 'Buku catatan itu bukan milik Sdr. Yamada.'",
+      "tokens": [
+        "じゃありません",
+        "の",
+        "やまださん",
+        "は",
+        "ノート",
+        "その"
+      ],
+      "correctOrder": [
+        "その",
+        "ノート",
+        "は",
+        "やまださん",
+        "の",
+        "じゃありません"
+      ],
+      "pembahasan": "Bentuk negatif kepemilikan: [Pemilik] + の + じゃありません."
+    },
+    {
+      "id": "b2-q31",
+      "type": "multiple_choice",
+      "prompt": "Jika benda berada dekat lawan bicara (bukan dekat Anda), kata tunjuk berdiri sendiri yang benar adalah…",
+      "options": [
+        "これ",
+        "それ",
+        "あれ",
+        "どれ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "それ menunjuk benda yang berada dekat lawan bicara."
+    },
+    {
+      "id": "b2-q32",
+      "type": "multiple_choice",
+      "prompt": "Jika benda berada jauh dari Anda DAN jauh dari lawan bicara, kata tunjuk + kata benda yang tepat adalah…",
+      "options": [
+        "この",
+        "その",
+        "あの",
+        "どの"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "あの + Kata Benda menunjuk benda yang jauh dari kedua pembicara."
+    },
+    {
+      "id": "b2-q33",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「それは なんですか。」 B (benda di tangan B):「（　）は じしょです。」",
+      "options": [
+        "これ",
+        "それ",
+        "あれ",
+        "この"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Karena benda berada di dekat B (penjawab), B menjawab menggunakan これ."
+    },
+    {
+      "id": "b2-q34",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「これは ボールペンですか。」 B:「いいえ、（　）。」",
+      "options": [
+        "そうじゃありません",
+        "そうです",
+        "これです",
+        "なんですか"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Untuk menyangkal kalimat kata benda secara ringkas, gunakan 'いいえ、そうじゃありません'."
+    },
+    {
+      "id": "b2-q35",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「それは てちょうですか。」 B:「はい、（　）。」",
+      "options": [
+        "そうです",
+        "そうじゃありません",
+        "ちがいます",
+        "だれですか"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Jawaban singkat membenarkan pernyataan kata benda adalah 'はい、そうです'."
+    },
+    {
+      "id": "b2-q36",
+      "type": "multiple_choice",
+      "prompt": "Cara sopan menanyakan jenis isi buku ('Ini buku tentang apa?') adalah…",
+      "promptJp": "これは（　）ほんですか。",
+      "options": [
+        "なんの",
+        "だれの",
+        "どの",
+        "いくらの"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "なんの + Kata Benda menanyakan isi atau topik benda tersebut."
+    },
+    {
+      "id": "b2-q37",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang SALAH secara tata bahasa?",
+      "options": [
+        "このかさは わたしのです。",
+        "これかさは わたしのです。",
+        "これは わたしのかさです。",
+        "そのほんは たなかさんのです。"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "これ tidak boleh diikuti kata benda langsung; wajib memakai この (このかさ)."
+    },
+    {
+      "id": "b2-q38",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang BENAR untuk menanyakan 'Ini angka 1 atau angka 7?'",
+      "options": [
+        "これは「1」ですか、「7」ですか。",
+        "これは「1」と「7」ですか。",
+        "これは「1」も「7」ですか。",
+        "これは「1」の「7」ですか。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Pertanyaan pilihan antara dua alternatif memakai pola 'A ですか、B ですか'."
+    },
+    {
+      "id": "b2-q39",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda てちょう（手帳）?",
+      "options": [
+        "buku catatan saku / agenda",
+        "kamus",
+        "majalah",
+        "koran"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "てちょう（手帳）berarti buku agenda / buku catatan saku."
+    },
+    {
+      "id": "b2-q40",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda めいし（名刺）?",
+      "options": [
+        "kartu nama",
+        "kunci",
+        "dompet",
+        "pensil"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "めいし（名刺）berarti kartu nama yang biasa ditukar saat berkenalan di Jepang."
+    },
+    {
+      "id": "b2-q41",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda かぎ?",
+      "options": [
+        "payung",
+        "kunci",
+        "jam",
+        "tas"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "かぎ berarti kunci."
+    },
+    {
+      "id": "b2-q42",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda しんぶん（新聞）?",
+      "options": [
+        "majalah",
+        "koran",
+        "kamus",
+        "buku catatan"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "しんぶん（新聞）berarti surat kabar / koran."
+    },
+    {
+      "id": "b2-q43",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda ざっし（雑誌）?",
+      "options": [
+        "majalah",
+        "koran",
+        "kamus",
+        "kartu nama"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "ざっし（雑誌）berarti majalah."
+    },
+    {
+      "id": "b2-q44",
+      "type": "multiple_choice",
+      "prompt": "Saat memberi oleh-oleh kecil kepada tetangga baru, ungkapan rendah hati khas Jepang adalah…",
+      "options": [
+        "ほんのきもちです。",
+        "ちがいます。",
+        "そうじゃありません。",
+        "なんですか。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "ほんのきもちです ('Ini sekadar tanda terima kasih/oleh-oleh kecil') adalah ungkapan sopan saat memberi."
+    },
+    {
+      "id": "b2-q45",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari ungkapan 'そうですか' dengan intonasi turun di akhir?",
+      "options": [
+        "Apakah benar begitu?",
+        "Oh, begitu ya.",
+        "Bukan begitu.",
+        "Terima kasih."
+      ],
+      "correctIndex": 1,
+      "pembahasan": "そうですか dengan intonasi menurun menyatakan bahwa pembicara baru memahami informasi baru ('Oh, begitu ya')."
+    },
+    {
+      "id": "b2-q46",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 時計?",
+      "options": [
+        "じしょ",
+        "とけい",
+        "かぎ",
+        "てちょう"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "時計 dibaca とけい (jam tangan / jam dinding)."
+    },
+    {
+      "id": "b2-q47",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 車?",
+      "options": [
+        "かさ",
+        "くるま",
+        "かばん",
+        "ほん"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "車 dibaca くるま (mobil)."
+    },
+    {
+      "id": "b2-q48",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Tas itu milik siapa?'",
+      "promptJp": "そのかばんは（　）ですか。",
+      "options": [
+        "だれの",
+        "なんの",
+        "どれの",
+        "いつの"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "だれの menanyakan kepemilikan ('milik siapa?')."
+    },
+    {
+      "id": "b2-q49",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「これは くるまの ざっしですか。」 Arti kalimat A adalah…",
+      "options": [
+        "Apakah ini mobil?",
+        "Apakah ini majalah tentang mobil?",
+        "Apakah ini kunci mobil?",
+        "Mobil ini milik siapa?"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "くるまのざっし berarti majalah (tentang) mobil."
+    },
+    {
+      "id": "b2-q50",
+      "type": "multiple_choice",
+      "prompt": "Ketika kata benda sudah disebut di subjek ('このかさは…'), bagaimana cara ringkas menjawab 'milik saya'?",
+      "options": [
+        "わたしのです。",
+        "わたしです。",
+        "わたしの かさ じゃありません。",
+        "わたしも です。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Kata benda yang sama tidak perlu diulang; cukup gunakan Pemilik + のです (わたしのです)."
+    },
+    {
+      "id": "b2-q51",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari ungkapan 'ちがいます'?",
+      "options": [
+        "Benar sekali",
+        "Bukan / salah",
+        "Silakan",
+        "Sama-sama"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "ちがいます berarti 'bukan / berbeda / keliru', sering menggantikan そうじゃありません."
+    },
+    {
+      "id": "b2-q52",
+      "type": "multiple_choice",
+      "prompt": "Kata benda yang berarti 'pensil mekanik' dalam bahasa Jepang adalah…",
+      "options": [
+        "ボールペン",
+        "シャープペンシル",
+        "ノート",
+        "えんぴつ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "シャープペンシル (sering disingkat シャーペン) berarti pensil mekanik."
+    },
+    {
+      "id": "b2-q53",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Ini buku tentang komputer.'",
+      "tokens": [
+        "ほんです",
+        "コンピューターの",
+        "これは"
+      ],
+      "correctOrder": [
+        "これは",
+        "コンピューターの",
+        "ほんです"
+      ],
+      "pembahasan": "Topik (これは) + Isi/topik の (コンピューターの) + Kata Benda (ほんです)."
+    },
+    {
+      "id": "b2-q54",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Kunci itu milik siapa?'",
+      "tokens": [
+        "だれのですか",
+        "かぎは",
+        "その"
+      ],
+      "correctOrder": [
+        "その",
+        "かぎは",
+        "だれのですか"
+      ],
+      "pembahasan": "その + かぎは + だれのですか."
+    },
+    {
+      "id": "b2-q55",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Payung ini bukan milik saya.'",
+      "tokens": [
+        "じゃありません",
+        "わたしの",
+        "このかさは"
+      ],
+      "correctOrder": [
+        "このかさは",
+        "わたしの",
+        "じゃありません"
+      ],
+      "pembahasan": "このかさは + わたしの + じゃありません."
+    },
+    {
+      "id": "b2-q56",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Itu koran atau majalah?'",
+      "tokens": [
+        "ざっしですか",
+        "しんぶんですか、",
+        "それは"
+      ],
+      "correctOrder": [
+        "それは",
+        "しんぶんですか、",
+        "ざっしですか"
+      ],
+      "pembahasan": "Topik (それは) + Pilihan 1 (しんぶんですか、) + Pilihan 2 (ざっしですか)."
+    },
+    {
+      "id": "b2-q57",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Mobil yang di sana milik Guru Sato.'",
+      "tokens": [
+        "さとうせんせいのです",
+        "くるまは",
+        "あの"
+      ],
+      "correctOrder": [
+        "あの",
+        "くるまは",
+        "さとうせんせいのです"
+      ],
+      "pembahasan": "あの + くるまは + さとうせんせいのです."
+    },
+    {
+      "id": "b2-q58",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Ini majalah tentang apa?'",
+      "tokens": [
+        "ざっしですか",
+        "なんの",
+        "これは"
+      ],
+      "correctOrder": [
+        "これは",
+        "なんの",
+        "ざっしですか"
+      ],
+      "pembahasan": "Topik (これは) + なんの + Kata Benda (ざっしですか)."
+    },
+    {
+      "id": "b2-q59",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Buku agenda ini milik Sdri. Rina.'",
+      "tokens": [
+        "リナさんのです",
+        "てちょうは",
+        "この"
+      ],
+      "correctOrder": [
+        "この",
+        "てちょうは",
+        "リナさんのです"
+      ],
+      "pembahasan": "この + てちょうは + リナさんのです."
+    },
+    {
+      "id": "b2-q60",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Ini oleh-oleh kecil (tanda hati).'",
+      "tokens": [
+        "きもちです",
+        "ほんの",
+        "これは"
+      ],
+      "correctOrder": [
+        "これは",
+        "ほんの",
+        "きもちです"
+      ],
+      "pembahasan": "Ungkapan sopan: これは ほんの きもちです."
+    }
+  ],
+  "ringkasanCepat": [
+    {
+      "judul": "Kata Tunjuk Berdiri Sendiri",
+      "rumus": "これ (dekat saya) ・ それ (dekat lawan) ・ あれ (jauh)",
+      "tips": "Dipakai langsung tanpa diikuti kata benda: これは ほんです."
+    },
+    {
+      "judul": "Kata Tunjuk + Kata Benda",
+      "rumus": "この + KB ・ その + KB ・ あの + KB",
+      "tips": "Wajib diikuti kata benda: このほんは わたしのです."
+    },
+    {
+      "judul": "Kepemilikan (～の)",
+      "rumus": "Pemilik + の + (Benda)",
+      "tips": "Untuk menanyakan pemilik: だれの かばんですか. Benda boleh dihilangkan jika sudah jelas."
+    },
+    {
+      "judul": "Memilih Dua Opsi",
+      "rumus": "Kalimat A か、Kalimat B か",
+      "tips": "Contoh: これは ボールペンですか、シャープペンシルですか (jawab langsung tanpa はい/いいえ)."
+    }
+  ]
+}

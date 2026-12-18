@@ -1,0 +1,1774 @@
+{
+  "bab": 4,
+  "judul": "Waktu dan Kegiatan Harian",
+  "level": "N5",
+  "ringkasan": "Pelajari cara menyebutkan jam dan menit, rentang waktu (～から～まで), serta memperkenalkan bentuk kata kerja sopan (～ます・～ません・～ました・～ませんでした).",
+  "kosakata": [
+    {
+      "id": "b4-v1",
+      "kana": "おきます",
+      "kanji": "起きます",
+      "romaji": "okimasu",
+      "arti": "bangun tidur",
+      "jenis": "Kata Kerja",
+      "pitch": 3
+    },
+    {
+      "id": "b4-v2",
+      "kana": "ねます",
+      "kanji": "寝ます",
+      "romaji": "nemasu",
+      "arti": "tidur",
+      "jenis": "Kata Kerja",
+      "pitch": 2
+    },
+    {
+      "id": "b4-v3",
+      "kana": "はたらきます",
+      "kanji": "働きます",
+      "romaji": "hatarakimasu",
+      "arti": "bekerja",
+      "jenis": "Kata Kerja",
+      "pitch": 5
+    },
+    {
+      "id": "b4-v4",
+      "kana": "やすみます",
+      "kanji": "休みます",
+      "romaji": "yasumimasu",
+      "arti": "beristirahat / libur",
+      "jenis": "Kata Kerja",
+      "pitch": 4
+    },
+    {
+      "id": "b4-v5",
+      "kana": "べんきょうします",
+      "kanji": "勉強します",
+      "romaji": "benkyou shimasu",
+      "arti": "belajar",
+      "jenis": "Kata Kerja",
+      "pitch": 6
+    },
+    {
+      "id": "b4-v6",
+      "kana": "おわります",
+      "kanji": "終わります",
+      "romaji": "owarimasu",
+      "arti": "selesai",
+      "jenis": "Kata Kerja",
+      "pitch": 4
+    },
+    {
+      "id": "b4-v7",
+      "kana": "ぎんこう",
+      "kanji": "銀行",
+      "romaji": "ginkou",
+      "arti": "bank",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b4-v8",
+      "kana": "ゆうびんきょく",
+      "kanji": "郵便局",
+      "romaji": "yuubinkyoku",
+      "arti": "kantor pos",
+      "jenis": "Kata Benda",
+      "pitch": 3
+    },
+    {
+      "id": "b4-v9",
+      "kana": "としょかん",
+      "kanji": "図書館",
+      "romaji": "toshokan",
+      "arti": "perpustakaan",
+      "jenis": "Kata Benda",
+      "pitch": 2
+    },
+    {
+      "id": "b4-v10",
+      "kana": "いま",
+      "kanji": "今",
+      "romaji": "ima",
+      "arti": "sekarang",
+      "jenis": "Keterangan Waktu",
+      "pitch": 1
+    },
+    {
+      "id": "b4-v11",
+      "kana": "～じ",
+      "kanji": "～時",
+      "romaji": "~ji",
+      "arti": "pukul ...",
+      "jenis": "Akhiran",
+      "catatan": "Perhatikan bacaan khusus: 4時=よじ, 7時=しちじ, 9時=くじ."
+    },
+    {
+      "id": "b4-v12",
+      "kana": "～ふん（～ぷん）",
+      "kanji": "～分",
+      "romaji": "~fun / ~pun",
+      "arti": "... menit",
+      "jenis": "Akhiran",
+      "catatan": "1分=いっぷん, 5分=ごふん, 10分=じゅっぷん."
+    },
+    {
+      "id": "b4-v13",
+      "kana": "はん",
+      "kanji": "半",
+      "romaji": "han",
+      "arti": "setengah (30 menit)",
+      "jenis": "Akhiran",
+      "pitch": 1
+    },
+    {
+      "id": "b4-v14",
+      "kana": "まいあさ",
+      "kanji": "毎朝",
+      "romaji": "maiasa",
+      "arti": "setiap pagi",
+      "jenis": "Keterangan Waktu",
+      "pitch": 1
+    },
+    {
+      "id": "b4-v15",
+      "kana": "まいにち",
+      "kanji": "毎日",
+      "romaji": "mainichi",
+      "arti": "setiap hari",
+      "jenis": "Keterangan Waktu",
+      "pitch": 1
+    },
+    {
+      "id": "b4-v16",
+      "kana": "きのう",
+      "romaji": "kinou",
+      "arti": "kemarin",
+      "jenis": "Keterangan Waktu",
+      "pitch": 2
+    },
+    {
+      "id": "b4-v17",
+      "kana": "きょう",
+      "romaji": "kyou",
+      "arti": "hari ini",
+      "jenis": "Keterangan Waktu",
+      "pitch": 1
+    },
+    {
+      "id": "b4-v18",
+      "kana": "あした",
+      "romaji": "ashita",
+      "arti": "besok",
+      "jenis": "Keterangan Waktu",
+      "pitch": 3
+    }
+  ],
+  "polaKalimat": [
+    {
+      "id": "b4-p1",
+      "pola": "今（いま）～時（じ）～分（ふん）です",
+      "artiSingkat": "Sekarang pukul ... lewat ... menit",
+      "penjelasan": "Untuk menyebutkan jam dalam bahasa Jepang, gunakan ごぜん (午前 / pagi AM) atau ごご (午後 / siang-malam PM) di depan angka jam bila diperlukan.",
+      "catatan": "Jam 4 = よじ (bukan よんじ), Jam 7 = しちじ, Jam 9 = くじ (bukan きゅうじ).",
+      "contoh": [
+        {
+          "id": "b4-p1-c1",
+          "plainJp": "いまごぜんくじはんです。",
+          "romaji": "Ima gozen kuji han desu.",
+          "arti": "Sekarang pukul 09.30 pagi.",
+          "segments": [
+            {
+              "t": "今",
+              "f": "いま"
+            },
+            {
+              "t": "午前",
+              "f": "ごぜん",
+              "role": "noun",
+              "note": "Penanda pagi / AM (00.00–11.59)."
+            },
+            {
+              "t": "9時",
+              "f": "くじ",
+              "role": "pattern",
+              "note": "Pukul 9 dibaca khusus: くじ."
+            },
+            {
+              "t": "半",
+              "f": "はん",
+              "role": "pattern",
+              "note": "Setengah jam (30 menit)."
+            },
+            {
+              "t": "です",
+              "role": "pattern"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b4-p2",
+      "pola": "Vます ／ Vません ／ Vました ／ Vませんでした",
+      "artiSingkat": "Perubahan 4 bentuk kata kerja sopan",
+      "penjelasan": "Kata kerja bentuk ます menunjukkan kebiasaan atau masa depan. Negatifnya adalah ません, bentuk lampau positif ました, dan bentuk lampau negatif ませんでした.",
+      "contoh": [
+        {
+          "id": "b4-p2-c1",
+          "plainJp": "きのうべんきょうしました。",
+          "romaji": "Kinou benkyou shimashita.",
+          "arti": "Kemarin saya belajar.",
+          "segments": [
+            {
+              "t": "きのう"
+            },
+            {
+              "t": "勉強",
+              "f": "べんきょう"
+            },
+            {
+              "t": "しました",
+              "role": "verb",
+              "note": "Bentuk lampau positif dari します."
+            },
+            {
+              "t": "。"
+            }
+          ]
+        },
+        {
+          "id": "b4-p2-c2",
+          "plainJp": "きのうはたらきませんでした。",
+          "romaji": "Kinou hatarakimasen deshita.",
+          "arti": "Kemarin saya tidak bekerja.",
+          "segments": [
+            {
+              "t": "きのう"
+            },
+            {
+              "t": "働",
+              "f": "はたら"
+            },
+            {
+              "t": "きませんでした",
+              "role": "verb",
+              "note": "Bentuk lampau negatif sopan."
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b4-p3",
+      "pola": "Waktu (angka) + に + Kata Kerja",
+      "artiSingkat": "Melakukan aktivitas pada waktu tertentu",
+      "penjelasan": "Partikel に diletakkan setelah keterangan waktu yang mengandung angka spesifik (jam, tanggal, hari). Untuk kata waktu relatif seperti きょう, きのう, あした, まいにち, partikel に TIDAK dipakai.",
+      "contoh": [
+        {
+          "id": "b4-p3-c1",
+          "plainJp": "まいあさろくじにおきます。",
+          "romaji": "Maiasa rokuji ni okimasu.",
+          "arti": "Setiap pagi saya bangun pada pukul 6.",
+          "segments": [
+            {
+              "t": "毎朝",
+              "f": "まいあさ",
+              "note": "Waktu relatif 'setiap pagi' tidak memakai partikel に."
+            },
+            {
+              "t": "6時",
+              "f": "ろくじ"
+            },
+            {
+              "t": "に",
+              "role": "particle",
+              "note": "Penanda titik waktu spesifik (pukul 6)."
+            },
+            {
+              "t": "起",
+              "f": "お"
+            },
+            {
+              "t": "きます",
+              "role": "verb"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b4-p4",
+      "pola": "N₁ から N₂ まで",
+      "artiSingkat": "Dari N₁ sampai N₂",
+      "penjelasan": "から menandai titik awal (waktu atau tempat), sedangkan まで menandai titik akhir. Keduanya bisa dipakai bersama maupun terpisah.",
+      "contoh": [
+        {
+          "id": "b4-p4-c1",
+          "plainJp": "くじからごじまではたらきます。",
+          "romaji": "Kuji kara goji made hatarakimasu.",
+          "arti": "Saya bekerja dari pukul 9 sampai pukul 5.",
+          "segments": [
+            {
+              "t": "9時",
+              "f": "くじ"
+            },
+            {
+              "t": "から",
+              "role": "particle",
+              "note": "Titik mulai ('dari')."
+            },
+            {
+              "t": "5時",
+              "f": "ごじ"
+            },
+            {
+              "t": "まで",
+              "role": "particle",
+              "note": "Titik selesai ('sampai')."
+            },
+            {
+              "t": "働",
+              "f": "はたら"
+            },
+            {
+              "t": "きます",
+              "role": "verb"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohKalimat": [
+    {
+      "id": "b4-e1",
+      "plainJp": "いまなんじですか。よじじゅっぷんです。",
+      "romaji": "Ima nanji desu ka. Yoji juppun desu.",
+      "arti": "Sekarang pukul berapa? Pukul 4 lewat 10 menit.",
+      "segments": [
+        {
+          "t": "今",
+          "f": "いま"
+        },
+        {
+          "t": "何時",
+          "f": "なんじ"
+        },
+        {
+          "t": "ですか",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "4時10分",
+          "f": "よじじゅっぷん"
+        },
+        {
+          "t": "です",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b4-e2",
+      "plainJp": "まいばんじゅういちじはんにねます。",
+      "romaji": "Maiban juuichiji han ni nemasu.",
+      "arti": "Setiap malam saya tidur pada pukul 11.30.",
+      "segments": [
+        {
+          "t": "毎晩",
+          "f": "まいばん"
+        },
+        {
+          "t": "11時半",
+          "f": "じゅういちじはん"
+        },
+        {
+          "t": "に",
+          "role": "particle"
+        },
+        {
+          "t": "寝",
+          "f": "ね"
+        },
+        {
+          "t": "ます",
+          "role": "verb"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b4-e3",
+      "plainJp": "ぎんこうはなんじからなんじまでですか。",
+      "romaji": "Ginkou wa nanji kara nanji made desu ka.",
+      "arti": "Bank buka dari pukul berapa sampai pukul berapa?",
+      "segments": [
+        {
+          "t": "銀行",
+          "f": "ぎんこう"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "何時",
+          "f": "なんじ"
+        },
+        {
+          "t": "から",
+          "role": "particle"
+        },
+        {
+          "t": "何時",
+          "f": "なんじ"
+        },
+        {
+          "t": "まで",
+          "role": "particle"
+        },
+        {
+          "t": "ですか",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b4-e4",
+      "plainJp": "やすみはどようびとにちようびです。",
+      "romaji": "Yasumi wa doyoubi to nichiyoubi desu.",
+      "arti": "Hari liburnya adalah hari Sabtu dan hari Minggu.",
+      "segments": [
+        {
+          "t": "休み",
+          "f": "やすみ"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "土曜日",
+          "f": "どようび"
+        },
+        {
+          "t": "と",
+          "role": "particle",
+          "note": "Partikel と menghubungkan dua kata benda ('dan')."
+        },
+        {
+          "t": "日曜日",
+          "f": "にちようび"
+        },
+        {
+          "t": "です",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b4-e5",
+      "plainJp": "ひるやすみはじゅうにじからいちじまでです。",
+      "romaji": "Hiruyasumi wa juuniji kara ichiji made desu.",
+      "arti": "Istirahat siang dari pukul 12 sampai pukul 1.",
+      "segments": [
+        {
+          "t": "昼休み",
+          "f": "ひるやすみ"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "12時",
+          "f": "じゅうにじ"
+        },
+        {
+          "t": "から",
+          "role": "particle"
+        },
+        {
+          "t": "1時",
+          "f": "いちじ"
+        },
+        {
+          "t": "まで",
+          "role": "particle"
+        },
+        {
+          "t": "です",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b4-e6",
+      "plainJp": "きのうのばん、にほんごをべんきょうしましたか。はい、しました。",
+      "romaji": "Kinou no ban, Nihongo o benkyou shimashita ka. Hai, shimashita.",
+      "arti": "Apakah tadi malam Anda belajar bahasa Jepang? Ya, saya belajar.",
+      "segments": [
+        {
+          "t": "きのうの"
+        },
+        {
+          "t": "晩",
+          "f": "ばん"
+        },
+        {
+          "t": "、"
+        },
+        {
+          "t": "日本語",
+          "f": "にほんご"
+        },
+        {
+          "t": "を",
+          "role": "particle"
+        },
+        {
+          "t": "勉強",
+          "f": "べんきょう"
+        },
+        {
+          "t": "しましたか",
+          "role": "verb"
+        },
+        {
+          "t": "。はい、しました。"
+        }
+      ]
+    }
+  ],
+  "percakapan": {
+    "judul": "Menanyakan Jam Buka Perpustakaan",
+    "konteks": "Sari menelepon perpustakaan kota untuk menanyakan jam operasional dan hari tutupnya.",
+    "baris": [
+      {
+        "id": "b4-k1",
+        "speaker": "Petugas",
+        "peran": "Perpustakaan Kota",
+        "side": "left",
+        "plainJp": "はい、さくらとしょかんです。",
+        "romaji": "Hai, Sakura toshokan desu.",
+        "arti": "Halo, dengan Perpustakaan Sakura.",
+        "segments": [
+          {
+            "t": "はい、さくら"
+          },
+          {
+            "t": "図書館",
+            "f": "としょかん"
+          },
+          {
+            "t": "です",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b4-k2",
+        "speaker": "Sari",
+        "peran": "Mahasiswa",
+        "side": "right",
+        "plainJp": "すみません。としょかんはなんじからなんじまでですか。",
+        "romaji": "Sumimasen. Toshokan wa nanji kara nanji made desu ka.",
+        "arti": "Permisi. Perpustakaan buka dari pukul berapa sampai pukul berapa?",
+        "segments": [
+          {
+            "t": "すみません。"
+          },
+          {
+            "t": "図書館",
+            "f": "としょかん"
+          },
+          {
+            "t": "は",
+            "role": "particle"
+          },
+          {
+            "t": "何時",
+            "f": "なんじ"
+          },
+          {
+            "t": "から",
+            "role": "particle"
+          },
+          {
+            "t": "何時",
+            "f": "なんじ"
+          },
+          {
+            "t": "まで",
+            "role": "particle"
+          },
+          {
+            "t": "ですか",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b4-k3",
+        "speaker": "Petugas",
+        "peran": "Perpustakaan Kota",
+        "side": "left",
+        "plainJp": "ごぜんくじからごごはちじまでです。",
+        "romaji": "Gozen kuji kara gogo hachiji made desu.",
+        "arti": "Dari pukul 9 pagi sampai pukul 8 malam.",
+        "segments": [
+          {
+            "t": "午前9時",
+            "f": "ごぜんくじ"
+          },
+          {
+            "t": "から",
+            "role": "particle"
+          },
+          {
+            "t": "午後8時",
+            "f": "ごごはちじ"
+          },
+          {
+            "t": "まで",
+            "role": "particle"
+          },
+          {
+            "t": "です",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b4-k4",
+        "speaker": "Sari",
+        "peran": "Mahasiswa",
+        "side": "right",
+        "plainJp": "やすみはなんようびですか。",
+        "romaji": "Yasumi wa nanyoubi desu ka.",
+        "arti": "Hari tutupnya hari apa?",
+        "segments": [
+          {
+            "t": "休み",
+            "f": "やすみ"
+          },
+          {
+            "t": "は",
+            "role": "particle"
+          },
+          {
+            "t": "何曜日",
+            "f": "なんようび"
+          },
+          {
+            "t": "ですか",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b4-k5",
+        "speaker": "Petugas",
+        "peran": "Perpustakaan Kota",
+        "side": "left",
+        "plainJp": "げつようびです。",
+        "romaji": "Getsuyoubi desu.",
+        "arti": "Hari Senin.",
+        "segments": [
+          {
+            "t": "月曜日",
+            "f": "げつようび"
+          },
+          {
+            "t": "です",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b4-k6",
+        "speaker": "Sari",
+        "peran": "Mahasiswa",
+        "side": "right",
+        "plainJp": "わかりました。どうもありがとうございます。",
+        "romaji": "Wakarimashita. Doumo arigatou gozaimasu.",
+        "arti": "Baik, saya mengerti. Terima kasih banyak.",
+        "segments": [
+          {
+            "t": "わかりました。どうもありがとうございます。"
+          }
+        ]
+      }
+    ]
+  },
+  "kanji": [
+    {
+      "karakter": "今",
+      "arti": "sekarang",
+      "onyomi": [
+        "コン",
+        "キン"
+      ],
+      "kunyomi": [
+        "いま"
+      ],
+      "goresan": 4,
+      "tips": "Atap yang menaungi momen saat ini.",
+      "contohKata": [
+        {
+          "kata": "今",
+          "baca": "いま",
+          "arti": "sekarang"
+        },
+        {
+          "kata": "今日",
+          "baca": "きょう",
+          "arti": "hari ini (bacaan khusus)"
+        }
+      ]
+    },
+    {
+      "karakter": "時",
+      "arti": "waktu / jam",
+      "onyomi": [
+        "ジ"
+      ],
+      "kunyomi": [
+        "とき"
+      ],
+      "goresan": 10,
+      "tips": "Matahari (日) di sebelah kuil (寺): pada zaman dulu waktu diukur dari bunyi lonceng kuil dan posisi matahari.",
+      "contohKata": [
+        {
+          "kata": "何時",
+          "baca": "なんじ",
+          "arti": "pukul berapa"
+        },
+        {
+          "kata": "時間",
+          "baca": "じかん",
+          "arti": "waktu / durasi"
+        }
+      ]
+    },
+    {
+      "karakter": "分",
+      "arti": "menit / membagi / mengerti",
+      "onyomi": [
+        "フン",
+        "ブン",
+        "プン"
+      ],
+      "kunyomi": [
+        "わ（かる）",
+        "わ（ける）"
+      ],
+      "goresan": 4,
+      "tips": "Pisau (刀) membagi sesuatu menjadi delapan bagian (八) — memecah jam menjadi menit.",
+      "contohKata": [
+        {
+          "kata": "十分",
+          "baca": "じゅっぷん",
+          "arti": "10 menit"
+        },
+        {
+          "kata": "分かる",
+          "baca": "わかる",
+          "arti": "mengerti"
+        }
+      ]
+    },
+    {
+      "karakter": "半",
+      "arti": "setengah",
+      "onyomi": [
+        "ハン"
+      ],
+      "kunyomi": [
+        "なか（ば）"
+      ],
+      "goresan": 5,
+      "tips": "Garis vertikal di tengah membelah bentuk simetris menjadi dua bagian sama besar.",
+      "contohKata": [
+        {
+          "kata": "七時半",
+          "baca": "しちじはん",
+          "arti": "pukul 07.30"
+        },
+        {
+          "kata": "半分",
+          "baca": "はんぶん",
+          "arti": "setengah bagian"
+        }
+      ]
+    },
+    {
+      "karakter": "休",
+      "arti": "istirahat / libur",
+      "onyomi": [
+        "キュウ"
+      ],
+      "kunyomi": [
+        "やす（む）"
+      ],
+      "goresan": 6,
+      "tips": "Orang (亻) yang sedang bersandar di bawah pohon (木) untuk beristirahat.",
+      "contohKata": [
+        {
+          "kata": "休み",
+          "baca": "やすみ",
+          "arti": "hari libur / istirahat"
+        },
+        {
+          "kata": "昼休み",
+          "baca": "ひるやすみ",
+          "arti": "istirahat siang"
+        }
+      ]
+    }
+  ],
+  "kuis": [
+    {
+      "id": "b4-q1",
+      "type": "multiple_choice",
+      "prompt": "Manakah cara membaca yang benar untuk 'Pukul 04.30' (4時半)?",
+      "options": [
+        "よんじはん",
+        "よじはん",
+        "しじはん",
+        "よつじはん"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Pukul 4 dibaca khusus よじ, sehingga pukul 04.30 dibaca よじはん."
+    },
+    {
+      "id": "b4-q2",
+      "type": "multiple_choice",
+      "prompt": "Partikel yang tepat untuk menandai titik waktu spesifik berikut adalah...",
+      "promptJp": "まいあさろくじ（　）おきます。",
+      "options": [
+        "は",
+        "で",
+        "に",
+        "を"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Partikel に digunakan setelah keterangan waktu spesifik yang mengandung angka (ろくじ)."
+    },
+    {
+      "id": "b4-q3",
+      "type": "multiple_choice",
+      "prompt": "Bentuk lampau negatif yang benar untuk 'Kemarin tidak bekerja' adalah...",
+      "promptJp": "きのう（　）。",
+      "options": [
+        "はたらきません",
+        "はたらきました",
+        "はたらきませんでした",
+        "はたらきます"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Karena ada きのう (kemarin) dan bermakna negatif, gunakan ～ませんでした."
+    },
+    {
+      "id": "b4-q4",
+      "type": "multiple_choice",
+      "prompt": "Pasangan partikel yang menyatakan rentang 'dari pukul 9 sampai pukul 5' adalah...",
+      "promptJp": "くじ（　）ごじ（　）はたらきます。",
+      "options": [
+        "まで ／ から",
+        "に ／ で",
+        "から ／ まで",
+        "と ／ に"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "から menyatakan titik mulai ('dari') dan まで menyatakan batas akhir ('sampai')."
+    },
+    {
+      "id": "b4-q5",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana cara membaca 'Pukul 9' (9時) yang benar?",
+      "options": [
+        "きゅうじ",
+        "くじ",
+        "ここのじ",
+        "くうじ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Pukul 9 dibaca khusus くじ (kuji), bukan きゅうじ."
+    },
+    {
+      "id": "b4-q6",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana cara membaca '10 menit' (10分) yang benar?",
+      "options": [
+        "じゅうふん",
+        "じゅっぷん",
+        "とおふん",
+        "じゅぶん"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "10分 dibaca じゅっぷん (juppun / jippun)."
+    },
+    {
+      "id": "b4-q7",
+      "type": "multiple_choice",
+      "prompt": "Kata mana yang TIDAK BOLEH diikuti partikel に saat menyatakan waktu?",
+      "options": [
+        "ろくじ (pukul 6)",
+        "しちじはん (pukul 7.30)",
+        "きょう (hari ini)",
+        "じゅうじ (pukul 10)"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Kata waktu relatif seperti きょう, きのう, あした, まいにち tidak memakai partikel に."
+    },
+    {
+      "id": "b4-q8",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata おきます (起きます)?",
+      "promptJp": "おきます",
+      "options": [
+        "Tidur",
+        "Bangun tidur",
+        "Bekerja",
+        "Selesai"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "起きます (おきます) berarti bangun tidur."
+    },
+    {
+      "id": "b4-q9",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata やすみます (休みます)?",
+      "promptJp": "やすみます",
+      "options": [
+        "Belajar",
+        "Beristirahat / libur",
+        "Selesai",
+        "Bekerja"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "休みます (やすみます) berarti beristirahat atau libur."
+    },
+    {
+      "id": "b4-q10",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata ゆうびんきょく (郵便局)?",
+      "promptJp": "ゆうびんきょく",
+      "options": [
+        "Bank",
+        "Perpustakaan",
+        "Kantor pos",
+        "Departemen store"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "郵便局 (ゆうびんきょく) berarti kantor pos."
+    },
+    {
+      "id": "b4-q11",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata としょかん (図書館)?",
+      "promptJp": "としょかん",
+      "options": [
+        "Perpustakaan",
+        "Sekolah",
+        "Museum",
+        "Kantor pos"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "図書館 (としょかん) berarti perpustakaan."
+    },
+    {
+      "id": "b4-q12",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata げつようび (月曜日)?",
+      "promptJp": "げつようび",
+      "options": [
+        "Hari Minggu",
+        "Hari Senin",
+        "Hari Selasa",
+        "Hari Sabtu"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "月曜日 (げつようび) adalah hari Senin."
+    },
+    {
+      "id": "b4-q13",
+      "type": "multiple_choice",
+      "prompt": "Partikel yang menghubungkan dua kata benda 'Sabtu DAN Minggu' adalah...",
+      "promptJp": "やすみはどようび（　）にちようびです。",
+      "options": [
+        "に",
+        "を",
+        "と",
+        "から"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Partikel と menghubungkan dua kata benda setara dengan arti 'dan'."
+    },
+    {
+      "id": "b4-q14",
+      "type": "multiple_choice",
+      "prompt": "Apa arti ごぜん (午前) dalam penyebutan jam?",
+      "options": [
+        "Siang / Malam (PM)",
+        "Pagi (AM)",
+        "Tengah malam",
+        "Setiap pagi"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "午前 (ごぜん) berarti pagi / AM (00.00–11.59), sedangkan 午後 (ごご) = PM."
+    },
+    {
+      "id": "b4-q15",
+      "type": "multiple_choice",
+      "prompt": "Bentuk positif lampau dari べんきょうします (belajar) adalah...",
+      "options": [
+        "べんきょうしません",
+        "べんきょうしました",
+        "べんきょうしませんでした",
+        "べんきょうです"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Akhiran ～ます berubah menjadi ～ました untuk menyatakan bentuk lampau positif."
+    },
+    {
+      "id": "b4-q16",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana menanyakan 'Hari liburnya hari apa?' dalam bahasa Jepang?",
+      "options": [
+        "やすみはなんじですか。",
+        "やすみはなんようびですか。",
+        "やすみはどこですか。",
+        "やすみはいくらですか。"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "何曜日 (なんようび) adalah kata tanya untuk menanyakan hari (Senin–Minggu)."
+    },
+    {
+      "id": "b4-q17",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata おわります (終わります)?",
+      "promptJp": "おわります",
+      "options": [
+        "Mulai",
+        "Selesai / berakhir",
+        "Tidur",
+        "Libur"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "終わります (おわります) berarti selesai atau berakhir."
+    },
+    {
+      "id": "b4-q18",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana cara membaca Kanji 何時?",
+      "options": [
+        "なんふん",
+        "なんじ",
+        "いつじ",
+        "なんとき"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "何時 dibaca なんじ (nanji), artinya pukul berapa."
+    },
+    {
+      "id": "b4-q19",
+      "type": "multiple_choice",
+      "prompt": "Apa arti Kanji 昼休み (ひるやすみ)?",
+      "options": [
+        "Libur musim panas",
+        "Istirahat siang",
+        "Setiap pagi",
+        "Tengah malam"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "昼休み (ひるやすみ) berarti jam istirahat siang."
+    },
+    {
+      "id": "b4-q20",
+      "type": "multiple_choice",
+      "prompt": "Apa arti kata まいばん (毎晩)?",
+      "promptJp": "まいばん",
+      "options": [
+        "Setiap pagi",
+        "Setiap hari",
+        "Setiap malam",
+        "Tadi malam"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "毎晩 (まいばん) berarti setiap malam."
+    },
+    {
+      "id": "b4-q21",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi jawaban: A: 'きのうべんきょうしましたか。' B: 'いいえ、（　）。'",
+      "options": [
+        "しました",
+        "しません",
+        "しませんでした",
+        "します"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Pertanyaan lampau (しましたか) jika dijawab 'tidak' memakai bentuk lampau negatif しませんでした."
+    },
+    {
+      "id": "b4-q22",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana cara membaca Kanji 今?",
+      "options": [
+        "きょう",
+        "いま",
+        "きのう",
+        "あした"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Kanji 今 secara mandiri dibaca いま (ima), artinya 'sekarang'."
+    },
+    {
+      "id": "b4-q23",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi kalimat: 'Kemarin malam saya tidur pada pukul 11.'",
+      "tokens": [
+        "ねました",
+        "に",
+        "じゅういちじ",
+        "きのうのばん"
+      ],
+      "correctOrder": [
+        "きのうのばん",
+        "じゅういちじ",
+        "に",
+        "ねました"
+      ],
+      "pembahasan": "きのうのばん tidak memakai に, sedangkan じゅういちじ memakai に sebelum ねました."
+    },
+    {
+      "id": "b4-q24",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi kalimat: 'Hari liburnya adalah hari Sabtu dan Minggu.'",
+      "tokens": [
+        "です",
+        "にちようび",
+        "と",
+        "どようび",
+        "は",
+        "やすみ"
+      ],
+      "correctOrder": [
+        "やすみ",
+        "は",
+        "どようび",
+        "と",
+        "にちようび",
+        "です"
+      ],
+      "pembahasan": "Partikel と menghubungkan dua kata benda (Sabtu dan Minggu)."
+    },
+    {
+      "id": "b4-q25",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi kalimat: 'Setiap pagi saya bangun pada pukul 6.'",
+      "tokens": [
+        "おきます",
+        "に",
+        "ろくじ",
+        "まいあさ"
+      ],
+      "correctOrder": [
+        "まいあさ",
+        "ろくじ",
+        "に",
+        "おきます"
+      ],
+      "pembahasan": "まいあさ (tanpa に) diikuti jam spesifik ろくじに + kata kerja おきます."
+    },
+    {
+      "id": "b4-q26",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi kalimat: 'Saya bekerja dari pukul 9 sampai pukul 5.'",
+      "tokens": [
+        "はたらきます",
+        "まで",
+        "ごじ",
+        "から",
+        "くじ"
+      ],
+      "correctOrder": [
+        "くじ",
+        "から",
+        "ごじ",
+        "まで",
+        "はたらきます"
+      ],
+      "pembahasan": "Pola rentang waktu: [Waktu awal から] + [Waktu akhir まで] + [Kata kerja]."
+    },
+    {
+      "id": "b4-q27",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi pertanyaan: 'Bank buka dari pukul berapa sampai pukul berapa?'",
+      "tokens": [
+        "ですか",
+        "まで",
+        "なんじ",
+        "から",
+        "なんじ",
+        "は",
+        "ぎんこう"
+      ],
+      "correctOrder": [
+        "ぎんこう",
+        "は",
+        "なんじ",
+        "から",
+        "なんじ",
+        "まで",
+        "ですか"
+      ],
+      "pembahasan": "ぎんこうは + なんじから + なんじまで + ですか."
+    },
+    {
+      "id": "b4-q28",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi kalimat: 'Sekarang pukul 9.30 pagi.'",
+      "tokens": [
+        "です",
+        "はん",
+        "くじ",
+        "ごぜん",
+        "いま"
+      ],
+      "correctOrder": [
+        "いま",
+        "ごぜん",
+        "くじ",
+        "はん",
+        "です"
+      ],
+      "pembahasan": "Urutan waktu: いま + ごぜん (AM) + くじ (jam 9) + はん (30 menit) + です."
+    },
+    {
+      "id": "b4-q29",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi kalimat: 'Istirahat siang dari pukul 12 sampai pukul 1.'",
+      "tokens": [
+        "です",
+        "まで",
+        "いちじ",
+        "から",
+        "じゅうにじ",
+        "は",
+        "ひるやすみ"
+      ],
+      "correctOrder": [
+        "ひるやすみ",
+        "は",
+        "じゅうにじ",
+        "から",
+        "いちじ",
+        "まで",
+        "です"
+      ],
+      "pembahasan": "ひるやすみは + じゅうにじから + いちじまで + です."
+    },
+    {
+      "id": "b4-q30",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi kalimat: 'Kemarin saya tidak belajar.'",
+      "tokens": [
+        "べんきょうしませんでした",
+        "きのう",
+        "は",
+        "わたし"
+      ],
+      "correctOrder": [
+        "わたし",
+        "は",
+        "きのう",
+        "べんきょうしませんでした"
+      ],
+      "pembahasan": "きのう tidak memakai に, diikuti bentuk lampau negatif べんきょうしませんでした."
+    },
+    {
+      "id": "b4-q31",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca jam 'pukul 4' (4時) yang tepat adalah…",
+      "options": [
+        "よんじ",
+        "よじ",
+        "しじ",
+        "よっじ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "4時 memiliki bacaan khusus yaitu よじ (bukan よんじ)."
+    },
+    {
+      "id": "b4-q32",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca jam 'pukul 7' (7時) yang tepat adalah…",
+      "options": [
+        "ななじ",
+        "しちじ",
+        "ななっじ",
+        "しじ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "7時 secara standar dibaca しちじ."
+    },
+    {
+      "id": "b4-q33",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca jam 'pukul 9' (9時) yang tepat adalah…",
+      "options": [
+        "きゅうじ",
+        "くじ",
+        "くうじ",
+        "ここのじ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "9時 memiliki bacaan khusus yaitu くじ (bukan きゅうじ)."
+    },
+    {
+      "id": "b4-q34",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca '1 menit' (1分) yang benar adalah…",
+      "options": [
+        "いちふん",
+        "いっぷん",
+        "いちぷん",
+        "ひとふん"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "1分 dibaca いっぷん."
+    },
+    {
+      "id": "b4-q35",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca '6 menit' (6分) yang benar adalah…",
+      "options": [
+        "ろくふん",
+        "ろっぷん",
+        "ろくぷん",
+        "むふん"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "6分 dibaca ろっぷん."
+    },
+    {
+      "id": "b4-q36",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca '10 menit' (10分) yang benar adalah…",
+      "options": [
+        "じゅうふん",
+        "じゅっぷん",
+        "とおふん",
+        "じゅうぷん"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "10分 dibaca じゅっぷん (atau じっぷん)."
+    },
+    {
+      "id": "b4-q37",
+      "type": "multiple_choice",
+      "prompt": "Cara membaca '30 menit / setengah' setelah jam (mis. 7:30 = 7時半) adalah…",
+      "options": [
+        "しちじはん",
+        "しちじさんふん",
+        "しちじぶん",
+        "しちじまえ"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "半 dibaca はん (setengah), jadi 7時半 = しちじはん (07.30)."
+    },
+    {
+      "id": "b4-q38",
+      "type": "multiple_choice",
+      "prompt": "Manakah kata waktu yang TIDAK BOLEH diikuti partikel に?",
+      "options": [
+        "ろくじ (jam 6)",
+        "にちようび (hari Minggu)",
+        "あした (besok)",
+        "しちじはん (jam 7:30)"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Kata waktu relatif seperti きょう, あした, きのう, まいにち tidak menggunakan partikel に."
+    },
+    {
+      "id": "b4-q39",
+      "type": "multiple_choice",
+      "prompt": "Arti dari kata keterangan まいばん（毎晩）adalah…",
+      "options": [
+        "setiap pagi",
+        "setiap malam",
+        "tadi malam",
+        "malam ini"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "まいばん（毎晩）= setiap malam. Bandingkan dengan まいあさ (setiap pagi) dan きのうのばん (tadi malam)."
+    },
+    {
+      "id": "b4-q40",
+      "type": "multiple_choice",
+      "prompt": "Arti dari kata keterangan おととい adalah…",
+      "options": [
+        "besok",
+        "lusa",
+        "kemarin",
+        "kemarin lusa (2 hari lalu)"
+      ],
+      "correctIndex": 3,
+      "pembahasan": "おととい = 2 hari lalu (kemarin lusa); あさって = lusa (2 hari lagi)."
+    },
+    {
+      "id": "b4-q41",
+      "type": "multiple_choice",
+      "prompt": "Arti dari kata keterangan あさって adalah…",
+      "options": [
+        "kemarin lusa",
+        "lusa (2 hari dari sekarang)",
+        "setiap hari",
+        "tadi pagi"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "あさって berarti lusa (2 hari setelah hari ini)."
+    },
+    {
+      "id": "b4-q42",
+      "type": "multiple_choice",
+      "prompt": "Hari apakah すいようび（水曜日）?",
+      "options": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "水曜日（すいようび）adalah hari Rabu (elemen air)."
+    },
+    {
+      "id": "b4-q43",
+      "type": "multiple_choice",
+      "prompt": "Hari apakah もくようび（木曜日）?",
+      "options": [
+        "Rabu",
+        "Kamis",
+        "Jumat",
+        "Sabtu"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "木曜日（もくようび）adalah hari Kamis (elemen kayu)."
+    },
+    {
+      "id": "b4-q44",
+      "type": "multiple_choice",
+      "prompt": "Hari apakah きんようび（金曜日）?",
+      "options": [
+        "Kamis",
+        "Jumat",
+        "Sabtu",
+        "Minggu"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "金曜日（きんようび）adalah hari Jumat (elemen emas/logam)."
+    },
+    {
+      "id": "b4-q45",
+      "type": "multiple_choice",
+      "prompt": "Bentuk negatif lampau dari べんきょうします (belajar) adalah…",
+      "options": [
+        "べんきょうしません",
+        "べんきょうしました",
+        "べんきょうしませんでした",
+        "べんきょうじゃありません"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Untuk menyatakan 'tidak belajar (di masa lampau)', ubah ～ます menjadi ～ませんでした."
+    },
+    {
+      "id": "b4-q46",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「ぎんこうは なんじから なんじまでですか。」 Jawaban yang tepat adalah…",
+      "options": [
+        "くじから さんじまでです。",
+        "くじに さんじにです。",
+        "くじと さんじです。",
+        "くじへ さんじへです。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Rentang jam buka memakai pola 'Waktu Awal から Waktu Akhir までです'."
+    },
+    {
+      "id": "b4-q47",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata やすみ（休み）dalam kalimat 'どようびと にちようびは やすみです'?",
+      "options": [
+        "sibuk",
+        "libur / istirahat",
+        "bekerja",
+        "ujian"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "やすみ（休み）sebagai kata benda berarti hari libur / waktu istirahat."
+    },
+    {
+      "id": "b4-q48",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata ひるやすみ（昼休み）?",
+      "options": [
+        "jam istirahat siang",
+        "tidur malam",
+        "bangun pagi",
+        "libur musim panas"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "ひる (siang) + やすみ (istirahat) = jam istirahat siang."
+    },
+    {
+      "id": "b4-q49",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari ばんごう（番号）dalam でんわばんごう?",
+      "options": [
+        "alamat rumah",
+        "nomor telepon",
+        "kode pos",
+        "jam buka"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "でんわ (telepon) + ばんごう (nomor) = nomor telepon."
+    },
+    {
+      "id": "b4-q50",
+      "type": "multiple_choice",
+      "prompt": "Jika sekarang pukul 20.00 (8 malam), sebutan yang benar adalah…",
+      "options": [
+        "ごぜん はちじ",
+        "ごご はちじ",
+        "あさ はちじ",
+        "ひる はちじ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "ごご (午後 = P.M.) dipakai untuk jam 12 siang hingga sebelum tengah malam."
+    },
+    {
+      "id": "b4-q51",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 働きます?",
+      "options": [
+        "やすみます",
+        "はたらきます",
+        "おきます",
+        "ねます"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "働きます dibaca はたらきます (bekerja)."
+    },
+    {
+      "id": "b4-q52",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang SALAH secara tata bahasa?",
+      "options": [
+        "まいあさ ろくじに おきます。",
+        "きのうのばん べんきょうしませんでした。",
+        "あしたに べんきょうします。",
+        "くじから ごじまで はたらきます。"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "あした (besok) adalah kata waktu relatif sehingga TIDAK boleh diikuti partikel に."
+    },
+    {
+      "id": "b4-q53",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Setiap malam saya tidur pukul 11.'",
+      "tokens": [
+        "ねます",
+        "じゅういちじに",
+        "まいばん"
+      ],
+      "correctOrder": [
+        "まいばん",
+        "じゅういちじに",
+        "ねます"
+      ],
+      "pembahasan": "まいばん (tanpa に) + じゅういちじに + ねます."
+    },
+    {
+      "id": "b4-q54",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Kemarin saya tidak bekerja.'",
+      "tokens": [
+        "はたらきませんでした",
+        "きのう",
+        "わたしは"
+      ],
+      "correctOrder": [
+        "わたしは",
+        "きのう",
+        "はたらきませんでした"
+      ],
+      "pembahasan": "Topik (わたしは) + きのう + bentuk negatif lampau (はたらきませんでした)."
+    },
+    {
+      "id": "b4-q55",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Jam istirahat siang dari 12:00 sampai 13:00.'",
+      "tokens": [
+        "いちじまでです",
+        "じゅうにじから",
+        "ひるやすみは"
+      ],
+      "correctOrder": [
+        "ひるやすみは",
+        "じゅうにじから",
+        "いちじまでです"
+      ],
+      "pembahasan": "ひるやすみは + じゅうにじから + いちじまでです."
+    },
+    {
+      "id": "b4-q56",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tadi malam saya belajar bahasa Jepang.'",
+      "tokens": [
+        "べんきょうしました",
+        "にほんごを",
+        "きのうのばん"
+      ],
+      "correctOrder": [
+        "きのうのばん",
+        "にほんごを",
+        "べんきょうしました"
+      ],
+      "pembahasan": "Waktu (きのうのばん) + Objek (にほんごを) + Kata Kerja lampau (べんきょうしました)."
+    },
+    {
+      "id": "b4-q57",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Hari Sabtu dan Minggu libur.'",
+      "tokens": [
+        "やすみです",
+        "にちようびは",
+        "どようびと"
+      ],
+      "correctOrder": [
+        "どようびと",
+        "にちようびは",
+        "やすみです"
+      ],
+      "pembahasan": "どようびと にちようびは + やすみです."
+    },
+    {
+      "id": "b4-q58",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Sekarang pukul 9 lewat 15 menit.'",
+      "tokens": [
+        "じゅうごふんです",
+        "くじ",
+        "いま"
+      ],
+      "correctOrder": [
+        "いま",
+        "くじ",
+        "じゅうごふんです"
+      ],
+      "pembahasan": "いま + くじ + じゅうごふんです."
+    },
+    {
+      "id": "b4-q59",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Perpustakaan buka dari jam 9 sampai jam 5.'",
+      "tokens": [
+        "ごじまでです",
+        "くじから",
+        "としょかんは"
+      ],
+      "correctOrder": [
+        "としょかんは",
+        "くじから",
+        "ごじまでです"
+      ],
+      "pembahasan": "としょかんは + くじから + ごじまでです."
+    },
+    {
+      "id": "b4-q60",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Besok saya bangun jam 6:30.'",
+      "tokens": [
+        "おきます",
+        "ろくじはんに",
+        "あした"
+      ],
+      "correctOrder": [
+        "あした",
+        "ろくじはんに",
+        "おきます"
+      ],
+      "pembahasan": "あした (tanpa に) + ろくじはんに + おきます."
+    }
+  ],
+  "ringkasanCepat": [
+    {
+      "judul": "Menyebut Jam & Menit",
+      "rumus": "～じ (jam) ・ ～ふん／～ぷん (menit)",
+      "tips": "Hafalkan bacaan spesial: 4じ (よじ), 7じ (しちじ), 9じ (くじ), 1ぷん (いっぷん), 10ぷん (じゅっぷん)."
+    },
+    {
+      "judul": "4 Bentuk Kata Kerja ～ます",
+      "rumus": "～ます | ～ません | ～ました | ～ませんでした",
+      "tips": "Non-lampau dipakai untuk kebiasaan & masa depan; ～ました untuk yang sudah terjadi."
+    },
+    {
+      "judul": "Partikel Waktu (に)",
+      "rumus": "Waktu berangka (Jam/Hari) + に + Kata Kerja",
+      "tips": "6じに おきます. JANGAN pakai に untuk きょう, あした, きのう, まいにち!"
+    },
+    {
+      "judul": "Rentang Waktu (から～まで)",
+      "rumus": "Waktu Awal から Waktu Akhir まで",
+      "tips": "Contoh: 9じから 5じまで はたらきます (Bekerja dari jam 9 sampai jam 5)."
+    }
+  ]
+}

@@ -1,0 +1,1805 @@
+{
+  "bab": 7,
+  "judul": "Memberi dan Menerima Barang",
+  "level": "N5",
+  "ringkasan": "Pelajari partikel で untuk alat/sarana dan bahasa, pola memberi (あげます) dan menerima (もらいます) beserta arah partikel に/から, serta ungkapan 'sudah' (もう～ました) dan 'belum' (まだです).",
+  "ringkasanCepat": [
+    {
+      "judul": "Alat & Bahasa (で)",
+      "rumus": "Alat / Bahasa + で + Kata Kerja",
+      "tips": "Contoh: はしで食べます (makan dengan sumpit), にほんごで書きます (menulis dalam bahasa Jepang)."
+    },
+    {
+      "judul": "Memberi (あげます)",
+      "rumus": "Pemberi は + Penerima に + Barang を + あげます",
+      "tips": "Arah keluar: saya/orang A memberi kepada orang B (penerima ditandai に)."
+    },
+    {
+      "judul": "Menerima (もらいます)",
+      "rumus": "Penerima は + Pemberi に/から + Barang を + もらいます",
+      "tips": "Arah masuk: saya menerima dari orang/instansi (pakai に atau から; untuk instansi/perusahaan wajib から)."
+    },
+    {
+      "judul": "Sudah vs Belum (もう / まだ)",
+      "rumus": "はい、もう～ました ／ いいえ、まだです",
+      "tips": "Jangan menjawab 'いいえ、～ませんでした' untuk 'belum', melainkan 'いいえ、まだです'."
+    }
+  ],
+  "kosakata": [
+    {
+      "id": "b7-v1",
+      "kana": "きります",
+      "kanji": "切ります",
+      "romaji": "kirimasu",
+      "arti": "memotong",
+      "jenis": "Kata Kerja",
+      "pitch": 3
+    },
+    {
+      "id": "b7-v2",
+      "kana": "おくります",
+      "kanji": "送ります",
+      "romaji": "okurimasu",
+      "arti": "mengirim",
+      "jenis": "Kata Kerja",
+      "pitch": 4
+    },
+    {
+      "id": "b7-v3",
+      "kana": "あげます",
+      "romaji": "agemasu",
+      "arti": "memberi",
+      "jenis": "Kata Kerja",
+      "pitch": 3
+    },
+    {
+      "id": "b7-v4",
+      "kana": "もらいます",
+      "romaji": "moraimasu",
+      "arti": "menerima",
+      "jenis": "Kata Kerja",
+      "pitch": 4
+    },
+    {
+      "id": "b7-v5",
+      "kana": "かします",
+      "kanji": "貸します",
+      "romaji": "kashimasu",
+      "arti": "meminjamkan",
+      "jenis": "Kata Kerja",
+      "pitch": 3
+    },
+    {
+      "id": "b7-v6",
+      "kana": "かります",
+      "kanji": "借ります",
+      "romaji": "karimasu",
+      "arti": "meminjam",
+      "jenis": "Kata Kerja",
+      "pitch": 3
+    },
+    {
+      "id": "b7-v7",
+      "kana": "おしえます",
+      "kanji": "教えます",
+      "romaji": "oshiemasu",
+      "arti": "mengajar / memberi tahu",
+      "jenis": "Kata Kerja",
+      "pitch": 4
+    },
+    {
+      "id": "b7-v8",
+      "kana": "ならいます",
+      "kanji": "習います",
+      "romaji": "naraimasu",
+      "arti": "belajar (dari seseorang)",
+      "jenis": "Kata Kerja",
+      "pitch": 4
+    },
+    {
+      "id": "b7-v9",
+      "kana": "はし",
+      "romaji": "hashi",
+      "arti": "sumpit",
+      "jenis": "Kata Benda",
+      "catatan": "Aksen nada 1 (HA-shi) = sumpit; aksen 2 (ha-SHI) = jembatan.",
+      "pitch": 1
+    },
+    {
+      "id": "b7-v10",
+      "kana": "スプーン",
+      "romaji": "supuun",
+      "arti": "sendok",
+      "jenis": "Kata Benda",
+      "pitch": 2
+    },
+    {
+      "id": "b7-v11",
+      "kana": "はさみ",
+      "romaji": "hasami",
+      "arti": "gunting",
+      "jenis": "Kata Benda",
+      "pitch": 3
+    },
+    {
+      "id": "b7-v12",
+      "kana": "パソコン",
+      "romaji": "pasokon",
+      "arti": "komputer / laptop",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b7-v13",
+      "kana": "メール",
+      "romaji": "meeru",
+      "arti": "email / pesan elektronik",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b7-v14",
+      "kana": "プレゼント",
+      "romaji": "purezento",
+      "arti": "hadiah / kado",
+      "jenis": "Kata Benda",
+      "pitch": 2
+    },
+    {
+      "id": "b7-v15",
+      "kana": "はな",
+      "kanji": "花",
+      "romaji": "hana",
+      "arti": "bunga",
+      "jenis": "Kata Benda",
+      "pitch": 2
+    },
+    {
+      "id": "b7-v16",
+      "kana": "おかね",
+      "kanji": "お金",
+      "romaji": "okane",
+      "arti": "uang",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b7-v17",
+      "kana": "もう",
+      "romaji": "mou",
+      "arti": "sudah",
+      "jenis": "Kata Keterangan",
+      "pitch": 1
+    },
+    {
+      "id": "b7-v18",
+      "kana": "まだ",
+      "romaji": "mada",
+      "arti": "belum / masih",
+      "jenis": "Kata Keterangan",
+      "pitch": 1
+    }
+  ],
+  "polaKalimat": [
+    {
+      "id": "b7-p1",
+      "pola": "Alat / Bahasa + で + Kata Kerja",
+      "artiSingkat": "Melakukan sesuatu dengan alat / dalam bahasa ...",
+      "penjelasan": "Selain untuk tempat dan kendaraan, partikel で dipakai untuk menyatakan alat yang digunakan (sumpit, gunting, laptop) atau bahasa yang dipakai saat berbicara/menulis.",
+      "catatan": "Untuk menanyakan padanan kata bahasa lain: 'Terima kasih' は にほんごで なんですか.",
+      "contoh": [
+        {
+          "id": "b7-p1-c1",
+          "plainJp": "わたしははしでごはんをたべます。",
+          "romaji": "Watashi wa hashi de gohan o tabemasu.",
+          "arti": "Saya makan nasi dengan sumpit.",
+          "segments": [
+            {
+              "t": "私",
+              "f": "わたし"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "はし"
+            },
+            {
+              "t": "で",
+              "role": "particle",
+              "note": "Penanda alat yang dipakai ('dengan menggunakan')."
+            },
+            {
+              "t": "ごはん"
+            },
+            {
+              "t": "を",
+              "role": "particle"
+            },
+            {
+              "t": "食",
+              "f": "た"
+            },
+            {
+              "t": "べます",
+              "role": "verb"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b7-p2",
+      "pola": "Pemberi は + Penerima に + Barang を + あげます ／ かします ／ おしえます",
+      "artiSingkat": "Memberi / meminjamkan / mengajarkan ... kepada ...",
+      "penjelasan": "Kata kerja berarah keluar (あげます memberi, かします meminjamkan, おしえます mengajar, おくります mengirim) menandai pihak penerima dengan partikel に.",
+      "catatan": "Pihak penerima TIDAK boleh 'saya' (わたし) untuk あげます.",
+      "contoh": [
+        {
+          "id": "b7-p2-c1",
+          "plainJp": "わたしはリナさんにはなをあげました。",
+          "romaji": "Watashi wa Rina-san ni hana o agemashita.",
+          "arti": "Saya memberi bunga kepada Sdri. Rina.",
+          "segments": [
+            {
+              "t": "私",
+              "f": "わたし"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "リナさん"
+            },
+            {
+              "t": "に",
+              "role": "particle",
+              "note": "Menandai penerima barang."
+            },
+            {
+              "t": "花",
+              "f": "はな"
+            },
+            {
+              "t": "を",
+              "role": "particle"
+            },
+            {
+              "t": "あげました",
+              "role": "pattern"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b7-p3",
+      "pola": "Penerima は + Pemberi に（から）+ Barang を + もらいます ／ かります ／ ならいます",
+      "artiSingkat": "Menerima / meminjam / belajar ... dari ...",
+      "penjelasan": "Kata kerja berarah masuk (もらいます menerima, かります meminjam, ならいます belajar dari) menandai sumber/pemberi dengan partikel に atau から.",
+      "catatan": "Jika sumbernya berupa organisasi/tempat (bank, perusahaan, sekolah), gunakan から, bukan に.",
+      "contoh": [
+        {
+          "id": "b7-p3-c1",
+          "plainJp": "わたしはたなかさんにパソコンをかりました。",
+          "romaji": "Watashi wa Tanaka-san ni pasokon o karimashita.",
+          "arti": "Saya meminjam laptop dari Sdr. Tanaka.",
+          "segments": [
+            {
+              "t": "私",
+              "f": "わたし"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "田中",
+              "f": "たなか"
+            },
+            {
+              "t": "さん"
+            },
+            {
+              "t": "に",
+              "role": "particle",
+              "note": "Menandai orang sumber pinjaman (boleh juga から)."
+            },
+            {
+              "t": "パソコン"
+            },
+            {
+              "t": "を",
+              "role": "particle"
+            },
+            {
+              "t": "借",
+              "f": "か"
+            },
+            {
+              "t": "りました",
+              "role": "pattern"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b7-p4",
+      "pola": "もう + Kata Kerja (～ました) か ／ いいえ、まだです",
+      "artiSingkat": "Apakah sudah ...? / Belum.",
+      "penjelasan": "もう berarti 'sudah' dan dipasangkan dengan bentuk lampau ～ました. Jika suatu hal belum dilakukan tetapi masih mungkin dilakukan nanti, jawablah 'いいえ、まだです'.",
+      "catatan": "Jangan memakai もう + ません. Untuk 'belum', selalu gunakan まだです.",
+      "contoh": [
+        {
+          "id": "b7-p4-c1",
+          "plainJp": "もうメールをおくりましたか。いいえ、まだです。",
+          "romaji": "Mou meeru o okurimashita ka. Iie, mada desu.",
+          "arti": "Apakah sudah mengirim email? Belum.",
+          "segments": [
+            {
+              "t": "もう",
+              "role": "pattern",
+              "note": "Berarti 'sudah'."
+            },
+            {
+              "t": "メール"
+            },
+            {
+              "t": "を",
+              "role": "particle"
+            },
+            {
+              "t": "送",
+              "f": "おく"
+            },
+            {
+              "t": "りましたか",
+              "role": "verb"
+            },
+            {
+              "t": "。いいえ、"
+            },
+            {
+              "t": "まだです",
+              "role": "pattern",
+              "note": "Jawaban sopan yang berarti 'belum'."
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohKalimat": [
+    {
+      "id": "b7-e1",
+      "plainJp": "はさみでかみをきります。",
+      "romaji": "Hasami de kami o kirimasu.",
+      "arti": "Saya memotong kertas dengan gunting.",
+      "segments": [
+        {
+          "t": "はさみ"
+        },
+        {
+          "t": "で",
+          "role": "particle",
+          "note": "Alat yang digunakan."
+        },
+        {
+          "t": "紙",
+          "f": "かみ"
+        },
+        {
+          "t": "を",
+          "role": "particle"
+        },
+        {
+          "t": "切",
+          "f": "き"
+        },
+        {
+          "t": "ります",
+          "role": "verb"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b7-e2",
+      "plainJp": "にほんごでメールをかきました。",
+      "romaji": "Nihongo de meeru o kakimashita.",
+      "arti": "Saya menulis email dalam bahasa Jepang.",
+      "segments": [
+        {
+          "t": "日本語",
+          "f": "にほんご"
+        },
+        {
+          "t": "で",
+          "role": "particle",
+          "note": "Bahasa yang digunakan."
+        },
+        {
+          "t": "メール"
+        },
+        {
+          "t": "を",
+          "role": "particle"
+        },
+        {
+          "t": "書",
+          "f": "か"
+        },
+        {
+          "t": "きました",
+          "role": "verb"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b7-e3",
+      "plainJp": "わたしはははにプレゼントをあげました。",
+      "romaji": "Watashi wa haha ni purezento o agemashita.",
+      "arti": "Saya memberi hadiah kepada ibu saya.",
+      "segments": [
+        {
+          "t": "私",
+          "f": "わたし"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "母",
+          "f": "はは"
+        },
+        {
+          "t": "に",
+          "role": "particle"
+        },
+        {
+          "t": "プレゼント"
+        },
+        {
+          "t": "を",
+          "role": "particle"
+        },
+        {
+          "t": "あげました",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b7-e4",
+      "plainJp": "ちちからとけいをもらいました。",
+      "romaji": "Chichi kara tokei o moraimashita.",
+      "arti": "Saya menerima jam tangan dari ayah saya.",
+      "segments": [
+        {
+          "t": "父",
+          "f": "ちち"
+        },
+        {
+          "t": "から",
+          "role": "particle",
+          "note": "Sumber pemberi ('dari')."
+        },
+        {
+          "t": "時計",
+          "f": "とけい"
+        },
+        {
+          "t": "を",
+          "role": "particle"
+        },
+        {
+          "t": "もらいました",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b7-e5",
+      "plainJp": "わたしはさとうせんせいににほんごをならいます。",
+      "romaji": "Watashi wa Satou-sensei ni Nihongo o naraimasu.",
+      "arti": "Saya belajar bahasa Jepang dari Guru Sato.",
+      "segments": [
+        {
+          "t": "私",
+          "f": "わたし"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "佐藤",
+          "f": "さとう"
+        },
+        {
+          "t": "先生",
+          "f": "せんせい"
+        },
+        {
+          "t": "に",
+          "role": "particle"
+        },
+        {
+          "t": "日本語",
+          "f": "にほんご"
+        },
+        {
+          "t": "を",
+          "role": "particle"
+        },
+        {
+          "t": "習",
+          "f": "なら"
+        },
+        {
+          "t": "います",
+          "role": "verb"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b7-e6",
+      "plainJp": "もうひるごはんをたべましたか。はい、もうたべました。",
+      "romaji": "Mou hirugohan o tabemashita ka. Hai, mou tabemashita.",
+      "arti": "Apakah sudah makan siang? Ya, sudah makan.",
+      "segments": [
+        {
+          "t": "もう",
+          "role": "pattern"
+        },
+        {
+          "t": "昼",
+          "f": "ひる"
+        },
+        {
+          "t": "ごはん"
+        },
+        {
+          "t": "を",
+          "role": "particle"
+        },
+        {
+          "t": "食",
+          "f": "た"
+        },
+        {
+          "t": "べましたか。はい、"
+        },
+        {
+          "t": "もう",
+          "role": "pattern"
+        },
+        {
+          "t": "食",
+          "f": "た"
+        },
+        {
+          "t": "べました",
+          "role": "verb"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    }
+  ],
+  "percakapan": {
+    "judul": "Hadiah Ulang Tahun & Meminjam Buku",
+    "konteks": "Yuki melihat jam tangan baru yang dipakai Andi di ruang belajar.",
+    "baris": [
+      {
+        "id": "b7-k1",
+        "speaker": "Yuki",
+        "peran": "Teman Kelas",
+        "side": "left",
+        "plainJp": "アンディさん、すてきなとけいですね。かいましたか。",
+        "romaji": "Andi-san, suteki na tokei desu ne. Kaimashita ka.",
+        "arti": "Andi, jam tangan yang bagus ya. Apakah Anda membelinya?",
+        "segments": [
+          {
+            "t": "アンディさん、すてきな"
+          },
+          {
+            "t": "時計",
+            "f": "とけい"
+          },
+          {
+            "t": "ですね。"
+          },
+          {
+            "t": "買",
+            "f": "か"
+          },
+          {
+            "t": "いましたか",
+            "role": "verb"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b7-k2",
+        "speaker": "Andi",
+        "peran": "Teman Kelas",
+        "side": "right",
+        "plainJp": "いいえ、たんじょうびにともだちからもらいました。",
+        "romaji": "Iie, tanjoubi ni tomodachi kara moraimashita.",
+        "arti": "Bukan, saya menerimanya dari teman saat ulang tahun.",
+        "segments": [
+          {
+            "t": "いいえ、"
+          },
+          {
+            "t": "誕生日",
+            "f": "たんじょうび"
+          },
+          {
+            "t": "に",
+            "role": "particle"
+          },
+          {
+            "t": "友達",
+            "f": "ともだち"
+          },
+          {
+            "t": "から",
+            "role": "particle"
+          },
+          {
+            "t": "もらいました",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b7-k3",
+        "speaker": "Yuki",
+        "peran": "Teman Kelas",
+        "side": "left",
+        "plainJp": "そうですか。ところで、もうにほんごのレポートをかきましたか。",
+        "romaji": "Sou desu ka. Tokorode, mou Nihongo no repooto o kakimashita ka.",
+        "arti": "Oh begitu. Ngomong-ngomong, apakah sudah menulis laporan bahasa Jepang?",
+        "segments": [
+          {
+            "t": "そうですか。ところで、"
+          },
+          {
+            "t": "もう",
+            "role": "pattern"
+          },
+          {
+            "t": "日本語",
+            "f": "にほんご"
+          },
+          {
+            "t": "の",
+            "role": "particle"
+          },
+          {
+            "t": "レポート"
+          },
+          {
+            "t": "を",
+            "role": "particle"
+          },
+          {
+            "t": "書",
+            "f": "か"
+          },
+          {
+            "t": "きましたか",
+            "role": "verb"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b7-k4",
+        "speaker": "Andi",
+        "peran": "Teman Kelas",
+        "side": "right",
+        "plainJp": "いいえ、まだです。これからパソコンでかきます。",
+        "romaji": "Iie, mada desu. Korekara pasokon de kakimasu.",
+        "arti": "Belum. Sebentar lagi saya akan menulisnya dengan laptop.",
+        "segments": [
+          {
+            "t": "いいえ、"
+          },
+          {
+            "t": "まだです",
+            "role": "pattern"
+          },
+          {
+            "t": "。これからパソコン"
+          },
+          {
+            "t": "で",
+            "role": "particle"
+          },
+          {
+            "t": "書",
+            "f": "か"
+          },
+          {
+            "t": "きます",
+            "role": "verb"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b7-k5",
+        "speaker": "Yuki",
+        "peran": "Teman Kelas",
+        "side": "left",
+        "plainJp": "よかったら、このじしょをかしましょうか。",
+        "romaji": "Yokattara, kono jisho o kashimashou ka.",
+        "arti": "Kalau mau, boleh saya pinjamkan kamus ini?",
+        "segments": [
+          {
+            "t": "よかったら、この"
+          },
+          {
+            "t": "辞書",
+            "f": "じしょ"
+          },
+          {
+            "t": "を",
+            "role": "particle"
+          },
+          {
+            "t": "貸",
+            "f": "か"
+          },
+          {
+            "t": "しましょうか",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b7-k6",
+        "speaker": "Andi",
+        "peran": "Teman Kelas",
+        "side": "right",
+        "plainJp": "ありがとうございます。ぜひかります。",
+        "romaji": "Arigatou gozaimasu. Zehi karimasu.",
+        "arti": "Terima kasih banyak. Saya pinjam ya.",
+        "segments": [
+          {
+            "t": "ありがとうございます。ぜひ"
+          },
+          {
+            "t": "借",
+            "f": "か"
+          },
+          {
+            "t": "ります",
+            "role": "verb"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      }
+    ]
+  },
+  "kanji": [
+    {
+      "karakter": "切",
+      "arti": "memotong / penting",
+      "onyomi": [
+        "セツ"
+      ],
+      "kunyomi": [
+        "き(る)"
+      ],
+      "goresan": 4,
+      "tips": "Angka tujuh (七) + pisau (刀) di kanan: memotong dengan pisau.",
+      "contohKata": [
+        {
+          "kata": "切ります",
+          "baca": "きります",
+          "arti": "memotong"
+        },
+        {
+          "kata": "切手",
+          "baca": "きって",
+          "arti": "prangko"
+        }
+      ]
+    },
+    {
+      "karakter": "送",
+      "arti": "mengirim / mengantar",
+      "onyomi": [
+        "ソウ"
+      ],
+      "kunyomi": [
+        "おく(る)"
+      ],
+      "goresan": 9,
+      "tips": "Radikal jalan (辶) membawa paket/pesan ke tujuan.",
+      "contohKata": [
+        {
+          "kata": "送ります",
+          "baca": "おくります",
+          "arti": "mengirim"
+        },
+        {
+          "kata": "送料",
+          "baca": "そうりょう",
+          "arti": "ongkos kirim"
+        }
+      ]
+    },
+    {
+      "karakter": "貸",
+      "arti": "meminjamkan",
+      "onyomi": [
+        "タイ"
+      ],
+      "kunyomi": [
+        "か(す)"
+      ],
+      "goresan": 12,
+      "tips": "Pengganti (代) di atas uang/kerang (貝): menyerahkan sementara.",
+      "contohKata": [
+        {
+          "kata": "貸します",
+          "baca": "かします",
+          "arti": "meminjamkan"
+        },
+        {
+          "kata": "貸出",
+          "baca": "かしだし",
+          "arti": "peminjaman (perpustakaan)"
+        }
+      ]
+    },
+    {
+      "karakter": "借",
+      "arti": "meminjam",
+      "onyomi": [
+        "シャク"
+      ],
+      "kunyomi": [
+        "か(りる)"
+      ],
+      "goresan": 10,
+      "tips": "Orang (亻) di kiri ditambah waktu lampau (昔).",
+      "contohKata": [
+        {
+          "kata": "借ります",
+          "baca": "かります",
+          "arti": "meminjam"
+        },
+        {
+          "kata": "借金",
+          "baca": "しゃっきん",
+          "arti": "utang"
+        }
+      ]
+    },
+    {
+      "karakter": "教",
+      "arti": "mengajar / ajaran",
+      "onyomi": [
+        "キョウ"
+      ],
+      "kunyomi": [
+        "おし(える)"
+      ],
+      "goresan": 11,
+      "tips": "Anak (子) yang dibimbing dengan tongkat penunjuk di kanan (攵).",
+      "contohKata": [
+        {
+          "kata": "教えます",
+          "baca": "おしえます",
+          "arti": "mengajar / memberi tahu"
+        },
+        {
+          "kata": "教室",
+          "baca": "きょうしつ",
+          "arti": "ruang kelas"
+        }
+      ]
+    }
+  ],
+  "kuis": [
+    {
+      "id": "b7-q1",
+      "type": "multiple_choice",
+      "prompt": "Partikel manakah yang dipakai untuk menandai alat makan?",
+      "promptJp": "はし（　）ごはんをたべます。",
+      "options": [
+        "を",
+        "で",
+        "に",
+        "へ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Partikel で menandai alat atau sarana yang dipakai untuk melakukan aktivitas."
+    },
+    {
+      "id": "b7-q2",
+      "type": "multiple_choice",
+      "prompt": "Pilih partikel yang tepat untuk bahasa yang digunakan:",
+      "promptJp": "えいご（　）レポートをかきます。",
+      "options": [
+        "を",
+        "が",
+        "で",
+        "へ"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Bahasa sebagai media menulis/berbicara ditandai partikel で (えいごで)."
+    },
+    {
+      "id": "b7-q3",
+      "type": "multiple_choice",
+      "prompt": "Pilih kata kerja yang tepat: 'Saya memberi bunga kepada ibu.'",
+      "promptJp": "わたしは ははに はなを（　）。",
+      "options": [
+        "あげました",
+        "もらいました",
+        "かりました",
+        "ならいました"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Memberi dari saya ke orang lain memakai あげます (lampau: あげました)."
+    },
+    {
+      "id": "b7-q4",
+      "type": "multiple_choice",
+      "prompt": "Pilih kata kerja yang tepat: 'Saya menerima hadiah dari teman.'",
+      "promptJp": "わたしは ともだちから プレゼントを（　）。",
+      "options": [
+        "あげました",
+        "かしました",
+        "もらいました",
+        "おしえました"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Menerima barang dari orang lain menggunakan もらいます (lampau: もらいました)."
+    },
+    {
+      "id": "b7-q5",
+      "type": "multiple_choice",
+      "prompt": "Apa jawaban yang benar dan sopan untuk 'もう ひるごはんを たべましたか' jika Anda BELUM makan?",
+      "options": [
+        "いいえ、まだです。",
+        "いいえ、もうです。",
+        "いいえ、たべません。",
+        "はい、まだです。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Jika sesuatu belum dilakukan, jawaban standar yang tepat adalah 'いいえ、まだです'."
+    },
+    {
+      "id": "b7-q6",
+      "type": "multiple_choice",
+      "prompt": "Perbedaan antara かします dan かります adalah…",
+      "options": [
+        "かします = meminjam, かります = meminjamkan",
+        "かします = meminjamkan, かります = meminjam",
+        "Keduanya berarti membeli",
+        "Keduanya berarti mengirim"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "貸します (かします) = meminjamkan (keluar); 借ります (かります) = meminjam (masuk)."
+    },
+    {
+      "id": "b7-q7",
+      "type": "multiple_choice",
+      "prompt": "Perbedaan antara おしえます dan ならいます adalah…",
+      "options": [
+        "おしえます = mengajar, ならいます = belajar dari seseorang",
+        "おしえます = belajar, ならいます = mengajar",
+        "おしえます = mengirim, ならいます = menerima",
+        "Keduanya berarti menulis"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "教えます (おしえます) berarti mengajar/memberi tahu, sedangkan 習います (ならいます) berarti belajar dari guru/seseorang."
+    },
+    {
+      "id": "b7-q8",
+      "type": "multiple_choice",
+      "prompt": "Partikel manakah yang WAJIB dipakai jika menerima uang/pinjaman dari instansi seperti bank?",
+      "promptJp": "ぎんこう（　）おかねをかりました。",
+      "options": [
+        "へ",
+        "から",
+        "を",
+        "で"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Jika sumbernya berupa organisasi/instansi (bank, perusahaan, sekolah), gunakan から."
+    },
+    {
+      "id": "b7-q9",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda はさみ?",
+      "options": [
+        "sumpit",
+        "sendok",
+        "gunting",
+        "kertas"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "はさみ berarti gunting (はさみでかみをきります = memotong kertas dengan gunting)."
+    },
+    {
+      "id": "b7-q10",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi pertanyaan menanyakan kosakata bahasa Jepang: 'Terima kasih dalam bahasa Jepang apa?'",
+      "promptJp": "「Terima kasih」は にほんごで（　）ですか。",
+      "options": [
+        "なん",
+        "だれ",
+        "どこ",
+        "いつ"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Pola 'Kata は Bahasa で なんですか' dipakai menanyakan terjemahan suatu kata."
+    },
+    {
+      "id": "b7-q11",
+      "type": "multiple_choice",
+      "prompt": "Kata kerja yang berarti 'mengirim (paket/email)' adalah…",
+      "options": [
+        "きります",
+        "おくります",
+        "かります",
+        "ならいます"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "送ります（おくります）berarti mengirim (misalnya メールをおくります)."
+    },
+    {
+      "id": "b7-q12",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Saya belajar bahasa Jepang dari Guru Yamada.'",
+      "promptJp": "わたしは やまだせんせいに にほんごを（　）。",
+      "options": [
+        "おしえます",
+        "ならいます",
+        "あげます",
+        "かします"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Karena subjeknya わたし (pelajar) dan gurunya ditandai に, kata kerja yang tepat adalah ならいます (belajar dari)."
+    },
+    {
+      "id": "b7-q13",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Saya meminjamkan kamus kepada Rina.'",
+      "promptJp": "わたしは リナさんに じしょを（　）。",
+      "options": [
+        "かしました",
+        "かりました",
+        "もらいました",
+        "ならいました"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Arah keluar dari saya ke Rina memakai かしました (meminjamkan)."
+    },
+    {
+      "id": "b7-q14",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari 'もう しゅくだいを しましたか'?",
+      "options": [
+        "Kapan Anda mengerjakan PR?",
+        "Apakah Anda sudah mengerjakan PR?",
+        "Apakah Anda belum punya PR?",
+        "Di mana Anda mengerjakan PR?"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "もう + bentuk lampau (しましたか) menanyakan apakah suatu kegiatan sudah selesai dilakukan."
+    },
+    {
+      "id": "b7-q15",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang SALAH secara tata bahasa Jepang?",
+      "options": [
+        "わたしは ともだちに ほんを あげました。",
+        "わたしは ともだちから ほんを もらいました。",
+        "ともだちは わたしに ほんを あげました。",
+        "わたしは ともだちに ほんを かしました。"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Kata kerja あげます tidak dipakai ketika penerimanya adalah わたし (saya). Gunakan わたしは ともだちに もらいました (atau くれました di Bab 24)."
+    },
+    {
+      "id": "b7-q16",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda スプーン?",
+      "options": [
+        "garpu",
+        "pisau",
+        "sendok",
+        "sumpit"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "スプーン (serapan 'spoon') berarti sendok."
+    },
+    {
+      "id": "b7-q17",
+      "type": "multiple_choice",
+      "prompt": "Pilih pasangan alat dan kata kerja yang paling logis:",
+      "options": [
+        "はさみで かみを きります。",
+        "スプーンで メールを おくります。",
+        "はしで でんわを かけます。",
+        "パソコンで ごはんを たべます。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Memotong kertas dengan gunting (はさみでかみをきります) adalah pasangan yang tepat."
+    },
+    {
+      "id": "b7-q18",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 教えます?",
+      "options": [
+        "ならいます",
+        "おしえます",
+        "おくります",
+        "きります"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "教えます dibaca おしえます (mengajar / memberi tahu)."
+    },
+    {
+      "id": "b7-q19",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 送ります?",
+      "options": [
+        "おくります",
+        "かります",
+        "かします",
+        "きります"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "送ります dibaca おくります (mengirim)."
+    },
+    {
+      "id": "b7-q20",
+      "type": "multiple_choice",
+      "prompt": "Jika ditanya 'だれに プレゼントを あげましたか', apa yang ditanyakan?",
+      "options": [
+        "Dari siapa Anda menerima hadiah?",
+        "Kepada siapa Anda memberi hadiah?",
+        "Hadiah apa yang Anda beli?",
+        "Kapan Anda memberi hadiah?"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "だれに + あげましたか menanyakan pihak penerima ('kepada siapa Anda memberi...')."
+    },
+    {
+      "id": "b7-q21",
+      "type": "multiple_choice",
+      "prompt": "Jika ditanya 'だれに にほんごを ならいましたか', arti 'だれに' di sini adalah…",
+      "options": [
+        "kepada siapa",
+        "dari siapa",
+        "bersama siapa",
+        "untuk siapa"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Dengan kata kerja berarah masuk (もらいます, かります, ならいます), partikel に bermakna 'dari'."
+    },
+    {
+      "id": "b7-q22",
+      "type": "multiple_choice",
+      "prompt": "Arti dari kalimat 'パソコンで メールを おくりました' adalah…",
+      "options": [
+        "Saya membeli komputer dan email.",
+        "Saya mengirim email dengan komputer.",
+        "Saya menerima komputer lewat email.",
+        "Saya memotong email dengan komputer."
+      ],
+      "correctIndex": 1,
+      "pembahasan": "パソコンで (dengan komputer) + メールを (email) + おくりました (mengirim)."
+    },
+    {
+      "id": "b7-q23",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya makan dengan sumpit.'",
+      "tokens": [
+        "たべます",
+        "はしで",
+        "わたしは",
+        "ごはんを"
+      ],
+      "correctOrder": [
+        "わたしは",
+        "はしで",
+        "ごはんを",
+        "たべます"
+      ],
+      "pembahasan": "Topik (わたしは) + Alat (はしで) + Objek (ごはんを) + Kata Kerja (たべます)."
+    },
+    {
+      "id": "b7-q24",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya memberi bunga kepada Rina.'",
+      "tokens": [
+        "あげました",
+        "はなを",
+        "リナさんに",
+        "わたしは"
+      ],
+      "correctOrder": [
+        "わたしは",
+        "リナさんに",
+        "はなを",
+        "あげました"
+      ],
+      "pembahasan": "Pemberi は + Penerima に + Barang を + あげました."
+    },
+    {
+      "id": "b7-q25",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya menerima jam dari ayah.'",
+      "tokens": [
+        "もらいました",
+        "とけいを",
+        "ちちから",
+        "わたしは"
+      ],
+      "correctOrder": [
+        "わたしは",
+        "ちちから",
+        "とけいを",
+        "もらいました"
+      ],
+      "pembahasan": "Penerima は + Pemberi から + Barang を + もらいました."
+    },
+    {
+      "id": "b7-q26",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya meminjam buku dari teman.'",
+      "tokens": [
+        "かりました",
+        "ほんを",
+        "ともだちに"
+      ],
+      "correctOrder": [
+        "ともだちに",
+        "ほんを",
+        "かりました"
+      ],
+      "pembahasan": "Sumber pinjaman (ともだちに) + Objek (ほんを) + かりました."
+    },
+    {
+      "id": "b7-q27",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya menulis email dalam bahasa Jepang.'",
+      "tokens": [
+        "かきます",
+        "メールを",
+        "にほんごで"
+      ],
+      "correctOrder": [
+        "にほんごで",
+        "メールを",
+        "かきます"
+      ],
+      "pembahasan": "Bahasa (にほんごで) + Objek (メールを) + Kata Kerja (かきます)."
+    },
+    {
+      "id": "b7-q28",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Apakah sudah mengirim email?'",
+      "tokens": [
+        "おくりましたか",
+        "もう",
+        "メールを"
+      ],
+      "correctOrder": [
+        "もう",
+        "メールを",
+        "おくりましたか"
+      ],
+      "pembahasan": "もう diletakkan di depan objek dan kata kerja lampau (おくりましたか)."
+    },
+    {
+      "id": "b7-q29",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya meminjamkan payung kepada Tanaka.'",
+      "tokens": [
+        "かしました",
+        "かさを",
+        "たなかさんに"
+      ],
+      "correctOrder": [
+        "たなかさんに",
+        "かさを",
+        "かしました"
+      ],
+      "pembahasan": "Penerima pinjaman (たなかさんに) + Objek (かさを) + かしました."
+    },
+    {
+      "id": "b7-q30",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya memotong kertas dengan gunting.'",
+      "tokens": [
+        "きります",
+        "かみを",
+        "はさみで"
+      ],
+      "correctOrder": [
+        "はさみで",
+        "かみを",
+        "きります"
+      ],
+      "pembahasan": "Alat (はさみで) + Objek (かみを) + Kata Kerja (きります)."
+    },
+    {
+      "id": "b7-q31",
+      "type": "multiple_choice",
+      "prompt": "Kata kerja yang tepat untuk 'menelepon' dalam frasa でんわを（　）adalah…",
+      "options": [
+        "かけます",
+        "きります",
+        "あげます",
+        "ならいます"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Menelepon dalam bahasa Jepang adalah でんわをかけます (電話をかけます)."
+    },
+    {
+      "id": "b7-q32",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「もう てがみを おくりましたか。」 B:「はい、（　）。」",
+      "options": [
+        "もう おくりました",
+        "まだ おくりました",
+        "もう おくりません",
+        "まだ おくりませんでした"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Jawaban positif untuk pertanyaan 'もう～ましたか' adalah 'はい、もう～ました'."
+    },
+    {
+      "id": "b7-q33",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata keluarga ちち（父）?",
+      "options": [
+        "ayah orang lain",
+        "ayah saya sendiri",
+        "kakak laki-laki saya",
+        "paman saya"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "ちち（父）dipakai untuk menyebut ayah sendiri kepada orang lain; ayah orang lain disebut おとうさん."
+    },
+    {
+      "id": "b7-q34",
+      "type": "multiple_choice",
+      "prompt": "Apa sebutan sopan untuk 'ibu orang lain'?",
+      "options": [
+        "はは",
+        "おかあさん",
+        "おねえさん",
+        "おくさん"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "はは = ibu sendiri; おかあさん = ibu orang lain (atau panggilan langsung ke ibu sendiri)."
+    },
+    {
+      "id": "b7-q35",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda けしゴム?",
+      "options": [
+        "penggaris",
+        "penghapus karet",
+        "gunting",
+        "stapler"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "けしゴム berarti penghapus pensil (karet)."
+    },
+    {
+      "id": "b7-q36",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda ホッチキス?",
+      "options": [
+        "gunting",
+        "stapler / hekter",
+        "lem kertas",
+        "penggaris"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "ホッチキス berarti stapler / alat penjepit kertas."
+    },
+    {
+      "id": "b7-q37",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda フォーク?",
+      "options": [
+        "pisau",
+        "sendok",
+        "garpu",
+        "sumpit"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "フォーク (fork) berarti garpu."
+    },
+    {
+      "id": "b7-q38",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda ナイフ?",
+      "options": [
+        "pisau",
+        "gunting",
+        "sendok",
+        "garpu"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "ナイフ (knife) berarti pisau makan."
+    },
+    {
+      "id": "b7-q39",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda きっぷ（切符）?",
+      "options": [
+        "prangko",
+        "tiket (kereta/masuk)",
+        "amplop",
+        "kartu pos"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "きっぷ（切符）= tiket; きって（切手）= prangko. Hati-hati tertukar!"
+    },
+    {
+      "id": "b7-q40",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda きって（切手）?",
+      "options": [
+        "tiket",
+        "prangko",
+        "kertas",
+        "hadiah"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "きって（切手）berarti prangko untuk mengirim surat."
+    },
+    {
+      "id": "b7-q41",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang SALAH secara tata bahasa?",
+      "options": [
+        "スプーンで カレーを たべます。",
+        "わたしは ともだちに おかねを かりました。",
+        "わたしは ぎんこうに おかねを かりました。",
+        "わたしは ははに はなを あげました。"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Jika meminjam atau menerima dari instansi seperti bank (ぎんこう), wajib memakai から (ぎんこうから), bukan に."
+    },
+    {
+      "id": "b7-q42",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Saya memberi tahu nomor telepon kepada Sdr. Yamada.'",
+      "promptJp": "やまださんに でんわばんごうを（　）。",
+      "options": [
+        "おしえました",
+        "ならいました",
+        "かりました",
+        "きりました"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "おしえます selain 'mengajar' juga berarti 'memberi tahu' (mis. alamat atau nomor telepon)."
+    },
+    {
+      "id": "b7-q43",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「すてきな シャツですね。」 B:「ありがとう。あねに（　）。」",
+      "options": [
+        "もらいました",
+        "あげました",
+        "かしました",
+        "おしえました"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "B menerima kemeja itu dari kakak perempuannya (あねに もらいました)."
+    },
+    {
+      "id": "b7-q44",
+      "type": "multiple_choice",
+      "prompt": "Kata benda untuk 'kakak laki-laki sendiri' adalah…",
+      "options": [
+        "あに（兄）",
+        "おにいさん",
+        "あね（姉）",
+        "おとうと（弟）"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "あに（兄）= kakak laki-laki sendiri; おにいさん = kakak laki-laki orang lain."
+    },
+    {
+      "id": "b7-q45",
+      "type": "multiple_choice",
+      "prompt": "Kata benda untuk 'adik perempuan sendiri' adalah…",
+      "options": [
+        "あね（姉）",
+        "いもうと（妹）",
+        "おとうと（弟）",
+        "はは（母）"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "いもうと（妹）= adik perempuan sendiri; おとうと（弟）= adik laki-laki sendiri."
+    },
+    {
+      "id": "b7-q46",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 貸します?",
+      "options": [
+        "かります",
+        "かします",
+        "きります",
+        "おくります"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "貸します dibaca かします (meminjamkan)."
+    },
+    {
+      "id": "b7-q47",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 借ります?",
+      "options": [
+        "かします",
+        "かります",
+        "ならいます",
+        "おしえます"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "借ります dibaca かります (meminjam)."
+    },
+    {
+      "id": "b7-q48",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 切ります?",
+      "options": [
+        "きります",
+        "おくります",
+        "かります",
+        "かきます"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "切ります dibaca きります (memotong)."
+    },
+    {
+      "id": "b7-q49",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Saya mengirim paket ke Indonesia dari kantor pos.'",
+      "promptJp": "ゆうびんきょくで インドネシアへ にもつを（　）。",
+      "options": [
+        "おくりました",
+        "もらいました",
+        "かりました",
+        "ならいました"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Mengirim barang/paket memakai 送ります (lampau: おくりました)."
+    },
+    {
+      "id": "b7-q50",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari ungkapan 'これから' dalam 'いいえ、まだです。これから たべます'?",
+      "options": [
+        "tadi pagi",
+        "mulai sekarang / sebentar lagi",
+        "kemarin malam",
+        "minggu lalu"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "これから berarti 'mulai sekarang / setelah ini / sebentar lagi'."
+    },
+    {
+      "id": "b7-q51",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Saya makan nasi dengan tangan.'",
+      "promptJp": "て（　）ごはんを たべます。",
+      "options": [
+        "で",
+        "を",
+        "に",
+        "へ"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Tangan (て) sebagai sarana makan tetap ditandai dengan partikel で (てで)."
+    },
+    {
+      "id": "b7-q52",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda にんぎょう（人形）?",
+      "options": [
+        "bunga",
+        "boneka",
+        "cokelat",
+        "kado"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "にんぎょう（人形）berarti boneka."
+    },
+    {
+      "id": "b7-q53",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya meminjam uang dari bank.'",
+      "tokens": [
+        "かりました",
+        "おかねを",
+        "ぎんこうから",
+        "わたしは"
+      ],
+      "correctOrder": [
+        "わたしは",
+        "ぎんこうから",
+        "おかねを",
+        "かりました"
+      ],
+      "pembahasan": "Instansi sumber pinjaman memakai から: ぎんこうから おかねを かりました."
+    },
+    {
+      "id": "b7-q54",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya makan kari dengan sendok.'",
+      "tokens": [
+        "たべます",
+        "カレーを",
+        "スプーンで"
+      ],
+      "correctOrder": [
+        "スプーンで",
+        "カレーを",
+        "たべます"
+      ],
+      "pembahasan": "Alat (スプーンで) + Objek (カレーを) + たべます."
+    },
+    {
+      "id": "b7-q55",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya memberi tahu alamat kepada Budi.'",
+      "tokens": [
+        "おしえました",
+        "じゅうしょを",
+        "ブディさんに"
+      ],
+      "correctOrder": [
+        "ブディさんに",
+        "じゅうしょを",
+        "おしえました"
+      ],
+      "pembahasan": "Penerima info (ブディさんに) + Objek (じゅうしょを) + おしえました."
+    },
+    {
+      "id": "b7-q56",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya mengirim paket kepada keluarga.'",
+      "tokens": [
+        "おくりました",
+        "にもつを",
+        "かぞくに"
+      ],
+      "correctOrder": [
+        "かぞくに",
+        "にもつを",
+        "おくりました"
+      ],
+      "pembahasan": "Penerima (かぞくに) + Objek (にもつを) + おくりました."
+    },
+    {
+      "id": "b7-q57",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya belajar bahasa Jepang dari Guru Sato.'",
+      "tokens": [
+        "ならいます",
+        "にほんごを",
+        "さとうせんせいに"
+      ],
+      "correctOrder": [
+        "さとうせんせいに",
+        "にほんごを",
+        "ならいます"
+      ],
+      "pembahasan": "Sumber ajar (さとうせんせいに) + Objek (にほんごを) + ならいます."
+    },
+    {
+      "id": "b7-q58",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya menelepon ibu saya.'",
+      "tokens": [
+        "かけました",
+        "でんわを",
+        "ははに"
+      ],
+      "correctOrder": [
+        "ははに",
+        "でんわを",
+        "かけました"
+      ],
+      "pembahasan": "Tujuan telepon (ははに) + でんわを + かけました."
+    },
+    {
+      "id": "b7-q59",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya menulis laporan dengan komputer.'",
+      "tokens": [
+        "かきます",
+        "レポートを",
+        "パソコンで"
+      ],
+      "correctOrder": [
+        "パソコンで",
+        "レポートを",
+        "かきます"
+      ],
+      "pembahasan": "Alat (パソコンで) + Objek (レポートを) + かきます."
+    },
+    {
+      "id": "b7-q60",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Apakah sudah membeli tiket?'",
+      "tokens": [
+        "かいましたか",
+        "きっぷを",
+        "もう"
+      ],
+      "correctOrder": [
+        "もう",
+        "きっぷを",
+        "かいましたか"
+      ],
+      "pembahasan": "もう + きっぷを + かいましたか."
+    }
+  ]
+}

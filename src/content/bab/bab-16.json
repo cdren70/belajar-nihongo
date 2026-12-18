@@ -1,0 +1,1165 @@
+{
+  "bab": 16,
+  "judul": "Merangkai Kegiatan dan Ciri Fisik",
+  "level": "N5",
+  "ringkasan": "Pelajari cara merangkai beberapa kegiatan berurutan (～て、～ます dan ～てから), menggabungkan kata sifat serta kata benda (～くて / ～で), mendeskripsikan ciri khas (N1は N2が Kata Sifat), serta menanyakan cara (どうやって) dan pilihan benda (どの).",
+  "ringkasanCepat": [
+    {
+      "judul": "Merangkai Kegiatan Berurutan (～て、～ます)",
+      "rumus": "V1 Bentuk て、V2 Bentuk て、V3ます",
+      "tips": "Tensi seluruh kalimat ditentukan oleh kata kerja paling akhir (～ます / ～ました)."
+    },
+    {
+      "judul": "Setelah Selesai Lalu Lanjut (～てから)",
+      "rumus": "V1 Bentuk て + から、V2ます",
+      "tips": "Menekankan V1 benar-benar selesai sebelum V2 dimulai. Gunakan ～てから maksimal satu kali per kalimat."
+    },
+    {
+      "judul": "Ciri Khas & Bagian Tubuh (N1は N2が Adj)",
+      "rumus": "Topik は + Bagian/Ciri が + Kata Sifat",
+      "tips": "Contoh: さくらさんは せが たかいです (Sakura badannya tinggi). Bagian yang disorot selalu pakai が."
+    },
+    {
+      "judul": "Menyambung Kata Sifat (～くて / ～で)",
+      "rumus": "い-Adj: い→くて (いい→よくて)  |  な-Adj & N: + で",
+      "tips": "Dipakai untuk menggabungkan dua deskripsi setara dalam satu kalimat, mis. やすくて おいしいです."
+    }
+  ],
+  "kosakata": [
+    {
+      "id": "b16-v1",
+      "kana": "のります",
+      "kanji": "乗ります",
+      "romaji": "norimasu",
+      "arti": "naik (kendaraan)",
+      "jenis": "Kata Kerja (Gol. I)",
+      "catatan": "Kendaraan yang dinaiki ditandai partikel に: でんしゃに のります.",
+      "pitch": 3
+    },
+    {
+      "id": "b16-v2",
+      "kana": "おります",
+      "kanji": "降ります",
+      "romaji": "orimasu",
+      "arti": "turun (dari kendaraan)",
+      "jenis": "Kata Kerja (Gol. II)",
+      "catatan": "Kendaraan yang ditinggalkan memakai partikel を: バスを おります.",
+      "pitch": 3
+    },
+    {
+      "id": "b16-v3",
+      "kana": "のりかえます",
+      "kanji": "乗り換えます",
+      "romaji": "norikaemasu",
+      "arti": "pindah / transit kendaraan",
+      "jenis": "Kata Kerja (Gol. II)",
+      "pitch": 5
+    },
+    {
+      "id": "b16-v4",
+      "kana": "あびます",
+      "kanji": "浴びます",
+      "romaji": "abimasu",
+      "arti": "mandi / mengguyur (シャワーをあびます)",
+      "jenis": "Kata Kerja (Gol. II)",
+      "catatan": "Bentuk て: あびて (Gol. II, jangan keliru jadi あびって!).",
+      "pitch": 3
+    },
+    {
+      "id": "b16-v5",
+      "kana": "いれます",
+      "kanji": "入れます",
+      "romaji": "iremasu",
+      "arti": "memasukkan",
+      "jenis": "Kata Kerja (Gol. II)",
+      "pitch": 3
+    },
+    {
+      "id": "b16-v6",
+      "kana": "だします",
+      "kanji": "出します",
+      "romaji": "dashimasu",
+      "arti": "mengeluarkan / menyerahkan",
+      "jenis": "Kata Kerja (Gol. I)",
+      "pitch": 3
+    },
+    {
+      "id": "b16-v7",
+      "kana": "おろします",
+      "kanji": "下ろします",
+      "romaji": "oroshimasu",
+      "arti": "menarik (uang) / menurunkan",
+      "jenis": "Kata Kerja (Gol. I)",
+      "catatan": "Contoh umum: おかねを おろします (menarik uang di ATM).",
+      "pitch": 4
+    },
+    {
+      "id": "b16-v8",
+      "kana": "はいります",
+      "kanji": "入ります",
+      "romaji": "hairimasu",
+      "arti": "masuk (universitas / ruangan)",
+      "jenis": "Kata Kerja (Gol. I)",
+      "catatan": "Tempat/institusi memakai に: だいがくに はいります (masuk kuliah).",
+      "pitch": 4
+    },
+    {
+      "id": "b16-v9",
+      "kana": "でます",
+      "kanji": "出ます",
+      "romaji": "demasu",
+      "arti": "keluar / lulus (universitas)",
+      "jenis": "Kata Kerja (Gol. II)",
+      "catatan": "Lulus sekolah memakai を: だいがくを でます.",
+      "pitch": 2
+    },
+    {
+      "id": "b16-v10",
+      "kana": "おします",
+      "kanji": "押します",
+      "romaji": "oshimasu",
+      "arti": "menekan / mendorong (tombol)",
+      "jenis": "Kata Kerja (Gol. I)",
+      "pitch": 3
+    },
+    {
+      "id": "b16-v11",
+      "kana": "わかい",
+      "kanji": "若い",
+      "romaji": "wakai",
+      "arti": "muda",
+      "jenis": "Kata Sifat い",
+      "pitch": 2
+    },
+    {
+      "id": "b16-v12",
+      "kana": "ながい",
+      "kanji": "長い",
+      "romaji": "nagai",
+      "arti": "panjang",
+      "jenis": "Kata Sifat い",
+      "pitch": 2
+    },
+    {
+      "id": "b16-v13",
+      "kana": "みじかい",
+      "kanji": "短い",
+      "romaji": "mijikai",
+      "arti": "pendek",
+      "jenis": "Kata Sifat い",
+      "pitch": 3
+    },
+    {
+      "id": "b16-v14",
+      "kana": "あかるい",
+      "kanji": "明るい",
+      "romaji": "akarui",
+      "arti": "terang / ceria",
+      "jenis": "Kata Sifat い",
+      "pitch": 0
+    },
+    {
+      "id": "b16-v15",
+      "kana": "くらい",
+      "kanji": "暗い",
+      "romaji": "kurai",
+      "arti": "gelap / suram",
+      "jenis": "Kata Sifat い",
+      "pitch": 0
+    },
+    {
+      "id": "b16-v16",
+      "kana": "せがたかい",
+      "kanji": "背が高い",
+      "romaji": "se ga takai",
+      "arti": "bertubuh tinggi",
+      "jenis": "Frasa Sifat",
+      "catatan": "Lawan katanya: せが ひくい (bertubuh pendek).",
+      "pitch": 4
+    },
+    {
+      "id": "b16-v17",
+      "kana": "あたまがいい",
+      "kanji": "頭がいい",
+      "romaji": "atama ga ii",
+      "arti": "pintar / cerdas",
+      "jenis": "Frasa Sifat",
+      "catatan": "Saat disambung bentuk て: あたまが よくて.",
+      "pitch": 5
+    },
+    {
+      "id": "b16-v18",
+      "kana": "からだ",
+      "kanji": "体",
+      "romaji": "karada",
+      "arti": "tubuh / badan",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    }
+  ],
+  "polaKalimat": [
+    {
+      "id": "b16-p1",
+      "pola": "V1 Bentuk て、V2 Bentuk て、V3ます",
+      "artiSingkat": "Melakukan V1, lalu V2, kemudian V3",
+      "penjelasan": "Untuk menyebutkan rangkaian kegiatan secara kronologis dalam satu kalimat, ubah semua kata kerja awal ke Bentuk て, lalu biarkan hanya kata kerja terakhir yang menentukan waktu (sekarang/lampau).",
+      "catatan": "Contoh lampau: あさ おきて、シャワーを あびて、コーヒーを のみました.",
+      "contoh": [
+        {
+          "id": "b16-p1-c1",
+          "plainJp": "あさじょぎんぐをして、シャワーをあびて、かいしゃへいきます。",
+          "romaji": "Asa jogingu o shite, shawaa o abite, kaisha e ikimasu.",
+          "arti": "Pagi hari saya joging, lalu mandi pancuran, kemudian pergi ke kantor.",
+          "segments": [
+            { "t": "朝", "f": "あさ" },
+            { "t": "ジョギングを" },
+            { "t": "して", "role": "pattern", "note": "Bentuk て merangkai aksi pertama." },
+            { "t": "、シャワーを" },
+            { "t": "浴", "f": "あ" },
+            { "t": "びて", "role": "pattern", "note": "Bentuk て merangkai aksi kedua." },
+            { "t": "、" },
+            { "t": "会社", "f": "かいしゃ" },
+            { "t": "へ", "role": "particle" },
+            { "t": "行", "f": "い" },
+            { "t": "きます。" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b16-p2",
+      "pola": "V1 Bentuk て + から、V2ます",
+      "artiSingkat": "Setelah selesai V1, lalu melakukan V2",
+      "penjelasan": "Pola ～てから menegaskan bahwa tindakan pertama dituntaskan terlebih dahulu sebelum tindakan kedua dimulai. Sangat alami untuk instruksi langkah demi langkah atau rencana harian.",
+      "catatan": "Jangan menumpuk ～てから berkali-kali dalam satu kalimat; gunakan paling banyak satu kali.",
+      "contoh": [
+        {
+          "id": "b16-p2-c1",
+          "plainJp": "しごとがおわってから、のみにいきませんか。",
+          "romaji": "Shigoto ga owatte kara, nomi ni ikimasen ka.",
+          "arti": "Setelah pekerjaan selesai, maukah pergi minum bersama?",
+          "segments": [
+            { "t": "仕事", "f": "しごと" },
+            { "t": "が", "role": "particle" },
+            { "t": "終", "f": "お" },
+            { "t": "わってから", "role": "pattern", "note": "V1 Bentuk て + から = setelah selesai V1." },
+            { "t": "、" },
+            { "t": "飲", "f": "の" },
+            { "t": "みに" },
+            { "t": "行", "f": "い" },
+            { "t": "きませんか。" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b16-p3",
+      "pola": "N1は N2が Kata Sifat です",
+      "artiSingkat": "N1 memiliki ciri N2 yang ...",
+      "penjelasan": "Struktur ini menyorot topik utama dengan は (orang, kota, hewan), lalu menyebut bagian atau karakteristik spesifiknya dengan が sebelum kata sifat.",
+      "catatan": "Contoh lain: ぞうは はなが ながいです (Gajah belalainya panjang); おおさかは たべものが おいしいです.",
+      "contoh": [
+        {
+          "id": "b16-p3-c1",
+          "plainJp": "マリアさんはかみがながくて、あかるいひとです。",
+          "romaji": "Maria-san wa kami ga nagakute, akarui hito desu.",
+          "arti": "Maria rambutnya panjang dan merupakan orang yang ceria.",
+          "segments": [
+            { "t": "マリアさん" },
+            { "t": "は", "role": "particle" },
+            { "t": "髪", "f": "かみ" },
+            { "t": "が", "role": "particle", "note": "Menyorot ciri khusus dari topik Maria." },
+            { "t": "長", "f": "なが" },
+            { "t": "くて", "role": "pattern", "note": "Kata sifat い (い→くて) disambung." },
+            { "t": "、" },
+            { "t": "明", "f": "あか" },
+            { "t": "るい" },
+            { "t": "人", "f": "ひと" },
+            { "t": "です。" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b16-p4",
+      "pola": "Kata Sifat い (～くて) / Kata Sifat な & N (～で) · どうやって · どのN",
+      "artiSingkat": "Menyambung deskripsi, menanyakan cara, & memilih 1 dari ≥3 benda",
+      "penjelasan": "Untuk menggabungkan dua kata sifat/benda: ubah い menjadi くて (khusus いい → よくて), sedangkan kata sifat な dan kata benda cukup ditambah で. Gunakan どうやって untuk bertanya 'bagaimana caranya', dan どの + Kata Benda untuk memilih satu dari tiga benda atau lebih.",
+      "catatan": "Jika dua sifat saling bertentangan (mis. sempit tapi bersih), gunakan が bukan くて/で: せまいですが、きれいです.",
+      "contoh": [
+        {
+          "id": "b16-p4-c1",
+          "plainJp": "このへやはひろくて、あかるくて、とてもしずかです。",
+          "romaji": "Kono heya wa hirokute, akarukute, totemo shizuka desu.",
+          "arti": "Kamar ini luas, terang, dan sangat tenang.",
+          "segments": [
+            { "t": "この" },
+            { "t": "部屋", "f": "へや" },
+            { "t": "は", "role": "particle" },
+            { "t": "広", "f": "ひろ" },
+            { "t": "くて", "role": "pattern" },
+            { "t": "、" },
+            { "t": "明", "f": "あか" },
+            { "t": "るくて", "role": "pattern" },
+            { "t": "、とても" },
+            { "t": "静", "f": "しず" },
+            { "t": "かです。" }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohKalimat": [
+    {
+      "id": "b16-e1",
+      "plainJp": "えきでちかてつにのって、しぶやでのりかえます。",
+      "romaji": "Eki de chikatetsu ni notte, Shibuya de norikaemasu.",
+      "arti": "Saya naik kereta bawah tanah di stasiun, lalu transit di Shibuya.",
+      "segments": [
+        { "t": "駅", "f": "えき" },
+        { "t": "で", "role": "particle" },
+        { "t": "地下鉄", "f": "ちかてつ" },
+        { "t": "に", "role": "particle", "note": "Naik kendaraan memakai に." },
+        { "t": "乗", "f": "の" },
+        { "t": "って", "role": "pattern" },
+        { "t": "、" },
+        { "t": "渋谷", "f": "しぶや" },
+        { "t": "で", "role": "particle" },
+        { "t": "乗", "f": "の" },
+        { "t": "り" },
+        { "t": "換", "f": "か" },
+        { "t": "えます。" }
+      ]
+    },
+    {
+      "id": "b16-e2",
+      "plainJp": "だいがくをでてから、ぼうえきがいしゃではたらいています。",
+      "romaji": "Daigaku o dete kara, bouekigaisha de hataraite imasu.",
+      "arti": "Setelah lulus dari universitas, saya bekerja di perusahaan perdagangan.",
+      "segments": [
+        { "t": "大学", "f": "だいがく" },
+        { "t": "を", "role": "particle", "note": "Lulus dari sekolah memakai を 出ます." },
+        { "t": "出", "f": "で" },
+        { "t": "てから", "role": "pattern" },
+        { "t": "、" },
+        { "t": "貿易会社", "f": "ぼうえきがいしゃ" },
+        { "t": "で", "role": "particle" },
+        { "t": "働", "f": "はたら" },
+        { "t": "いています。" }
+      ]
+    },
+    {
+      "id": "b16-e3",
+      "plainJp": "きむらさんはしんせつで、あたまがいいです。",
+      "romaji": "Kimura-san wa shinsetsu de, atama ga ii desu.",
+      "arti": "Kimura ramah dan cerdas.",
+      "segments": [
+        { "t": "木村", "f": "きむら" },
+        { "t": "さん" },
+        { "t": "は", "role": "particle" },
+        { "t": "親切", "f": "しんせつ" },
+        { "t": "で", "role": "pattern", "note": "Kata sifat な disambung dengan で." },
+        { "t": "、" },
+        { "t": "頭", "f": "あたま" },
+        { "t": "が", "role": "particle" },
+        { "t": "いいです。" }
+      ]
+    },
+    {
+      "id": "b16-e4",
+      "plainJp": "ここでおかねをおろすとき、どうやってつかいますか。",
+      "romaji": "Koko de okane o orosu toki, douyatte tsukaimasu ka.",
+      "arti": "Ketika menarik uang di sini, bagaimana cara memakainya?",
+      "segments": [
+        { "t": "ここで" },
+        { "t": "お金", "f": "おかね" },
+        { "t": "を", "role": "particle" },
+        { "t": "下", "f": "お" },
+        { "t": "ろすとき、" },
+        { "t": "どうやって", "role": "pattern", "note": "Menanyakan cara/metode." },
+        { "t": "使", "f": "つか" },
+        { "t": "いますか。" }
+      ]
+    },
+    {
+      "id": "b16-e5",
+      "plainJp": "かーどをいれて、あんしょうばんごうをおしてください。",
+      "romaji": "Kaado o irete, anshou bangou o oshite kudasai.",
+      "arti": "Silakan masukkan kartu, lalu tekan nomor PIN.",
+      "segments": [
+        { "t": "カードを" },
+        { "t": "入", "f": "い" },
+        { "t": "れて", "role": "pattern" },
+        { "t": "、" },
+        { "t": "暗証番号", "f": "あんしょうばんごう" },
+        { "t": "を", "role": "particle" },
+        { "t": "押", "f": "お" },
+        { "t": "してください。" }
+      ]
+    },
+    {
+      "id": "b16-e6",
+      "plainJp": "たなかさんはどのひとですか。あのせがたかくて、めがねをかけているひとです。",
+      "romaji": "Tanaka-san wa dono hito desu ka. Ano se ga takakute, megane o kakete iru hito desu.",
+      "arti": "Pak Tanaka orang yang mana? Orang yang tinggi dan memakai kacamata itu.",
+      "segments": [
+        { "t": "田中", "f": "たなか" },
+        { "t": "さんは" },
+        { "t": "どの", "role": "pattern" },
+        { "t": "人", "f": "ひと" },
+        { "t": "ですか。あの" },
+        { "t": "背", "f": "せ" },
+        { "t": "が" },
+        { "t": "高", "f": "たか" },
+        { "t": "くて", "role": "pattern" },
+        { "t": "、めがねをかけている人です。" }
+      ]
+    }
+  ],
+  "percakapan": {
+    "judul": "Cara Menarik Uang di ATM & Pergi ke Kampus",
+    "konteks": "Budi meminta panduan kepada Tanaka tentang cara menarik uang di ATM bank lalu berangkat ke kampus.",
+    "baris": [
+      {
+        "id": "b16-k1",
+        "speaker": "Budi",
+        "peran": "Mahasiswa Baru",
+        "side": "left",
+        "plainJp": "たなかさん、このきかいでどうやっておかねをおろしますか。",
+        "romaji": "Tanaka-san, kono kikai de douyatte okane o oroshimasu ka.",
+        "arti": "Tanaka, bagaimana cara menarik uang dengan mesin ini?",
+        "segments": [
+          { "t": "田中", "f": "たなか" },
+          { "t": "さん、この" },
+          { "t": "機械", "f": "きかい" },
+          { "t": "で" },
+          { "t": "どうやって", "role": "pattern" },
+          { "t": "お金", "f": "おかね" },
+          { "t": "を" },
+          { "t": "下", "f": "お" },
+          { "t": "ろしますか。" }
+        ]
+      },
+      {
+        "id": "b16-k2",
+        "speaker": "Tanaka",
+        "peran": "Senior",
+        "side": "right",
+        "plainJp": "まずここをおして、カードをいれてください。",
+        "romaji": "Mazu koko o oshite, kaado o irete kudasai.",
+        "arti": "Pertama tekan bagian ini, lalu silakan masukkan kartu.",
+        "segments": [
+          { "t": "まずここを" },
+          { "t": "押", "f": "お" },
+          { "t": "して", "role": "pattern" },
+          { "t": "、カードを" },
+          { "t": "入", "f": "い" },
+          { "t": "れてください。" }
+        ]
+      },
+      {
+        "id": "b16-k3",
+        "speaker": "Budi",
+        "peran": "Mahasiswa Baru",
+        "side": "left",
+        "plainJp": "はい、いれました。つぎはどのボタンをおしますか。",
+        "romaji": "Hai, iremashita. Tsugi wa dono botan o oshimasu ka.",
+        "arti": "Baik, sudah masuk. Selanjutnya tombol yang mana yang saya tekan?",
+        "segments": [
+          { "t": "はい、" },
+          { "t": "入", "f": "い" },
+          { "t": "れました。" },
+          { "t": "次", "f": "つぎ" },
+          { "t": "は" },
+          { "t": "どの", "role": "pattern" },
+          { "t": "ボタンを" },
+          { "t": "押", "f": "お" },
+          { "t": "しますか。" }
+        ]
+      },
+      {
+        "id": "b16-k4",
+        "speaker": "Tanaka",
+        "peran": "Senior",
+        "side": "right",
+        "plainJp": "きんがくをいれてから、みぎのみどりのボタンをおしてください。",
+        "romaji": "Kingaku o irete kara, migi no midori no botan o oshite kudasai.",
+        "arti": "Setelah memasukkan nominalnya, silakan tekan tombol hijau di sebelah kanan.",
+        "segments": [
+          { "t": "金額", "f": "きんがく" },
+          { "t": "を" },
+          { "t": "入", "f": "い" },
+          { "t": "れてから", "role": "pattern" },
+          { "t": "、" },
+          { "t": "右", "f": "みぎ" },
+          { "t": "の" },
+          { "t": "緑", "f": "みどり" },
+          { "t": "のボタンを" },
+          { "t": "押", "f": "お" },
+          { "t": "してください。" }
+        ]
+      },
+      {
+        "id": "b16-k5",
+        "speaker": "Budi",
+        "peran": "Mahasiswa Baru",
+        "side": "left",
+        "plainJp": "おかねがでました。ありがとうございます。それから、だいがくへはどうやっていきますか。",
+        "romaji": "Okane ga demashita. Arigatou gozaimasu. Sorekara, daigaku e wa douyatte ikimasu ka.",
+        "arti": "Uangnya sudah keluar. Terima kasih banyak. Lalu, bagaimana cara pergi ke universitas?",
+        "segments": [
+          { "t": "お金", "f": "おかね" },
+          { "t": "が" },
+          { "t": "出", "f": "で" },
+          { "t": "ました。ありがとうございます。それから、" },
+          { "t": "大学", "f": "だいがく" },
+          { "t": "へは" },
+          { "t": "どうやって", "role": "pattern" },
+          { "t": "行", "f": "い" },
+          { "t": "きますか。" }
+        ]
+      },
+      {
+        "id": "b16-k6",
+        "speaker": "Tanaka",
+        "peran": "Senior",
+        "side": "right",
+        "plainJp": "ごばんのバスにのって、だいがくまえでおります。やすくてべんりですよ。",
+        "romaji": "Goban no basu ni notte, Daigakumae de orimasu. Yasukute benri desu yo.",
+        "arti": "Naik bus nomor 5, lalu turun di halte Daigakumae. Murah dan praktis lho.",
+        "segments": [
+          { "t": "5番", "f": "ごばん" },
+          { "t": "のバス" },
+          { "t": "に", "role": "particle" },
+          { "t": "乗", "f": "の" },
+          { "t": "って", "role": "pattern" },
+          { "t": "、" },
+          { "t": "大学前", "f": "だいがくまえ" },
+          { "t": "で" },
+          { "t": "降", "f": "お" },
+          { "t": "ります。" },
+          { "t": "安", "f": "やす" },
+          { "t": "くて", "role": "pattern" },
+          { "t": "便利", "f": "べんり" },
+          { "t": "ですよ。" }
+        ]
+      }
+    ]
+  },
+  "kanji": [
+    {
+      "karakter": "乗",
+      "arti": "naik kendaraan",
+      "onyomi": ["ジョウ"],
+      "kunyomi": ["の(る)"],
+      "goresan": 9,
+      "tips": "Bayangkan orang yang berdiri di atas ranting pohon/kereta yang melaju.",
+      "contohKata": [
+        { "kata": "乗ります", "baca": "のります", "arti": "naik kendaraan" },
+        { "kata": "乗り換えます", "baca": "のりかえます", "arti": "transit / pindah kendaraan" }
+      ]
+    },
+    {
+      "karakter": "降",
+      "arti": "turun (kendaraan / hujan)",
+      "onyomi": ["コウ"],
+      "kunyomi": ["お(りる)", "ふ(る)"],
+      "goresan": 10,
+      "tips": "Bukit di kiri (阝) dan dua jejak kaki melangkah turun di kanan.",
+      "contohKata": [
+        { "kata": "降ります", "baca": "おります", "arti": "turun dari kendaraan" },
+        { "kata": "雨が降ります", "baca": "あめがふります", "arti": "turun hujan" }
+      ]
+    },
+    {
+      "karakter": "体",
+      "arti": "tubuh / badan",
+      "onyomi": ["タイ"],
+      "kunyomi": ["からだ"],
+      "goresan": 7,
+      "tips": "Orang (亻) dan akar/pondasi (本) — tubuh adalah pondasi utama manusia.",
+      "contohKata": [
+        { "kata": "体", "baca": "からだ", "arti": "tubuh / badan" },
+        { "kata": "体操", "baca": "たいそう", "arti": "senam / olahraga ringan" }
+      ]
+    },
+    {
+      "karakter": "長",
+      "arti": "panjang / pemimpin",
+      "onyomi": ["チョウ"],
+      "kunyomi": ["なが(い)"],
+      "goresan": 8,
+      "tips": "Bentuk rambut panjang yang tergerai dan diikat pita di bagian tengah.",
+      "contohKata": [
+        { "kata": "長い", "baca": "ながい", "arti": "panjang" },
+        { "kata": "社長", "baca": "しゃちょう", "arti": "direktur utama" }
+      ]
+    },
+    {
+      "karakter": "若",
+      "arti": "muda",
+      "onyomi": ["ジャク"],
+      "kunyomi": ["わか(い)"],
+      "goresan": 8,
+      "tips": "Tunas rumput hijau (艹) di atas tangan kanan (右) yang segar dan muda.",
+      "contohKata": [
+        { "kata": "若い", "baca": "わかい", "arti": "muda" },
+        { "kata": "若者", "baca": "わかもの", "arti": "anak muda" }
+      ]
+    }
+  ],
+  "kuis": [
+    {
+      "id": "b16-q1",
+      "type": "multiple_choice",
+      "prompt": "Pilih bentuk yang tepat untuk merangkai dua kegiatan berurutan:",
+      "promptJp": "あさ シャワーを（　）、あさごはんを たべます。",
+      "options": ["あびて", "あびって", "あびんで", "あびます"],
+      "correctIndex": 0,
+      "pembahasan": "浴びます (あびます) termasuk kata kerja Golongan II sehingga Bentuk て-nya cukup mengganti ます → て menjadi あびて."
+    },
+    {
+      "id": "b16-q2",
+      "type": "multiple_choice",
+      "prompt": "Pilih partikel yang tepat untuk 'naik kereta':",
+      "promptJp": "まいあさ でんしゃ（　）のって、かいしゃへ いきます。",
+      "options": ["に", "を", "で", "へ"],
+      "correctIndex": 0,
+      "pembahasan": "Kata kerja 乗ります (naik kendaraan) selalu menggunakan partikel に untuk kendaraan yang dinaiki."
+    },
+    {
+      "id": "b16-q3",
+      "type": "multiple_choice",
+      "prompt": "Pilih partikel yang tepat untuk 'turun dari bus':",
+      "promptJp": "つぎの バスていで バス（　）おります。",
+      "options": ["を", "に", "へ", "が"],
+      "correctIndex": 0,
+      "pembahasan": "Saat meninggalkan atau turun dari kendaraan (降ります), kendaraan ditandai dengan partikel を, sedangkan lokasi turunnya memakai で."
+    },
+    {
+      "id": "b16-q4",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat 'Setelah lulus universitas, saya bekerja di bank':",
+      "promptJp": "だいがくを（　）、ぎんこうで はたらきます。",
+      "options": ["でてから", "でってから", "でるから", "でましたから"],
+      "correctIndex": 0,
+      "pembahasan": "Pola 'setelah selesai V1 lalu V2' adalah V1 Bentuk て + から. Bentuk て dari 出ます (Gol. II) adalah でて → でてから."
+    },
+    {
+      "id": "b16-q5",
+      "type": "multiple_choice",
+      "prompt": "Pilih bentuk sambung kata sifat い yang benar:",
+      "promptJp": "この パソコンは（　）、とても かるいです。",
+      "options": ["やすくて", "やすいで", "やすくで", "やすいて"],
+      "correctIndex": 0,
+      "pembahasan": "Kata sifat い disambung dengan mengganti huruf い terakhir menjadi くて: やすい → やすくて."
+    },
+    {
+      "id": "b16-q6",
+      "type": "multiple_choice",
+      "prompt": "Pilih bentuk sambung yang tepat untuk kata sifat いい (baik/bagus):",
+      "promptJp": "たなかさんは あたまが（　）、しんせつです。",
+      "options": ["よくて", "いくて", "いいくて", "いいで"],
+      "correctIndex": 0,
+      "pembahasan": "いい merupakan pengecualian wajib: bentuk sambungnya adalah よくて (berasal dari よい), bukan いくて."
+    },
+    {
+      "id": "b16-q7",
+      "type": "multiple_choice",
+      "prompt": "Pilih bentuk sambung kata sifat な yang benar:",
+      "promptJp": "ならは（　）、きれいな まちです。",
+      "options": ["しずかで", "しずかくて", "しずかなで", "しずかて"],
+      "correctIndex": 0,
+      "pembahasan": "Kata sifat な disambung dengan menambahkan で langsung pada bentuk dasarnya tanpa な: しずか → しずかで."
+    },
+    {
+      "id": "b16-q8",
+      "type": "multiple_choice",
+      "prompt": "Pilih bentuk sambung kata benda yang benar:",
+      "promptJp": "ミラーさんは アメリカじん（　）、IMCの しゃいんです。",
+      "options": ["で", "くて", "て", "に"],
+      "correctIndex": 0,
+      "pembahasan": "Dua predikat kata benda digabung menggunakan で: アメリカじんで、IMCの しゃいんです."
+    },
+    {
+      "id": "b16-q9",
+      "type": "multiple_choice",
+      "prompt": "Pilih partikel yang tepat untuk pola ciri khas (N1は N2が Adj):",
+      "promptJp": "おおさかは たべもの（　）おいしいです。",
+      "options": ["が", "を", "で", "に"],
+      "correctIndex": 0,
+      "pembahasan": "Pada pola deskripsi ciri khas 'N1は N2が Kata Sifat', ciri khusus (たべもの) ditandai dengan partikel が."
+    },
+    {
+      "id": "b16-q10",
+      "type": "multiple_choice",
+      "prompt": "Kata tanya mana yang tepat untuk menanyakan cara/langkah kerja?",
+      "promptJp": "すみません、ぎんこうまで（　）いきますか。",
+      "options": ["どうやって", "どれ", "どの", "だれ"],
+      "correctIndex": 0,
+      "pembahasan": "どうやって berarti 'bagaimana caranya' dan dipakai untuk menanyakan rute, metode, atau langkah penggunaan."
+    },
+    {
+      "id": "b16-q11",
+      "type": "multiple_choice",
+      "prompt": "Pilih kata penunjuk tanya yang tepat di depan kata benda (dari ≥3 pilihan):",
+      "promptJp": "さとうさんの かさは（　）かさですか。",
+      "options": ["どの", "どれ", "どこ", "どう"],
+      "correctIndex": 0,
+      "pembahasan": "Karena langsung diikuti kata benda かさ, kita wajib menggunakan どの (どの かさ), bukan どれ."
+    },
+    {
+      "id": "b16-q12",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata kerja おろします (下ろします) dalam konteks ATM?",
+      "options": ["Menarik uang", "Menabung uang", "Mengirim uang", "Menukar uang"],
+      "correctIndex": 0,
+      "pembahasan": "おかねを おろします secara khusus berarti menarik uang tunai dari rekening/ATM."
+    },
+    {
+      "id": "b16-q13",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata kerja のりかえます (乗り換えます)?",
+      "options": ["Pindah / transit kendaraan", "Memarkir kendaraan", "Menyetir kendaraan", "Menunggu kendaraan"],
+      "correctIndex": 0,
+      "pembahasan": "乗り換えます adalah gabungan 乗る (naik) + 換える (menukar), artinya pindah/transit jalur kereta atau bus."
+    },
+    {
+      "id": "b16-q14",
+      "type": "multiple_choice",
+      "prompt": "Lawan kata dari ながい (panjang) adalah ...",
+      "options": ["みじかい", "わかい", "くらい", "ひくい"],
+      "correctIndex": 0,
+      "pembahasan": "長い (ながい = panjang) berlawanan arti dengan 短い (みじかい = pendek)."
+    },
+    {
+      "id": "b16-q15",
+      "type": "multiple_choice",
+      "prompt": "Lawan kata dari あかるい (terang/ceria) adalah ...",
+      "options": ["くらい", "みじかい", "わかい", "せまい"],
+      "correctIndex": 0,
+      "pembahasan": "明るい (あかるい = terang) berlawanan arti dengan 暗い (くらい = gelap)."
+    },
+    {
+      "id": "b16-q16",
+      "type": "multiple_choice",
+      "prompt": "Pilih tensi akhir kalimat yang benar untuk rangkaian kegiatan kemarin:",
+      "promptJp": "きのう としょかんへ いって、ほんを かりて、うちへ（　）。",
+      "options": ["かえりました", "かえって", "かえります", "かえりません"],
+      "correctIndex": 0,
+      "pembahasan": "Karena terdapat keterangan waktu きのう (kemarin), kata kerja paling akhir harus berbentuk lampau (かえりました), sedangkan kata kerja sebelumnya tetap Bentuk て."
+    },
+    {
+      "id": "b16-q17",
+      "type": "multiple_choice",
+      "prompt": "Pilih kalimat yang benar untuk 'masuk ke universitas':",
+      "options": ["だいがくに はいります。", "だいがくを はいります。", "だいがくで はいります。", "だいがくが はいります。"],
+      "correctIndex": 0,
+      "pembahasan": "Kata kerja 入ります (masuk) menandai tujuan/institusi dengan partikel に: だいがくに はいります."
+    },
+    {
+      "id": "b16-q18",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk て yang benar dari kata kerja おします (menekan):",
+      "options": ["おして", "おって", "おいて", "おんで"],
+      "correctIndex": 0,
+      "pembahasan": "Kata kerja Gol. I berakhiran します (おします) berubah menjadi して → おして."
+    },
+    {
+      "id": "b16-q19",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk て yang benar dari kata kerja のります (naik kendaraan):",
+      "options": ["のって", "のりて", "のんで", "のいて"],
+      "correctIndex": 0,
+      "pembahasan": "乗ります adalah Golongan I berakhiran ります, sehingga mengikuti aturan い・ち・り → って menjadi のって."
+    },
+    {
+      "id": "b16-q20",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk て yang benar dari kata kerja おります (turun kendaraan):",
+      "options": ["おりて", "おって", "おりんで", "おりいて"],
+      "correctIndex": 0,
+      "pembahasan": "降ります (おります) adalah pengecualian Golongan II meski berakhiran ります, jadi Bentuk て-nya adalah おりて."
+    },
+    {
+      "id": "b16-q21",
+      "type": "multiple_choice",
+      "prompt": "Pilih kata penghubung yang tepat untuk dua sifat yang bertentangan:",
+      "promptJp": "この アパートは ふるい（　）、とても きれいです。",
+      "options": ["ですが", "くて", "で", "てから"],
+      "correctIndex": 0,
+      "pembahasan": "Karena 'tua' (negatif) dan 'sangat bersih' (positif) bertolak belakang, jangan memakai くて—gunakan ですが (tetapi)."
+    },
+    {
+      "id": "b16-q22",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana cara membaca Kanji 背が高い?",
+      "options": ["せがたかい", "かみがたかい", "からだがたかい", "あたまがたかい"],
+      "correctIndex": 0,
+      "pembahasan": "背 (せ = punggung/postur) + が高い (がたかい) dibaca せがたかい, artinya bertubuh tinggi."
+    },
+    {
+      "id": "b16-q23",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana cara membaca Kanji 頭がいい?",
+      "options": ["あたまがいい", "からだがいい", "せがいい", "かおがいい"],
+      "correctIndex": 0,
+      "pembahasan": "頭 (あたま = kepala) + がいい dibaca あたまがいい, ungkapan umum untuk 'pintar/cerdas'."
+    },
+    {
+      "id": "b16-q24",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari Kanji 体 (からだ)?",
+      "options": ["Tubuh / badan", "Rambut", "Wajah", "Tangan"],
+      "correctIndex": 0,
+      "pembahasan": "Kanji 体 dibaca からだ (kun'yomi) atau タイ (on'yomi), artinya tubuh/badan."
+    },
+    {
+      "id": "b16-q25",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan kun'yomi dari Kanji 若い?",
+      "options": ["わかい", "ながい", "あかい", "くらい"],
+      "correctIndex": 0,
+      "pembahasan": "若い dibaca わかい dan berarti 'muda'."
+    },
+    {
+      "id": "b16-q26",
+      "type": "multiple_choice",
+      "prompt": "Manakah arti paling tepat dari kalimat berikut?",
+      "promptJp": "ひるごはんを たべてから、てがみを かきます。",
+      "options": [
+        "Setelah makan siang, saya akan menulis surat.",
+        "Sebelum makan siang, saya menulis surat.",
+        "Saya menulis surat sambil makan siang.",
+        "Karena makan siang, saya tidak menulis surat."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "V1てから、V2ます menyatakan urutan tegas: makan siang selesai dulu, baru menulis surat."
+    },
+    {
+      "id": "b16-q27",
+      "type": "multiple_choice",
+      "prompt": "Pilih jawaban yang alami untuk pertanyaan 'どのひとが やまださんですか':",
+      "options": [
+        "あの かみが ながくて、わかい ひとです。",
+        "あの どうやって いく ひとです。",
+        "あの わかい ひとを かります。",
+        "あの ひとに のります。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Pertanyaan どのひと (orang yang mana?) dijawab dengan menunjuk ciri khas orang tersebut menggunakan あの + deskripsi + ひとです."
+    },
+    {
+      "id": "b16-q28",
+      "type": "multiple_choice",
+      "prompt": "Pilih kata kerja yang tepat untuk 'memasukkan kartu ke mesin':",
+      "promptJp": "ここに キャッシュカードを（　）ください。",
+      "options": ["いれて", "だして", "おろして", "おりて"],
+      "correctIndex": 0,
+      "pembahasan": "入れます (いれます) = memasukkan. Bentuk て-nya adalah いれて."
+    },
+    {
+      "id": "b16-q29",
+      "type": "multiple_choice",
+      "prompt": "Pilih kata kerja yang tepat untuk 'menekan tombol':",
+      "promptJp": "さいごに この ボタンを（　）ください。",
+      "options": ["おして", "あびて", "はいって", "のって"],
+      "correctIndex": 0,
+      "pembahasan": "押します (おします) berarti menekan atau mendorong; untuk tombol selalu digunakan ボタンをおします."
+    },
+    {
+      "id": "b16-q30",
+      "type": "multiple_choice",
+      "prompt": "Kalimat mana yang benar secara tata bahasa saat memakai どうやって?",
+      "options": [
+        "この かんじは どうやって かきますか。",
+        "この かんじは どの かきますか。",
+        "この かんじは どれ かきますか。",
+        "この かんじは いくら かきますか。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "どうやって menanyakan cara melakukan suatu tindakan ('Bagaimana cara menulis kanji ini?')."
+    },
+    {
+      "id": "b16-q31",
+      "type": "multiple_choice",
+      "prompt": "Pilih Bentuk て yang benar dari いれます (memasukkan) dan だします (mengeluarkan):",
+      "options": ["いれて · だして", "いって · だして", "いれて · だって", "いれんで · だして"],
+      "correctIndex": 0,
+      "pembahasan": "入れます (Gol. II) → いれて; 出します (Gol. I berakhiran します) → だして."
+    },
+    {
+      "id": "b16-q32",
+      "type": "multiple_choice",
+      "prompt": "Pilih kalimat yang tepat untuk 'Kamar saya gelap dan sempit':",
+      "options": [
+        "わたしの へやは くらくて、せまいです。",
+        "わたしの へやは くらいで、せまいです。",
+        "わたしの へやは くらいて、せまいです。",
+        "わたしの へやは くらい、せまいです。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "暗い (くらい) adalah kata sifat い, sehingga saat disambung berubah menjadi くらくて."
+    },
+    {
+      "id": "b16-q33",
+      "type": "multiple_choice",
+      "prompt": "Pilih pasangan partikel yang benar untuk kalimat berikut:",
+      "promptJp": "きょうとえき（　）しんかんせん（　）おります。",
+      "options": ["で · を", "に · を", "を · に", "へ · で"],
+      "correctIndex": 0,
+      "pembahasan": "Tempat turun dari kendaraan (lokasi aksi) memakai で (きょうとえきで), sementara kendaraan yang ditinggalkan memakai を (しんかんせんを おります)."
+    },
+    {
+      "id": "b16-q34",
+      "type": "multiple_choice",
+      "prompt": "Perhatikan kalimat berikut. Apa arti frasa げんきで あかるい ひと?",
+      "promptJp": "いもうとは げんきで、あかるい ひとです。",
+      "options": [
+        "Orang yang bersemangat dan ceria",
+        "Orang yang tinggi dan pendiam",
+        "Orang yang sibuk dan serius",
+        "Orang yang muda dan pemalu"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "元気 (げんき = sehat/bersemangat, な-adj → げんきで) + 明るい (あかるい = ceria)."
+    },
+    {
+      "id": "b16-q35",
+      "type": "multiple_choice",
+      "prompt": "Pilih jawaban yang tepat untuk 'Apakah adik perempuanmu rambutnya pendek?'",
+      "promptJp": "いもうとさんは かみが みじかいですか。",
+      "options": [
+        "いいえ、かみが ながいです。",
+        "いいえ、せが あかるいです。",
+        "いいえ、あたまが くらいです。",
+        "いいえ、からだが わかいですが。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Lawan dari かみが みじかい (rambut pendek) adalah かみが ながい (rambut panjang)."
+    },
+    {
+      "id": "b16-q36",
+      "type": "multiple_choice",
+      "prompt": "Kalimat mana yang SALAH dalam penggunaan ～てから?",
+      "options": [
+        "あさ おきてから、シャワーを あびてから、ごはんを たべてから、でかけます。",
+        "ごはんを たべてから、くすりを のみます。",
+        "しゅくだいが おわってから、テレビを みます。",
+        "にほんへ きてから、にほんごを べんきょうしています。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "～てから tidak dipakai bertumpuk berkali-kali dalam satu kalimat; untuk rangkaian panjang gunakan Bentuk て (おきて、シャワーを あびて、...)."
+    },
+    {
+      "id": "b16-q37",
+      "type": "multiple_choice",
+      "prompt": "Pilih bentuk sambung yang tepat untuk dua kata sifat berikut:",
+      "promptJp": "この りょうりは べんり（　）、おいしいです。",
+      "options": ["で", "くて", "なで", "て"],
+      "correctIndex": 0,
+      "pembahasan": "便利 (べんり) adalah kata sifat な, sehingga bentuk sambungnya adalah べんりで."
+    },
+    {
+      "id": "b16-q38",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kalimat berikut?",
+      "promptJp": "ぎんこうで おかねを おろしてから、スーパーへ いきました。",
+      "options": [
+        "Setelah menarik uang di bank, saya pergi ke supermarket.",
+        "Setelah pergi ke supermarket, saya menarik uang di bank.",
+        "Saya menabung uang di bank lalu pulang dari supermarket.",
+        "Di supermarket saya menarik uang dari mesin ATM."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "おかねを おろしてから = setelah menarik uang; スーパーへ いきました = pergi ke supermarket."
+    },
+    {
+      "id": "b16-q39",
+      "type": "multiple_choice",
+      "prompt": "Manakah kata yang tepat untuk melengkapi 'Naik kereta JR lalu transit di Stasiun Tokyo'?",
+      "promptJp": "JRに のって、とうきょうえきで（　）。",
+      "options": ["のりかえます", "おろします", "あびます", "おします"],
+      "correctIndex": 0,
+      "pembahasan": "Transit/pindah kereta dinyatakan dengan 乗り換えます (のりかえます)."
+    },
+    {
+      "id": "b16-q40",
+      "type": "multiple_choice",
+      "prompt": "Pilih bacaan yang benar untuk Kanji 乗ります dan 降ります:",
+      "options": ["のります · おります", "おります · のります", "いれます · だします", "はいります · でます"],
+      "correctIndex": 0,
+      "pembahasan": "乗ります dibaca のります (naik kendaraan) dan 降ります dibaca おります (turun kendaraan)."
+    },
+    {
+      "id": "b16-q41",
+      "type": "multiple_choice",
+      "prompt": "Apa perbedaan penggunaan どれ dan どの?",
+      "options": [
+        "どれ berdiri sendiri; どの wajib diikuti kata benda.",
+        "どの berdiri sendiri; どれ wajib diikuti kata benda.",
+        "どれ untuk 2 benda; どの untuk orang saja.",
+        "Keduanya sama persis dan bisa ditukar kapan saja."
+      ],
+      "correctIndex": 0,
+      "pembahasan": "どれ adalah kata ganti ('yang mana?'), sedangkan どの adalah kata penunjuk depan kata benda ('... yang mana?', mis. どの かばん)."
+    },
+    {
+      "id": "b16-q42",
+      "type": "multiple_choice",
+      "prompt": "Pilih kalimat yang benar untuk 'Bali pantainya indah':",
+      "options": [
+        "バリは うみが きれいです。",
+        "バリは うみを きれいです。",
+        "バリが うみは きれいです。",
+        "バリで うみが きれいです。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Mengikuti pola N1は N2が Kata Sifat: バリ (topik は) + うみ (ciri が) + きれいです."
+    },
+    {
+      "id": "b16-q43",
+      "type": "multiple_choice",
+      "prompt": "Bentuk て dari kata kerja はいります (入ります = masuk) adalah ...",
+      "options": ["はいって", "はいりて", "はいんで", "はいて"],
+      "correctIndex": 0,
+      "pembahasan": "入ります termasuk Golongan I berakhiran ります, sehingga menjadi はいって (bukan はいりて)."
+    },
+    {
+      "id": "b16-q44",
+      "type": "multiple_choice",
+      "prompt": "Pilih arti yang tepat dari frasa わかい とき (若い とき):",
+      "options": ["Ketika muda", "Ketika panjang", "Ketika tinggi", "Ketika terang"],
+      "correctIndex": 0,
+      "pembahasan": "若い (わかい) = muda; とき = ketika/waktu."
+    },
+    {
+      "id": "b16-q45",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Pagi hari saya mandi pancuran lalu pergi ke sekolah.'",
+      "tokens": ["あさ", "シャワーを", "あびて、", "がっこうへ", "いきます。"],
+      "correctOrder": ["あさ", "シャワーを", "あびて、", "がっこうへ", "いきます。"],
+      "pembahasan": "Pola V1て、V2ます: あさ シャワーを あびて、がっこうへ いきます。"
+    },
+    {
+      "id": "b16-q46",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Setelah pekerjaan selesai, saya pulang ke rumah.'",
+      "tokens": ["しごとが", "おわってから、", "うちへ", "かえります。"],
+      "correctOrder": ["しごとが", "おわってから、", "うちへ", "かえります。"],
+      "pembahasan": "V1てから diletakkan di awal diikuti aksi kedua: しごとが おわってから、うちへ かえります。"
+    },
+    {
+      "id": "b16-q47",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Budi badannya tinggi dan pintar.'",
+      "tokens": ["ブディさんは", "せが", "たかくて、", "あたまが", "いいです。"],
+      "correctOrder": ["ブディさんは", "せが", "たかくて、", "あたまが", "いいです。"],
+      "pembahasan": "Dua ciri disambung dengan くて: ブディさんは せが たかくて、あたまが いいです。"
+    },
+    {
+      "id": "b16-q48",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Bagaimana cara pergi ke bandara?'",
+      "tokens": ["くうこうまで", "どうやって", "いきますか。"],
+      "correctOrder": ["くうこうまで", "どうやって", "いきますか。"],
+      "pembahasan": "どうやって diletakkan sebelum kata kerja: くうこうまで どうやって いきますか。"
+    },
+    {
+      "id": "b16-q49",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Naik bus di stasiun lalu turun di depan rumah sakit.'",
+      "tokens": ["えきで", "バスに", "のって、", "びょういんまえで", "おります。"],
+      "correctOrder": ["えきで", "バスに", "のって、", "びょういんまえで", "おります。"],
+      "pembahasan": "Naik bus memakai にのって, lokasi turun memakai でおります."
+    },
+    {
+      "id": "b16-q50",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Kamar ini terang dan luas.'",
+      "tokens": ["この", "へやは", "あかるくて、", "ひろいです。"],
+      "correctOrder": ["この", "へやは", "あかるくて、", "ひろいです。"],
+      "pembahasan": "Kata sifat い disambung dengan くて: この へやは あかるくて、ひろいです。"
+    },
+    {
+      "id": "b16-q51",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Setelah menarik uang di bank, saya membeli tas.'",
+      "tokens": ["ぎんこうで", "おかねを", "おろしてから、", "かばんを", "かいました。"],
+      "correctOrder": ["ぎんこうで", "おかねを", "おろしてから、", "かばんを", "かいました。"],
+      "pembahasan": "Tensi lampau diletakkan pada kata kerja terakhir (かいました): ぎんこうで おかねを おろしてから、かばんを かいました。"
+    },
+    {
+      "id": "b16-q52",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Setelah lulus universitas, saya datang ke Jepang.'",
+      "tokens": ["だいがくを", "でてから、", "にほんへ", "きました。"],
+      "correctOrder": ["だいがくを", "でてから、", "にほんへ", "きました。"],
+      "pembahasan": "Lulus universitas = だいがくを でます → だいがくを でてから、にほんへ きました。"
+    },
+    {
+      "id": "b16-q53",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Silakan masukkan kartu lalu tekan tombol.'",
+      "tokens": ["カードを", "いれて、", "ボタンを", "おしてください。"],
+      "correctOrder": ["カードを", "いれて、", "ボタンを", "おしてください。"],
+      "pembahasan": "Rangkaian instruksi: カードを いれて、ボタンを おしてください。"
+    },
+    {
+      "id": "b16-q54",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Tas Sari yang mana?'",
+      "tokens": ["サリさんの", "かばんは", "どの", "かばんですか。"],
+      "correctOrder": ["サリさんの", "かばんは", "どの", "かばんですか。"],
+      "pembahasan": "どの wajib berada tepat sebelum kata benda: サリさんの かばんは どの かばんですか。"
+    },
+    {
+      "id": "b16-q55",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Osaka makanannya enak.'",
+      "tokens": ["おおさかは", "たべものが", "おいしいです。"],
+      "correctOrder": ["おおさかは", "たべものが", "おいしいです。"],
+      "pembahasan": "Pola N1は N2が Kata Sifat: おおさかは たべものが おいしいです。"
+    },
+    {
+      "id": "b16-q56",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Guru itu ramah dan masih muda.'",
+      "tokens": ["あの", "せんせいは", "しんせつで、", "わかいです。"],
+      "correctOrder": ["あの", "せんせいは", "しんせつで、", "わかいです。"],
+      "pembahasan": "Kata sifat な disambung dengan で: あの せんせいは しんせつで、わかいです。"
+    },
+    {
+      "id": "b16-q57",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Naik kereta bawah tanah lalu transit di Shinjuku.'",
+      "tokens": ["ちかてつに", "のって、", "しんじゅくで", "のりかえます。"],
+      "correctOrder": ["ちかてつに", "のって、", "しんじゅくで", "のりかえます。"],
+      "pembahasan": "ちかてつに のって (naik subway) + しんじゅくで のりかえます (transit di Shinjuku)."
+    },
+    {
+      "id": "b16-q58",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Adik saya pintar dan sehat.'",
+      "tokens": ["おとうとは", "あたまが", "よくて、", "げんきです。"],
+      "correctOrder": ["おとうとは", "あたまが", "よくて、", "げんきです。"],
+      "pembahasan": "Bentuk sambung いい adalah よくて: おとうとは あたまが よくて、げんきです。"
+    },
+    {
+      "id": "b16-q59",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Setelah makan malam, saya belajar bahasa Jepang.'",
+      "tokens": ["ばんごはんを", "たべてから、", "にほんごを", "べんきょうします。"],
+      "correctOrder": ["ばんごはんを", "たべてから、", "にほんごを", "べんきょうします。"],
+      "pembahasan": "ばんごはんを たべてから (setelah makan malam) + にほんごを べんきょうします."
+    },
+    {
+      "id": "b16-q60",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Kota ini tenang dan makanannya murah.'",
+      "tokens": ["この", "まちは", "しずかで、", "たべものが", "やすいです。"],
+      "correctOrder": ["この", "まちは", "しずかで、", "たべものが", "やすいです。"],
+      "pembahasan": "Gabungan pola ～で dan N1は N2が Adj: この まちは しずかで、たべものが やすいです。"
+    }
+  ]
+}

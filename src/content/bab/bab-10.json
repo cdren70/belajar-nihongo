@@ -1,0 +1,1819 @@
+{
+  "bab": 10,
+  "judul": "Keberadaan Benda dan Orang",
+  "level": "N5",
+  "ringkasan": "Pelajari perbedaan あります (benda mati/tumbuhan) dan います (orang/hewan), posisi spasial (上・下・前・後ろ・中・隣・近く), serta partikel や untuk menyebutkan contoh benda secara tidak menyeluruh.",
+  "ringkasanCepat": [
+    {
+      "judul": "あります vs います",
+      "rumus": "Benda mati / Tumbuhan → あります  |  Orang / Hewan → います",
+      "tips": "Pohon & bunga memakai あります; kucing, anjing, dan manusia memakai います!"
+    },
+    {
+      "judul": "Dua Urutan Kalimat Lokasi",
+      "rumus": "Tempat に Benda が あります  |  Benda は Tempat に あります",
+      "tips": "Pakai 'Tempat に Benda が' untuk memperkenalkan keberadaan baru; 'Benda は Tempat に' untuk menjawab 'Di mana X?'."
+    },
+    {
+      "judul": "Kata Posisi (dengan の)",
+      "rumus": "Patokan + の + うえ／した／まえ／うしろ／なか／となり",
+      "tips": "Contoh: つくえの うえ (di atas meja), えきの まえ (di depan stasiun)."
+    },
+    {
+      "judul": "Menyebut Contoh (～や～など)",
+      "rumus": "Benda A + や + Benda B + など",
+      "tips": "と menyebutkan SEMUA benda; や menyebutkan sebagian contoh ('A, B, dan lain-lain')."
+    }
+  ],
+  "kosakata": [
+    {
+      "id": "b10-v1",
+      "kana": "あります",
+      "romaji": "arimasu",
+      "arti": "ada (benda mati / tumbuhan)",
+      "jenis": "Kata Kerja",
+      "pitch": 3
+    },
+    {
+      "id": "b10-v2",
+      "kana": "います",
+      "romaji": "imasu",
+      "arti": "ada (orang / hewan)",
+      "jenis": "Kata Kerja",
+      "pitch": 2
+    },
+    {
+      "id": "b10-v3",
+      "kana": "おとこのひと",
+      "kanji": "男の人",
+      "romaji": "otoko no hito",
+      "arti": "laki-laki (dewasa)",
+      "jenis": "Kata Benda",
+      "pitch": 5
+    },
+    {
+      "id": "b10-v4",
+      "kana": "おんなのひと",
+      "kanji": "女の人",
+      "romaji": "onna no hito",
+      "arti": "perempuan (dewasa)",
+      "jenis": "Kata Benda",
+      "pitch": 5
+    },
+    {
+      "id": "b10-v5",
+      "kana": "いぬ",
+      "kanji": "犬",
+      "romaji": "inu",
+      "arti": "anjing",
+      "jenis": "Kata Benda",
+      "pitch": 2
+    },
+    {
+      "id": "b10-v6",
+      "kana": "ねこ",
+      "kanji": "猫",
+      "romaji": "neko",
+      "arti": "kucing",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b10-v7",
+      "kana": "き",
+      "kanji": "木",
+      "romaji": "ki",
+      "arti": "pohon",
+      "jenis": "Kata Benda",
+      "catatan": "Tumbuhan dianggap tidak berpindah sendiri sehingga memakai あります.",
+      "pitch": 1
+    },
+    {
+      "id": "b10-v8",
+      "kana": "つくえ",
+      "kanji": "机",
+      "romaji": "tsukue",
+      "arti": "meja belajar / meja kerja",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b10-v9",
+      "kana": "いす",
+      "romaji": "isu",
+      "arti": "kursi",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b10-v10",
+      "kana": "はこ",
+      "kanji": "箱",
+      "romaji": "hako",
+      "arti": "kotak",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b10-v11",
+      "kana": "うえ",
+      "kanji": "上",
+      "romaji": "ue",
+      "arti": "atas",
+      "jenis": "Posisi",
+      "pitch": 2
+    },
+    {
+      "id": "b10-v12",
+      "kana": "した",
+      "kanji": "下",
+      "romaji": "shita",
+      "arti": "bawah",
+      "jenis": "Posisi",
+      "pitch": 2
+    },
+    {
+      "id": "b10-v13",
+      "kana": "まえ",
+      "kanji": "前",
+      "romaji": "mae",
+      "arti": "depan",
+      "jenis": "Posisi",
+      "pitch": 1
+    },
+    {
+      "id": "b10-v14",
+      "kana": "うしろ",
+      "kanji": "後ろ",
+      "romaji": "ushiro",
+      "arti": "belakang",
+      "jenis": "Posisi",
+      "pitch": 0
+    },
+    {
+      "id": "b10-v15",
+      "kana": "みぎ",
+      "kanji": "右",
+      "romaji": "migi",
+      "arti": "kanan",
+      "jenis": "Posisi",
+      "pitch": 0
+    },
+    {
+      "id": "b10-v16",
+      "kana": "ひだり",
+      "kanji": "左",
+      "romaji": "hidari",
+      "arti": "kiri",
+      "jenis": "Posisi",
+      "pitch": 0
+    },
+    {
+      "id": "b10-v17",
+      "kana": "なか",
+      "kanji": "中",
+      "romaji": "naka",
+      "arti": "dalam",
+      "jenis": "Posisi",
+      "pitch": 1
+    },
+    {
+      "id": "b10-v18",
+      "kana": "となり",
+      "kanji": "隣",
+      "romaji": "tonari",
+      "arti": "sebelah",
+      "jenis": "Posisi",
+      "pitch": 0
+    }
+  ],
+  "polaKalimat": [
+    {
+      "id": "b10-p1",
+      "pola": "Tempat に + Benda / Orang + が + あります ／ います",
+      "artiSingkat": "Di (Tempat) ada (Benda / Orang)",
+      "penjelasan": "Partikel に menandai lokasi keberadaan (diam). Gunakan あります untuk benda mati dan tumbuhan, serta います untuk manusia dan hewan.",
+      "catatan": "Kata tanya: untuk benda pakai なにがありますか; untuk orang pakai だれがいますか.",
+      "contoh": [
+        {
+          "id": "b10-p1-c1",
+          "plainJp": "こうえんにねこがいます。",
+          "romaji": "Kouen ni neko ga imasu.",
+          "arti": "Di taman ada kucing.",
+          "segments": [
+            {
+              "t": "公園",
+              "f": "こうえん"
+            },
+            {
+              "t": "に",
+              "role": "particle",
+              "note": "Lokasi keberadaan menggunakan に."
+            },
+            {
+              "t": "猫",
+              "f": "ねこ"
+            },
+            {
+              "t": "が",
+              "role": "particle"
+            },
+            {
+              "t": "います",
+              "role": "pattern",
+              "note": "Dipakai untuk makhluk hidup (orang/hewan)."
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b10-p2",
+      "pola": "Benda / Orang + は + Tempat に + あります ／ います",
+      "artiSingkat": "(Benda / Orang) berada di (Tempat)",
+      "penjelasan": "Ketika benda atau orangnya sudah diketahui bersama (menjadi topik kalimat), letakkan di depan dengan は lalu jelaskan lokasinya dengan に.",
+      "catatan": "Pola ini sangat sering dipakai untuk menjawab pertanyaan 'X は どこに ありますか/いますか'.",
+      "contoh": [
+        {
+          "id": "b10-p2-c1",
+          "plainJp": "たなかさんはじむしょにいます。",
+          "romaji": "Tanaka-san wa jimusho ni imasu.",
+          "arti": "Sdr. Tanaka berada di ruang kantor.",
+          "segments": [
+            {
+              "t": "田中",
+              "f": "たなか"
+            },
+            {
+              "t": "さん"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "事務所",
+              "f": "じむしょ"
+            },
+            {
+              "t": "に",
+              "role": "particle"
+            },
+            {
+              "t": "います",
+              "role": "pattern"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b10-p3",
+      "pola": "Benda Patokan + の + Posisi (上・下・前・後ろ・中・隣) + に",
+      "artiSingkat": "Di atas / bawah / depan / belakang / dalam / sebelah ...",
+      "penjelasan": "Kata posisi dalam bahasa Jepang diperlakukan sebagai kata benda, sehingga dihubungkan dengan benda patokan menggunakan partikel の.",
+      "catatan": "Untuk menyatakan 'di antara A dan B', gunakan A と B の あいだに.",
+      "contoh": [
+        {
+          "id": "b10-p3-c1",
+          "plainJp": "つくえのうえにパソコンがあります。",
+          "romaji": "Tsukue no ue ni pasokon ga arimasu.",
+          "arti": "Di atas meja ada laptop.",
+          "segments": [
+            {
+              "t": "机",
+              "f": "つくえ"
+            },
+            {
+              "t": "の",
+              "role": "particle"
+            },
+            {
+              "t": "上",
+              "f": "うえ",
+              "note": "Posisi 'atas'."
+            },
+            {
+              "t": "に",
+              "role": "particle"
+            },
+            {
+              "t": "パソコン"
+            },
+            {
+              "t": "が",
+              "role": "particle"
+            },
+            {
+              "t": "あります",
+              "role": "pattern"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b10-p4",
+      "pola": "Benda A + や + Benda B + （など）",
+      "artiSingkat": "A, B, dan lain-lain (menyebut sebagian contoh)",
+      "penjelasan": "Berbeda dengan と yang menyebutkan seluruh daftar benda, partikel や hanya menyebutkan beberapa contoh benda dari keseluruhan isi yang ada.",
+      "catatan": "Sering ditutup dengan など ('dan lain-lain') setelah benda terakhir.",
+      "contoh": [
+        {
+          "id": "b10-p4-c1",
+          "plainJp": "かばんのなかにほんやペンなどがあります。",
+          "romaji": "Kaban no naka ni hon ya pen nado ga arimasu.",
+          "arti": "Di dalam tas ada buku, pulpen, dan lain-lain.",
+          "segments": [
+            {
+              "t": "かばん"
+            },
+            {
+              "t": "の",
+              "role": "particle"
+            },
+            {
+              "t": "中",
+              "f": "なか"
+            },
+            {
+              "t": "に",
+              "role": "particle"
+            },
+            {
+              "t": "本",
+              "f": "ほん"
+            },
+            {
+              "t": "や",
+              "role": "pattern",
+              "note": "Menyebutkan contoh tidak menyeluruh ('... dan ... dsb.')."
+            },
+            {
+              "t": "ペン"
+            },
+            {
+              "t": "など",
+              "role": "pattern"
+            },
+            {
+              "t": "が",
+              "role": "particle"
+            },
+            {
+              "t": "あります。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohKalimat": [
+    {
+      "id": "b10-e1",
+      "plainJp": "にわにおおきいきがあります。",
+      "romaji": "Niwa ni ookii ki ga arimasu.",
+      "arti": "Di halaman ada pohon besar.",
+      "segments": [
+        {
+          "t": "庭",
+          "f": "にわ"
+        },
+        {
+          "t": "に",
+          "role": "particle"
+        },
+        {
+          "t": "大",
+          "f": "おお"
+        },
+        {
+          "t": "きい"
+        },
+        {
+          "t": "木",
+          "f": "き",
+          "note": "Tumbuhan memakai あります."
+        },
+        {
+          "t": "が",
+          "role": "particle"
+        },
+        {
+          "t": "あります",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b10-e2",
+      "plainJp": "いすのしたにかばんがあります。",
+      "romaji": "Isu no shita ni kaban ga arimasu.",
+      "arti": "Di bawah kursi ada tas.",
+      "segments": [
+        {
+          "t": "いす"
+        },
+        {
+          "t": "の",
+          "role": "particle"
+        },
+        {
+          "t": "下",
+          "f": "した"
+        },
+        {
+          "t": "に",
+          "role": "particle"
+        },
+        {
+          "t": "かばん"
+        },
+        {
+          "t": "が",
+          "role": "particle"
+        },
+        {
+          "t": "あります。"
+        }
+      ]
+    },
+    {
+      "id": "b10-e3",
+      "plainJp": "ぎんこうはえきのとなりにあります。",
+      "romaji": "Ginkou wa eki no tonari ni arimasu.",
+      "arti": "Bank berada di sebelah stasiun.",
+      "segments": [
+        {
+          "t": "銀行",
+          "f": "ぎんこう"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "駅",
+          "f": "えき"
+        },
+        {
+          "t": "の",
+          "role": "particle"
+        },
+        {
+          "t": "隣",
+          "f": "となり"
+        },
+        {
+          "t": "に",
+          "role": "particle"
+        },
+        {
+          "t": "あります。"
+        }
+      ]
+    },
+    {
+      "id": "b10-e4",
+      "plainJp": "きょうしつにだれもいません。",
+      "romaji": "Kyoushitsu ni dare mo imasen.",
+      "arti": "Di dalam ruang kelas tidak ada siapa pun.",
+      "segments": [
+        {
+          "t": "教室",
+          "f": "きょうしつ"
+        },
+        {
+          "t": "に",
+          "role": "particle"
+        },
+        {
+          "t": "だれも",
+          "role": "pattern",
+          "note": "だれも + いません = tidak ada siapa pun."
+        },
+        {
+          "t": "いません。"
+        }
+      ]
+    },
+    {
+      "id": "b10-e5",
+      "plainJp": "はこのなかにふるいしゃしんやてがみがあります。",
+      "romaji": "Hako no naka ni furui shashin ya tegami ga arimasu.",
+      "arti": "Di dalam kotak ada foto-foto lama, surat, dan sebagainya.",
+      "segments": [
+        {
+          "t": "箱",
+          "f": "はこ"
+        },
+        {
+          "t": "の",
+          "role": "particle"
+        },
+        {
+          "t": "中",
+          "f": "なか"
+        },
+        {
+          "t": "に",
+          "role": "particle"
+        },
+        {
+          "t": "古",
+          "f": "ふる"
+        },
+        {
+          "t": "い"
+        },
+        {
+          "t": "写真",
+          "f": "しゃしん"
+        },
+        {
+          "t": "や",
+          "role": "pattern"
+        },
+        {
+          "t": "手紙",
+          "f": "てがみ"
+        },
+        {
+          "t": "が",
+          "role": "particle"
+        },
+        {
+          "t": "あります。"
+        }
+      ]
+    },
+    {
+      "id": "b10-e6",
+      "plainJp": "ポストはほんやとスーパーのあいだにあります。",
+      "romaji": "Posuto wa honya to suupaa no aida ni arimasu.",
+      "arti": "Kotak pos berada di antara toko buku dan supermarket.",
+      "segments": [
+        {
+          "t": "ポスト"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "本屋",
+          "f": "ほんや"
+        },
+        {
+          "t": "と",
+          "role": "particle"
+        },
+        {
+          "t": "スーパー"
+        },
+        {
+          "t": "の",
+          "role": "particle"
+        },
+        {
+          "t": "間",
+          "f": "あいだ",
+          "note": "Di antara A dan B."
+        },
+        {
+          "t": "に",
+          "role": "particle"
+        },
+        {
+          "t": "あります。"
+        }
+      ]
+    }
+  ],
+  "percakapan": {
+    "judul": "Mencari Toko Buku & ATM di Dekat Stasiun",
+    "konteks": "Budi bertanya kepada petugas informasi di dekat stasiun mengenai lokasi toko buku.",
+    "baris": [
+      {
+        "id": "b10-k1",
+        "speaker": "Budi",
+        "peran": "Pengunjung",
+        "side": "left",
+        "plainJp": "すみません、このちかくにほんやはありますか。",
+        "romaji": "Sumimasen, kono chikaku ni honya wa arimasu ka.",
+        "arti": "Permisi, apakah ada toko buku di dekat sini?",
+        "segments": [
+          {
+            "t": "すみません、この"
+          },
+          {
+            "t": "近",
+            "f": "ちか"
+          },
+          {
+            "t": "く"
+          },
+          {
+            "t": "に",
+            "role": "particle"
+          },
+          {
+            "t": "本屋",
+            "f": "ほんや"
+          },
+          {
+            "t": "はありますか。"
+          }
+        ]
+      },
+      {
+        "id": "b10-k2",
+        "speaker": "Petugas",
+        "peran": "Petugas Stasiun",
+        "side": "right",
+        "plainJp": "はい、ありますよ。えきのまえのぎんこうのとなりにあります。",
+        "romaji": "Hai, arimasu yo. Eki no mae no ginkou no tonari ni arimasu.",
+        "arti": "Ya, ada. Letaknya di sebelah bank depan stasiun.",
+        "segments": [
+          {
+            "t": "はい、ありますよ。"
+          },
+          {
+            "t": "駅",
+            "f": "えき"
+          },
+          {
+            "t": "の",
+            "role": "particle"
+          },
+          {
+            "t": "前",
+            "f": "まえ"
+          },
+          {
+            "t": "の"
+          },
+          {
+            "t": "銀行",
+            "f": "ぎんこう"
+          },
+          {
+            "t": "の",
+            "role": "particle"
+          },
+          {
+            "t": "隣",
+            "f": "となり"
+          },
+          {
+            "t": "に",
+            "role": "particle"
+          },
+          {
+            "t": "あります。"
+          }
+        ]
+      },
+      {
+        "id": "b10-k3",
+        "speaker": "Budi",
+        "peran": "Pengunjung",
+        "side": "left",
+        "plainJp": "ぎんこうのみぎですか、ひだりですか。",
+        "romaji": "Ginkou no migi desu ka, hidari desu ka.",
+        "arti": "Di sebelah kanan bank atau sebelah kiri?",
+        "segments": [
+          {
+            "t": "銀行",
+            "f": "ぎんこう"
+          },
+          {
+            "t": "の",
+            "role": "particle"
+          },
+          {
+            "t": "右",
+            "f": "みぎ"
+          },
+          {
+            "t": "ですか、"
+          },
+          {
+            "t": "左",
+            "f": "ひだり"
+          },
+          {
+            "t": "ですか。"
+          }
+        ]
+      },
+      {
+        "id": "b10-k4",
+        "speaker": "Petugas",
+        "peran": "Petugas Stasiun",
+        "side": "right",
+        "plainJp": "みぎです。とてもおおきいほんやですから、すぐわかります。",
+        "romaji": "Migi desu. Totemo ookii honya desu kara, sugu wakarimasu.",
+        "arti": "Di kanan. Karena toko bukunya sangat besar, Anda akan langsung menemukannya.",
+        "segments": [
+          {
+            "t": "右",
+            "f": "みぎ"
+          },
+          {
+            "t": "です。とても"
+          },
+          {
+            "t": "大",
+            "f": "おお"
+          },
+          {
+            "t": "きい"
+          },
+          {
+            "t": "本屋",
+            "f": "ほんや"
+          },
+          {
+            "t": "ですから、すぐ"
+          },
+          {
+            "t": "分",
+            "f": "わ"
+          },
+          {
+            "t": "かります。"
+          }
+        ]
+      },
+      {
+        "id": "b10-k5",
+        "speaker": "Budi",
+        "peran": "Pengunjung",
+        "side": "left",
+        "plainJp": "それから、えきのなかにカフェはありますか。",
+        "romaji": "Sorekara, eki no naka ni kafe wa arimasu ka.",
+        "arti": "Lalu, apakah di dalam stasiun ada kafe?",
+        "segments": [
+          {
+            "t": "それから、"
+          },
+          {
+            "t": "駅",
+            "f": "えき"
+          },
+          {
+            "t": "の",
+            "role": "particle"
+          },
+          {
+            "t": "中",
+            "f": "なか"
+          },
+          {
+            "t": "に",
+            "role": "particle"
+          },
+          {
+            "t": "カフェはありますか。"
+          }
+        ]
+      },
+      {
+        "id": "b10-k6",
+        "speaker": "Petugas",
+        "peran": "Petugas Stasiun",
+        "side": "right",
+        "plainJp": "ええ、にかいにパンややカフェなどがあります。",
+        "romaji": "Ee, nikai ni panya ya kafe nado ga arimasu.",
+        "arti": "Ya, di lantai dua ada toko roti, kafe, dan lain-lain.",
+        "segments": [
+          {
+            "t": "ええ、二階"
+          },
+          {
+            "t": "に",
+            "role": "particle"
+          },
+          {
+            "t": "パン屋"
+          },
+          {
+            "t": "や",
+            "role": "pattern"
+          },
+          {
+            "t": "カフェ"
+          },
+          {
+            "t": "など",
+            "role": "pattern"
+          },
+          {
+            "t": "が",
+            "role": "particle"
+          },
+          {
+            "t": "あります。"
+          }
+        ]
+      }
+    ]
+  },
+  "kanji": [
+    {
+      "karakter": "中",
+      "arti": "dalam / tengah",
+      "onyomi": [
+        "チュウ"
+      ],
+      "kunyomi": [
+        "なか"
+      ],
+      "goresan": 4,
+      "tips": "Garis lurus menembus tepat di tengah kotak.",
+      "contohKata": [
+        {
+          "kata": "中",
+          "baca": "なか",
+          "arti": "dalam"
+        },
+        {
+          "kata": "一日中",
+          "baca": "いちにちじゅう",
+          "arti": "seharian penuh"
+        }
+      ]
+    },
+    {
+      "karakter": "前",
+      "arti": "depan / sebelum",
+      "onyomi": [
+        "ゼン"
+      ],
+      "kunyomi": [
+        "まえ"
+      ],
+      "goresan": 9,
+      "tips": "Bagian depan yang bergerak maju melintasi garis.",
+      "contohKata": [
+        {
+          "kata": "前",
+          "baca": "まえ",
+          "arti": "depan"
+        },
+        {
+          "kata": "午前",
+          "baca": "ごぜん",
+          "arti": "pagi (A.M.)"
+        }
+      ]
+    },
+    {
+      "karakter": "後",
+      "arti": "belakang / sesudah",
+      "onyomi": [
+        "ゴ",
+        "コウ"
+      ],
+      "kunyomi": [
+        "うし(ろ)",
+        "あと"
+      ],
+      "goresan": 9,
+      "tips": "Langkah kaki (彳) yang tertinggal di belakang.",
+      "contohKata": [
+        {
+          "kata": "後ろ",
+          "baca": "うしろ",
+          "arti": "belakang"
+        },
+        {
+          "kata": "午後",
+          "baca": "ごご",
+          "arti": "siang/sore (P.M.)"
+        }
+      ]
+    },
+    {
+      "karakter": "右",
+      "arti": "kanan",
+      "onyomi": [
+        "ウ",
+        "ユウ"
+      ],
+      "kunyomi": [
+        "みぎ"
+      ],
+      "goresan": 5,
+      "tips": "Tangan kanan memegang makanan ke arah mulut (口).",
+      "contohKata": [
+        {
+          "kata": "右",
+          "baca": "みぎ",
+          "arti": "kanan"
+        },
+        {
+          "kata": "右手",
+          "baca": "みぎて",
+          "arti": "tangan kanan"
+        }
+      ]
+    },
+    {
+      "karakter": "左",
+      "arti": "kiri",
+      "onyomi": [
+        "サ"
+      ],
+      "kunyomi": [
+        "ひだり"
+      ],
+      "goresan": 5,
+      "tips": "Tangan kiri memegang alat kerja/penggaris (工).",
+      "contohKata": [
+        {
+          "kata": "左",
+          "baca": "ひだり",
+          "arti": "kiri"
+        },
+        {
+          "kata": "左手",
+          "baca": "ひだりて",
+          "arti": "tangan kiri"
+        }
+      ]
+    }
+  ],
+  "kuis": [
+    {
+      "id": "b10-q1",
+      "type": "multiple_choice",
+      "prompt": "Kata kerja keberadaan yang tepat untuk 猫 (kucing) adalah…",
+      "promptJp": "こうえんに ねこが（　）。",
+      "options": [
+        "あります",
+        "います",
+        "です",
+        "いきます"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "います dipakai untuk manusia dan hewan (makhluk hidup yang bergerak sendiri)."
+    },
+    {
+      "id": "b10-q2",
+      "type": "multiple_choice",
+      "prompt": "Kata kerja keberadaan yang tepat untuk 木 (pohon) adalah…",
+      "promptJp": "にわに おおきい きが（　）。",
+      "options": [
+        "います",
+        "あります",
+        "きます",
+        "みます"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Tumbuhan (pohon, bunga) tidak berpindah sendiri sehingga menggunakan あります."
+    },
+    {
+      "id": "b10-q3",
+      "type": "multiple_choice",
+      "prompt": "Partikel yang menandai lokasi keberadaan dengan あります／います adalah…",
+      "promptJp": "へや（　）テレビが あります。",
+      "options": [
+        "で",
+        "を",
+        "に",
+        "へ"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Lokasi keberadaan (keadaan diam) selalu memakai partikel に, bukan で."
+    },
+    {
+      "id": "b10-q4",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi frasa 'di atas meja':",
+      "promptJp": "つくえ（　）うえに ほんが あります。",
+      "options": [
+        "の",
+        "に",
+        "で",
+        "を"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Kata posisi dihubungkan dengan benda patokan memakai partikel の (つくえのうえ)."
+    },
+    {
+      "id": "b10-q5",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata posisi となり（隣）?",
+      "options": [
+        "belakang",
+        "dalam",
+        "sebelah",
+        "bawah"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "となり（隣）berarti sebelah / bersebelahan."
+    },
+    {
+      "id": "b10-q6",
+      "type": "multiple_choice",
+      "prompt": "Lawan kata dari まえ（前 = depan）adalah…",
+      "options": [
+        "うえ",
+        "うしろ",
+        "なか",
+        "みぎ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "まえ（前 = depan）berlawanan dengan うしろ（後ろ = belakang）."
+    },
+    {
+      "id": "b10-q7",
+      "type": "multiple_choice",
+      "prompt": "Lawan kata dari みぎ（右 = kanan）adalah…",
+      "options": [
+        "した",
+        "ひだり",
+        "まえ",
+        "となり"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "みぎ（右 = kanan）berlawanan dengan ひだり（左 = kiri）."
+    },
+    {
+      "id": "b10-q8",
+      "type": "multiple_choice",
+      "prompt": "Perbedaan utama partikel と dan や saat mendaftar benda adalah…",
+      "options": [
+        "と menyebutkan semua benda, や menyebutkan sebagian contoh",
+        "と hanya untuk hewan, や untuk benda",
+        "や hanya dipakai di kalimat negatif",
+        "Keduanya memiliki makna persis sama"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "A と B = A dan B saja (lengkap); A や B (など) = A, B, dan lain-lain (hanya contoh)."
+    },
+    {
+      "id": "b10-q9",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana mengatakan 'Di kelas tidak ada siapa pun'?",
+      "options": [
+        "きょうしつに なにも ありません。",
+        "きょうしつに だれも いません。",
+        "きょうしつに だれも ありません。",
+        "きょうしつに なにも いません。"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Untuk orang gunakan だれも + いません ('tidak ada siapa pun')."
+    },
+    {
+      "id": "b10-q10",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana mengatakan 'Di dalam kotak tidak ada apa pun'?",
+      "options": [
+        "はこのなかに なにも ありません。",
+        "はこのなかに だれも いません。",
+        "はこのなかに なにも いません。",
+        "はこのなかに だれも ありません。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Untuk benda gunakan なにも + ありません ('tidak ada apa pun')."
+    },
+    {
+      "id": "b10-q11",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Di mana Sdr. Tanaka berada?'",
+      "promptJp": "たなかさんは どこに（　）。",
+      "options": [
+        "ありますか",
+        "いますか",
+        "いきますか",
+        "しますか"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Sdr. Tanaka adalah manusia, jadi menanyakan keberadaannya memakai いますか."
+    },
+    {
+      "id": "b10-q12",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Kantor pos ada di ANTARA bank dan sekolah.'",
+      "promptJp": "ゆうびんきょくは ぎんこうと がっこうの（　）に あります。",
+      "options": [
+        "うえ",
+        "なか",
+        "あいだ",
+        "した"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "A と B の あいだに berarti 'di antara A dan B'."
+    },
+    {
+      "id": "b10-q13",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda いぬ（犬）?",
+      "options": [
+        "kucing",
+        "anjing",
+        "burung",
+        "ikan"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "いぬ（犬）= anjing, sedangkan ねこ（猫）= kucing."
+    },
+    {
+      "id": "b10-q14",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda はこ（箱）?",
+      "options": [
+        "kursi",
+        "meja",
+        "kotak",
+        "pohon"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "はこ（箱）berarti kotak / boks."
+    },
+    {
+      "id": "b10-q15",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 後ろ?",
+      "options": [
+        "まえ",
+        "うしろ",
+        "なか",
+        "した"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "後ろ dibaca うしろ dan berarti belakang."
+    },
+    {
+      "id": "b10-q16",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 左?",
+      "options": [
+        "みぎ",
+        "ひだり",
+        "うえ",
+        "なか"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "左 dibaca ひだり (kiri)."
+    },
+    {
+      "id": "b10-q17",
+      "type": "multiple_choice",
+      "prompt": "Pilih kalimat yang tepat untuk 'Di dalam tas ada buku, pulpen, dan lain-lain':",
+      "options": [
+        "かばんのなかに ほんや ペンなどが あります。",
+        "かばんのなかに ほんや ペンなどが います。",
+        "かばんのなかで ほんと ペンを あります。",
+        "かばんのうえに ほんや ペンが います。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "かばんのなかに (di dalam tas) + ほんやペンなど (buku, pulpen dsb.) + があります (benda mati)."
+    },
+    {
+      "id": "b10-q18",
+      "type": "multiple_choice",
+      "prompt": "Manakah yang memakai います?",
+      "options": [
+        "おとこのひと (laki-laki)",
+        "つくえ (meja)",
+        "はな (bunga)",
+        "スーパー (supermarket)"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "おとこのひと (manusia) memakai います; meja, bunga, dan bangunan memakai あります."
+    },
+    {
+      "id": "b10-q19",
+      "type": "multiple_choice",
+      "prompt": "Pilih pertanyaan yang tepat untuk 'Siapa yang ada di ruang rapat?'",
+      "options": [
+        "かいぎしつに なにが ありますか。",
+        "かいぎしつに だれが いますか。",
+        "かいぎしつに だれが ありますか。",
+        "かいぎしつで だれが いますか。"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Menanyakan keberadaan orang di suatu ruang memakai 'Tempat に だれが いますか'."
+    },
+    {
+      "id": "b10-q20",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari 'ぎんこうは えきの まえに あります'?",
+      "options": [
+        "Stasiun ada di depan bank.",
+        "Bank ada di depan stasiun.",
+        "Bank ada di dalam stasiun.",
+        "Bank ada di belakang stasiun."
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Topik adalah ぎんこうは (bank), lokasinya えきのまえに (di depan stasiun)."
+    },
+    {
+      "id": "b10-q21",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata posisi なか（中）?",
+      "options": [
+        "luar",
+        "dalam",
+        "sebelah",
+        "atas"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "なか（中）berarti di dalam (mis. はこのなか = di dalam kotak)."
+    },
+    {
+      "id": "b10-q22",
+      "type": "multiple_choice",
+      "prompt": "Pilih perbedaan yang BENAR antara 'へやに あります' dan 'へやで たべます':",
+      "options": [
+        "に untuk keberadaan diam, で untuk tempat aktivitas",
+        "に untuk aktivitas, で untuk keberadaan diam",
+        "Keduanya bebas ditukar",
+        "で hanya dipakai untuk orang"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Partikel に menandai lokasi keberadaan (あります/います), sedangkan で menandai tempat terjadinya tindakan aktif (たべます/べんきょうします)."
+    },
+    {
+      "id": "b10-q23",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Di taman ada kucing.'",
+      "tokens": [
+        "います",
+        "ねこが",
+        "こうえんに"
+      ],
+      "correctOrder": [
+        "こうえんに",
+        "ねこが",
+        "います"
+      ],
+      "pembahasan": "Tempat に (こうえんに) + Makhluk hidup が (ねこが) + います."
+    },
+    {
+      "id": "b10-q24",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Di atas meja ada laptop.'",
+      "tokens": [
+        "あります",
+        "パソコンが",
+        "つくえの",
+        "うえに"
+      ],
+      "correctOrder": [
+        "つくえの",
+        "うえに",
+        "パソコンが",
+        "あります"
+      ],
+      "pembahasan": "Patokan の Posisi に (つくえのうえに) + Benda が (パソコンが) + あります."
+    },
+    {
+      "id": "b10-q25",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Sdr. Tanaka ada di kantor.'",
+      "tokens": [
+        "います",
+        "じむしょに",
+        "たなかさんは"
+      ],
+      "correctOrder": [
+        "たなかさんは",
+        "じむしょに",
+        "います"
+      ],
+      "pembahasan": "Topik (たなかさんは) + Tempat に (じむしょに) + います."
+    },
+    {
+      "id": "b10-q26",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Bank ada di sebelah stasiun.'",
+      "tokens": [
+        "あります",
+        "となりに",
+        "ぎんこうは",
+        "えきの"
+      ],
+      "correctOrder": [
+        "ぎんこうは",
+        "えきの",
+        "となりに",
+        "あります"
+      ],
+      "pembahasan": "Topik (ぎんこうは) + Patokan の Posisi に (えきのとなりに) + あります."
+    },
+    {
+      "id": "b10-q27",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Di bawah kursi ada tas.'",
+      "tokens": [
+        "あります",
+        "かばんが",
+        "いすの",
+        "したに"
+      ],
+      "correctOrder": [
+        "いすの",
+        "したに",
+        "かばんが",
+        "あります"
+      ],
+      "pembahasan": "いすのしたに (di bawah kursi) + かばんが + あります."
+    },
+    {
+      "id": "b10-q28",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Di dalam kelas tidak ada siapa pun.'",
+      "tokens": [
+        "いません",
+        "だれも",
+        "きょうしつに"
+      ],
+      "correctOrder": [
+        "きょうしつに",
+        "だれも",
+        "いません"
+      ],
+      "pembahasan": "Lokasi (きょうしつに) + だれも + いません."
+    },
+    {
+      "id": "b10-q29",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Di dalam tas ada buku, pulpen, dan lain-lain.'",
+      "tokens": [
+        "あります",
+        "ほんやペンなどが",
+        "かばんの",
+        "なかに"
+      ],
+      "correctOrder": [
+        "かばんの",
+        "なかに",
+        "ほんやペンなどが",
+        "あります"
+      ],
+      "pembahasan": "かばんのなかに (di dalam tas) + ほんやペンなどが + あります."
+    },
+    {
+      "id": "b10-q30",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Di halaman ada pohon besar.'",
+      "tokens": [
+        "あります",
+        "おおきいきが",
+        "にわに"
+      ],
+      "correctOrder": [
+        "にわに",
+        "おおきいきが",
+        "あります"
+      ],
+      "pembahasan": "Lokasi (にわに) + Tumbuhan (おおきいきが) + あります."
+    },
+    {
+      "id": "b10-q31",
+      "type": "multiple_choice",
+      "prompt": "Lawan kata dari なか（中 = dalam）adalah…",
+      "options": [
+        "そと（外 = luar）",
+        "うえ（上 = atas）",
+        "まえ（前 = depan）",
+        "となり（隣 = sebelah）"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "なか（中 = dalam）berlawanan dengan そと（外 = luar）."
+    },
+    {
+      "id": "b10-q32",
+      "type": "multiple_choice",
+      "prompt": "Lawan kata dari うえ（上 = atas）adalah…",
+      "options": [
+        "した（下 = bawah）",
+        "うしろ（後ろ = belakang）",
+        "ひだり（左 = kiri）",
+        "そと（外 = luar）"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "うえ（上 = atas）berlawanan dengan した（下 = bawah）."
+    },
+    {
+      "id": "b10-q33",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata posisi ちかく（近く）?",
+      "options": [
+        "jauh",
+        "dekat / sekitar",
+        "di dalam",
+        "di antara"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "ちかく（近く）berarti di dekat / sekitar (mis. えきのちかくに = di dekat stasiun)."
+    },
+    {
+      "id": "b10-q34",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda おとこのこ（男の子）?",
+      "options": [
+        "anak laki-laki",
+        "anak perempuan",
+        "pria dewasa",
+        "wanita dewasa"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "おとこのこ = anak laki-laki; おんなのこ = anak perempuan."
+    },
+    {
+      "id": "b10-q35",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda おんなのこ（女の子）?",
+      "options": [
+        "anak laki-laki",
+        "anak perempuan",
+        "ibu",
+        "kakak perempuan"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "おんなのこ（女の子）berarti anak perempuan."
+    },
+    {
+      "id": "b10-q36",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda れいぞうこ（冷蔵庫）?",
+      "options": [
+        "rak buku",
+        "kulkas / lemari es",
+        "meja makan",
+        "kotak pos"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "れいぞうこ（冷蔵庫）berarti kulkas / lemari es."
+    },
+    {
+      "id": "b10-q37",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda ほんだな（本棚）?",
+      "options": [
+        "toko buku",
+        "rak buku",
+        "meja belajar",
+        "perpustakaan"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "ほんだな（本棚）= rak buku; ほんや（本屋）= toko buku."
+    },
+    {
+      "id": "b10-q38",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda でんち（電池）?",
+      "options": [
+        "sakelar",
+        "baterai",
+        "lampu",
+        "kabel"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "でんち（電池）berarti baterai."
+    },
+    {
+      "id": "b10-q39",
+      "type": "multiple_choice",
+      "prompt": "Manakah benda/objek yang menggunakan います?",
+      "options": [
+        "さかな (ikan hidup di kolam)",
+        "くるま (mobil)",
+        "花 (bunga)",
+        "でんしゃ (kereta)"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Hewan hidup seperti ikan di kolam, kucing, atau anjing memakai います; mobil dan kereta (kendaraan) memakai あります."
+    },
+    {
+      "id": "b10-q40",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang SALAH secara tata bahasa?",
+      "options": [
+        "いすのうえに ねこが います。",
+        "つくえのうえに ほんが あります。",
+        "こうえんに こどもが あります。",
+        "へやのなかに いすが あります。"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "こども (anak-anak) adalah manusia, jadi wajib memakai います (こどもが います), bukan あります."
+    },
+    {
+      "id": "b10-q41",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang SALAH pemilihan あります／います-nya?",
+      "options": [
+        "えきのまえに バスていが あります。",
+        "にわに おおきい いぬが います。",
+        "かばんのなかに かぎが います。",
+        "ぎんこうのとなりに カフェが あります。"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "かぎ (kunci) adalah benda mati, jadi wajib memakai あります, bukan います."
+    },
+    {
+      "id": "b10-q42",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Di dalam kulkas ada apel, susu, dan lain-lain.'",
+      "promptJp": "れいぞうこの なかに りんご（　）ぎゅうにゅうなどが あります。",
+      "options": [
+        "や",
+        "を",
+        "に",
+        "へ"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "や selalu berpasangan alami dengan など untuk menyebutkan sebagian contoh isi."
+    },
+    {
+      "id": "b10-q43",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「かぎは どこに ありますか。」 Jawaban yang strukturnya paling tepat adalah…",
+      "options": [
+        "つくえの うえに あります。",
+        "つくえの うえに います。",
+        "つくえの うえで あります。",
+        "つくえの うえを あります。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Menjawab keberadaan benda mati (かぎ) memakai 'Posisi に あります'."
+    },
+    {
+      "id": "b10-q44",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「たなかさんは どこに いますか。」 B:「しょくどうに（　）。」",
+      "options": [
+        "います",
+        "あります",
+        "いきます",
+        "きます"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Menjawab lokasi keberadaan orang memakai います."
+    },
+    {
+      "id": "b10-q45",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 前?",
+      "options": [
+        "うしろ",
+        "まえ",
+        "うえ",
+        "した"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "前 dibaca まえ (depan)."
+    },
+    {
+      "id": "b10-q46",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 右?",
+      "options": [
+        "ひだり",
+        "みぎ",
+        "なか",
+        "そと"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "右 dibaca みぎ (kanan)."
+    },
+    {
+      "id": "b10-q47",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 中?",
+      "options": [
+        "うえ",
+        "した",
+        "なか",
+        "まえ"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "中 dibaca なか (dalam / tengah)."
+    },
+    {
+      "id": "b10-q48",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari 'たなかさんの となりに リナさんが います'?",
+      "options": [
+        "Tanaka berada di belakang Rina.",
+        "Di sebelah Sdr. Tanaka ada Sdri. Rina.",
+        "Rina berada di depan rumah Tanaka.",
+        "Tanaka dan Rina tidak ada."
+      ],
+      "correctIndex": 1,
+      "pembahasan": "たなかさんの となりに (di sebelah Tanaka) + リナさんが います (ada Rina)."
+    },
+    {
+      "id": "b10-q49",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda ちかてつ（地下鉄）の えき?",
+      "options": [
+        "stasiun kereta bawah tanah (MRT)",
+        "halte bus",
+        "bandara",
+        "pelabuhan"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "ちかてつのえき berarti stasiun kereta bawah tanah."
+    },
+    {
+      "id": "b10-q50",
+      "type": "multiple_choice",
+      "prompt": "Perbedaan 'えきの まえに ぎんこうが あります' dan 'ぎんこうは えきの まえに あります' adalah…",
+      "options": [
+        "Kalimat 1 memperkenalkan apa yang ada di depan stasiun; Kalimat 2 menjelaskan di mana letak bank",
+        "Kalimat 1 bentuk lampau, Kalimat 2 sekarang",
+        "Kalimat 1 untuk orang, Kalimat 2 untuk benda",
+        "Kalimat 2 salah secara tata bahasa"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Urutan 'Tempat に Benda が' memberi info baru; 'Benda は Tempat に' menjelaskan lokasi benda yang sudah dibahas."
+    },
+    {
+      "id": "b10-q51",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari 'にわに ねこも いぬも います'?",
+      "options": [
+        "Di halaman tidak ada kucing maupun anjing.",
+        "Di halaman ada kucing dan juga ada anjing.",
+        "Di halaman hanya ada kucing.",
+        "Kucing dan anjing sedang makan."
+      ],
+      "correctIndex": 1,
+      "pembahasan": "A も B も + います berarti 'ada A dan juga ada B'."
+    },
+    {
+      "id": "b10-q52",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda チリソース dalam percakapan belanja bumbu?",
+      "options": [
+        "kecap asin",
+        "saus cabai",
+        "garam",
+        "gula"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "チリソース (chili sauce) berarti saus cabai."
+    },
+    {
+      "id": "b10-q53",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Di dalam kulkas ada susu dan telur.'",
+      "tokens": [
+        "あります",
+        "たまごが",
+        "ぎゅうにゅうと",
+        "れいぞうこのなかに"
+      ],
+      "correctOrder": [
+        "れいぞうこのなかに",
+        "ぎゅうにゅうと",
+        "たまごが",
+        "あります"
+      ],
+      "pembahasan": "Lokasi (れいぞうこのなかに) + Benda (ぎゅうにゅうと たまごが) + あります."
+    },
+    {
+      "id": "b10-q54",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Di depan stasiun ada toko buku.'",
+      "tokens": [
+        "あります",
+        "ほんやが",
+        "まえに",
+        "えきの"
+      ],
+      "correctOrder": [
+        "えきの",
+        "まえに",
+        "ほんやが",
+        "あります"
+      ],
+      "pembahasan": "えきの + まえに + ほんやが + あります."
+    },
+    {
+      "id": "b10-q55",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Di sebelah bank ada kantor pos.'",
+      "tokens": [
+        "あります",
+        "ゆうびんきょくが",
+        "となりに",
+        "ぎんこうの"
+      ],
+      "correctOrder": [
+        "ぎんこうの",
+        "となりに",
+        "ゆうびんきょくが",
+        "あります"
+      ],
+      "pembahasan": "ぎんこうの + となりに + ゆうびんきょくが + あります."
+    },
+    {
+      "id": "b10-q56",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Anak laki-laki ada di luar rumah.'",
+      "tokens": [
+        "います",
+        "そとに",
+        "おとこのこは",
+        "うちの"
+      ],
+      "correctOrder": [
+        "おとこのこは",
+        "うちの",
+        "そとに",
+        "います"
+      ],
+      "pembahasan": "おとこのこは + うちの + そとに + います."
+    },
+    {
+      "id": "b10-q57",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Di dalam kotak tidak ada apa pun.'",
+      "tokens": [
+        "ありません",
+        "なにも",
+        "はこのなかに"
+      ],
+      "correctOrder": [
+        "はこのなかに",
+        "なにも",
+        "ありません"
+      ],
+      "pembahasan": "はこのなかに + なにも + ありません."
+    },
+    {
+      "id": "b10-q58",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Di atas rak buku ada foto dan jam.'",
+      "tokens": [
+        "あります",
+        "とけいなどが",
+        "しゃしんや",
+        "ほんだなのうえに"
+      ],
+      "correctOrder": [
+        "ほんだなのうえに",
+        "しゃしんや",
+        "とけいなどが",
+        "あります"
+      ],
+      "pembahasan": "ほんだなのうえに + しゃしんや + とけいなどが + あります."
+    },
+    {
+      "id": "b10-q59",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Kucing ada di belakang kursi.'",
+      "tokens": [
+        "います",
+        "うしろに",
+        "ねこは",
+        "いすの"
+      ],
+      "correctOrder": [
+        "ねこは",
+        "いすの",
+        "うしろに",
+        "います"
+      ],
+      "pembahasan": "ねこは + いすの + うしろに + います."
+    },
+    {
+      "id": "b10-q60",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Di dekat sini ada supermarket.'",
+      "tokens": [
+        "あります",
+        "スーパーが",
+        "ちかくに",
+        "この"
+      ],
+      "correctOrder": [
+        "この",
+        "ちかくに",
+        "スーパーが",
+        "あります"
+      ],
+      "pembahasan": "この + ちかくに + スーパーが + あります."
+    }
+  ]
+}

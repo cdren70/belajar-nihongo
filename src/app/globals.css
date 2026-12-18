@@ -1,26 +1,129 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", "Segoe UI Variable", "Segoe UI", system-ui,
+    -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, "Noto Sans JP",
+    "BIZ UDPGothic", "Hiragino Sans", "Yu Gothic UI", sans-serif;
+  --font-jp: "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN",
+    "BIZ UDPGothic", "Yu Gothic UI", "Yu Gothic", "Meiryo", sans-serif;
+
+  /* Cool Primary: Japanese Indigo (Ai-iro) — tenang, akademis, dan informatif */
+  --color-brand-50: #eef3f9;
+  --color-brand-100: #dce6f2;
+  --color-brand-200: #b9cde6;
+  --color-brand-300: #8db0d9;
+  --color-brand-400: #5c8bc4;
+  --color-brand-500: #336399;
+  --color-brand-600: #264d7a;
+  --color-brand-700: #1e3d62;
+  --color-brand-800: #183150;
+  --color-brand-900: #13263e;
+  --color-brand-950: #0e1c2e;
+
+  /* Warm Accent: Washi & Cedar Amber — hangat, ramah mata, tidak norak */
+  --color-warm-50: #fbf8f3;
+  --color-warm-100: #f4ece0;
+  --color-warm-200: #e7d5bc;
+  --color-warm-300: #d9b88c;
+  --color-warm-400: #c79558;
+  --color-warm-500: #b37636;
+  --color-warm-600: #955d26;
+  --color-warm-700: #78491f;
+  --color-warm-800: #5c3718;
+  --color-warm-900: #432812;
+  --color-warm-950: #2b1a0c;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  @apply max-w-full overflow-x-clip bg-[#f1efe9] font-sans text-slate-900 antialiased transition-colors duration-200 dark:bg-[#0b1019] dark:text-slate-100;
+}
+
+/* ---------- Komponen dasar sistem desain ---------- */
+@utility container-page {
+  @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+}
+
+@utility btn {
+  @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition-all duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-60;
+}
+
+@utility btn-primary {
+  @apply btn bg-brand-700 text-white shadow-xs hover:bg-brand-800 focus-visible:outline-brand-600 dark:bg-brand-300 dark:text-slate-950 dark:hover:bg-brand-200 dark:focus-visible:outline-brand-300;
+}
+
+@utility btn-brand {
+  @apply btn bg-brand-600 text-white shadow-xs hover:bg-brand-700 focus-visible:outline-brand-600 dark:bg-brand-400 dark:text-slate-950 dark:hover:bg-brand-300;
+}
+
+@utility btn-secondary {
+  @apply btn border border-stone-300/90 bg-white text-slate-900 shadow-2xs hover:border-stone-400 hover:bg-warm-50 focus-visible:outline-brand-500 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-slate-700 dark:hover:bg-slate-800;
+}
+
+@utility btn-ghost {
+  @apply btn text-slate-700 hover:bg-stone-300/45 hover:text-slate-950 dark:text-slate-300 dark:hover:bg-slate-800/80 dark:hover:text-white;
+}
+
+@utility card {
+  @apply rounded-2xl border border-stone-300/80 bg-white shadow-[0_1px_3px_rgba(15,23,42,0.05)] dark:border-slate-800/90 dark:bg-[#111824] dark:shadow-xs;
+}
+
+@utility field-label {
+  @apply mb-1.5 block text-sm font-medium text-slate-800 dark:text-slate-300;
+}
+
+@utility field-input {
+  @apply block w-full rounded-xl border border-stone-300 bg-white px-3.5 py-2.5 text-sm text-slate-950 placeholder:text-slate-500 transition-colors focus:border-brand-600 focus:ring-2 focus:ring-brand-600/15 focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:border-brand-300 dark:focus:ring-brand-300/15;
+}
+
+@utility badge {
+  @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold;
+}
+
+@utility jp {
+  font-family: var(--font-jp);
+}
+
+/* ---------- Utilitas 3D Flip untuk Flashcard ---------- */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Penataan furigana agar rapi dan tidak bertabrakan */
+ruby {
+  ruby-align: center;
+}
+
+ruby rt {
+  font-size: 0.54em;
+  line-height: 1.1;
+  font-weight: 500;
+  user-select: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }

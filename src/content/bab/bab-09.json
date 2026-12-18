@@ -1,0 +1,1809 @@
+{
+  "bab": 9,
+  "judul": "Suka, Pandai, dan Alasan",
+  "level": "N5",
+  "ringkasan": "Pelajari objek perasaan & kemampuan dengan partikel が (好き・嫌い・上手・下手・わかります・あります), kata keterangan tingkat (よく・だいたい・すこし・ぜんぜん), dan kalimat sebab-akibat dengan ～から.",
+  "ringkasanCepat": [
+    {
+      "judul": "Partikel が untuk Suka/Bisa/Paham",
+      "rumus": "Orang は + Objek + が + 好き／上手／わかります／あります",
+      "tips": "JANGAN pakai を! 'Saya suka musik' = わたしは おんがくが すきです."
+    },
+    {
+      "judul": "Skala Kemampuan & Frekuensi",
+      "rumus": "よく (sangat) ＞ だいたい (sebagian besar) ＞ すこし (sedikit) ＞ あまり…ない ＞ ぜんぜん…ない",
+      "tips": "あまり dan ぜんぜん WAJIB diikuti bentuk negatif (～ません / じゃありません)."
+    },
+    {
+      "judul": "Menyatakan Alasan (～から)",
+      "rumus": "Alasan + から、Akibat",
+      "tips": "から diletakkan di akhir klausa alasan ('Karena ..., maka ...')."
+    },
+    {
+      "judul": "Menanyakan Alasan (どうして)",
+      "rumus": "どうして + Kalimat か  →  …から (です)",
+      "tips": "Saat menjawab pertanyaan どうして (mengapa), akhiri alasan dengan から atau からです."
+    }
+  ],
+  "kosakata": [
+    {
+      "id": "b9-v1",
+      "kana": "わかります",
+      "kanji": "分かります",
+      "romaji": "wakarimasu",
+      "arti": "mengerti / paham",
+      "jenis": "Kata Kerja",
+      "catatan": "Objek yang dimengerti ditandai partikel が.",
+      "pitch": 4
+    },
+    {
+      "id": "b9-v2",
+      "kana": "あります",
+      "romaji": "arimasu",
+      "arti": "ada / memiliki",
+      "jenis": "Kata Kerja",
+      "catatan": "Benda yang dimiliki ditandai partikel が (じかんがあります).",
+      "pitch": 3
+    },
+    {
+      "id": "b9-v3",
+      "kana": "すき",
+      "kanji": "好き",
+      "romaji": "suki",
+      "arti": "suka",
+      "jenis": "Kata Sifat な",
+      "pitch": 2
+    },
+    {
+      "id": "b9-v4",
+      "kana": "きらい",
+      "kanji": "嫌い",
+      "romaji": "kirai",
+      "arti": "tidak suka / benci",
+      "jenis": "Kata Sifat な",
+      "pitch": 0
+    },
+    {
+      "id": "b9-v5",
+      "kana": "じょうず",
+      "kanji": "上手",
+      "romaji": "jouzu",
+      "arti": "pandai / mahir",
+      "jenis": "Kata Sifat な",
+      "catatan": "Dipakai memuji orang lain, jarang dipakai memuji diri sendiri.",
+      "pitch": 3
+    },
+    {
+      "id": "b9-v6",
+      "kana": "へた",
+      "kanji": "下手",
+      "romaji": "heta",
+      "arti": "tidak pandai / payah",
+      "jenis": "Kata Sifat な",
+      "pitch": 2
+    },
+    {
+      "id": "b9-v7",
+      "kana": "りょうり",
+      "kanji": "料理",
+      "romaji": "ryouri",
+      "arti": "masakan",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b9-v8",
+      "kana": "スポーツ",
+      "romaji": "supootsu",
+      "arti": "olahraga",
+      "jenis": "Kata Benda",
+      "pitch": 2
+    },
+    {
+      "id": "b9-v9",
+      "kana": "おんがく",
+      "kanji": "音楽",
+      "romaji": "ongaku",
+      "arti": "musik",
+      "jenis": "Kata Benda",
+      "pitch": 1
+    },
+    {
+      "id": "b9-v10",
+      "kana": "うた",
+      "kanji": "歌",
+      "romaji": "uta",
+      "arti": "lagu",
+      "jenis": "Kata Benda",
+      "pitch": 2
+    },
+    {
+      "id": "b9-v11",
+      "kana": "かんじ",
+      "kanji": "漢字",
+      "romaji": "kanji",
+      "arti": "huruf Kanji",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b9-v12",
+      "kana": "じかん",
+      "kanji": "時間",
+      "romaji": "jikan",
+      "arti": "waktu",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b9-v13",
+      "kana": "やくそく",
+      "kanji": "約束",
+      "romaji": "yakusoku",
+      "arti": "janji",
+      "jenis": "Kata Benda",
+      "pitch": 0
+    },
+    {
+      "id": "b9-v14",
+      "kana": "よく",
+      "romaji": "yoku",
+      "arti": "dengan baik / sering",
+      "jenis": "Kata Keterangan",
+      "pitch": 1
+    },
+    {
+      "id": "b9-v15",
+      "kana": "だいたい",
+      "romaji": "daitai",
+      "arti": "sebagian besar / kira-kira",
+      "jenis": "Kata Keterangan",
+      "pitch": 0
+    },
+    {
+      "id": "b9-v16",
+      "kana": "すこし",
+      "kanji": "少し",
+      "romaji": "sukoshi",
+      "arti": "sedikit",
+      "jenis": "Kata Keterangan",
+      "pitch": 2
+    },
+    {
+      "id": "b9-v17",
+      "kana": "ぜんぜん",
+      "kanji": "全然",
+      "romaji": "zenzen",
+      "arti": "sama sekali (tidak)",
+      "jenis": "Kata Keterangan",
+      "catatan": "Selalu diikuti bentuk negatif (ぜんぜんわかりません).",
+      "pitch": 0
+    },
+    {
+      "id": "b9-v18",
+      "kana": "どうして",
+      "romaji": "doushite",
+      "arti": "mengapa / kenapa",
+      "jenis": "Kata Tanya",
+      "pitch": 1
+    }
+  ],
+  "polaKalimat": [
+    {
+      "id": "b9-p1",
+      "pola": "Orang は + Benda + が + 好き ／ 嫌い ／ 上手 ／ 下手 です",
+      "artiSingkat": "Suka / tidak suka / pandai / kurang pandai dalam ...",
+      "penjelasan": "Objek dari perasaan (好き・嫌い) dan keahlian (上手・下手) ditandai partikel が, bukan を.",
+      "catatan": "Keempat kata ini adalah Kata Sifat な. Contoh: どんなスポーツが好きですか (Olahraga apa yang Anda suka?).",
+      "contoh": [
+        {
+          "id": "b9-p1-c1",
+          "plainJp": "わたしはにほんのおんがくがすきです。",
+          "romaji": "Watashi wa Nihon no ongaku ga suki desu.",
+          "arti": "Saya suka musik Jepang.",
+          "segments": [
+            {
+              "t": "私",
+              "f": "わたし"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "日本",
+              "f": "にほん"
+            },
+            {
+              "t": "の",
+              "role": "particle"
+            },
+            {
+              "t": "音楽",
+              "f": "おんがく"
+            },
+            {
+              "t": "が",
+              "role": "particle",
+              "note": "Objek rasa suka ditandai が."
+            },
+            {
+              "t": "好",
+              "f": "す"
+            },
+            {
+              "t": "きです",
+              "role": "pattern"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b9-p2",
+      "pola": "Orang は + Benda + が + わかります ／ あります",
+      "artiSingkat": "Mengerti ... / Memiliki ...",
+      "penjelasan": "Kata kerja わかります (paham/mengerti) dan あります (punya/memiliki waktu, uang, janji) juga menggunakan partikel が untuk objeknya.",
+      "catatan": "Contoh: ひらがながわかります (paham Hiragana), きょうはやくそくがあります (hari ini ada janji).",
+      "contoh": [
+        {
+          "id": "b9-p2-c1",
+          "plainJp": "わたしはひらがながわかります。",
+          "romaji": "Watashi wa hiragana ga wakarimasu.",
+          "arti": "Saya mengerti huruf Hiragana.",
+          "segments": [
+            {
+              "t": "私",
+              "f": "わたし"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "ひらがな"
+            },
+            {
+              "t": "が",
+              "role": "particle",
+              "note": "わかります selalu memakai partikel が."
+            },
+            {
+              "t": "分",
+              "f": "わ"
+            },
+            {
+              "t": "かります",
+              "role": "verb"
+            },
+            {
+              "t": "。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b9-p3",
+      "pola": "よく ／ だいたい ／ すこし ／ あまり…ない ／ ぜんぜん…ない",
+      "artiSingkat": "Menyatakan tingkat pemahaman atau jumlah",
+      "penjelasan": "Kata keterangan tingkat diletakkan sebelum kata kerja/sifat. Perhatikan bahwa あまり (tidak terlalu) dan ぜんぜん (sama sekali tidak) wajib ditutup bentuk negatif.",
+      "catatan": "Untuk jumlah benda (uang/waktu), gunakan たくさん (banyak) dan すこし (sedikit).",
+      "contoh": [
+        {
+          "id": "b9-p3-c1",
+          "plainJp": "かんじはすこしわかりますが、ぜんぜんかけません。",
+          "romaji": "Kanji wa sukoshi wakarimasu ga, zenzen kakemasen.",
+          "arti": "Kanji saya paham sedikit, tetapi sama sekali tidak bisa menulisnya.",
+          "segments": [
+            {
+              "t": "漢字",
+              "f": "かんじ"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "少",
+              "f": "すこ"
+            },
+            {
+              "t": "し",
+              "role": "pattern"
+            },
+            {
+              "t": "分",
+              "f": "わ"
+            },
+            {
+              "t": "かります"
+            },
+            {
+              "t": "が",
+              "role": "particle"
+            },
+            {
+              "t": "、"
+            },
+            {
+              "t": "全然",
+              "f": "ぜんぜん",
+              "note": "Wajib diikuti bentuk negatif."
+            },
+            {
+              "t": "書",
+              "f": "か"
+            },
+            {
+              "t": "けません。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b9-p4",
+      "pola": "Kalimat Alasan + から、Kalimat Akibat",
+      "artiSingkat": "Karena (alasan), maka (akibat)",
+      "penjelasan": "Menambahkan から di akhir klausa pertama menyatakan sebab atau alasan bagi klausa kedua. Untuk menanyakan alasan, gunakan どうして.",
+      "catatan": "Dalam percakapan, jawaban どうして boleh langsung 'Alasan + からです'.",
+      "contoh": [
+        {
+          "id": "b9-p4-c1",
+          "plainJp": "じかんがありませんから、しんぶんをよみません。",
+          "romaji": "Jikan ga arimasen kara, shinbun o yomimasen.",
+          "arti": "Karena tidak ada waktu, saya tidak membaca koran.",
+          "segments": [
+            {
+              "t": "時間",
+              "f": "じかん"
+            },
+            {
+              "t": "が",
+              "role": "particle"
+            },
+            {
+              "t": "ありません"
+            },
+            {
+              "t": "から",
+              "role": "pattern",
+              "note": "Penanda alasan ('karena')."
+            },
+            {
+              "t": "、"
+            },
+            {
+              "t": "新聞",
+              "f": "しんぶん"
+            },
+            {
+              "t": "を",
+              "role": "particle"
+            },
+            {
+              "t": "読",
+              "f": "よ"
+            },
+            {
+              "t": "みません。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohKalimat": [
+    {
+      "id": "b9-e1",
+      "plainJp": "リナさんはりょうりがじょうずです。",
+      "romaji": "Rina-san wa ryouri ga jouzu desu.",
+      "arti": "Sdri. Rina pandai memasak.",
+      "segments": [
+        {
+          "t": "リナさん"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "料理",
+          "f": "りょうり"
+        },
+        {
+          "t": "が",
+          "role": "particle"
+        },
+        {
+          "t": "上手",
+          "f": "じょうず"
+        },
+        {
+          "t": "です。"
+        }
+      ]
+    },
+    {
+      "id": "b9-e2",
+      "plainJp": "わたしはうたがへたです。",
+      "romaji": "Watashi wa uta ga heta desu.",
+      "arti": "Saya tidak pandai bernyanyi.",
+      "segments": [
+        {
+          "t": "私",
+          "f": "わたし"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "歌",
+          "f": "うた"
+        },
+        {
+          "t": "が",
+          "role": "particle"
+        },
+        {
+          "t": "下手",
+          "f": "へた"
+        },
+        {
+          "t": "です。"
+        }
+      ]
+    },
+    {
+      "id": "b9-e3",
+      "plainJp": "えいごがだいたいわかります。",
+      "romaji": "Eigo ga daitai wakarimasu.",
+      "arti": "Saya mengerti sebagian besar bahasa Inggris.",
+      "segments": [
+        {
+          "t": "英語",
+          "f": "えいご"
+        },
+        {
+          "t": "が",
+          "role": "particle"
+        },
+        {
+          "t": "だいたい",
+          "role": "pattern"
+        },
+        {
+          "t": "分",
+          "f": "わ"
+        },
+        {
+          "t": "かります",
+          "role": "verb"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "b9-e4",
+      "plainJp": "きょうはこまかいおかねがぜんぜんありません。",
+      "romaji": "Kyou wa komakai okane ga zenzen arimasen.",
+      "arti": "Hari ini saya sama sekali tidak punya uang receh.",
+      "segments": [
+        {
+          "t": "今日",
+          "f": "きょう"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "細かい"
+        },
+        {
+          "t": "お金",
+          "f": "おかね"
+        },
+        {
+          "t": "が",
+          "role": "particle"
+        },
+        {
+          "t": "全然",
+          "f": "ぜんぜん",
+          "note": "Sama sekali tidak."
+        },
+        {
+          "t": "ありません。"
+        }
+      ]
+    },
+    {
+      "id": "b9-e5",
+      "plainJp": "あしたはやすみですから、ゆっくりねます。",
+      "romaji": "Ashita wa yasumi desu kara, yukkuri nemasu.",
+      "arti": "Karena besok libur, saya akan tidur dengan santai.",
+      "segments": [
+        {
+          "t": "明日",
+          "f": "あした"
+        },
+        {
+          "t": "は",
+          "role": "particle"
+        },
+        {
+          "t": "休",
+          "f": "やす"
+        },
+        {
+          "t": "みです"
+        },
+        {
+          "t": "から",
+          "role": "pattern"
+        },
+        {
+          "t": "、ゆっくり"
+        },
+        {
+          "t": "寝",
+          "f": "ね"
+        },
+        {
+          "t": "ます。"
+        }
+      ]
+    },
+    {
+      "id": "b9-e6",
+      "plainJp": "どうしてきのうはやくかえりましたか。ようじがありましたから。",
+      "romaji": "Doushite kinou hayaku kaerimashita ka. Youji ga arimashita kara.",
+      "arti": "Mengapa kemarin pulang cepat? Karena ada urusan.",
+      "segments": [
+        {
+          "t": "どうして",
+          "role": "pattern"
+        },
+        {
+          "t": "昨日",
+          "f": "きのう"
+        },
+        {
+          "t": "早",
+          "f": "はや"
+        },
+        {
+          "t": "く"
+        },
+        {
+          "t": "帰",
+          "f": "かえ"
+        },
+        {
+          "t": "りましたか。"
+        },
+        {
+          "t": "用事",
+          "f": "ようじ"
+        },
+        {
+          "t": "が",
+          "role": "particle"
+        },
+        {
+          "t": "ありました"
+        },
+        {
+          "t": "から",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    }
+  ],
+  "percakapan": {
+    "judul": "Menolak Ajakan dengan Sopan",
+    "konteks": "Tanaka mengajak Mika menonton konser musik akhir pekan ini.",
+    "baris": [
+      {
+        "id": "b9-k1",
+        "speaker": "Tanaka",
+        "peran": "Teman",
+        "side": "left",
+        "plainJp": "ミカさんはどんなおんがくがすきですか。",
+        "romaji": "Mika-san wa donna ongaku ga suki desu ka.",
+        "arti": "Mika, musik seperti apa yang Anda suka?",
+        "segments": [
+          {
+            "t": "ミカさん"
+          },
+          {
+            "t": "は",
+            "role": "particle"
+          },
+          {
+            "t": "どんな"
+          },
+          {
+            "t": "音楽",
+            "f": "おんがく"
+          },
+          {
+            "t": "が",
+            "role": "particle"
+          },
+          {
+            "t": "好",
+            "f": "す"
+          },
+          {
+            "t": "きですか",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b9-k2",
+        "speaker": "Mika",
+        "peran": "Teman",
+        "side": "right",
+        "plainJp": "わたしはジャズがすきです。よくききます。",
+        "romaji": "Watashi wa jazu ga suki desu. Yoku kikimasu.",
+        "arti": "Saya suka musik jazz. Saya sering mendengarkannya.",
+        "segments": [
+          {
+            "t": "私",
+            "f": "わたし"
+          },
+          {
+            "t": "は",
+            "role": "particle"
+          },
+          {
+            "t": "ジャズ"
+          },
+          {
+            "t": "が",
+            "role": "particle"
+          },
+          {
+            "t": "好",
+            "f": "す"
+          },
+          {
+            "t": "きです。よく"
+          },
+          {
+            "t": "聞",
+            "f": "き"
+          },
+          {
+            "t": "きます。"
+          }
+        ]
+      },
+      {
+        "id": "b9-k3",
+        "speaker": "Tanaka",
+        "peran": "Teman",
+        "side": "left",
+        "plainJp": "そうですか。こんしゅうのどようび、いっしょにコンサートへいきませんか。",
+        "romaji": "Sou desu ka. Konshuu no doyoubi, issho ni konsaato e ikimasen ka.",
+        "arti": "Oh begitu. Sabtu minggu ini, maukah pergi ke konser bersama?",
+        "segments": [
+          {
+            "t": "そうですか。"
+          },
+          {
+            "t": "今週",
+            "f": "こんしゅう"
+          },
+          {
+            "t": "の"
+          },
+          {
+            "t": "土曜日",
+            "f": "どようび"
+          },
+          {
+            "t": "、"
+          },
+          {
+            "t": "一緒",
+            "f": "いっしょ"
+          },
+          {
+            "t": "にコンサートへ"
+          },
+          {
+            "t": "行",
+            "f": "い"
+          },
+          {
+            "t": "きませんか。"
+          }
+        ]
+      },
+      {
+        "id": "b9-k4",
+        "speaker": "Mika",
+        "peran": "Teman",
+        "side": "right",
+        "plainJp": "すみません。どようびはともだちとやくそくがありますから、ちょっと…。",
+        "romaji": "Sumimasen. Doyoubi wa tomodachi to yakusoku ga arimasu kara, chotto...",
+        "arti": "Maaf. Karena hari Sabtu ada janji dengan teman, agak sulit…",
+        "segments": [
+          {
+            "t": "すみません。"
+          },
+          {
+            "t": "土曜日",
+            "f": "どようび"
+          },
+          {
+            "t": "は",
+            "role": "particle"
+          },
+          {
+            "t": "友達",
+            "f": "ともだち"
+          },
+          {
+            "t": "と",
+            "role": "particle"
+          },
+          {
+            "t": "約束",
+            "f": "やくそく"
+          },
+          {
+            "t": "が",
+            "role": "particle"
+          },
+          {
+            "t": "あります"
+          },
+          {
+            "t": "から",
+            "role": "pattern"
+          },
+          {
+            "t": "、ちょっと…。"
+          }
+        ]
+      },
+      {
+        "id": "b9-k5",
+        "speaker": "Tanaka",
+        "peran": "Teman",
+        "side": "left",
+        "plainJp": "そうですか。ざんねんですね。またこんどおねがいします。",
+        "romaji": "Sou desu ka. Zannen desu ne. Mata kondo onegaishimasu.",
+        "arti": "Begitu ya. Sayang sekali. Lain kali saja ya.",
+        "segments": [
+          {
+            "t": "そうですか。"
+          },
+          {
+            "t": "残念",
+            "f": "ざんねん"
+          },
+          {
+            "t": "ですね。また今度お願いします。"
+          }
+        ]
+      },
+      {
+        "id": "b9-k6",
+        "speaker": "Mika",
+        "peran": "Teman",
+        "side": "right",
+        "plainJp": "はい、つぎはぜひいきましょう。",
+        "romaji": "Hai, tsugi wa zehi ikimashou.",
+        "arti": "Iya, lain kali ayo kita pergi bersama.",
+        "segments": [
+          {
+            "t": "はい、"
+          },
+          {
+            "t": "次",
+            "f": "つぎ"
+          },
+          {
+            "t": "はぜひ"
+          },
+          {
+            "t": "行",
+            "f": "い"
+          },
+          {
+            "t": "きましょう。"
+          }
+        ]
+      }
+    ]
+  },
+  "kanji": [
+    {
+      "karakter": "好",
+      "arti": "suka / baik",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "す(き)"
+      ],
+      "goresan": 6,
+      "tips": "Ibu/wanita (女) di sebelah anak (子): kasih sayang dan rasa suka.",
+      "contohKata": [
+        {
+          "kata": "好き",
+          "baca": "すき",
+          "arti": "suka"
+        },
+        {
+          "kata": "大好き",
+          "baca": "だいすき",
+          "arti": "sangat suka"
+        }
+      ]
+    },
+    {
+      "karakter": "上",
+      "arti": "atas / pandai",
+      "onyomi": [
+        "ジョウ"
+      ],
+      "kunyomi": [
+        "うえ"
+      ],
+      "goresan": 3,
+      "tips": "Garis vertikal berdiri di atas permukaan horizontal.",
+      "contohKata": [
+        {
+          "kata": "上手",
+          "baca": "じょうず",
+          "arti": "pandai / mahir"
+        },
+        {
+          "kata": "上",
+          "baca": "うえ",
+          "arti": "atas"
+        }
+      ]
+    },
+    {
+      "karakter": "下",
+      "arti": "bawah / kurang pandai",
+      "onyomi": [
+        "カ",
+        "ゲ"
+      ],
+      "kunyomi": [
+        "した"
+      ],
+      "goresan": 3,
+      "tips": "Kebalikan dari 上: garis menggantung di bawah permukaan.",
+      "contohKata": [
+        {
+          "kata": "下手",
+          "baca": "へた",
+          "arti": "tidak pandai"
+        },
+        {
+          "kata": "下",
+          "baca": "した",
+          "arti": "bawah"
+        }
+      ]
+    },
+    {
+      "karakter": "分",
+      "arti": "mengerti / menit / membagi",
+      "onyomi": [
+        "ブン",
+        "フン"
+      ],
+      "kunyomi": [
+        "わ(かる)"
+      ],
+      "goresan": 4,
+      "tips": "Pisau (刀) membelah menjadi dua bagian (八): memahami detail.",
+      "contohKata": [
+        {
+          "kata": "分かります",
+          "baca": "わかります",
+          "arti": "mengerti / paham"
+        },
+        {
+          "kata": "十分",
+          "baca": "じゅっぷん",
+          "arti": "10 menit"
+        }
+      ]
+    },
+    {
+      "karakter": "音",
+      "arti": "suara / bunyi",
+      "onyomi": [
+        "オン"
+      ],
+      "kunyomi": [
+        "おと"
+      ],
+      "goresan": 9,
+      "tips": "Berdiri (立) di atas matahari/mulut (日) mengeluarkan bunyi.",
+      "contohKata": [
+        {
+          "kata": "音楽",
+          "baca": "おんがく",
+          "arti": "musik"
+        },
+        {
+          "kata": "発音",
+          "baca": "はつおん",
+          "arti": "pelafalan"
+        }
+      ]
+    }
+  ],
+  "kuis": [
+    {
+      "id": "b9-q1",
+      "type": "multiple_choice",
+      "prompt": "Partikel yang BENAR sebelum kata 好きです (suka) adalah…",
+      "promptJp": "わたしは スポーツ（　）すきです。",
+      "options": [
+        "を",
+        "が",
+        "で",
+        "へ"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Objek rasa suka (好き) dan tidak suka (嫌い) wajib memakai partikel が."
+    },
+    {
+      "id": "b9-q2",
+      "type": "multiple_choice",
+      "prompt": "Partikel yang BENAR sebelum わかります (mengerti) adalah…",
+      "promptJp": "にほんご（　）すこし わかります。",
+      "options": [
+        "を",
+        "に",
+        "が",
+        "で"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "Kata kerja わかります selalu menandai hal yang dipahami dengan partikel が."
+    },
+    {
+      "id": "b9-q3",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi kalimat: 'Saya sama sekali tidak mengerti Kanji.'",
+      "promptJp": "かんじが（　）わかりません。",
+      "options": [
+        "よく",
+        "だいたい",
+        "すこし",
+        "ぜんぜん"
+      ],
+      "correctIndex": 3,
+      "pembahasan": "ぜんぜん (sama sekali tidak) selalu berpasangan dengan bentuk negatif."
+    },
+    {
+      "id": "b9-q4",
+      "type": "multiple_choice",
+      "prompt": "Partikel penanda alasan ('karena') adalah…",
+      "promptJp": "じかんが ありません（　）、テレビを みません。",
+      "options": [
+        "から",
+        "まで",
+        "へ",
+        "を"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "から di akhir klausa pertama menyatakan alasan ('karena tidak ada waktu')."
+    },
+    {
+      "id": "b9-q5",
+      "type": "multiple_choice",
+      "prompt": "Kata tanya untuk menanyakan alasan ('Mengapa?') adalah…",
+      "options": [
+        "どんな",
+        "どう",
+        "どうして",
+        "どちら"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "どうして berarti mengapa / kenapa."
+    },
+    {
+      "id": "b9-q6",
+      "type": "multiple_choice",
+      "prompt": "Lawan kata dari じょうず（上手 = pandai）adalah…",
+      "options": [
+        "すき",
+        "きらい",
+        "へた",
+        "よく"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "じょうず（上手）berlawanan arti dengan へた（下手 = tidak pandai）."
+    },
+    {
+      "id": "b9-q7",
+      "type": "multiple_choice",
+      "prompt": "Lawan kata dari すき（好き = suka）adalah…",
+      "options": [
+        "へた",
+        "きらい",
+        "すこし",
+        "だいたい"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "すき（好き）berlawanan dengan きらい（嫌い = tidak suka）."
+    },
+    {
+      "id": "b9-q8",
+      "type": "multiple_choice",
+      "prompt": "Urutan tingkat pemahaman dari TERTINGGI ke TERENDAH yang benar adalah…",
+      "options": [
+        "よく → だいたい → すこし → ぜんぜん…ない",
+        "すこし → よく → だいたい → ぜんぜん…ない",
+        "だいたい → よく → ぜんぜん → すこし",
+        "ぜんぜん → すこし → だいたい → よく"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "よく (sangat paham) > だいたい (sebagian besar) > すこし (sedikit) > ぜんぜん…ない (sama sekali tidak)."
+    },
+    {
+      "id": "b9-q9",
+      "type": "multiple_choice",
+      "prompt": "Arti dari kalimat 'きょうは やくそくが あります' adalah…",
+      "options": [
+        "Hari ini saya tidak punya waktu.",
+        "Hari ini saya ada janji.",
+        "Hari ini saya suka musik.",
+        "Hari ini saya paham bahasa Jepang."
+      ],
+      "correctIndex": 1,
+      "pembahasan": "やくそく（約束）= janji; あります = ada / memiliki."
+    },
+    {
+      "id": "b9-q10",
+      "type": "multiple_choice",
+      "prompt": "Pilih kalimat yang SALAH secara tata bahasa:",
+      "options": [
+        "えいごが よく わかります。",
+        "えいごが あまり わかりません。",
+        "えいごが ぜんぜん わかります。",
+        "えいごが すこし わかります。"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "ぜんぜん TIDAK boleh dipakai bersama kalimat positif (わかります); wajib ぜんぜん わかりません."
+    },
+    {
+      "id": "b9-q11",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda りょうり（料理）?",
+      "options": [
+        "olahraga",
+        "masakan",
+        "lagu",
+        "janji"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "りょうり（料理）berarti masakan / hidangan."
+    },
+    {
+      "id": "b9-q12",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan yang benar untuk Kanji 上手?",
+      "options": [
+        "へた",
+        "じょうず",
+        "うえ",
+        "おんがく"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "上手 dibaca じょうず (pandai / mahir)."
+    },
+    {
+      "id": "b9-q13",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan yang benar untuk Kanji 下手?",
+      "options": [
+        "した",
+        "じょうず",
+        "へた",
+        "すき"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "下手 dibaca へた (tidak pandai / payah)."
+    },
+    {
+      "id": "b9-q14",
+      "type": "multiple_choice",
+      "prompt": "Bagaimana menanyakan 'Olahraga apa yang Anda suka?'",
+      "options": [
+        "どんな スポーツが すきですか。",
+        "どうして スポーツが すきですか。",
+        "どこで スポーツが すきですか。",
+        "いつ スポーツを すきですか。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "どんな + kata benda + が すきですか menanyakan jenis hal yang disukai."
+    },
+    {
+      "id": "b9-q15",
+      "type": "multiple_choice",
+      "prompt": "Mengapa じょうず (pandai) jarang dipakai untuk memuji diri sendiri dalam budaya Jepang?",
+      "options": [
+        "Karena じょうず hanya untuk hewan",
+        "Karena terdengar sombong; lebih sopan dipakai memuji orang lain",
+        "Karena じょうず adalah kata kerja lampau",
+        "Karena じょうず berarti tidak pandai"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Dalam budaya sopan santun Jepang, じょうず dipakai memuji kemampuan orang lain."
+    },
+    {
+      "id": "b9-q16",
+      "type": "multiple_choice",
+      "prompt": "Lengkapi jawaban untuk 'どうして きのう やすみましたか' (Mengapa kemarin absen?):",
+      "promptJp": "あたまが いたかったです（　）。",
+      "options": [
+        "から",
+        "が",
+        "を",
+        "へ"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Jawaban atas pertanyaan どうして diakhiri dengan から (karena kepala saya sakit)."
+    },
+    {
+      "id": "b9-q17",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata keterangan だいたい?",
+      "options": [
+        "sama sekali tidak",
+        "sebagian besar / kurang lebih",
+        "sangat banyak",
+        "hampir tidak pernah"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "だいたい berarti sebagian besar / secara garis besar."
+    },
+    {
+      "id": "b9-q18",
+      "type": "multiple_choice",
+      "prompt": "Pilih pasangan yang tepat untuk 'Saya tidak punya banyak uang':",
+      "promptJp": "おかねが（　）ありません。",
+      "options": [
+        "よく",
+        "たくさん",
+        "あまり",
+        "だいたい"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "あまり + ありません berarti 'tidak punya terlalu banyak'."
+    },
+    {
+      "id": "b9-q19",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda うた（歌）?",
+      "options": [
+        "musik",
+        "lagu",
+        "suara",
+        "tarian"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "うた（歌）berarti lagu, sedangkan おんがく（音楽）berarti musik."
+    },
+    {
+      "id": "b9-q20",
+      "type": "multiple_choice",
+      "prompt": "Kata 好き (suka) termasuk golongan kata apa?",
+      "options": [
+        "Kata Kerja",
+        "Kata Sifat い",
+        "Kata Sifat な",
+        "Kata Keterangan"
+      ],
+      "correctIndex": 2,
+      "pembahasan": "好き, 嫌い, 上手, dan 下手 semuanya adalah Kata Sifat な (negatif: すきじゃありません)."
+    },
+    {
+      "id": "b9-q21",
+      "type": "multiple_choice",
+      "prompt": "Bentuk negatif sopan dari すきです adalah…",
+      "options": [
+        "すきくないです",
+        "すきじゃありません",
+        "すきません",
+        "すくないです"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Karena 好き adalah Kata Sifat な, bentuk negatifnya adalah すきじゃありません."
+    },
+    {
+      "id": "b9-q22",
+      "type": "multiple_choice",
+      "prompt": "Arti dari 'あしたは やすみですから、えいがを みます' adalah…",
+      "options": [
+        "Besok saya libur tetapi tidak menonton film.",
+        "Karena besok libur, saya akan menonton film.",
+        "Mengapa besok libur dan menonton film?",
+        "Saya tidak suka film saat libur."
+      ],
+      "correctIndex": 1,
+      "pembahasan": "あしたは やすみですから (karena besok libur) + えいがを みます (menonton film)."
+    },
+    {
+      "id": "b9-q23",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya suka musik Jepang.'",
+      "tokens": [
+        "すきです",
+        "おんがくが",
+        "にほんの",
+        "わたしは"
+      ],
+      "correctOrder": [
+        "わたしは",
+        "にほんの",
+        "おんがくが",
+        "すきです"
+      ],
+      "pembahasan": "Topik (わたしは) + Objek が (にほんのおんがくが) + すきです."
+    },
+    {
+      "id": "b9-q24",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Sdri. Rina pandai memasak.'",
+      "tokens": [
+        "じょうずです",
+        "りょうりが",
+        "リナさんは"
+      ],
+      "correctOrder": [
+        "リナさんは",
+        "りょうりが",
+        "じょうずです"
+      ],
+      "pembahasan": "リナさんは + りょうりが + じょうずです."
+    },
+    {
+      "id": "b9-q25",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya mengerti sedikit bahasa Jepang.'",
+      "tokens": [
+        "わかります",
+        "すこし",
+        "にほんごが"
+      ],
+      "correctOrder": [
+        "にほんごが",
+        "すこし",
+        "わかります"
+      ],
+      "pembahasan": "Objek (にほんごが) + kata keterangan (すこし) + わかります."
+    },
+    {
+      "id": "b9-q26",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya sama sekali tidak mengerti Kanji.'",
+      "tokens": [
+        "わかりません",
+        "ぜんぜん",
+        "かんじが"
+      ],
+      "correctOrder": [
+        "かんじが",
+        "ぜんぜん",
+        "わかりません"
+      ],
+      "pembahasan": "かんじが + ぜんぜん + bentuk negatif (わかりません)."
+    },
+    {
+      "id": "b9-q27",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Karena tidak ada waktu, saya tidak makan.'",
+      "tokens": [
+        "たべません",
+        "じかんが",
+        "ありませんから"
+      ],
+      "correctOrder": [
+        "じかんが",
+        "ありませんから",
+        "たべません"
+      ],
+      "pembahasan": "Alasan (じかんがありませんから) diletakkan sebelum akibat (たべません)."
+    },
+    {
+      "id": "b9-q28",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Hari ini saya ada janji.'",
+      "tokens": [
+        "あります",
+        "やくそくが",
+        "きょうは"
+      ],
+      "correctOrder": [
+        "きょうは",
+        "やくそくが",
+        "あります"
+      ],
+      "pembahasan": "きょうは + やくそくが + あります."
+    },
+    {
+      "id": "b9-q29",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Karena besok libur, saya pergi ke Kyoto.'",
+      "tokens": [
+        "いきます",
+        "きょうとへ",
+        "あしたは",
+        "やすみですから"
+      ],
+      "correctOrder": [
+        "あしたは",
+        "やすみですから",
+        "きょうとへ",
+        "いきます"
+      ],
+      "pembahasan": "Alasan (あしたは やすみですから) + akibat (きょうとへ いきます)."
+    },
+    {
+      "id": "b9-q30",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Olahraga apa yang Anda suka?'",
+      "tokens": [
+        "すきですか",
+        "スポーツが",
+        "どんな"
+      ],
+      "correctOrder": [
+        "どんな",
+        "スポーツが",
+        "すきですか"
+      ],
+      "pembahasan": "どんな + kata benda (スポーツが) + すきですか."
+    },
+    {
+      "id": "b9-q31",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda ようじ（用事）?",
+      "options": [
+        "hobi",
+        "urusan / keperluan",
+        "konser",
+        "tiket"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "ようじ（用事）berarti urusan / keperluan, sering dipakai sebagai alasan sopan (ようじがありますから)."
+    },
+    {
+      "id": "b9-q32",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata keterangan たくさん?",
+      "options": [
+        "sedikit",
+        "banyak (untuk jumlah benda)",
+        "sama sekali tidak",
+        "kira-kira"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "たくさん menyatakan jumlah banyak (mis. おかねが たくさん あります)."
+    },
+    {
+      "id": "b9-q33",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata keterangan はやく（早く）?",
+      "options": [
+        "pelan-pelan",
+        "cepat / awal",
+        "sering",
+        "kadang-kadang"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "はやく berarti cepat / lebih awal (mis. はやく かえります = pulang lebih awal)."
+    },
+    {
+      "id": "b9-q34",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda こまかいおかね（細かいお金）?",
+      "options": [
+        "uang kertas besar",
+        "uang receh / uang kecil",
+        "kartu kredit",
+        "dompet kecil"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "こまかいおかね berarti uang receh / pecahan kecil."
+    },
+    {
+      "id": "b9-q35",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda チケット?",
+      "options": [
+        "tiket (konser/acara/film)",
+        "uang receh",
+        "janji",
+        "lagu"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "チケット (ticket) umumnya dipakai untuk tiket konser, bioskop, atau acara."
+    },
+    {
+      "id": "b9-q36",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang SALAH secara tata bahasa?",
+      "options": [
+        "わたしは コーヒーが すきです。",
+        "わたしは コーヒーを すきです。",
+        "たなかさんは テニスが じょうずです。",
+        "わたしは ひらがなが わかります。"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Kata 好き (suka) wajib memakai partikel が, bukan を."
+    },
+    {
+      "id": "b9-q37",
+      "type": "multiple_choice",
+      "prompt": "Manakah kalimat yang SALAH penggunaan kata keterangannya?",
+      "options": [
+        "かんじが すこし わかります。",
+        "かんじが あまり わかりません。",
+        "かんじが ぜんぜん わかりません。",
+        "かんじが あまり わかります。"
+      ],
+      "correctIndex": 3,
+      "pembahasan": "あまり wajib diikuti kalimat negatif (わかりません), tidak boleh dengan わかります."
+    },
+    {
+      "id": "b9-q38",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「こんしゅうの にちようび、いっしょに えいがを みませんか。」 Penolakan halus khas Jepang adalah…",
+      "options": [
+        "にちようびは ちょっと…。",
+        "にちようびは ぜんぜん。",
+        "にちようびは だいたい。",
+        "にちようびは たくさん。"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "「～は ちょっと…」 adalah cara sangat sopan menolak ajakan secara tidak langsung di Jepang."
+    },
+    {
+      "id": "b9-q39",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「ざんねんですね。」 Ungkapan ざんねんですね berarti…",
+      "options": [
+        "Selamat ya!",
+        "Sayang sekali ya.",
+        "Sama-sama.",
+        "Tidak apa-apa."
+      ],
+      "correctIndex": 1,
+      "pembahasan": "ざんねんですね（残念ですね）berarti 'Sayang sekali ya'."
+    },
+    {
+      "id": "b9-q40",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari ungkapan 'また こんど おねがいします'?",
+      "options": [
+        "Sekarang saja ya.",
+        "Lain kali saja ya.",
+        "Kemarin sudah ya.",
+        "Jangan pernah lagi."
+      ],
+      "correctIndex": 1,
+      "pembahasan": "またこんど berarti 'lain kali / kesempatan berikutnya'."
+    },
+    {
+      "id": "b9-q41",
+      "type": "multiple_choice",
+      "prompt": "Pilih kata keterangan yang tepat untuk jumlah uang ('punya banyak uang'):",
+      "promptJp": "おかねが（　）あります。",
+      "options": [
+        "たくさん",
+        "よく",
+        "だいたい",
+        "ぜんぜん"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Untuk jumlah benda (uang/buku/waktu), gunakan たくさん (banyak), bukan よく."
+    },
+    {
+      "id": "b9-q42",
+      "type": "multiple_choice",
+      "prompt": "Pilih kata keterangan yang tepat untuk tingkat pemahaman ('mengerti dengan baik'):",
+      "promptJp": "にほんごが（　）わかります。",
+      "options": [
+        "たくさん",
+        "よく",
+        "あまり",
+        "ぜんぜん"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "Untuk tingkat pemahaman/frekuensi, gunakan よく (dengan baik / sangat paham), bukan たくさん."
+    },
+    {
+      "id": "b9-q43",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda え（絵）?",
+      "options": [
+        "lagu",
+        "gambar / lukisan",
+        "huruf",
+        "olahraga"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "え（絵）berarti gambar atau lukisan (mis. えが じょうずです = pandai menggambar)."
+    },
+    {
+      "id": "b9-q44",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kata benda ローマじ（ローマ字）?",
+      "options": [
+        "huruf Kanji",
+        "huruf Latin / Romaji",
+        "huruf Hiragana",
+        "huruf Katakana"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "ローマじ berarti huruf alfabet Latin / Romaji."
+    },
+    {
+      "id": "b9-q45",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 分かります?",
+      "options": [
+        "あります",
+        "わかります",
+        "いきます",
+        "ききます"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "分かります dibaca わかります (mengerti / paham)."
+    },
+    {
+      "id": "b9-q46",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 音楽?",
+      "options": [
+        "おんがく",
+        "かんじ",
+        "りょうり",
+        "やくそく"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "音楽 dibaca おんがく (musik)."
+    },
+    {
+      "id": "b9-q47",
+      "type": "multiple_choice",
+      "prompt": "Apa bacaan Kanji 好き?",
+      "options": [
+        "きらい",
+        "すき",
+        "じょうず",
+        "へた"
+      ],
+      "correctIndex": 1,
+      "pembahasan": "好き dibaca すき (suka)."
+    },
+    {
+      "id": "b9-q48",
+      "type": "multiple_choice",
+      "prompt": "Dialog — A:「どうして コーヒーを のみませんか。」 B:「すきじゃありません（　）。」",
+      "options": [
+        "から",
+        "が",
+        "を",
+        "で"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "Menjawab pertanyaan どうして (mengapa) diakhiri dengan から (karena tidak suka)."
+    },
+    {
+      "id": "b9-q49",
+      "type": "multiple_choice",
+      "prompt": "Perbedaan よく dalam 'よく わかります' vs 'よく えいがを みます' adalah…",
+      "options": [
+        "Pada わかります berarti 'dengan baik', pada みます berarti 'sering'",
+        "Keduanya berarti 'sedikit'",
+        "Keduanya hanya untuk bentuk negatif",
+        "よく berarti 'tidak pernah'"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "よく memiliki dua makna utama: 'dengan baik' (kemampuan) dan 'sering' (frekuensi kegiatan)."
+    },
+    {
+      "id": "b9-q50",
+      "type": "multiple_choice",
+      "prompt": "Apa arti dari kalimat 'わたしは さかなが きらいです'?",
+      "options": [
+        "Saya suka ikan.",
+        "Saya tidak suka ikan.",
+        "Saya pandai memasak ikan.",
+        "Saya membeli ikan."
+      ],
+      "correctIndex": 1,
+      "pembahasan": "さかな (ikan) + が + きらいです (tidak suka)."
+    },
+    {
+      "id": "b9-q51",
+      "type": "multiple_choice",
+      "prompt": "Kata benda untuk 'suami sendiri' saat berbicara dengan orang lain adalah…",
+      "options": [
+        "おっと（夫）／ しゅじん",
+        "ごしゅじん",
+        "つま（妻）",
+        "おくさん"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "おっと / しゅじん = suami sendiri; ごしゅじん = suami orang lain."
+    },
+    {
+      "id": "b9-q52",
+      "type": "multiple_choice",
+      "prompt": "Kata benda untuk 'istri sendiri' saat berbicara dengan orang lain adalah…",
+      "options": [
+        "つま（妻）／ かない",
+        "おくさん",
+        "あね",
+        "はは"
+      ],
+      "correctIndex": 0,
+      "pembahasan": "つま / かない = istri sendiri; おくさん = istri orang lain."
+    },
+    {
+      "id": "b9-q53",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya suka masakan Indonesia.'",
+      "tokens": [
+        "すきです",
+        "りょうりが",
+        "インドネシアの",
+        "わたしは"
+      ],
+      "correctOrder": [
+        "わたしは",
+        "インドネシアの",
+        "りょうりが",
+        "すきです"
+      ],
+      "pembahasan": "わたしは + インドネシアの + りょうりが + すきです."
+    },
+    {
+      "id": "b9-q54",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya paham sebagian besar huruf Hiragana.'",
+      "tokens": [
+        "わかります",
+        "だいたい",
+        "ひらがなが"
+      ],
+      "correctOrder": [
+        "ひらがなが",
+        "だいたい",
+        "わかります"
+      ],
+      "pembahasan": "ひらがなが + だいたい + わかります."
+    },
+    {
+      "id": "b9-q55",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya tidak terlalu punya uang.'",
+      "tokens": [
+        "ありません",
+        "あまり",
+        "おかねが"
+      ],
+      "correctOrder": [
+        "おかねが",
+        "あまり",
+        "ありません"
+      ],
+      "pembahasan": "おかねが + あまり + ありません."
+    },
+    {
+      "id": "b9-q56",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Karena ada urusan, saya pulang cepat.'",
+      "tokens": [
+        "かえります",
+        "はやく",
+        "ようじがありますから、"
+      ],
+      "correctOrder": [
+        "ようじがありますから、",
+        "はやく",
+        "かえります"
+      ],
+      "pembahasan": "Alasan (ようじがありますから、) + はやく + かえります."
+    },
+    {
+      "id": "b9-q57",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Mengapa kemarin tidak datang ke sekolah?'",
+      "tokens": [
+        "きませんでしたか",
+        "がっこうへ",
+        "きのう",
+        "どうして"
+      ],
+      "correctOrder": [
+        "どうして",
+        "きのう",
+        "がっこうへ",
+        "きませんでしたか"
+      ],
+      "pembahasan": "どうして + きのう + がっこうへ + きませんでしたか."
+    },
+    {
+      "id": "b9-q58",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Sdr. Budi pandai menggambar.'",
+      "tokens": [
+        "じょうずです",
+        "えが",
+        "ブディさんは"
+      ],
+      "correctOrder": [
+        "ブディさんは",
+        "えが",
+        "じょうずです"
+      ],
+      "pembahasan": "ブディさんは + えが + じょうずです."
+    },
+    {
+      "id": "b9-q59",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya sering mendengarkan lagu Jepang.'",
+      "tokens": [
+        "ききます",
+        "よく",
+        "にほんのうたを"
+      ],
+      "correctOrder": [
+        "よく",
+        "にほんのうたを",
+        "ききます"
+      ],
+      "pembahasan": "よく (sering) + にほんのうたを + ききます."
+    },
+    {
+      "id": "b9-q60",
+      "type": "sentence_order",
+      "prompt": "Susun menjadi: 'Saya tidak suka kopi.'",
+      "tokens": [
+        "きらいです",
+        "コーヒーが",
+        "わたしは"
+      ],
+      "correctOrder": [
+        "わたしは",
+        "コーヒーが",
+        "きらいです"
+      ],
+      "pembahasan": "わたしは + コーヒーが + きらいです."
+    }
+  ]
+}
