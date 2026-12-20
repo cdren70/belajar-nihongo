@@ -1,194 +1,123 @@
-<div align="center">
+# Belajar Nihongo
 
-# 日 Belajar Nihongo
+Aplikasi web pembelajaran bahasa Jepang (JLPT N5–N4) berbahasa Indonesia berbasis Next.js App Router dan Supabase. Kurikulum disusun mengikuti urutan tata bahasa *Minna no Nihongo 1 & 2* (50 bab dalam 10 unit) dengan konten materi, dialog, dan bank soal yang ditulis secara mandiri.
 
-**Platform Pembelajaran Bahasa Jepang Interaktif Berstandar Produksi (JLPT N5–N4)**
+**Production URL:** https://belajar-nihongo-pi.vercel.app
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-belajar--nihongo--pi.vercel.app-1e3d62?style=for-the-badge&logo=vercel&logoColor=white)](https://belajar-nihongo-pi.vercel.app/)
-[![Next.js](https://img.shields.io/badge/Next.js-16.5-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/React-19-149ECA?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![Supabase](https://img.shields.io/badge/Supabase-Auth%20%26%20PostgreSQL-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com/)
+## Status Rilis
 
-**JLPT N5 Tuntas 100% (Bab 1–25)** · **1.500 Soal Orisinal** · **1.107 Audio Neural HD** · **PWA Siap Install di HP**
+Rilis saat ini (**v1.0**) mencakup penyelesaian penuh materi tingkat **JLPT N5 (Unit 1–5 / Bab 1–25)** beserta modul evaluasi berjenjang dan dukungan Progressive Web App (PWA). Materi tingkat **JLPT N4 (Unit 6–10 / Bab 26–50)** dijadwalkan pada fase pengembangan berikutnya.
 
-[Coba Website Langsung](https://belajar-nihongo-pi.vercel.app/) · [Fitur Utama](#fitur-utama) · [Peta Kurikulum](#peta-kurikulum-jlpt-n5n4) · [Instalasi Lokal](#cara-menjalankan-secara-lokal) · [Deploy ke Vercel](#deploy-ke-vercel)
+| Cakupan | Status v1.0 |
+| :--- | :--- |
+| Modul Bab Aktif | Bab 1–25 (JLPT N5 lengkap) |
+| Bank Soal Evaluasi | 1.500 soal (60 soal per bab: 44 pilihan ganda, 16 susun kalimat) |
+| Kosakata | 450 entri dilengkapi data aksen nada Tokyo (*pitch accent*) |
+| Kanji | 125 karakter dasar (onyomi, kunyomi, jumlah goresan, contoh kata) |
+| Aset Audio | 1.107 klip MP3 Neural TTS (`ja-JP-NanamiNeural` & `ja-JP-KeitaNeural`) |
+| Evaluasi Gabungan | 5 Mini-Tryout Unit (20 soal/unit) dan 1 Ujian Akbar JLPT N5 (50 soal) |
 
-</div>
+## Arsitektur & Teknologi
 
----
+| Lapisan | Teknologi | Peran |
+| :--- | :--- | :--- |
+| Framework | Next.js 16.5 (App Router, Turbopack) | Rendering hibrida (*Partial Prerendering*), Server Components, Server Actions |
+| UI & Styling | React 19, TypeScript 5, Tailwind CSS 4 | Antarmuka responsif desktop & mobile, mode terang/gelap |
+| Validasi | Zod 4 | Validasi skema input pada seluruh Server Actions dan formulir autentikasi |
+| Basis Data & Auth | Supabase (PostgreSQL + Auth) | Manajemen akun, sesi lintas perangkat, penyimpanan progres & riwayat kuis |
+| Audio Pipeline | `msedge-tts` (dev tooling) | Generasi statis audio pelafalan bahasa Jepang ke `public/audio/` |
+| Hosting | Vercel | Deployment Serverless & distribusi aset statis via Edge CDN |
 
-## Tentang Proyek
+## Kapabilitas Sistem
 
-**Belajar Nihongo** adalah platform belajar bahasa Jepang *full-stack* berbahasa Indonesia yang dirancang untuk membawa pembelajar dari nol (huruf Kana) hingga lulus **JLPT N5 dan N4**. Alur tata bahasa disusun mengikuti progresi sistematis *Minna no Nihongo 1 & 2* (50 bab dalam 10 Unit), dengan **100% materi, contoh kalimat, dialog Kaiwa, dan bank soal yang ditulis secara orisinal**.
+### Modul Pembelajaran
+- **Dojo Kana (`/kana`):** 104 karakter Hiragana dan Katakana (dasar, dakuten, kombinasi) dengan pelafalan audio serta latihan identifikasi karakter.
+- **Ruang Belajar Bab (`/bab/[bab]`):** Terdiri dari 6 bagian terstruktur per bab — Kosakata (Flashcard 3D & daftar uji hafalan), Pola Kalimat (termasuk ringkasan cepat), Contoh Kalimat, Dialog Kaiwa berurutan dengan kontrol kecepatan (`0.72x` *pitch-preserved*), Kanji, dan Final Quiz.
+- **Preferensi Membaca:** Kontrol tampilan Furigana, Romaji, skala tipografi Jepang (`A / A+ / A++`), dan kecepatan audio yang tersinkronisasi ke profil pengguna.
 
-Berbeda dari aplikasi kuis biasa, Belajar Nihongo menerapkan metode **Mastery Learning (Mode Ketat 90%)** yang diverifikasi penuh di server agar peserta benar-benar menguasai setiap bab dan unit sebelum melangkah ke tingkat berikutnya.
+### Mekanisme Evaluasi & Penguncian Progres
+- **Final Quiz Bab:** Mengambil 15 soal acak per sesi dari bank 60 soal dengan pelacakan ID soal sebelumnya untuk menghindari pengulangan pada percobaan beruntun. Ambang batas kelulusan ditetapkan sebesar **90% (14/15)** untuk membuka bab berikutnya.
+- **Mini-Tryout Unit (`/bab/tryout/[unit]`):** Evaluasi 20 soal proporsional (4 soal per bab, durasi simulasi 15 menit) di akhir setiap 5 bab. Kelulusan minimal **90% (18/20)** menjadi prasyarat pembukaan unit berikutnya.
+- **Ujian Akbar JLPT N5 (`/bab/ujian-n5`):** Simulasi 50 soal proporsional (2 soal per bab dari Bab 1–25, durasi 40 menit) yang menghasilkan rapor akurasi per unit (Unit 1–5) dan status kelulusan tingkat N5.
+- **Mode Admin:** Akun terdaftar yang email-nya dicantumkan pada variabel server `ADMIN_EMAILS` memiliki akses peninjauan langsung ke seluruh bab dan ujian tanpa mengubah aturan akses bagi pengguna reguler.
 
-### Ringkasan Konten Aktif (v1.0 — JLPT N5 Complete)
+### Keamanan & Performa
+- **Penilaian Sisi Server:** Seluruh kunci jawaban berada pada modul `server-only` (`src/content/loader.ts`) dan tidak dikirim ke klien sebelum proses penilaian selesai.
+- **Keamanan Aplikasi:** Pengecekan *Origin* pada Server Actions, *canonical site URL* untuk tautan autentikasi, *sliding-window rate limiting*, serta header keamanan HTTP (`CSP`, `HSTS`, `X-Frame-Options`, `X-Content-Type-Options`, `Permissions-Policy`).
+- **Keamanan Basis Data:** `FORCE ROW LEVEL SECURITY` aktif pada tabel `profiles`, `chapter_progress`, dan `quiz_attempts`, dengan hak akses `anon` dicabut sepenuhnya. Tabel `quiz_attempts` hanya mengizinkan operasi baca dan tambah (*insert-only* untuk pengguna).
+- **Optimasi Beban Halaman:** Deduplikasi autentikasi dan query basis data per permintaan menggunakan `React.cache()`, paralelisasi query pada Server Components, *lazy dynamic import* untuk data JSON per bab, pemisahan *bundle* manifest audio, dan header cache `immutable` untuk aset MP3.
 
-| Metrik Konten | Jumlah Saat Ini | Keterangan |
-| :--- | :---: | :--- |
-| **Bab Materi Aktif** | **25 / 50 Bab** | Level **JLPT N5 tuntas 100%** (Unit 1–5) |
-| **Bank Soal Kuis** | **1.500 Soal** | 60 soal orisinal per bab (44 Pilihan Ganda + 16 Susun Kalimat) |
-| **Kosakata Ber-Pitch Accent** | **450 Kata** | Dilengkapi kurva aksen nada Tokyo & audio |
-| **Kanji Dasar N5** | **125 Kanji** | Onyomi, Kunyomi, jumlah goresan, tips hafalan, & contoh kata |
-| **Audio Neural HD Jepang** | **1.107 Klip MP3** | Suara `ja-JP-NanamiNeural` (wanita) & `ja-JP-KeitaNeural` (pria) |
-| **Kartu Ringkasan Cepat** | **100 Kartu** | *Cheat sheet* 30 detik inti pola kalimat per bab |
-| **Evaluasi Terpadu** | **5 Mini-Tryout + 1 Ujian Akbar** | Checkpoint tiap 5 bab (20 soal) + Ujian Akbar N5 (50 soal) |
-
----
-
-## Fitur Utama
-
-### 1. Ruang Belajar Interaktif 6 Tahap per Bab
-- **Kosakata & Flashcard 3D:** Animasi balik kartu 3D, pintasan keyboard (`Spasi`, `←/→`, `S`), indikator aksen nada Tokyo (*Pitch Accent*), serta mode daftar dengan fitur **Uji Hafalan (Sembunyikan Arti)**.
-- **Pola Kalimat & Ringkasan Cepat (*Cheat Sheet*):** Penjelasan tata bahasa terstruktur dengan partikel & pola interaktif yang disorot warna.
-- **Contoh Kalimat & Pemutar Dialog Kaiwa:** Audio Neural HD berurutan baris demi baris, *pitch-preserved slow mode* (`0.72x`), mode *Shadowing*, dan mode latihan mendengar.
-- **Kanji Dasar:** Kartu Kanji dengan bacaan Onyomi/Kunyomi, tips mnemonik, dan audio contoh kata.
-- **Dojo Huruf Kana (`/kana`):** 104 huruf Hiragana & Katakana (Dasar, Dakuten, Kombinasi) lengkap dengan audio dan kuis tebak cepat/dengar.
-- **Toolbar Baca Real-Time:** Toggle **Furigana**, **Romaji**, **Ukuran Huruf (A / A+ / A++)**, **Kecepatan Audio**, serta tema **Warm Paper Light (`#f1efe9`)** dan **Dark Mode**.
-
-### 2. Sistem Evaluasi Ketat (Mastery Learning 90%)
-- **Final Quiz Bab (15 Soal Acak Anti-Ulang):** Ditarik secara acak di server dari bank 60 soal/bab dengan pelacakan `seenIds` (hingga 4 percobaan berturut-turut tanpa pengulangan soal). Ambang lulus **≥ 90% (14/15)** untuk membuka bab selanjutnya.
-- **Mini-Tryout Checkpoint Unit (`/bab/tryout/[unit]`):** Gerbang evaluasi tiap akhir 5 bab (20 soal acak proporsional = 4 soal/bab, timer 15 menit, wajib **≥ 90% / 18 dari 20** untuk membuka unit berikutnya).
-- **Ujian Akbar JLPT N5 (`/bab/ujian-n5`):** Evaluasi penutup 50 soal acak proporsional (2 soal/bab lintas Bab 1–25 dari bank 1.500 soal, timer 40 menit), lengkap dengan **Rapor Diagnostik Akurasi per Unit (Unit 1–5)**, rekomendasi penguatan materi, dan **Lencana Kelulusan JLPT N5** di Dashboard.
-
-### 3. Desain Adaptif PC/Mobile, PWA, & Performa Tinggi
-- **UI Adaptif Lintas Perangkat:** Pengalaman studio belajar di PC dan navigasi ala aplikasi mobile (*Bottom Navigation Bar*, pemilih bagian dropdown, dan kartu vertikal tanpa *horizontal scroll*).
-- **Progressive Web App (PWA):** Dilengkapi `manifest.webmanifest`, ikon PNG (`180px`, `192px`, `512px`, `maskable`), 4 pintasan layar utama, dan Service Worker khusus cache aset statis (`/audio/*` & `/icons/*`).
-- **Optimasi Performa Next.js 16:** *Partial Prerendering* (`◐`), deduplikasi sesi & query DB via `React.cache()`, paralelisasi query Supabase 1 gelombang, *lazy dynamic import* JSON per bab, *code-splitting* manifest audio, dan header cache `immutable` untuk seluruh klip MP3.
-- **Pencarian Cepat (`Ctrl+K`) & Mode Admin:** Lompat instan ke bab/pola mana saja, serta dukungan `ADMIN_EMAILS` khusus server bagi pengelola untuk meninjau seluruh materi & ujian tanpa mengubah aturan ketat bagi peserta umum.
-
-### 4. Keamanan Berstandar Produksi
-- **Server-Side Quiz Grading:** Kunci jawaban disimpan 100% di sisi server (`server-only`) dan tidak pernah dikirim ke browser sebelum jawaban dikirim.
-- **Database Hardening (Supabase):** `FORCE ROW LEVEL SECURITY` pada seluruh tabel, pencabutan hak akses `anon`, batas ukuran kolom & JSONB, serta tabel `quiz_attempts` bersifat *tamper-evident* (insert/select only).
-- **Pertahanan Aplikasi:** Validasi skema **Zod** di setiap Server Action, pengecekan *Origin* anti-CSRF, *canonical URL* anti-*Host Header Injection*, *rate limiting* (*sliding window*), *honeypot* anti-bot, serta HTTP Security Headers lengkap (`CSP`, `HSTS`, `X-Frame-Options: DENY`, `nosniff`, `Permissions-Policy`).
-
----
-
-## Peta Kurikulum JLPT N5–N4
-
-| Unit | Level | Rentang Bab | Fokus Utama | Status |
-| :---: | :---: | :---: | :--- | :---: |
-| **Unit 1** | JLPT N5 | Bab 1–5 | Perkenalan, kata tunjuk, lokasi, waktu, & perpindahan (`行きます/来ます/帰ります`) | ✅ Aktif + Mini-Tryout |
-| **Unit 2** | JLPT N5 | Bab 6–10 | Kata kerja objek, memberi–menerima, kata sifat `い/な`, rasa suka, & keberadaan | ✅ Aktif + Mini-Tryout |
-| **Unit 3** | JLPT N5 | Bab 11–15 | Satuan hitung, perbandingan lampau, keinginan, Bentuk `て`, izin & larangan | ✅ Aktif + Mini-Tryout |
-| **Unit 4** | JLPT N5 | Bab 16–20 | Rangkaian aksi, Bentuk `ない`, Bentuk Kamus, Bentuk `た`, & ragam santai (`普通形`) | ✅ Aktif + Mini-Tryout |
-| **Unit 5** | JLPT N5 | Bab 21–25 | Pendapat & kutipan, modifikasi kata benda, `～とき/～と`, bantuan, & pengandaian `～たら/～ても` | ✅ Aktif + Mini-Tryout |
-| **Finale** | **JLPT N5** | **Bab 1–25** | **Ujian Akbar JLPT N5 (50 Soal · 40 Menit · Rapor Unit 1–5)** | ✅ **Aktif** |
-| **Unit 6–10** | JLPT N4 | Bab 26–50 | `～んです`, bentuk potensial, pasif, kausatif, hingga bahasa hormat (*Keigo*) | 🚧 Tahap Berikutnya |
-
----
-
-## Arsitektur & Struktur Proyek
+## Struktur Direktori
 
 ```text
-belajar-nihongo/
+.
 ├── public/
-│   ├── audio/                 # 1.107 klip MP3 Neural Japanese HD (bab-01 .. bab-25 + demo)
-│   ├── icons/                 # Ikon PWA (180px Apple Touch, 192px, 512px, maskable)
-│   └── sw.js                  # Service Worker ringan khusus aset statis (/audio & /icons)
+│   ├── audio/                # Klip MP3 pelafalan per bab dan demo beranda
+│   ├── icons/                # Ikon PWA (180px, 192px, 512px, maskable)
+│   └── sw.js                 # Service Worker untuk caching aset statis publik
 ├── scripts/
-│   └── generate-audio.mjs     # Generator otomatis audio Neural TTS (msedge-tts) + manifest
+│   └── generate-audio.mjs    # Skrip pembuat klip MP3 dan indeks audio-manifest.json
 ├── supabase/
-│   └── schema.sql             # Skema PostgreSQL, trigger profil, & Force RLS policies
+│   └── schema.sql            # Definisi tabel, trigger profil, dan kebijakan RLS
 └── src/
-    ├── app/
-    │   ├── (auth)/            # Halaman Masuk, Daftar, Lupa Sandi, Atur Ulang Sandi
-    │   ├── auth/              # Server Actions autentikasi & /auth/callback
-    │   ├── bab/
-    │   │   ├── [bab]/         # Ruang belajar interaktif Bab 1–50
-    │   │   ├── tryout/[unit]/ # Mini-Tryout Checkpoint Unit (20 soal · 15 menit)
-    │   │   ├── ujian-n5/      # Ujian Akbar JLPT N5 (50 soal · 40 menit · Rapor Unit)
-    │   │   └── actions.ts     # Server Actions penilaian kuis, tryout, & progres bab
-    │   ├── dashboard/         # Dashboard analitis, peta 50 bab, & riwayat kuis
-    │   ├── kana/              # Dojo Huruf Hiragana & Katakana (104 huruf)
-    │   ├── pengaturan/        # Profil, preferensi baca, & keamanan sesi
-    │   ├── manifest.ts        # PWA Web App Manifest
-    │   ├── robots.ts          # Konfigurasi SEO robots.txt
-    │   └── sitemap.ts         # Peta situs dinamis sitemap.xml
-    ├── components/            # Komponen UI (Flashcard 3D, Kaiwa Player, Quiz Engine, dll.)
-    ├── content/
-    │   ├── bab/               # Konten & bank 60 soal per bab (bab-01.json .. bab-25.json)
-    │   ├── chapters.ts        # Peta kurikulum 50 bab & 10 Unit
-    │   ├── loader.ts          # Lazy dynamic loader JSON bab + pengacak kuis kriptografis
-    │   └── audio-manifest.json# Indeks pemetaan teks Jepang → file MP3 Neural HD
-    └── lib/
-        ├── auth.ts            # Utilitas sesi & Mode Admin (deduplikasi via React.cache)
-        ├── data/user-data.ts  # Query progres, dashboard, & status kelulusan
-        ├── quiz-rules.ts      # Aturan terpusat Mode Ketat 90%, Tryout Unit, & Ujian Akbar
-        ├── security/          # Origin check, rate limiter, validasi Zod, cek kata sandi
-        └── supabase/          # Konfigurasi SSR client & proxy middleware
+    ├── app/                  # Rute App Router, Server Actions, manifest, robots, sitemap
+    ├── components/           # Komponen antarmuka dan ruang belajar interaktif
+    ├── content/              # Peta kurikulum (chapters.ts), loader, dan data JSON bab
+    └── lib/                  # Utilitas autentikasi, akses data, aturan kuis, dan keamanan
 ```
 
----
-
-## Cara Menjalankan Secara Lokal
+## Pengembangan Lokal
 
 ### Prasyarat
-- **Node.js 20+** dan **npm**
-- Akun gratis **[Supabase](https://supabase.com)**
+- Node.js 20 atau lebih baru
+- Proyek aktif di [Supabase](https://supabase.com)
 
-### Langkah Instalasi
+### 1. Instalasi Dependensi
+```bash
+git clone https://github.com/cdren70/belajar-nihongo.git
+cd belajar-nihongo
+npm install
+```
 
-1. **Clone repository & install dependensi**
-   ```bash
-   git clone https://github.com/cdren70/belajar-nihongo.git
-   cd belajar-nihongo
-   npm install
-   ```
+### 2. Inisialisasi Basis Data
+1. Buka **SQL Editor** pada Supabase Dashboard dan jalankan seluruh isi [`supabase/schema.sql`](./supabase/schema.sql).
+2. Pada **Authentication > URL Configuration**, tambahkan alamat berikut ke **Redirect URLs**:
+   - `http://localhost:3000/auth/callback`
+   - `http://localhost:3000/auth/callback?next=/atur-ulang-sandi`
 
-2. **Siapkan Database Supabase**
-   - Buat proyek baru di [Supabase Dashboard](https://supabase.com/dashboard).
-   - Buka **SQL Editor**, salin dan jalankan seluruh isi [`supabase/schema.sql`](./supabase/schema.sql).
-   - Di **Authentication → URL Configuration**, tambahkan ke **Redirect URLs**:
-     - `http://localhost:3000/auth/callback`
-     - `http://localhost:3000/auth/callback?next=/atur-ulang-sandi`
+### 3. Variabel Lingkungan
+Salin `.env.example` menjadi `.env.local` dan lengkapi nilainya:
 
-3. **Konfigurasi Environment Variables**
-   - Salin `.env.example` menjadi `.env.local` lalu isi nilai dari **Supabase → Project Settings → API Keys**:
-     ```env
-     NEXT_PUBLIC_SUPABASE_URL=https://xxxxxxxxxxxx.supabase.co
-     NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=sb_publishable_xxxxxxxxxxxxxxxx
-     NEXT_PUBLIC_SITE_URL=http://localhost:3000
-     ADMIN_EMAILS=email-admin-anda@contoh.com
-     ```
-   - *(Opsional)* `ADMIN_EMAILS` hanya dibaca di sisi server. Akun terdaftar & terverifikasi yang tercantum di sini mendapat **Mode Admin** untuk meninjau semua bab dan ujian.
+| Variabel | Wajib | Lingkup | Deskripsi |
+| :--- | :---: | :---: | :--- |
+| `NEXT_PUBLIC_SUPABASE_URL` | Ya | Klien & Server | URL proyek Supabase |
+| `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | Ya | Klien & Server | Publishable API key proyek Supabase |
+| `NEXT_PUBLIC_SITE_URL` | Opsional | Klien & Server | Origin kanonik aplikasi (default lokal: `http://localhost:3000`) |
+| `ADMIN_EMAILS` | Opsional | Server saja | Daftar email peninjau dipisah koma (wajib terverifikasi di Supabase Auth) |
 
-4. **Jalankan Server Pengembangan**
-   ```bash
-   npm run dev
-   ```
-   Buka [http://localhost:3000](http://localhost:3000) di browser Anda.
+### 4. Menjalankan Aplikasi
+```bash
+npm run dev
+```
+Aplikasi dapat diakses melalui `http://localhost:3000`.
 
-### Perintah NPM Tersedia
+### Daftar Skrip
 
-| Perintah | Fungsi |
-| :--- | :--- |
-| `npm run dev` | Menjalankan server pengembangan Next.js (Turbopack) |
-| `npm run build` | Membangun aplikasi produksi optimal (Partial Prerender) |
-| `npm run start` | Menjalankan hasil build produksi secara lokal |
-| `npm run lint` | Menjalankan pemeriksaan kode ESLint |
-| `npm run audio:generate` | Menghasilkan/memperbarui klip MP3 Neural Jepang & `audio-manifest.json` |
+```bash
+npm run dev             # Menjalankan server pengembangan lokal
+npm run build           # Membangun bundle produksi Next.js
+npm run start           # Menjalankan server produksi lokal
+npm run lint            # Pemeriksaan kualitas kode dengan ESLint
+npm run audio:generate  # Menghasilkan aset audio MP3 dan memperbarui audio-manifest.json
+```
 
----
+## Deployment (Vercel)
 
-## Deploy ke Vercel
+1. Hubungkan repository GitHub ke proyek baru di Vercel.
+2. Masukkan variabel lingkungan `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`, serta opsional `NEXT_PUBLIC_SITE_URL` dan `ADMIN_EMAILS` pada menu **Settings > Environment Variables**.
+3. Lakukan deployment. Domain produksi Vercel akan terdeteksi otomatis oleh utilitas canonical origin apabila `NEXT_PUBLIC_SITE_URL` tidak diatur secara eksplisit.
+4. Perbarui **Site URL** dan **Redirect URLs** (`https://<domain-anda>/auth/callback`) pada Supabase Dashboard agar alur autentikasi dan pemulihan kata sandi berjalan di domain produksi.
 
-1. Push proyek ke GitHub, lalu import repository di [vercel.com/new](https://vercel.com/new).
-2. Tambahkan **Environment Variables** pada pengaturan proyek Vercel:
-   - `NEXT_PUBLIC_SUPABASE_URL`
-   - `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`
-   - `NEXT_PUBLIC_SITE_URL` *(opsional, kode otomatis mendeteksi domain produksi Vercel)*
-   - `ADMIN_EMAILS` *(opsional)*
-3. Klik **Deploy**.
-4. Setelah domain `https://<nama-proyek>.vercel.app` aktif, perbarui **Supabase → Authentication → URL Configuration**:
-   - **Site URL:** `https://<nama-proyek>.vercel.app`
-   - **Redirect URLs:** `https://<nama-proyek>.vercel.app/auth/callback`
+## Catatan Konten
 
----
-
-## Catatan Hak Cipta Konten
-
-Urutan tata bahasa disusun selaras dengan tahapan kurikulum JLPT N5–N4 (*Minna no Nihongo 1 & 2*). Seluruh teks penjelasan, contoh kalimat, dialog Kaiwa, kartu ringkasan, dan 1.500 butir soal evaluasi ditulis secara mandiri dan orisinal untuk platform ini.
+Struktur progresi tata bahasa mengacu pada urutan standar silabus JLPT N5–N4 (*Minna no Nihongo 1 & 2*). Seluruh penjelasan materi, contoh kalimat, percakapan, dan butir soal evaluasi ditulis secara orisinal untuk proyek ini.
