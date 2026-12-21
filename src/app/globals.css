@@ -127,3 +127,12 @@ ruby rt {
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+@keyframes kanjiStrokeDraw {
+  from {
+    stroke-dashoffset: 100;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}

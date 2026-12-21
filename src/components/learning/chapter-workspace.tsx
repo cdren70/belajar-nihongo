@@ -15,6 +15,7 @@ import {
   Lightbulb,
   Lock,
   MessageSquare,
+  PenTool,
   SlidersHorizontal,
   Sparkles,
   X,
@@ -27,6 +28,7 @@ import { ReadingToolbar } from "./reading-toolbar";
 import { JapaneseText, type JpSegment } from "./japanese-text";
 import { FlashcardDeck } from "./flashcard-deck";
 import { KaiwaPlayer } from "./kaiwa-player";
+import { KanjiPracticeModal } from "./kanji-canvas";
 import { QuizEngine } from "./quiz-engine";
 import { SpeakButton } from "@/components/speak-button";
 import {
@@ -67,6 +69,7 @@ export function ChapterWorkspace({
     () => new Set(initialCompletedSections),
   );
   const [activeNote, setActiveNote] = useState<ActiveInlineNote | null>(null);
+  const [practiceKanjiIdx, setPracticeKanjiIdx] = useState<number | null>(null);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [mobileReadingOpen, setMobileReadingOpen] = useState(false);
   const mobileDropdownRef = useRef<HTMLDivElement>(null);
@@ -611,49 +614,110 @@ export function ChapterWorkspace({
       {activeTab === "kaiwa" && <KaiwaPlayer dialogue={chapter.percakapan} />}
 
       {activeTab === "kanji" && (
-        <div className="grid gap-4 sm:grid-cols-2">
-          {chapter.kanji.map((k) => (
-            <div key={k.karakter} className="card p-5">
-              <div className="flex items-start gap-4">
-                <div className="jp flex size-16 shrink-0 items-center justify-center rounded-2xl bg-brand-700 text-3xl font-bold text-white dark:bg-brand-300 dark:text-slate-950">
-                  {k.karakter}
-                </div>
-                <div className="min-w-0 flex-1">
-                  <div className="flex items-center justify-between gap-2">
-                    <h3 className="text-lg font-bold text-slate-900 dark:text-white">{k.arti}</h3>
-                    <span className="badge bg-stone-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300">
-                      {k.goresan} goresan
-                    </span>
-                  </div>
-                  <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
-                    <strong>On:</strong> <span className="jp">{k.onyomi.join("・") || "–"}</span> ·{" "}
-                    <strong>Kun:</strong> <span className="jp">{k.kunyomi.join("・") || "–"}</span>
-                  </p>
-                  {k.tips && (
-                    <p className="mt-1.5 text-xs text-slate-600 dark:text-slate-300">{k.tips}</p>
-                  )}
-                </div>
-              </div>
-
-              <div className="mt-4 space-y-2 border-t border-stone-100 pt-3 dark:border-slate-800">
-                {k.contohKata.map((ck) => (
-                  <div
-                    key={ck.kata}
-                    className="flex items-center justify-between gap-2 rounded-xl bg-warm-50 px-3 py-2 text-xs dark:bg-slate-950"
-                  >
-                    <div className="min-w-0 flex-1">
-                      <span className="jp text-sm font-bold text-slate-900 dark:text-white">
-                        {ck.kata}
-                      </span>{" "}
-                      <span className="jp text-slate-500">（{ck.baca}）</span>
-                      <span className="ml-1.5 text-slate-600 dark:text-slate-300">— {ck.arti}</span>
-                    </div>
-                    <SpeakButton text={ck.baca} />
-                  </div>
-                ))}
+        <div className="space-y-4">
+          {/* Banner Studio Latihan Menulis Kanji */}
+          <div className="card flex flex-wrap items-center justify-between gap-3 border-brand-300/70 bg-gradient-to-br from-brand-50/75 via-white to-warm-50/70 p-4 dark:border-brand-800/70 dark:from-brand-950/50 dark:via-[#111824] dark:to-slate-950/60 sm:p-5">
+            <div className="flex min-w-0 items-center gap-3">
+              <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-brand-700 text-white dark:bg-brand-300 dark:text-slate-950">
+                <PenTool className="size-4" />
+              </span>
+              <div className="min-w-0">
+                <h2 className="text-sm font-bold text-slate-950 dark:text-white">
+                  Latihan Menulis Kanji Interaktif
+                </h2>
+                <p className="text-xs text-slate-600 dark:text-slate-400">
+                  Praktik urutan goresan resmi langsung di layar (Mode Jiplak, Panduan, & Uji Ingatan).
+                </p>
               </div>
             </div>
-          ))}
+            <button
+              type="button"
+              onClick={() => setPracticeKanjiIdx(0)}
+              className="btn-primary shrink-0 px-4 py-2 text-xs"
+            >
+              <PenTool className="size-3.5" />
+              Mulai Latihan Tulis ({chapter.kanji.length} Kanji)
+            </button>
+          </div>
+
+          <div className="grid gap-4 sm:grid-cols-2">
+            {chapter.kanji.map((k, idx) => (
+              <div key={k.karakter} className="card flex flex-col justify-between p-5">
+                <div>
+                  <div className="flex items-start gap-4">
+                    <button
+                      type="button"
+                      onClick={() => setPracticeKanjiIdx(idx)}
+                      title={`Latihan menulis Kanji ${k.karakter}`}
+                      className="jp flex size-16 shrink-0 cursor-pointer items-center justify-center rounded-2xl bg-brand-700 text-3xl font-bold text-white transition hover:bg-brand-800 active:scale-95 dark:bg-brand-300 dark:text-slate-950 dark:hover:bg-brand-200"
+                    >
+                      {k.karakter}
+                    </button>
+                    <div className="min-w-0 flex-1">
+                      <div className="flex items-center justify-between gap-2">
+                        <h3 className="text-lg font-bold text-slate-900 dark:text-white">
+                          {k.arti}
+                        </h3>
+                        <span className="badge bg-stone-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+                          {k.goresan} goresan
+                        </span>
+                      </div>
+                      <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
+                        <strong>On:</strong>{" "}
+                        <span className="jp">{k.onyomi.join("・") || "–"}</span> ·{" "}
+                        <strong>Kun:</strong>{" "}
+                        <span className="jp">{k.kunyomi.join("・") || "–"}</span>
+                      </p>
+                      {k.tips && (
+                        <p className="mt-1.5 text-xs text-slate-600 dark:text-slate-300">
+                          {k.tips}
+                        </p>
+                      )}
+                    </div>
+                  </div>
+
+                  <div className="mt-4 space-y-2 border-t border-stone-100 pt-3 dark:border-slate-800">
+                    {k.contohKata.map((ck) => (
+                      <div
+                        key={ck.kata}
+                        className="flex items-center justify-between gap-2 rounded-xl bg-warm-50 px-3 py-2 text-xs dark:bg-slate-950"
+                      >
+                        <div className="min-w-0 flex-1">
+                          <span className="jp text-sm font-bold text-slate-900 dark:text-white">
+                            {ck.kata}
+                          </span>{" "}
+                          <span className="jp text-slate-500">（{ck.baca}）</span>
+                          <span className="ml-1.5 text-slate-600 dark:text-slate-300">
+                            — {ck.arti}
+                          </span>
+                        </div>
+                        <SpeakButton text={ck.baca} />
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="mt-4 border-t border-stone-100 pt-3 dark:border-slate-800">
+                  <button
+                    type="button"
+                    onClick={() => setPracticeKanjiIdx(idx)}
+                    className="btn-secondary w-full justify-center py-2 text-xs font-semibold text-brand-800 dark:text-brand-200"
+                  >
+                    <PenTool className="size-3.5" />
+                    Latihan Tulis「<span className="jp">{k.karakter}</span>」
+                  </button>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {practiceKanjiIdx !== null && (
+            <KanjiPracticeModal
+              kanjiList={chapter.kanji}
+              initialIndex={practiceKanjiIdx}
+              onClose={() => setPracticeKanjiIdx(null)}
+            />
+          )}
         </div>
       )}
 
