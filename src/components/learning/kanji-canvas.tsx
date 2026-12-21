@@ -9,7 +9,6 @@ import {
   Lightbulb,
   Play,
   RotateCcw,
-  Sparkles,
   Volume2,
   VolumeX,
   X,
@@ -23,37 +22,15 @@ import {
   type Point2D,
   type StrokeEvalReason,
 } from "@/lib/kanji-strokes";
+import {
+  preloadAudioManifest,
+  speakJapanese,
+  stopJapaneseSpeech,
+} from "@/lib/audio";
+import { useReadingPreferences } from "@/components/preferences-provider";
 import { SpeakButton } from "@/components/speak-button";
 
 type PracticeMode = "trace" | "hint" | "blank";
-
-type PraiseClip = {
-  src: string;
-  jp: string;
-  romaji: string;
-  arti: string;
-};
-
-const PRAISE_CLIPS: PraiseClip[] = [
-  {
-    src: "/audio/sfx/kanji-yoku.mp3",
-    jp: "よくできました！",
-    romaji: "Yoku dekimashita!",
-    arti: "Bagus sekali!",
-  },
-  {
-    src: "/audio/sfx/kanji-sugoi.mp3",
-    jp: "すごいですね！",
-    romaji: "Sugoi desu ne!",
-    arti: "Hebat sekali!",
-  },
-  {
-    src: "/audio/sfx/kanji-yatta.mp3",
-    jp: "やったね！",
-    romaji: "Yatta ne!",
-    arti: "Asyik, berhasil!",
-  },
-];
 
 const SFX_MUTE_STORAGE_KEY = "bn_kanji_sfx_muted";
 
@@ -70,7 +47,7 @@ type KanjiPracticeModalProps = {
   onClose: () => void;
 };
 
-/** Efek bunyi klik kaligrafi super lembut via Web Audio saat 1 goresan benar */
+/** Efek bunyi klik kaligrafi lembut via Web Audio saat 1 goresan benar */
 function playSoftStrokeChime(ctxRef: React.MutableRefObject<AudioContext | null>) {
   try {
     const AudioCtx =
@@ -85,8 +62,8 @@ function playSoftStrokeChime(ctxRef: React.MutableRefObject<AudioContext | null>
     const osc = ctx.createOscillator();
     const gain = ctx.createGain();
     osc.type = "sine";
-    osc.frequency.setValueAtTime(587.33, now); // D5 lembut
-    osc.frequency.exponentialRampToValueAtTime(880, now + 0.07); // A5 naik lembut
+    osc.frequency.setValueAtTime(587.33, now);
+    osc.frequency.exponentialRampToValueAtTime(880, now + 0.07);
 
     gain.gain.setValueAtTime(0.001, now);
     gain.gain.exponentialRampToValueAtTime(0.08, now + 0.015);
@@ -106,6 +83,7 @@ export function KanjiPracticeModal({
   initialIndex,
   onClose,
 }: KanjiPracticeModalProps) {
+  const { prefs } = useReadingPreferences();
   const [selectedIdx, setSelectedIdx] = useState(initialIndex);
   const [mode, setMode] = useState<PracticeMode>("trace");
   const [strokeData, setStrokeData] = useState<KanjiStrokeEntry | null>(null);
@@ -127,7 +105,6 @@ export function KanjiPracticeModal({
   const [animStep, setAnimStep] = useState(0);
 
   const [masteredChars, setMasteredChars] = useState<Set<string>>(() => new Set());
-  const [praise, setPraise] = useState<PraiseClip | null>(null);
   const [sfxMuted, setSfxMuted] = useState<boolean>(() => {
     if (typeof window === "undefined") return false;
     try {
@@ -142,14 +119,21 @@ export function KanjiPracticeModal({
   const draftPointsRef = useRef<Point2D[]>([]);
   const activePointerIdRef = useRef<number | null>(null);
   const audioCtxRef = useRef<AudioContext | null>(null);
-  const praiseAudioRef = useRef<HTMLAudioElement | null>(null);
   const animTimerRef = useRef<number | null>(null);
   const guideTimerRef = useRef<number | null>(null);
   const wrongTimerRef = useRef<number | null>(null);
 
   const activeKanji = kanjiList[selectedIdx] ?? kanjiList[0];
+  const primaryWord = activeKanji.contohKata[0] ?? null;
+  const primaryReadingText =
+    primaryWord?.baca ?? activeKanji.kunyomi[0] ?? activeKanji.onyomi[0] ?? activeKanji.karakter;
   const totalStrokes = strokeData?.paths.length ?? activeKanji.goresan;
   const isFinished = Boolean(strokeData && completedStrokes >= strokeData.paths.length);
+
+  // Preload manifest audio agar pemutaran pelafalan Kanji sinkron instan di iOS & desktop
+  useEffect(() => {
+    preloadAudioManifest();
+  }, []);
 
   // Kunci scroll halaman latar & dukung tombol Escape untuk menutup modal
   useEffect(() => {
@@ -165,10 +149,7 @@ export function KanjiPracticeModal({
       if (animTimerRef.current) window.clearTimeout(animTimerRef.current);
       if (guideTimerRef.current) window.clearTimeout(guideTimerRef.current);
       if (wrongTimerRef.current) window.clearTimeout(wrongTimerRef.current);
-      if (praiseAudioRef.current) {
-        praiseAudioRef.current.pause();
-        praiseAudioRef.current = null;
-      }
+      stopJapaneseSpeech();
     };
   }, [onClose]);
 
@@ -189,12 +170,12 @@ export function KanjiPracticeModal({
     setMissStreak(0);
     setFlashGuide(false);
     setJustSnappedIdx(null);
-    setPraise(null);
   }, []);
 
   const handleSelectKanji = useCallback(
     (idx: number) => {
       if (idx === selectedIdx) return;
+      stopJapaneseSpeech();
       setSelectedIdx(idx);
       setLoading(true);
       resetBoard();
@@ -231,32 +212,18 @@ export function KanjiPracticeModal({
       } catch {
         // Abaikan
       }
-      if (next && praiseAudioRef.current) {
-        praiseAudioRef.current.pause();
+      if (next) {
+        stopJapaneseSpeech();
       }
       return next;
     });
   };
 
-  const playCelebration = useCallback(() => {
-    const clip = PRAISE_CLIPS[Math.floor(Math.random() * PRAISE_CLIPS.length)];
-    setPraise(clip);
+  // Putar pelafalan audio HD Kanji tersebut begitu selesai ditulis
+  const playKanjiPronunciation = useCallback(() => {
     if (sfxMuted) return;
-
-    try {
-      if (praiseAudioRef.current) {
-        praiseAudioRef.current.pause();
-      }
-      const audio = new Audio(clip.src);
-      audio.volume = 0.92;
-      praiseAudioRef.current = audio;
-      void audio.play().catch(() => {
-        // Abaikan bila autoplay dibatasi
-      });
-    } catch {
-      // Abaikan
-    }
-  }, [sfxMuted]);
+    speakJapanese(primaryReadingText, { slow: prefs.speechSpeed === "slow" });
+  }, [sfxMuted, primaryReadingText, prefs.speechSpeed]);
 
   // Putar animasi urutan goresan lengkap 1 → N
   const startOrderAnimation = useCallback(() => {
@@ -373,7 +340,7 @@ export function KanjiPracticeModal({
 
       if (nextCount >= strokeData.paths.length) {
         setMasteredChars((prev) => new Set(prev).add(activeKanji.karakter));
-        playCelebration();
+        playKanjiPronunciation();
       } else if (!sfxMuted) {
         playSoftStrokeChime(audioCtxRef);
       }
@@ -390,7 +357,7 @@ export function KanjiPracticeModal({
         text: FEEDBACK_BY_REASON[result.reason ?? "off_path"],
       });
 
-      // Setelah 2x keliru di mode Panduan/Blank, tampilkan kilas panduan otomatis (gaya Duolingo)
+      // Setelah 2x keliru di mode Panduan/Blank, tampilkan kilas panduan otomatis
       if (nextMiss >= 2 && mode !== "trace") {
         if (guideTimerRef.current) window.clearTimeout(guideTimerRef.current);
         setFlashGuide(true);
@@ -399,7 +366,7 @@ export function KanjiPracticeModal({
     }
   };
 
-  // Titik awal & arah awal goresan aktif untuk indikator lingkaran bernomor
+  // Titik awal goresan aktif untuk indikator lingkaran bernomor
   const activeStrokeStart = useMemo(() => {
     if (!strokeData || isFinished) return null;
     const d = strokeData.paths[completedStrokes];
@@ -412,9 +379,7 @@ export function KanjiPracticeModal({
   const draftSvgPath = useMemo(() => pointsToSvgPath(draftPoints), [draftPoints]);
   const showFullGhost = mode === "trace" && !isAnimatingOrder && !isFinished;
   const showActiveGuide =
-    !isAnimatingOrder &&
-    !isFinished &&
-    (mode === "trace" || flashGuide);
+    !isAnimatingOrder && !isFinished && (mode === "trace" || flashGuide);
   const showStartDot =
     !isAnimatingOrder &&
     !isFinished &&
@@ -432,7 +397,7 @@ export function KanjiPracticeModal({
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="flex max-h-[94dvh] w-full max-w-2xl flex-col overflow-hidden rounded-t-3xl border border-stone-200/90 bg-[#f8f6f1] shadow-2xl dark:border-slate-800 dark:bg-[#111824] sm:rounded-3xl">
+      <div className="flex max-h-[94dvh] w-full max-w-3xl flex-col overflow-hidden rounded-t-3xl border border-stone-200/90 bg-[#f8f6f1] shadow-2xl dark:border-slate-800 dark:bg-[#111824] sm:rounded-3xl">
         {/* Header Studio */}
         <div className="flex items-center justify-between gap-2 border-b border-stone-200/80 px-4 py-3.5 dark:border-slate-800 sm:px-6">
           <div className="flex min-w-0 items-center gap-2.5">
@@ -455,7 +420,7 @@ export function KanjiPracticeModal({
               type="button"
               onClick={toggleMute}
               className="flex size-9 items-center justify-center rounded-xl border border-stone-200/90 bg-white text-slate-600 transition hover:bg-stone-100 hover:text-slate-900 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:bg-slate-800"
-              title={sfxMuted ? "Aktifkan suara semangat Jepang" : "Bisukan suara semangat"}
+              title={sfxMuted ? "Aktifkan audio pelafalan Kanji" : "Bisukan audio otomatis"}
               aria-label={sfxMuted ? "Aktifkan suara" : "Bisukan suara"}
             >
               {sfxMuted ? <VolumeX className="size-4" /> : <Volume2 className="size-4" />}
@@ -538,9 +503,9 @@ export function KanjiPracticeModal({
           </div>
 
           {/* Area Kanvas Utama + Info Samping */}
-          <div className="mt-4 grid items-start gap-5 sm:grid-cols-[296px_1fr]">
+          <div className="mt-4 grid items-start gap-5 sm:grid-cols-[340px_1fr]">
             {/* Kotak Genkouyoushi */}
-            <div className="mx-auto w-full max-w-[296px]">
+            <div className="mx-auto w-full max-w-[332px] sm:max-w-[340px]">
               <div className="mb-2 flex items-center justify-between text-xs font-medium text-slate-600 dark:text-slate-400">
                 <span>
                   {isAnimatingOrder
@@ -727,11 +692,7 @@ export function KanjiPracticeModal({
                           strokeDasharray="3.5 3.5"
                           className="animate-pulse stroke-brand-500/80 dark:stroke-brand-400/80"
                         />
-                        {/* Titik penuntun arah bergerak sepanjang kurva */}
-                        <circle
-                          r="2.4"
-                          className="fill-brand-600 dark:fill-brand-300"
-                        >
+                        <circle r="2.4" className="fill-brand-600 dark:fill-brand-300">
                           <animateMotion
                             dur="1.5s"
                             repeatCount="indefinite"
@@ -829,28 +790,38 @@ export function KanjiPracticeModal({
               </div>
             </div>
 
-            {/* Panel Samping: Umpan Balik, Perayaan Jepang, Tips & Contoh Kata */}
+            {/* Panel Samping: Umpan Balik, Penegasan Kanji & Audio, Tips, Contoh Kata */}
             <div className="space-y-3.5">
-              {/* Banner Perayaan Saat Selesai */}
-              {isFinished && praise ? (
+              {/* Banner Tuntas: Menegaskan Bacaan & Audio Kanji */}
+              {isFinished ? (
                 <div className="rounded-2xl border border-teal-300/90 bg-teal-50/90 p-4 dark:border-teal-800 dark:bg-teal-950/50">
-                  <div className="flex items-start gap-2.5">
-                    <span className="flex size-8 shrink-0 items-center justify-center rounded-xl bg-teal-600 text-white dark:bg-teal-400 dark:text-slate-950">
-                      <Sparkles className="size-4" />
-                    </span>
-                    <div className="min-w-0 flex-1">
-                      <p className="jp text-base font-bold text-teal-900 dark:text-teal-200">
-                        {praise.jp}
-                      </p>
-                      <p className="text-xs font-medium text-teal-700 dark:text-teal-300">
-                        {praise.romaji} — {praise.arti}
-                      </p>
-                      <p className="mt-1 text-xs text-teal-800/90 dark:text-teal-200/80">
-                        Seluruh {totalStrokes} goresan Kanji{" "}
-                        <strong className="jp">{activeKanji.karakter}</strong> berhasil ditulis
-                        dengan urutan yang tepat.
-                      </p>
+                  <div className="flex items-start justify-between gap-2.5">
+                    <div className="flex min-w-0 items-start gap-2.5">
+                      <span className="jp flex size-10 shrink-0 items-center justify-center rounded-xl bg-teal-600 text-xl font-bold text-white dark:bg-teal-400 dark:text-slate-950">
+                        {activeKanji.karakter}
+                      </span>
+                      <div className="min-w-0 flex-1">
+                        <p className="text-xs font-bold uppercase tracking-wider text-teal-700 dark:text-teal-300">
+                          Tuntas · {totalStrokes} Goresan Tepat
+                        </p>
+                        {primaryWord ? (
+                          <p className="mt-0.5 text-sm font-bold text-teal-950 dark:text-teal-100">
+                            <span className="jp">{primaryWord.kata}</span>{" "}
+                            <span className="jp font-medium text-teal-700 dark:text-teal-300">
+                              （{primaryWord.baca}）
+                            </span>
+                          </p>
+                        ) : (
+                          <p className="mt-0.5 text-sm font-bold text-teal-950 dark:text-teal-100">
+                            {activeKanji.arti}
+                          </p>
+                        )}
+                        <p className="text-xs text-teal-800/90 dark:text-teal-200/80">
+                          {primaryWord ? primaryWord.arti : activeKanji.arti}
+                        </p>
+                      </div>
                     </div>
+                    <SpeakButton text={primaryReadingText} />
                   </div>
 
                   <div className="mt-3 flex flex-wrap gap-2">
@@ -894,7 +865,7 @@ export function KanjiPracticeModal({
                   <strong className="text-brand-700 dark:text-brand-300">
                     titik bernomor {completedStrokes + 1}
                   </strong>
-                  . Klik <strong>Animasi</strong> kapan saja untuk melihat urutan goresan lengkap.
+                  . Saat selesai, pelafalan Kanji ini akan langsung diputar.
                 </div>
               )}
 
