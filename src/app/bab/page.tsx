@@ -35,10 +35,15 @@ export default function ChapterListPage() {
           fallback={
             <div className="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
               {Array.from({ length: 9 }).map((_, idx) => (
-                <div
-                  key={idx}
-                  className="h-36 animate-pulse rounded-2xl bg-slate-100 dark:bg-slate-800/80"
-                />
+                <div key={idx} className="card space-y-3 p-4">
+                  <div className="flex items-center justify-between">
+                    <div className="skeleton h-6 w-20 rounded-full" />
+                    <div className="skeleton h-5 w-14 rounded-full" />
+                  </div>
+                  <div className="skeleton h-5 w-4/5 rounded-lg" />
+                  <div className="skeleton h-4 w-3/5 rounded-lg" />
+                  <div className="skeleton mt-2 h-2 w-full rounded-full" />
+                </div>
               ))}
             </div>
           }

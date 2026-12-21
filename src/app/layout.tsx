@@ -6,6 +6,7 @@ import { BottomNavShell } from "@/components/bottom-nav-shell";
 import { PreferencesProvider } from "@/components/preferences-provider";
 import { ProfilePreferencesSync } from "@/components/profile-preferences-sync";
 import { PwaRegister } from "@/components/pwa-register";
+import { NavigationProgress } from "@/components/navigation-progress";
 import { getCanonicalSiteUrl } from "@/lib/security/origin";
 import "./globals.css";
 
@@ -88,6 +89,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           Lewati ke konten utama
         </a>
         <PreferencesProvider>
+          <Suspense fallback={null}>
+            <NavigationProgress />
+          </Suspense>
           <PwaRegister />
           <Suspense fallback={null}>
             <ProfilePreferencesSync />

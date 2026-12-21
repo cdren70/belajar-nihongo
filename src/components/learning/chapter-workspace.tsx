@@ -31,10 +31,10 @@ import { FlashcardDeck } from "./flashcard-deck";
 import { SpeakButton } from "@/components/speak-button";
 
 const TabPanelSkeleton = () => (
-  <div className="card space-y-3 p-6">
-    <div className="h-5 w-44 animate-pulse rounded-lg bg-stone-200/80 dark:bg-slate-800" />
-    <div className="h-24 w-full animate-pulse rounded-xl bg-stone-100 dark:bg-slate-900" />
-    <div className="h-24 w-full animate-pulse rounded-xl bg-stone-100 dark:bg-slate-900" />
+  <div className="card space-y-4 p-6">
+    <div className="skeleton h-5 w-44 rounded-lg" />
+    <div className="skeleton h-24 w-full rounded-xl" />
+    <div className="skeleton h-24 w-full rounded-xl" />
   </div>
 );
 

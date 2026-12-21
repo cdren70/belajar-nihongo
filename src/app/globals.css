@@ -137,10 +137,43 @@ ruby rt {
   }
 }
 
+/* Shimmer halus ramah GPU untuk skeleton loading (Light #f1efe9 & Dark Mode) */
+@keyframes skeletonShimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.skeleton {
+  background-image: linear-gradient(
+    90deg,
+    rgba(214, 211, 204, 0.45) 0%,
+    rgba(255, 255, 255, 0.78) 50%,
+    rgba(214, 211, 204, 0.45) 100%
+  );
+  background-size: 220% 100%;
+  animation: skeletonShimmer 1.6s ease-in-out infinite;
+}
+
+.dark .skeleton {
+  background-image: linear-gradient(
+    90deg,
+    rgba(30, 41, 59, 0.62) 0%,
+    rgba(51, 65, 85, 0.65) 50%,
+    rgba(30, 41, 59, 0.62) 100%
+  );
+}
+
 /* Menghormati preferensi aksesibilitas pengguna dengan gerak terbatas */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  .skeleton {
+    animation: none;
   }
   *,
   *::before,

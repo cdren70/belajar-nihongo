@@ -71,9 +71,18 @@ export default function N5GrandExamPage() {
 
         <Suspense
           fallback={
-            <div className="space-y-4">
-              <div className="h-14 animate-pulse rounded-2xl bg-stone-200/70 dark:bg-slate-800" />
-              <div className="h-96 animate-pulse rounded-2xl bg-stone-200/70 dark:bg-slate-800" />
+            <div className="card space-y-5 p-6">
+              <div className="flex items-center justify-between">
+                <div className="skeleton h-5 w-36 rounded-lg" />
+                <div className="skeleton h-7 w-24 rounded-full" />
+              </div>
+              <div className="skeleton h-2 w-full rounded-full" />
+              <div className="skeleton h-24 w-full rounded-2xl" />
+              <div className="grid gap-3 sm:grid-cols-2">
+                {Array.from({ length: 4 }).map((_, i) => (
+                  <div key={i} className="skeleton h-14 w-full rounded-xl" />
+                ))}
+              </div>
             </div>
           }
         >

@@ -55,7 +55,11 @@ export default function ChapterDetailPage({
         {/* Header LCP ringan (hanya membaca params statis tanpa auth/DB) di dalam Suspense terpisah agar Instant Navigation = 0 insight */}
         <Suspense
           fallback={
-            <div className="h-24 animate-pulse rounded-2xl bg-stone-200/70 dark:bg-slate-800" />
+            <div className="space-y-2.5">
+              <div className="skeleton h-4 w-36 rounded-lg" />
+              <div className="skeleton h-8 w-72 max-w-full rounded-xl" />
+              <div className="skeleton h-4 w-96 max-w-full rounded-lg" />
+            </div>
           }
         >
           <ChapterStaticHeader paramsPromise={params} />
@@ -64,8 +68,18 @@ export default function ChapterDetailPage({
         <Suspense
           fallback={
             <div className="space-y-4">
-              <div className="h-14 animate-pulse rounded-2xl bg-stone-200/70 dark:bg-slate-800" />
-              <div className="h-96 animate-pulse rounded-2xl bg-stone-200/70 dark:bg-slate-800" />
+              <div className="card flex items-center gap-2 overflow-hidden p-2">
+                {Array.from({ length: 6 }).map((_, idx) => (
+                  <div key={idx} className="skeleton h-9 w-24 shrink-0 rounded-xl" />
+                ))}
+              </div>
+              <div className="card space-y-5 p-6">
+                <div className="flex items-center justify-between">
+                  <div className="skeleton h-6 w-40 rounded-lg" />
+                  <div className="skeleton h-6 w-20 rounded-full" />
+                </div>
+                <div className="skeleton mx-auto h-64 w-full max-w-xl rounded-2xl" />
+              </div>
             </div>
           }
         >
