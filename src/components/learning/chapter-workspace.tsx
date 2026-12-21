@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import dynamic from "next/dynamic";
 import { useEffect, useRef, useState, useTransition } from "react";
 import {
   AlertCircle,
@@ -27,10 +28,30 @@ import type {
 import { ReadingToolbar } from "./reading-toolbar";
 import { JapaneseText, type JpSegment } from "./japanese-text";
 import { FlashcardDeck } from "./flashcard-deck";
-import { KaiwaPlayer } from "./kaiwa-player";
-import { KanjiPracticeModal } from "./kanji-canvas";
-import { QuizEngine } from "./quiz-engine";
 import { SpeakButton } from "@/components/speak-button";
+
+const TabPanelSkeleton = () => (
+  <div className="card space-y-3 p-6">
+    <div className="h-5 w-44 animate-pulse rounded-lg bg-stone-200/80 dark:bg-slate-800" />
+    <div className="h-24 w-full animate-pulse rounded-xl bg-stone-100 dark:bg-slate-900" />
+    <div className="h-24 w-full animate-pulse rounded-xl bg-stone-100 dark:bg-slate-900" />
+  </div>
+);
+
+const KaiwaPlayer = dynamic(
+  () => import("./kaiwa-player").then((m) => m.KaiwaPlayer),
+  { loading: TabPanelSkeleton },
+);
+
+const QuizEngine = dynamic(
+  () => import("./quiz-engine").then((m) => m.QuizEngine),
+  { loading: TabPanelSkeleton },
+);
+
+const KanjiPracticeModal = dynamic(
+  () => import("./kanji-canvas").then((m) => m.KanjiPracticeModal),
+  { ssr: false },
+);
 import {
   markChapterSectionDone,
   startNewChapterQuiz,

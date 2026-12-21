@@ -105,6 +105,32 @@ function parsePrefsJson(raw: string): ReadingPreferences {
   }
 }
 
+function updateThemeStore(mode: ThemeMode) {
+  applyDomTheme(mode);
+  try {
+    localStorage.setItem(THEME_STORAGE_KEY, mode);
+  } catch {
+    // Abaikan jika penyimpanan dibatasi
+  }
+  notifyLocalSubscribers();
+}
+
+function toggleThemeStore() {
+  const next: ThemeMode = readClientTheme() === "dark" ? "light" : "dark";
+  updateThemeStore(next);
+}
+
+function updatePrefsStore(patch: Partial<ReadingPreferences>) {
+  const current = parsePrefsJson(readClientPrefsJson());
+  const next: ReadingPreferences = { ...current, ...patch };
+  try {
+    localStorage.setItem(PREFS_STORAGE_KEY, JSON.stringify(next));
+  } catch {
+    // Abaikan
+  }
+  notifyLocalSubscribers();
+}
+
 export function PreferencesProvider({ children }: { children: ReactNode }) {
   const theme = useSyncExternalStore<ThemeMode>(
     subscribeStore,
@@ -125,29 +151,15 @@ export function PreferencesProvider({ children }: { children: ReactNode }) {
   }, [theme]);
 
   const setTheme = useCallback((mode: ThemeMode) => {
-    applyDomTheme(mode);
-    try {
-      localStorage.setItem(THEME_STORAGE_KEY, mode);
-    } catch {
-      // Abaikan jika penyimpanan dibatasi
-    }
-    notifyLocalSubscribers();
+    updateThemeStore(mode);
   }, []);
 
   const toggleTheme = useCallback(() => {
-    const next: ThemeMode = readClientTheme() === "dark" ? "light" : "dark";
-    setTheme(next);
-  }, [setTheme]);
+    toggleThemeStore();
+  }, []);
 
   const updatePrefs = useCallback((patch: Partial<ReadingPreferences>) => {
-    const current = parsePrefsJson(readClientPrefsJson());
-    const next: ReadingPreferences = { ...current, ...patch };
-    try {
-      localStorage.setItem(PREFS_STORAGE_KEY, JSON.stringify(next));
-    } catch {
-      // Abaikan
-    }
-    notifyLocalSubscribers();
+    updatePrefsStore(patch);
   }, []);
 
   const value = useMemo<PreferencesContextValue>(
@@ -164,26 +176,38 @@ export function PreferencesProvider({ children }: { children: ReactNode }) {
   return <PreferencesContext value={value}>{children}</PreferencesContext>;
 }
 
+/**
+ * Menggunakan `useSyncExternalStore` langsung di dalam hook agar komponen yang
+ * berada di dalam batas `<Suspense>` streaming (Next.js Partial Prerendering)
+ * selalu memakai `getServerSnapshot` saat hidrasi awal sebelum menyinkronkan
+ * nilai `localStorage` — mencegah hydration mismatch.
+ */
 export function useTheme() {
   const ctx = useContext(PreferencesContext);
-  if (!ctx) throw new Error("useTheme harus dipakai di dalam PreferencesProvider");
+  const theme = useSyncExternalStore<ThemeMode>(
+    subscribeStore,
+    readClientTheme,
+    () => "light",
+  );
+
   return {
-    theme: ctx.theme,
-    toggleTheme: ctx.toggleTheme,
-    setTheme: ctx.setTheme,
+    theme,
+    toggleTheme: ctx?.toggleTheme ?? toggleThemeStore,
+    setTheme: ctx?.setTheme ?? updateThemeStore,
   };
 }
 
 export function useReadingPreferences() {
   const ctx = useContext(PreferencesContext);
-  if (!ctx) {
-    return {
-      prefs: DEFAULT_PREFS,
-      updatePrefs: () => {},
-    };
-  }
+  const prefsJson = useSyncExternalStore<string>(
+    subscribeStore,
+    readClientPrefsJson,
+    () => DEFAULT_PREFS_JSON,
+  );
+  const prefs = useMemo(() => parsePrefsJson(prefsJson), [prefsJson]);
+
   return {
-    prefs: ctx.prefs,
-    updatePrefs: ctx.updatePrefs,
+    prefs,
+    updatePrefs: ctx?.updatePrefs ?? updatePrefsStore,
   };
 }

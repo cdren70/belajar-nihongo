@@ -16,6 +16,7 @@ import {
 import { InteractiveDemo } from "@/components/home/interactive-demo";
 import { StudyFlowShowcase } from "@/components/home/study-flow-showcase";
 import { getOptionalUser } from "@/lib/auth";
+import { getCanonicalSiteUrl } from "@/lib/security/origin";
 
 const MILESTONES = [
   { value: "50 Bab", label: "Silabus N5 hingga N4", jp: "課" },
@@ -65,8 +66,40 @@ const SECURITY_PILLARS = [
 ];
 
 export default function HomePage() {
+  const siteUrl = getCanonicalSiteUrl();
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        name: "Belajar Nihongo",
+        url: siteUrl,
+        inLanguage: "id-ID",
+        description:
+          "Platform interaktif belajar bahasa Jepang persiapan JLPT N5–N4 dalam bahasa Indonesia.",
+      },
+      {
+        "@type": "Course",
+        name: "Kurikulum Lengkap JLPT N5 (Bab 1–25)",
+        description:
+          "25 bab terstruktur mencakup kosakata ber-pitch accent, tata bahasa, dialog Kaiwa audio HD, 125 Kanji dengan kanvas goresan, 1.500 soal kuis, dan Ujian Akbar N5.",
+        inLanguage: ["id", "ja"],
+        educationalLevel: "Beginner (JLPT N5)",
+        provider: {
+          "@type": "Organization",
+          name: "Belajar Nihongo",
+          url: siteUrl,
+        },
+      },
+    ],
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+      />
       {/* Hero + Studio Demo Interaktif */}
       <section className="relative overflow-hidden border-b border-stone-300/80 bg-gradient-to-b from-[#e8e3d8]/70 via-[#f1efe9] to-[#f1efe9] dark:border-slate-800 dark:from-[#0f1726] dark:via-[#0b1019] dark:to-[#0b1019]">
         {/* Aksen dekoratif latar halus (cool indigo & warm amber lembut) */}

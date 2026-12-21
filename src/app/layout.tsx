@@ -28,7 +28,21 @@ export const metadata: Metadata = {
     template: "%s | Belajar Nihongo",
   },
   description:
-    "Belajar bahasa Jepang terstruktur 50 bab (JLPT N5–N4): Flashcard 3D, Audio Neural HD, pemutar dialog Kaiwa, Dojo Huruf Kana, Kanji, dan Ujian Akbar terverifikasi server.",
+    "Belajar bahasa Jepang terstruktur (JLPT N5–N4): Flashcard 3D, Audio Neural HD, pemutar dialog Kaiwa, Dojo Huruf Kana, Kanvas Kanji, dan Ujian Akbar terverifikasi server.",
+  keywords: [
+    "belajar bahasa jepang",
+    "JLPT N5",
+    "JLPT N4",
+    "hiragana katakana",
+    "kanji N5",
+    "latihan menulis kanji",
+    "kursus bahasa jepang online",
+    "Minna no Nihongo",
+  ],
+  category: "education",
+  alternates: {
+    canonical: "/",
+  },
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
@@ -44,25 +58,17 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "id_ID",
+    url: "/",
     siteName: "Belajar Nihongo",
     title: "Belajar Nihongo — Platform Interaktif Persiapan JLPT N5–N4",
     description:
-      "Kurikulum bahasa Jepang 50 bab lengkap dengan Flashcard 3D, Audio Neural HD, dialog Kaiwa, Dojo Kana, dan evaluasi ketat berstandar JLPT.",
-    images: [
-      {
-        url: "/icons/icon-512.png",
-        width: 512,
-        height: 512,
-        alt: "Logo Belajar Nihongo",
-      },
-    ],
+      "Kurikulum bahasa Jepang lengkap dengan Flashcard 3D, Audio Neural HD, dialog Kaiwa, Kanvas Goresan Kanji, Dojo Kana, dan evaluasi ketat berstandar JLPT.",
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Belajar Nihongo — Persiapan JLPT N5–N4",
     description:
-      "Belajar bahasa Jepang terstruktur dengan Flashcard 3D, Audio Neural HD, Kaiwa, Dojo Kana, dan Ujian Akbar JLPT N5.",
-    images: ["/icons/icon-512.png"],
+      "Belajar bahasa Jepang terstruktur dengan Flashcard 3D, Audio Neural HD, Kanvas Kanji, Kaiwa, Dojo Kana, dan Ujian Akbar JLPT N5.",
   },
 };
 
@@ -75,13 +81,21 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
       </head>
       <body className="flex min-h-full flex-col">
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-xl focus:bg-brand-700 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white focus:shadow-lg dark:focus:bg-brand-300 dark:focus:text-slate-950"
+        >
+          Lewati ke konten utama
+        </a>
         <PreferencesProvider>
           <PwaRegister />
           <Suspense fallback={null}>
             <ProfilePreferencesSync />
           </Suspense>
           <SiteHeader />
-          <main className="flex w-full min-w-0 flex-1 flex-col">{children}</main>
+          <main id="main-content" className="flex w-full min-w-0 flex-1 flex-col">
+            {children}
+          </main>
           <SiteFooter />
           <Suspense fallback={null}>
             <BottomNavShell />
