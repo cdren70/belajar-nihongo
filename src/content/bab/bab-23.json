@@ -209,11 +209,42 @@
           "romaji": "Kotoba no imi ga wakaranai toki, sensei ni kikimasu.",
           "arti": "Ketika tidak mengerti arti suatu kata, saya bertanya kepada guru.",
           "segments": [
-            { "t": "言葉の意味が" },
-            { "t": "わからないとき", "role": "pattern", "note": "V Bentuk ない + とき." },
-            { "t": "、先生に" },
-            { "t": "聞", "f": "き" },
-            { "t": "きます。" }
+            {
+              "t": "言葉",
+              "f": "ことば"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "意味",
+              "f": "いみ"
+            },
+            {
+              "t": "が"
+            },
+            {
+              "t": "わからないとき",
+              "role": "pattern",
+              "note": "V Bentuk ない + とき."
+            },
+            {
+              "t": "、"
+            },
+            {
+              "t": "先生",
+              "f": "せんせい"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "聞",
+              "f": "き"
+            },
+            {
+              "t": "きます。"
+            }
           ]
         }
       ]
@@ -231,10 +262,32 @@
           "romaji": "Uchi e kaeru toki, suupaa de pan o kaimashita.",
           "arti": "Dalam perjalanan pulang ke rumah (sebelum sampai), saya membeli roti di supermarket.",
           "segments": [
-            { "t": "家へ" },
-            { "t": "帰", "f": "かえ" },
-            { "t": "るとき", "role": "pattern", "note": "Bentuk Kamus = aksi membeli terjadi sebelum tiba di rumah." },
-            { "t": "、スーパーでパンを買いました。" }
+            {
+              "t": "家",
+              "f": "うち"
+            },
+            {
+              "t": "へ"
+            },
+            {
+              "t": "帰",
+              "f": "かえ"
+            },
+            {
+              "t": "るとき",
+              "role": "pattern",
+              "note": "Bentuk Kamus = aksi membeli terjadi sebelum tiba di rumah."
+            },
+            {
+              "t": "、スーパーでパンを"
+            },
+            {
+              "t": "買",
+              "f": "か"
+            },
+            {
+              "t": "いました。"
+            }
           ]
         }
       ]
@@ -252,12 +305,42 @@
           "romaji": "Kono tsumami o migi e mawasu to, oto ga ookiku narimasu.",
           "arti": "Kalau memutar kenop ini ke kanan, suaranya pasti menjadi besar.",
           "segments": [
-            { "t": "このつまみを右へ" },
-            { "t": "回", "f": "まわ" },
-            { "t": "すと", "role": "pattern", "note": "V Bentuk Kamus + と = akibat pasti." },
-            { "t": "、" },
-            { "t": "音", "f": "おと" },
-            { "t": "が大きくなります。" }
+            {
+              "t": "このつまみを"
+            },
+            {
+              "t": "右",
+              "f": "みぎ"
+            },
+            {
+              "t": "へ"
+            },
+            {
+              "t": "回",
+              "f": "まわ"
+            },
+            {
+              "t": "すと",
+              "role": "pattern",
+              "note": "V Bentuk Kamus + と = akibat pasti."
+            },
+            {
+              "t": "、"
+            },
+            {
+              "t": "音",
+              "f": "おと"
+            },
+            {
+              "t": "が"
+            },
+            {
+              "t": "大",
+              "f": "おお"
+            },
+            {
+              "t": "きくなります。"
+            }
           ]
         }
       ]
@@ -275,14 +358,50 @@
           "romaji": "Ano hashi o watatte, massugu iku to, hidari ni ginkou ga arimasu.",
           "arti": "Menyeberangi jembatan itu lalu berjalan lurus, di sebelah kiri ada bank.",
           "segments": [
-            { "t": "あの" },
-            { "t": "橋", "f": "はし" },
-            { "t": "を", "role": "particle", "note": "Jembatan yang diseberangi memakai を." },
-            { "t": "渡", "f": "わた" },
-            { "t": "って、まっすぐ" },
-            { "t": "行", "f": "い" },
-            { "t": "くと", "role": "pattern" },
-            { "t": "、左に銀行があります。" }
+            {
+              "t": "あの"
+            },
+            {
+              "t": "橋",
+              "f": "はし"
+            },
+            {
+              "t": "を",
+              "role": "particle",
+              "note": "Jembatan yang diseberangi memakai を."
+            },
+            {
+              "t": "渡",
+              "f": "わた"
+            },
+            {
+              "t": "って、まっすぐ"
+            },
+            {
+              "t": "行",
+              "f": "い"
+            },
+            {
+              "t": "くと",
+              "role": "pattern"
+            },
+            {
+              "t": "、"
+            },
+            {
+              "t": "左",
+              "f": "ひだり"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "銀行",
+              "f": "ぎんこう"
+            },
+            {
+              "t": "があります。"
+            }
           ]
         }
       ]
@@ -295,9 +414,31 @@
       "romaji": "Sabishii toki, kazoku ni denwa o kakemasu.",
       "arti": "Ketika kesepian, saya menelepon keluarga.",
       "segments": [
-        { "t": "寂", "f": "さび" },
-        { "t": "しいとき", "role": "pattern" },
-        { "t": "、家族に電話をかけます。" }
+        {
+          "t": "寂",
+          "f": "さび"
+        },
+        {
+          "t": "しいとき",
+          "role": "pattern"
+        },
+        {
+          "t": "、"
+        },
+        {
+          "t": "家族",
+          "f": "かぞく"
+        },
+        {
+          "t": "に"
+        },
+        {
+          "t": "電話",
+          "f": "でんわ"
+        },
+        {
+          "t": "をかけます。"
+        }
       ]
     },
     {
@@ -306,10 +447,39 @@
       "romaji": "Nihon e itta toki, kirei na kimono o kaimashita.",
       "arti": "Ketika sudah sampai di Jepang, saya membeli kimono yang indah.",
       "segments": [
-        { "t": "日本へ" },
-        { "t": "行", "f": "い" },
-        { "t": "ったとき", "role": "pattern", "note": "Bentuk た = membeli setelah tiba di Jepang." },
-        { "t": "、きれいな着物を買いました。" }
+        {
+          "t": "日本",
+          "f": "にほん"
+        },
+        {
+          "t": "へ"
+        },
+        {
+          "t": "行",
+          "f": "い"
+        },
+        {
+          "t": "ったとき",
+          "role": "pattern",
+          "note": "Bentuk た = membeli setelah tiba di Jepang."
+        },
+        {
+          "t": "、きれいな"
+        },
+        {
+          "t": "着物",
+          "f": "きもの"
+        },
+        {
+          "t": "を"
+        },
+        {
+          "t": "買",
+          "f": "か"
+        },
+        {
+          "t": "いました。"
+        }
       ]
     },
     {
@@ -318,12 +488,27 @@
       "romaji": "Kono botan o osu to, otsuri ga demasu.",
       "arti": "Kalau menekan tombol ini, uang kembaliannya keluar.",
       "segments": [
-        { "t": "このボタンを" },
-        { "t": "押", "f": "お" },
-        { "t": "すと", "role": "pattern" },
-        { "t": "、おつりが" },
-        { "t": "出", "f": "で" },
-        { "t": "ます。" }
+        {
+          "t": "このボタンを"
+        },
+        {
+          "t": "押",
+          "f": "お"
+        },
+        {
+          "t": "すと",
+          "role": "pattern"
+        },
+        {
+          "t": "、おつりが"
+        },
+        {
+          "t": "出",
+          "f": "で"
+        },
+        {
+          "t": "ます。"
+        }
       ]
     },
     {
@@ -332,9 +517,35 @@
       "romaji": "Haru ni naru to, sakura ga sakimasu.",
       "arti": "Apabila musim semi tiba, bunga sakura bermekaran.",
       "segments": [
-        { "t": "春に" },
-        { "t": "なると", "role": "pattern", "note": "Fenomena alam yang berulang pasti." },
-        { "t": "、桜が咲きます。" }
+        {
+          "t": "春",
+          "f": "はる"
+        },
+        {
+          "t": "に"
+        },
+        {
+          "t": "なると",
+          "role": "pattern",
+          "note": "Fenomena alam yang berulang pasti."
+        },
+        {
+          "t": "、"
+        },
+        {
+          "t": "桜",
+          "f": "さくら"
+        },
+        {
+          "t": "が"
+        },
+        {
+          "t": "咲",
+          "f": "さ"
+        },
+        {
+          "t": "きます。"
+        }
       ]
     },
     {
@@ -343,13 +554,49 @@
       "romaji": "Asoko no kousaten o migi e magaru to, eki ga miemasu.",
       "arti": "Kalau berbelok ke kanan di persimpangan sana, stasiun akan terlihat.",
       "segments": [
-        { "t": "あそこの" },
-        { "t": "交差点", "f": "こうさてん" },
-        { "t": "を", "role": "particle" },
-        { "t": "右へ" },
-        { "t": "曲", "f": "ま" },
-        { "t": "がると", "role": "pattern" },
-        { "t": "、駅が見えます。" }
+        {
+          "t": "あそこの"
+        },
+        {
+          "t": "交差点",
+          "f": "こうさてん"
+        },
+        {
+          "t": "を",
+          "role": "particle"
+        },
+        {
+          "t": "右",
+          "f": "みぎ"
+        },
+        {
+          "t": "へ"
+        },
+        {
+          "t": "曲",
+          "f": "ま"
+        },
+        {
+          "t": "がると",
+          "role": "pattern"
+        },
+        {
+          "t": "、"
+        },
+        {
+          "t": "駅",
+          "f": "えき"
+        },
+        {
+          "t": "が"
+        },
+        {
+          "t": "見",
+          "f": "み"
+        },
+        {
+          "t": "えます。"
+        }
       ]
     },
     {
@@ -358,9 +605,42 @@
       "romaji": "Megane o kakenai to, chiisai ji ga yoku miemasen.",
       "arti": "Kalau tidak memakai kacamata, huruf kecil tidak terlihat dengan jelas.",
       "segments": [
-        { "t": "眼鏡を" },
-        { "t": "かけないと", "role": "pattern", "note": "V Bentuk ない + と = kalau tidak ..." },
-        { "t": "、小さい字がよく見えません。" }
+        {
+          "t": "眼鏡",
+          "f": "めがね"
+        },
+        {
+          "t": "を"
+        },
+        {
+          "t": "かけないと",
+          "role": "pattern",
+          "note": "V Bentuk ない + と = kalau tidak ..."
+        },
+        {
+          "t": "、"
+        },
+        {
+          "t": "小",
+          "f": "ちい"
+        },
+        {
+          "t": "さい"
+        },
+        {
+          "t": "字",
+          "f": "じ"
+        },
+        {
+          "t": "がよく"
+        },
+        {
+          "t": "見",
+          "f": "み"
+        },
+        {
+          "t": "えません。"
+        }
       ]
     }
   ],
@@ -377,7 +657,23 @@
         "romaji": "Sumimasen, toshokan e wa douyatte ikimasu ka.",
         "arti": "Permisi, bagaimana cara pergi ke perpustakaan?",
         "segments": [
-          { "t": "すみません、図書館へはどうやって行きますか。" }
+          {
+            "t": "すみません、"
+          },
+          {
+            "t": "図書館",
+            "f": "としょかん"
+          },
+          {
+            "t": "へはどうやって"
+          },
+          {
+            "t": "行",
+            "f": "い"
+          },
+          {
+            "t": "きますか。"
+          }
         ]
       },
       {
@@ -389,16 +685,62 @@
         "romaji": "Kono michi o massugu aruite, futatsume no shingou o hidari e magatte kudasai.",
         "arti": "Berjalan lurus menyusuri jalan ini, lalu belok kiri di lampu lalu lintas yang kedua.",
         "segments": [
-          { "t": "この" },
-          { "t": "道", "f": "みち" },
-          { "t": "を", "role": "particle" },
-          { "t": "まっすぐ" },
-          { "t": "歩", "f": "ある" },
-          { "t": "いて、二つ目の" },
-          { "t": "信号", "f": "しんごう" },
-          { "t": "を左へ" },
-          { "t": "曲", "f": "ま" },
-          { "t": "がってください。" }
+          {
+            "t": "この"
+          },
+          {
+            "t": "道",
+            "f": "みち"
+          },
+          {
+            "t": "を",
+            "role": "particle"
+          },
+          {
+            "t": "まっすぐ"
+          },
+          {
+            "t": "歩",
+            "f": "ある"
+          },
+          {
+            "t": "いて、"
+          },
+          {
+            "t": "二",
+            "f": "ふた"
+          },
+          {
+            "t": "つ"
+          },
+          {
+            "t": "目",
+            "f": "め"
+          },
+          {
+            "t": "の"
+          },
+          {
+            "t": "信号",
+            "f": "しんごう"
+          },
+          {
+            "t": "を"
+          },
+          {
+            "t": "左",
+            "f": "ひだり"
+          },
+          {
+            "t": "へ"
+          },
+          {
+            "t": "曲",
+            "f": "ま"
+          },
+          {
+            "t": "がってください。"
+          }
         ]
       },
       {
@@ -410,11 +752,48 @@
         "romaji": "Futatsume no shingou o hidari desu ne. Sono saki ni hashi ga arimasu ka.",
         "arti": "Lampu lalu lintas kedua belok kiri ya. Apakah di depannya ada jembatan?",
         "segments": [
-          { "t": "二つ目の" },
-          { "t": "信号", "f": "しんごう" },
-          { "t": "を左ですね。その先に" },
-          { "t": "橋", "f": "はし" },
-          { "t": "がありますか。" }
+          {
+            "t": "二",
+            "f": "ふた"
+          },
+          {
+            "t": "つ"
+          },
+          {
+            "t": "目",
+            "f": "め"
+          },
+          {
+            "t": "の"
+          },
+          {
+            "t": "信号",
+            "f": "しんごう"
+          },
+          {
+            "t": "を"
+          },
+          {
+            "t": "左",
+            "f": "ひだり"
+          },
+          {
+            "t": "ですね。その"
+          },
+          {
+            "t": "先",
+            "f": "さき"
+          },
+          {
+            "t": "に"
+          },
+          {
+            "t": "橋",
+            "f": "はし"
+          },
+          {
+            "t": "がありますか。"
+          }
         ]
       },
       {
@@ -426,12 +805,62 @@
         "romaji": "Ee. Hashi o wataru to, sugu migi ni shiroi tatemono ga miemasu. Sore ga toshokan desu.",
         "arti": "Ya. Kalau menyeberangi jembatan itu, langsung di sebelah kanan terlihat gedung putih. Itulah perpustakaannya.",
         "segments": [
-          { "t": "ええ。" },
-          { "t": "橋", "f": "はし" },
-          { "t": "を" },
-          { "t": "渡", "f": "わた" },
-          { "t": "ると", "role": "pattern" },
-          { "t": "、すぐ右に白い建物が見えます。それが図書館です。" }
+          {
+            "t": "ええ。"
+          },
+          {
+            "t": "橋",
+            "f": "はし"
+          },
+          {
+            "t": "を"
+          },
+          {
+            "t": "渡",
+            "f": "わた"
+          },
+          {
+            "t": "ると",
+            "role": "pattern"
+          },
+          {
+            "t": "、すぐ"
+          },
+          {
+            "t": "右",
+            "f": "みぎ"
+          },
+          {
+            "t": "に"
+          },
+          {
+            "t": "白",
+            "f": "しろ"
+          },
+          {
+            "t": "い"
+          },
+          {
+            "t": "建物",
+            "f": "たてもの"
+          },
+          {
+            "t": "が"
+          },
+          {
+            "t": "見",
+            "f": "み"
+          },
+          {
+            "t": "えます。それが"
+          },
+          {
+            "t": "図書館",
+            "f": "としょかん"
+          },
+          {
+            "t": "です。"
+          }
         ]
       },
       {
@@ -443,11 +872,51 @@
         "romaji": "Yoku wakarimashita. A, kono kikai wa koshou desu ka. Okane o irete mo, kippu ga demasen.",
         "arti": "Saya paham jelas. Oh, apakah mesin ini rusak? Sudah masukkan uang pun, tiketnya tidak keluar.",
         "segments": [
-          { "t": "よくわかりました。あ、この機械は" },
-          { "t": "故障", "f": "こしょう" },
-          { "t": "ですか。お金を入れても、切符が" },
-          { "t": "出", "f": "で" },
-          { "t": "ません。" }
+          {
+            "t": "よくわかりました。あ、この"
+          },
+          {
+            "t": "機械",
+            "f": "きかい"
+          },
+          {
+            "t": "は"
+          },
+          {
+            "t": "故障",
+            "f": "こしょう"
+          },
+          {
+            "t": "ですか。お"
+          },
+          {
+            "t": "金",
+            "f": "かね"
+          },
+          {
+            "t": "を"
+          },
+          {
+            "t": "入",
+            "f": "い"
+          },
+          {
+            "t": "れても、"
+          },
+          {
+            "t": "切符",
+            "f": "きっぷ"
+          },
+          {
+            "t": "が"
+          },
+          {
+            "t": "出",
+            "f": "で"
+          },
+          {
+            "t": "ません。"
+          }
         ]
       },
       {
@@ -459,10 +928,52 @@
         "romaji": "Aoi botan o oshite kara de nai to, kippu ga demasen yo. Koko o osu to, sugu demasu.",
         "arti": "Kalau tidak menekan tombol biru dulu, tiketnya tidak keluar lho. Kalau tekan di sini, langsung keluar.",
         "segments": [
-          { "t": "青いボタンを押してからでないと、切符が出ませんよ。ここを" },
-          { "t": "押", "f": "お" },
-          { "t": "すと", "role": "pattern" },
-          { "t": "、すぐ出ます。" }
+          {
+            "t": "青",
+            "f": "あお"
+          },
+          {
+            "t": "いボタンを"
+          },
+          {
+            "t": "押",
+            "f": "お"
+          },
+          {
+            "t": "してからでないと、"
+          },
+          {
+            "t": "切符",
+            "f": "きっぷ"
+          },
+          {
+            "t": "が"
+          },
+          {
+            "t": "出",
+            "f": "で"
+          },
+          {
+            "t": "ませんよ。ここを"
+          },
+          {
+            "t": "押",
+            "f": "お"
+          },
+          {
+            "t": "すと",
+            "role": "pattern"
+          },
+          {
+            "t": "、すぐ"
+          },
+          {
+            "t": "出",
+            "f": "で"
+          },
+          {
+            "t": "ます。"
+          }
         ]
       }
     ]
@@ -471,61 +982,123 @@
     {
       "karakter": "聞",
       "arti": "mendengar / bertanya",
-      "onyomi": ["ブン", "モン"],
-      "kunyomi": ["き(く)"],
+      "onyomi": [
+        "ブン",
+        "モン"
+      ],
+      "kunyomi": [
+        "き(く)"
+      ],
       "goresan": 14,
       "tips": "Telinga (耳) di balik pintu gerbang (門) yang sedang menyimak suara atau bertanya.",
       "contohKata": [
-        { "kata": "聞きます", "baca": "ききます", "arti": "mendengar / bertanya" },
-        { "kata": "新聞", "baca": "しんぶん", "arti": "koran / surat kabar" }
+        {
+          "kata": "聞きます",
+          "baca": "ききます",
+          "arti": "mendengar / bertanya"
+        },
+        {
+          "kata": "新聞",
+          "baca": "しんぶん",
+          "arti": "koran / surat kabar"
+        }
       ]
     },
     {
       "karakter": "渡",
       "arti": "menyeberang / menyerahkan",
-      "onyomi": ["ト"],
-      "kunyomi": ["わた(る)", "わた(す)"],
+      "onyomi": [
+        "ト"
+      ],
+      "kunyomi": [
+        "わた(る)",
+        "わた(す)"
+      ],
       "goresan": 12,
       "tips": "Air sungai (氵) yang diseberangi dengan langkah terukur (度).",
       "contohKata": [
-        { "kata": "渡ります", "baca": "わたります", "arti": "menyeberang" },
-        { "kata": "橋を渡る", "baca": "はしをわたる", "arti": "menyeberangi jembatan" }
+        {
+          "kata": "渡ります",
+          "baca": "わたります",
+          "arti": "menyeberang"
+        },
+        {
+          "kata": "橋を渡る",
+          "baca": "はしをわたる",
+          "arti": "menyeberangi jembatan"
+        }
       ]
     },
     {
       "karakter": "道",
       "arti": "jalan / jalur / seni",
-      "onyomi": ["ドウ"],
-      "kunyomi": ["みち"],
+      "onyomi": [
+        "ドウ"
+      ],
+      "kunyomi": [
+        "みち"
+      ],
       "goresan": 12,
       "tips": "Kepala yang mengarah maju (首) di atas jejak kaki berjalan (辶) = jalan.",
       "contohKata": [
-        { "kata": "道", "baca": "みち", "arti": "jalan" },
-        { "kata": "柔道", "baca": "じゅうどう", "arti": "judo" }
+        {
+          "kata": "道",
+          "baca": "みち",
+          "arti": "jalan"
+        },
+        {
+          "kata": "柔道",
+          "baca": "じゅうどう",
+          "arti": "judo"
+        }
       ]
     },
     {
       "karakter": "曲",
       "arti": "berbelok / melengkung / lagu",
-      "onyomi": ["キョク"],
-      "kunyomi": ["ま(がる)"],
+      "onyomi": [
+        "キョク"
+      ],
+      "kunyomi": [
+        "ま(がる)"
+      ],
       "goresan": 6,
       "tips": "Bentuk kotak/pipa yang berlekuk — dipakai untuk belokan jalan maupun melodi lagu.",
       "contohKata": [
-        { "kata": "曲がります", "baca": "まがります", "arti": "berbelok" },
-        { "kata": "名曲", "baca": "めいきょく", "arti": "lagu terkenal / mahakarya musik" }
+        {
+          "kata": "曲がります",
+          "baca": "まがります",
+          "arti": "berbelok"
+        },
+        {
+          "kata": "名曲",
+          "baca": "めいきょく",
+          "arti": "lagu terkenal / mahakarya musik"
+        }
       ]
     },
     {
       "karakter": "橋",
       "arti": "jembatan",
-      "onyomi": ["キョウ"],
-      "kunyomi": ["はし"],
+      "onyomi": [
+        "キョウ"
+      ],
+      "kunyomi": [
+        "はし"
+      ],
       "goresan": 16,
       "tips": "Kayu (木) yang melengkung tinggi (喬) menyeberangi sungai = jembatan.",
       "contohKata": [
-        { "kata": "橋", "baca": "はし", "arti": "jembatan" },
-        { "kata": "鉄橋", "baca": "てっきょう", "arti": "jembatan besi" }
+        {
+          "kata": "橋",
+          "baca": "はし",
+          "arti": "jembatan"
+        },
+        {
+          "kata": "鉄橋",
+          "baca": "てっきょう",
+          "arti": "jembatan besi"
+        }
       ]
     }
   ],
@@ -535,7 +1108,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih sambungan yang tepat untuk kata benda di depan とき ('Ketika masih anak-anak'):",
       "promptJp": "こども（　）とき、よく かわで およぎました。",
-      "options": ["の", "な", "だ", "に"],
+      "options": [
+        "の",
+        "な",
+        "だ",
+        "に"
+      ],
       "correctIndex": 0,
       "pembahasan": "Kata benda (こども, がくせい, やすみ) wajib dihubungkan dengan の sebelum とき → こどもの とき."
     },
@@ -544,7 +1122,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih sambungan yang tepat untuk kata sifat な di depan とき ('Ketika senggang'):",
       "promptJp": "ひま（　）とき、うちで えいがを みます。",
-      "options": ["な", "の", "だ", "で"],
+      "options": [
+        "な",
+        "の",
+        "だ",
+        "で"
+      ],
       "correctIndex": 0,
       "pembahasan": "Kata sifat な wajib diikuti な sebelum とき → ひまな とき."
     },
@@ -553,7 +1136,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk kata kerja yang benar untuk 'SEBELUM berangkat ke Jepang (masih di Indonesia), saya membeli kamera':",
       "promptJp": "にほんへ（　）とき、インドネシアで カメラを かいました。",
-      "options": ["いく", "いった", "いって", "いきます"],
+      "options": [
+        "いく",
+        "いった",
+        "いって",
+        "いきます"
+      ],
       "correctIndex": 0,
       "pembahasan": "Karena kamera dibeli di Indonesia SEBELUM berangkat ke Jepang, gunakan Bentuk Kamus: にほんへ いく とき."
     },
@@ -562,7 +1150,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk kata kerja yang benar untuk 'SETELAH tiba di Jepang (saat di Tokyo), saya membeli kamera':",
       "promptJp": "にほんへ（　）とき、とうきょうで カメラを かいました。",
-      "options": ["いった", "いく", "いって", "いきました"],
+      "options": [
+        "いった",
+        "いく",
+        "いって",
+        "いきました"
+      ],
       "correctIndex": 0,
       "pembahasan": "Karena kamera dibeli di Tokyo SETELAH sampai di Jepang, gunakan Bentuk た: にほんへ いった とき."
     },
@@ -571,7 +1164,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk yang tepat untuk aturan mesin 'Kalau menekan tombol ini, air panas keluar':",
       "promptJp": "この ボタンを（　）、おゆが でます。",
-      "options": ["おすと", "おしたと", "おしてと", "おしますと"],
+      "options": [
+        "おすと",
+        "おしたと",
+        "おしてと",
+        "おしますと"
+      ],
       "correctIndex": 0,
       "pembahasan": "Pola ～と wajib menggunakan Bentuk Kamus (atau Bentuk ない) di depannya: おすと."
     },
@@ -580,7 +1178,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih partikel yang tepat untuk 'menyeberangi jembatan':",
       "promptJp": "あの はし（　）わたると、みぎに ゆうびんきょくが あります。",
-      "options": ["を", "に", "で", "が"],
+      "options": [
+        "を",
+        "に",
+        "で",
+        "が"
+      ],
       "correctIndex": 0,
       "pembahasan": "Kata kerja 渡ります (menyeberang) menandai jembatan/jalan yang diseberangi dengan partikel を."
     },
@@ -589,7 +1192,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih partikel yang tepat untuk 'berbelok ke kanan di persimpangan':",
       "promptJp": "つぎの こうさてん（　）みぎへ まがってください。",
-      "options": ["を", "に", "が", "から"],
+      "options": [
+        "を",
+        "に",
+        "が",
+        "から"
+      ],
       "correctIndex": 0,
       "pembahasan": "Titik persimpangan atau lampu lalu lintas tempat kita berbelok ditandai partikel を: こうさてんを みぎへ まがります."
     },
@@ -598,7 +1206,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih partikel yang tepat untuk 'menyentuh pintu':",
       "promptJp": "あぶないですから、ドア（　）さわらないでください。",
-      "options": ["に", "を", "で", "へ"],
+      "options": [
+        "に",
+        "を",
+        "で",
+        "へ"
+      ],
       "correctIndex": 0,
       "pembahasan": "Kata kerja 触ります (さわります = menyentuh) selalu menggunakan partikel に untuk benda yang disentuh."
     },
@@ -632,7 +1245,12 @@
       "id": "b23-q11",
       "type": "multiple_choice",
       "prompt": "Apa arti dari kata kerja まわします (回します)?",
-      "options": ["Memutar (kenop / pegangan)", "Menarik pintu", "Menyeberangi jalan", "Menyentuh layar"],
+      "options": [
+        "Memutar (kenop / pegangan)",
+        "Menarik pintu",
+        "Menyeberangi jalan",
+        "Menyentuh layar"
+      ],
       "correctIndex": 0,
       "pembahasan": "回します (まわします) berarti memutar kenop, volume, atau pegangan."
     },
@@ -640,7 +1258,12 @@
       "id": "b23-q12",
       "type": "multiple_choice",
       "prompt": "Lawan kata dari おします (押します = mendorong) saat membuka pintu adalah ...",
-      "options": ["ひきます", "さわります", "わたります", "まがります"],
+      "options": [
+        "ひきます",
+        "さわります",
+        "わたります",
+        "まがります"
+      ],
       "correctIndex": 0,
       "pembahasan": "Pada pintu di Jepang tertulis 押す (dorong) dan 引く (ひく = tarik)."
     },
@@ -648,7 +1271,12 @@
       "id": "b23-q13",
       "type": "multiple_choice",
       "prompt": "Apa arti dari kata sifat さびしい (寂しい)?",
-      "options": ["Kesepian", "Mengantuk", "Berbahaya", "Sibuk"],
+      "options": [
+        "Kesepian",
+        "Mengantuk",
+        "Berbahaya",
+        "Sibuk"
+      ],
       "correctIndex": 0,
       "pembahasan": "寂しい (さびしい) adalah kata sifat い yang berarti kesepian."
     },
@@ -656,7 +1284,12 @@
       "id": "b23-q14",
       "type": "multiple_choice",
       "prompt": "Apa arti dari kata benda こしょう (故障)?",
-      "options": ["Kerusakan mesin", "Lampu lalu lintas", "Persimpangan jalan", "Air panas"],
+      "options": [
+        "Kerusakan mesin",
+        "Lampu lalu lintas",
+        "Persimpangan jalan",
+        "Air panas"
+      ],
       "correctIndex": 0,
       "pembahasan": "故障 (こしょう) berarti kerusakan perangkat/mesin (mis. エレベーターが こしょうです)."
     },
@@ -664,7 +1297,12 @@
       "id": "b23-q15",
       "type": "multiple_choice",
       "prompt": "Apa arti dari kata benda しんごう (信号)?",
-      "options": ["Lampu lalu lintas", "Jembatan penyeberangan", "Persimpangan", "Halte bus"],
+      "options": [
+        "Lampu lalu lintas",
+        "Jembatan penyeberangan",
+        "Persimpangan",
+        "Halte bus"
+      ],
       "correctIndex": 0,
       "pembahasan": "信号 (しんごう) berarti lampu lalu lintas (mis. しんごうが あおに なります)."
     },
@@ -672,7 +1310,12 @@
       "id": "b23-q16",
       "type": "multiple_choice",
       "prompt": "Apa arti dari kata benda こうさてん (交差点)?",
-      "options": ["Persimpangan jalan / perempatan", "Lampu lalu lintas", "Jembatan", "Trotoar"],
+      "options": [
+        "Persimpangan jalan / perempatan",
+        "Lampu lalu lintas",
+        "Jembatan",
+        "Trotoar"
+      ],
       "correctIndex": 0,
       "pembahasan": "交差点 (こうさてん) adalah persimpangan jalan."
     },
@@ -680,7 +1323,12 @@
       "id": "b23-q17",
       "type": "multiple_choice",
       "prompt": "Apa arti dari おゆ (お湯)?",
-      "options": ["Air panas", "Air dingin", "Teh hijau", "Uang kembalian"],
+      "options": [
+        "Air panas",
+        "Air dingin",
+        "Teh hijau",
+        "Uang kembalian"
+      ],
       "correctIndex": 0,
       "pembahasan": "お湯 (おゆ) adalah air panas (bedakan dengan みず = air dingin/biasa)."
     },
@@ -688,7 +1336,12 @@
       "id": "b23-q18",
       "type": "multiple_choice",
       "prompt": "Pilih bacaan yang benar untuk Kanji 橋 dan 道:",
-      "options": ["はし · みち", "みち · はし", "おと · はし", "はし · おゆ"],
+      "options": [
+        "はし · みち",
+        "みち · はし",
+        "おと · はし",
+        "はし · おゆ"
+      ],
       "correctIndex": 0,
       "pembahasan": "橋 = はし (jembatan) dan 道 = みち (jalan)."
     },
@@ -696,7 +1349,12 @@
       "id": "b23-q19",
       "type": "multiple_choice",
       "prompt": "Pilih bacaan yang benar untuk Kanji 渡ります dan 曲がります:",
-      "options": ["わたります · まがります", "まがります · わたります", "あるきます · わたります", "まわします · まがります"],
+      "options": [
+        "わたります · まがります",
+        "まがります · わたります",
+        "あるきます · わたります",
+        "まわします · まがります"
+      ],
       "correctIndex": 0,
       "pembahasan": "渡ります = わたります (menyeberang) dan 曲がります = まがります (berbelok)."
     },
@@ -704,7 +1362,12 @@
       "id": "b23-q20",
       "type": "multiple_choice",
       "prompt": "Pilih bacaan yang benar untuk Kanji 聞きます:",
-      "options": ["ききます", "ひきます", "かきます", "つきます"],
+      "options": [
+        "ききます",
+        "ひきます",
+        "かきます",
+        "つきます"
+      ],
       "correctIndex": 0,
       "pembahasan": "聞きます dibaca ききます (mendengar / bertanya kepada orang)."
     },
@@ -713,7 +1376,12 @@
       "type": "multiple_choice",
       "prompt": "Lengkapi ungkapan 'Ketika tiba di rumah, kita mengucapkan Tadaima':",
       "promptJp": "うちへ（　）とき、「ただいま」と いいます。",
-      "options": ["かえった", "かえる", "かえって", "かえります"],
+      "options": [
+        "かえった",
+        "かえる",
+        "かえって",
+        "かえります"
+      ],
       "correctIndex": 0,
       "pembahasan": "Ucapan 'ただいま' diucapkan SETELAH tiba di rumah, sehingga wajib Bentuk た: うちへ かえった とき."
     },
@@ -722,7 +1390,12 @@
       "type": "multiple_choice",
       "prompt": "Lengkapi ungkapan 'Saat mau keluar rumah, kita mengucapkan Ittekimasu':",
       "promptJp": "うちを（　）とき、「いってきます」と いいます。",
-      "options": ["でる", "でた", "でて", "でます"],
+      "options": [
+        "でる",
+        "でた",
+        "でて",
+        "でます"
+      ],
       "correctIndex": 0,
       "pembahasan": "Ucapan 'いってきます' diucapkan SEBELUM/saat akan keluar rumah, sehingga memakai Bentuk Kamus: うちを でる とき."
     },
@@ -731,7 +1404,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk negatif sebelum と untuk 'Kalau tidak memakai kacamata, tidak terlihat':",
       "promptJp": "めがねを（　）、よく みえません。",
-      "options": ["かけないと", "かけなくてと", "かけませんと", "かけなかったと"],
+      "options": [
+        "かけないと",
+        "かけなくてと",
+        "かけませんと",
+        "かけなかったと"
+      ],
       "correctIndex": 0,
       "pembahasan": "Bentuk ない (かけない) + と = kalau tidak memakai."
     },
@@ -753,7 +1431,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih partikel yang tepat untuk kalimat 'Bertanya kepada guru':",
       "promptJp": "わからない とき、せんせい（　）きいてください。",
-      "options": ["に", "を", "で", "へ"],
+      "options": [
+        "に",
+        "を",
+        "で",
+        "へ"
+      ],
       "correctIndex": 0,
       "pembahasan": "Jika 聞きます berarti 'bertanya', orang yang ditanya memakai partikel に (せんせいに ききます)."
     },
@@ -761,7 +1444,12 @@
       "id": "b23-q26",
       "type": "multiple_choice",
       "prompt": "Apa arti dari frasa 'サイズを かえます'?",
-      "options": ["Mengganti / mengubah ukuran", "Memeriksa kerusakan", "Mengecilkan suara", "Menarik uang kembalian"],
+      "options": [
+        "Mengganti / mengubah ukuran",
+        "Memeriksa kerusakan",
+        "Mengecilkan suara",
+        "Menarik uang kembalian"
+      ],
       "correctIndex": 0,
       "pembahasan": "サイズ = ukuran; 変えます (かえます) = mengubah/mengganti."
     },
@@ -769,7 +1457,12 @@
       "id": "b23-q27",
       "type": "multiple_choice",
       "prompt": "Apa arti dari frasa 'おとが でます'?",
-      "options": ["Suara / bunyi keluar", "Air panas keluar", "Uang kembalian keluar", "Kerusakan terjadi"],
+      "options": [
+        "Suara / bunyi keluar",
+        "Air panas keluar",
+        "Uang kembalian keluar",
+        "Kerusakan terjadi"
+      ],
       "correctIndex": 0,
       "pembahasan": "音 (おと = bunyi/suara) + が 出ます = mengeluarkan bunyi."
     },
@@ -843,7 +1536,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk yang tepat untuk 'Ketika tidak punya uang, saya memasak sendiri di rumah':",
       "promptJp": "おかねが（　）とき、うちで りょうりを つくります。",
-      "options": ["ない", "あらない", "ありません", "なく"],
+      "options": [
+        "ない",
+        "あらない",
+        "ありません",
+        "なく"
+      ],
       "correctIndex": 0,
       "pembahasan": "Bentuk ない dari あります adalah ない → おかねが ない とき."
     },
@@ -878,7 +1576,12 @@
       "type": "multiple_choice",
       "prompt": "Lengkapi kalimat 'Ketika hujan, saya pergi ke kantor naik bus':",
       "promptJp": "あめ（　）とき、バスで かいしゃへ いきます。",
-      "options": ["の", "な", "が", "に"],
+      "options": [
+        "の",
+        "な",
+        "が",
+        "に"
+      ],
       "correctIndex": 0,
       "pembahasan": "雨 (あめ) adalah kata benda → あめの とき."
     },
@@ -886,7 +1589,12 @@
       "id": "b23-q37",
       "type": "multiple_choice",
       "prompt": "Pilih Bentuk Kamus yang benar dari さわります (menyentuh) dan まわします (memutar):",
-      "options": ["さわる · まわす", "さわる · まわする", "さわう · まわす", "さわりる · まわす"],
+      "options": [
+        "さわる · まわす",
+        "さわる · まわする",
+        "さわう · まわす",
+        "さわりる · まわす"
+      ],
       "correctIndex": 0,
       "pembahasan": "触ります (Gol. I, り→る) → さわる; 回します (Gol. I, し→す) → まわす."
     },
@@ -921,7 +1629,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk yang tepat untuk 'Ketika ada waktu luang, saya berlatih gitar':",
       "promptJp": "じかんが（　）とき、ギターを れんしゅうします。",
-      "options": ["ある", "あります", "あって", "あるの"],
+      "options": [
+        "ある",
+        "あります",
+        "あって",
+        "あるの"
+      ],
       "correctIndex": 0,
       "pembahasan": "Bentuk Kamus ある langsung diikuti とき: じかんが ある とき."
     },
@@ -956,7 +1669,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih partikel yang tepat untuk 'mencari kata di kamus':",
       "promptJp": "じしょ（　）ひきます。",
-      "options": ["を", "に", "へ", "が"],
+      "options": [
+        "を",
+        "に",
+        "へ",
+        "が"
+      ],
       "correctIndex": 0,
       "pembahasan": "Ungkapan tetap untuk membuka/mencari kata di kamus adalah じしょを ひきます."
     },
@@ -977,128 +1695,316 @@
       "id": "b23-q45",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Ketika tidak mengerti, saya bertanya kepada guru.'",
-      "tokens": ["わからない", "とき、", "せんせいに", "ききます。"],
-      "correctOrder": ["わからない", "とき、", "せんせいに", "ききます。"],
+      "tokens": [
+        "わからない",
+        "とき、",
+        "せんせいに",
+        "ききます。"
+      ],
+      "correctOrder": [
+        "わからない",
+        "とき、",
+        "せんせいに",
+        "ききます。"
+      ],
       "pembahasan": "V Bentuk ない + とき + せんせいに ききます."
     },
     {
       "id": "b23-q46",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Kalau menekan tombol ini, uang kembaliannya keluar.'",
-      "tokens": ["この", "ボタンを", "おすと、", "おつりが", "でます。"],
-      "correctOrder": ["この", "ボタンを", "おすと、", "おつりが", "でます。"],
+      "tokens": [
+        "この",
+        "ボタンを",
+        "おすと、",
+        "おつりが",
+        "でます。"
+      ],
+      "correctOrder": [
+        "この",
+        "ボタンを",
+        "おすと、",
+        "おつりが",
+        "でます。"
+      ],
       "pembahasan": "V Bentuk Kamus + と + akibat pasti: この ボタンを おすと、おつりが でます。"
     },
     {
       "id": "b23-q47",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Ketika masih anak-anak, saya sering berenang di sungai.'",
-      "tokens": ["こどもの", "とき、", "よく", "かわで", "およぎました。"],
-      "correctOrder": ["こどもの", "とき、", "よく", "かわで", "およぎました。"],
+      "tokens": [
+        "こどもの",
+        "とき、",
+        "よく",
+        "かわで",
+        "およぎました。"
+      ],
+      "correctOrder": [
+        "こどもの",
+        "とき、",
+        "よく",
+        "かわで",
+        "およぎました。"
+      ],
       "pembahasan": "Kata benda + の + とき: こどもの とき、よく かわで およぎました。"
     },
     {
       "id": "b23-q48",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Kalau menyeberangi jembatan itu, ada bank di sebelah kiri.'",
-      "tokens": ["あの", "はしを", "わたると、", "ひだりに", "ぎんこうが", "あります。"],
-      "correctOrder": ["あの", "はしを", "わたると、", "ひだりに", "ぎんこうが", "あります。"],
+      "tokens": [
+        "あの",
+        "はしを",
+        "わたると、",
+        "ひだりに",
+        "ぎんこうが",
+        "あります。"
+      ],
+      "correctOrder": [
+        "あの",
+        "はしを",
+        "わたると、",
+        "ひだりに",
+        "ぎんこうが",
+        "あります。"
+      ],
       "pembahasan": "はしを わたる + と + ひだりに ぎんこうが あります."
     },
     {
       "id": "b23-q49",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Ketika senggang, saya menonton film.'",
-      "tokens": ["ひまな", "とき、", "えいがを", "みます。"],
-      "correctOrder": ["ひまな", "とき、", "えいがを", "みます。"],
+      "tokens": [
+        "ひまな",
+        "とき、",
+        "えいがを",
+        "みます。"
+      ],
+      "correctOrder": [
+        "ひまな",
+        "とき、",
+        "えいがを",
+        "みます。"
+      ],
       "pembahasan": "Kata sifat な + な + とき: ひまな とき、えいがを みます。"
     },
     {
       "id": "b23-q50",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Kalau memutar ke kanan, suaranya menjadi besar.'",
-      "tokens": ["みぎへ", "まわすと、", "おとが", "おおきく", "なります。"],
-      "correctOrder": ["みぎへ", "まわすと、", "おとが", "おおきく", "なります。"],
+      "tokens": [
+        "みぎへ",
+        "まわすと、",
+        "おとが",
+        "おおきく",
+        "なります。"
+      ],
+      "correctOrder": [
+        "みぎへ",
+        "まわすと、",
+        "おとが",
+        "おおきく",
+        "なります。"
+      ],
       "pembahasan": "まわすと + おとが おおきく なります."
     },
     {
       "id": "b23-q51",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Apabila musim semi tiba, bunga sakura bermekaran.'",
-      "tokens": ["はるに", "なると、", "さくらが", "さきます。"],
-      "correctOrder": ["はるに", "なると、", "さくらが", "さきます。"],
+      "tokens": [
+        "はるに",
+        "なると、",
+        "さくらが",
+        "さきます。"
+      ],
+      "correctOrder": [
+        "はるに",
+        "なると、",
+        "さくらが",
+        "さきます。"
+      ],
       "pembahasan": "はるに なると、さくらが さきます。"
     },
     {
       "id": "b23-q52",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Ketika kesepian, saya menelepon keluarga.'",
-      "tokens": ["さびしい", "とき、", "かぞくに", "でんわします。"],
-      "correctOrder": ["さびしい", "とき、", "かぞくに", "でんわします。"],
+      "tokens": [
+        "さびしい",
+        "とき、",
+        "かぞくに",
+        "でんわします。"
+      ],
+      "correctOrder": [
+        "さびしい",
+        "とき、",
+        "かぞくに",
+        "でんわします。"
+      ],
       "pembahasan": "Kata sifat い langsung + とき: さびしい とき、かぞくに でんわします。"
     },
     {
       "id": "b23-q53",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Berbelok ke kanan di persimpangan itu, stasiun akan terlihat.'",
-      "tokens": ["あの", "こうさてんを", "みぎへ", "まがると、", "えきが", "みえます。"],
-      "correctOrder": ["あの", "こうさてんを", "みぎへ", "まがると、", "えきが", "みえます。"],
+      "tokens": [
+        "あの",
+        "こうさてんを",
+        "みぎへ",
+        "まがると、",
+        "えきが",
+        "みえます。"
+      ],
+      "correctOrder": [
+        "あの",
+        "こうさてんを",
+        "みぎへ",
+        "まがると、",
+        "えきが",
+        "みえます。"
+      ],
       "pembahasan": "こうさてんを みぎへ まがる + と + えきが みえます."
     },
     {
       "id": "b23-q54",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Kalau tidak memakai kacamata, saya tidak bisa membaca huruf kecil.'",
-      "tokens": ["めがねを", "かけないと、", "ちいさい", "じが", "よめません。"],
-      "correctOrder": ["めがねを", "かけないと、", "ちいさい", "じが", "よめません。"],
+      "tokens": [
+        "めがねを",
+        "かけないと、",
+        "ちいさい",
+        "じが",
+        "よめません。"
+      ],
+      "correctOrder": [
+        "めがねを",
+        "かけないと、",
+        "ちいさい",
+        "じが",
+        "よめません。"
+      ],
       "pembahasan": "V Bentuk ない + と: めがねを かけないと、ちいさい じが よめません。"
     },
     {
       "id": "b23-q55",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Saat perjalanan pulang ke rumah, saya membeli roti.'",
-      "tokens": ["うちへ", "かえる", "とき、", "パンを", "かいました。"],
-      "correctOrder": ["うちへ", "かえる", "とき、", "パンを", "かいました。"],
+      "tokens": [
+        "うちへ",
+        "かえる",
+        "とき、",
+        "パンを",
+        "かいました。"
+      ],
+      "correctOrder": [
+        "うちへ",
+        "かえる",
+        "とき、",
+        "パンを",
+        "かいました。"
+      ],
       "pembahasan": "Membeli sebelum sampai rumah memakai Bentuk Kamus (かえる とき)."
     },
     {
       "id": "b23-q56",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Setelah tiba di rumah, kita mengucapkan Tadaima.'",
-      "tokens": ["うちへ", "かえった", "とき、", "「ただいま」と", "いいます。"],
-      "correctOrder": ["うちへ", "かえった", "とき、", "「ただいま」と", "いいます。"],
+      "tokens": [
+        "うちへ",
+        "かえった",
+        "とき、",
+        "「ただいま」と",
+        "いいます。"
+      ],
+      "correctOrder": [
+        "うちへ",
+        "かえった",
+        "とき、",
+        "「ただいま」と",
+        "いいます。"
+      ],
       "pembahasan": "Diucapkan setelah sampai rumah memakai Bentuk た (かえった とき)."
     },
     {
       "id": "b23-q57",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Tolong jangan menyentuh pintu karena berbahaya.'",
-      "tokens": ["あぶないですから、", "ドアに", "さわらないで", "ください。"],
-      "correctOrder": ["あぶないですから、", "ドアに", "さわらないで", "ください。"],
+      "tokens": [
+        "あぶないですから、",
+        "ドアに",
+        "さわらないで",
+        "ください。"
+      ],
+      "correctOrder": [
+        "あぶないですから、",
+        "ドアに",
+        "さわらないで",
+        "ください。"
+      ],
       "pembahasan": "触ります memakai partikel に: ドアに さわらないで ください."
     },
     {
       "id": "b23-q58",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Ketika menyeberang jalan, hati-hatilah terhadap mobil.'",
-      "tokens": ["みちを", "わたる", "とき、", "くるまに", "きをつけてください。"],
-      "correctOrder": ["みちを", "わたる", "とき、", "くるまに", "きをつけてください。"],
+      "tokens": [
+        "みちを",
+        "わたる",
+        "とき、",
+        "くるまに",
+        "きをつけてください。"
+      ],
+      "correctOrder": [
+        "みちを",
+        "わたる",
+        "とき、",
+        "くるまに",
+        "きをつけてください。"
+      ],
       "pembahasan": "みちを わたる とき (Bentuk Kamus) + くるまに きをつけてください."
     },
     {
       "id": "b23-q59",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Kalau berjalan lurus di jalan ini, ada sekolah.'",
-      "tokens": ["この", "みちを", "まっすぐ", "いくと、", "がっこうが", "あります。"],
-      "correctOrder": ["この", "みちを", "まっすぐ", "いくと、", "がっこうが", "あります。"],
+      "tokens": [
+        "この",
+        "みちを",
+        "まっすぐ",
+        "いくと、",
+        "がっこうが",
+        "あります。"
+      ],
+      "correctOrder": [
+        "この",
+        "みちを",
+        "まっすぐ",
+        "いくと、",
+        "がっこうが",
+        "あります。"
+      ],
       "pembahasan": "この みちを まっすぐ いくと、がっこうが あります。"
     },
     {
       "id": "b23-q60",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Ketika tidak punya uang, saya tidak pergi berbelanja.'",
-      "tokens": ["おかねが", "ない", "とき、", "かいものに", "いきません。"],
-      "correctOrder": ["おかねが", "ない", "とき、", "かいものに", "いきません。"],
+      "tokens": [
+        "おかねが",
+        "ない",
+        "とき、",
+        "かいものに",
+        "いきません。"
+      ],
+      "correctOrder": [
+        "おかねが",
+        "ない",
+        "とき、",
+        "かいものに",
+        "いきません。"
+      ],
       "pembahasan": "Bentuk ない dari あります adalah ない → おかねが ない とき."
     }
   ]

@@ -642,7 +642,21 @@
             "role": "pattern"
           },
           {
-            "t": "。一階のカフェで食べましょう。"
+            "t": "。"
+          },
+          {
+            "t": "一階",
+            "f": "いっかい"
+          },
+          {
+            "t": "のカフェで"
+          },
+          {
+            "t": "食",
+            "f": "た"
+          },
+          {
+            "t": "べましょう。"
           }
         ]
       },
@@ -731,7 +745,14 @@
             "f": "あね"
           },
           {
-            "t": "は病院で"
+            "t": "は"
+          },
+          {
+            "t": "病院",
+            "f": "びょういん"
+          },
+          {
+            "t": "で"
           },
           {
             "t": "働",
@@ -751,12 +772,19 @@
         "speaker": "Sato",
         "peran": "Senior",
         "side": "right",
-        "plainJp": "そうですか。おねえさんはけっこんしていますか。いいえ、まだどくしんです。",
-        "romaji": "Sou desu ka. Oneesan wa kekkon shite imasu ka. Iie, mada dokushin desu.",
-        "arti": "Oh begitu. Apakah kakak perempuan Anda sudah menikah? Belum, masih lajang.",
+        "plainJp": "そうですか。おねえさんはけっこんしていますか。",
+        "romaji": "Sou desu ka. Oneesan wa kekkon shite imasu ka.",
+        "arti": "Oh begitu. Apakah kakak perempuan Anda sudah menikah?",
         "segments": [
           {
-            "t": "そうですか。お姉さんは"
+            "t": "そうですか。お"
+          },
+          {
+            "t": "姉",
+            "f": "ねえ"
+          },
+          {
+            "t": "さんは"
           },
           {
             "t": "結婚",
@@ -767,7 +795,21 @@
             "role": "pattern"
           },
           {
-            "t": "。いいえ、まだ"
+            "t": "。"
+          }
+        ]
+      },
+      {
+        "id": "b15-k7",
+        "speaker": "Sari",
+        "peran": "Pengunjung",
+        "side": "left",
+        "plainJp": "いいえ、まだどくしんです。",
+        "romaji": "Iie, mada dokushin desu.",
+        "arti": "Belum, masih lajang.",
+        "segments": [
+          {
+            "t": "いいえ、まだ"
           },
           {
             "t": "独身",

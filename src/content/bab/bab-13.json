@@ -669,7 +669,10 @@
         "arti": "Ide bagus. Saya ingin makan ramen yang hangat.",
         "segments": [
           {
-            "t": "いいですね。私",
+            "t": "いいですね。"
+          },
+          {
+            "t": "私",
             "f": "わたし"
           },
           {
@@ -723,7 +726,14 @@
             "f": "ちか"
           },
           {
-            "t": "くのラーメン屋へ"
+            "t": "くのラーメン"
+          },
+          {
+            "t": "屋",
+            "f": "や"
+          },
+          {
+            "t": "へ"
           },
           {
             "t": "行",
@@ -831,7 +841,10 @@
         "arti": "Keren sekali ya. Saya juga ingin pergi membeli kamera baru.",
         "segments": [
           {
-            "t": "すてきですね。私",
+            "t": "すてきですね。"
+          },
+          {
+            "t": "私",
             "f": "わたし"
           },
           {

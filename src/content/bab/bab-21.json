@@ -209,15 +209,40 @@
           "romaji": "Ashita wa ame ga furu to omoimasu.",
           "arti": "Saya rasa besok akan turun hujan.",
           "segments": [
-            { "t": "明日", "f": "あした" },
-            { "t": "は" },
-            { "t": "雨", "f": "あめ" },
-            { "t": "が", "role": "particle" },
-            { "t": "降", "f": "ふ" },
-            { "t": "ると" },
-            { "t": "思", "f": "おも" },
-            { "t": "います", "role": "pattern", "note": "Bentuk Biasa (ふる) + と おもいます." },
-            { "t": "。" }
+            {
+              "t": "明日",
+              "f": "あした"
+            },
+            {
+              "t": "は"
+            },
+            {
+              "t": "雨",
+              "f": "あめ"
+            },
+            {
+              "t": "が",
+              "role": "particle"
+            },
+            {
+              "t": "降",
+              "f": "ふ"
+            },
+            {
+              "t": "ると"
+            },
+            {
+              "t": "思",
+              "f": "おも"
+            },
+            {
+              "t": "います",
+              "role": "pattern",
+              "note": "Bentuk Biasa (ふる) + と おもいます."
+            },
+            {
+              "t": "。"
+            }
           ]
         }
       ]
@@ -235,13 +260,43 @@
           "romaji": "Tanaka-san wa raishuu Oosaka e shucchou suru to iimashita.",
           "arti": "Pak Tanaka berkata bahwa minggu depan ia akan dinas ke Osaka.",
           "segments": [
-            { "t": "田中", "f": "たなか" },
-            { "t": "さんは来週大阪へ" },
-            { "t": "出張", "f": "しゅっちょう" },
-            { "t": "すると" },
-            { "t": "言", "f": "い" },
-            { "t": "いました", "role": "pattern", "note": "Kutipan tidak langsung: Bentuk Biasa + といいました." },
-            { "t": "。" }
+            {
+              "t": "田中",
+              "f": "たなか"
+            },
+            {
+              "t": "さんは"
+            },
+            {
+              "t": "来週",
+              "f": "らいしゅう"
+            },
+            {
+              "t": "大阪",
+              "f": "おおさか"
+            },
+            {
+              "t": "へ"
+            },
+            {
+              "t": "出張",
+              "f": "しゅっちょう"
+            },
+            {
+              "t": "すると"
+            },
+            {
+              "t": "言",
+              "f": "い"
+            },
+            {
+              "t": "いました",
+              "role": "pattern",
+              "note": "Kutipan tidak langsung: Bentuk Biasa + といいました."
+            },
+            {
+              "t": "。"
+            }
           ]
         }
       ]
@@ -259,11 +314,39 @@
           "romaji": "Nihon no bunka wa omoshiroi deshou? Ee, totemo omoshiroi desu.",
           "arti": "Budaya Jepang menarik, kan? Ya, sangat menarik.",
           "segments": [
-            { "t": "日本", "f": "にほん" },
-            { "t": "の文化は" },
-            { "t": "面白", "f": "おもし" },
-            { "t": "いでしょう？", "role": "pattern", "note": "Intonasi naik meminta persetujuan." },
-            { "t": "ええ、とても面白いです。" }
+            {
+              "t": "日本",
+              "f": "にほん"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "文化",
+              "f": "ぶんか"
+            },
+            {
+              "t": "は"
+            },
+            {
+              "t": "面白",
+              "f": "おもしろ"
+            },
+            {
+              "t": "いでしょう？",
+              "role": "pattern",
+              "note": "Intonasi naik meminta persetujuan."
+            },
+            {
+              "t": "ええ、とても"
+            },
+            {
+              "t": "面白",
+              "f": "おもしろ"
+            },
+            {
+              "t": "いです。"
+            }
           ]
         }
       ]
@@ -281,16 +364,51 @@
           "romaji": "Nihon no koutsuu ni tsuite dou omoimasu ka. Benri da to omoimasu.",
           "arti": "Bagaimana pendapat Anda tentang transportasi Jepang? Menurut saya praktis.",
           "segments": [
-            { "t": "日本の交通" },
-            { "t": "について", "role": "pattern", "note": "について = tentang/mengenai." },
-            { "t": "どう" },
-            { "t": "思", "f": "おも" },
-            { "t": "いますか。" },
-            { "t": "便利", "f": "べんり" },
-            { "t": "だと" },
-            { "t": "思", "f": "おも" },
-            { "t": "います", "role": "pattern", "note": "Kata sifat な wajib pakai だ sebelum と思います." },
-            { "t": "。" }
+            {
+              "t": "日本",
+              "f": "にほん"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "交通",
+              "f": "こうつう"
+            },
+            {
+              "t": "について",
+              "role": "pattern",
+              "note": "について = tentang/mengenai."
+            },
+            {
+              "t": "どう"
+            },
+            {
+              "t": "思",
+              "f": "おも"
+            },
+            {
+              "t": "いますか。"
+            },
+            {
+              "t": "便利",
+              "f": "べんり"
+            },
+            {
+              "t": "だと"
+            },
+            {
+              "t": "思",
+              "f": "おも"
+            },
+            {
+              "t": "います",
+              "role": "pattern",
+              "note": "Kata sifat な wajib pakai だ sebelum と思います."
+            },
+            {
+              "t": "。"
+            }
           ]
         }
       ]
@@ -303,14 +421,41 @@
       "romaji": "Kono jisho wa totemo yaku ni tatsu to omoimasu.",
       "arti": "Menurut saya kamus ini sangat berguna.",
       "segments": [
-        { "t": "この辞書はとても" },
-        { "t": "役", "f": "やく" },
-        { "t": "に" },
-        { "t": "立", "f": "た" },
-        { "t": "つと" },
-        { "t": "思", "f": "おも" },
-        { "t": "います", "role": "pattern" },
-        { "t": "。" }
+        {
+          "t": "この"
+        },
+        {
+          "t": "辞書",
+          "f": "じしょ"
+        },
+        {
+          "t": "はとても"
+        },
+        {
+          "t": "役",
+          "f": "やく"
+        },
+        {
+          "t": "に"
+        },
+        {
+          "t": "立",
+          "f": "た"
+        },
+        {
+          "t": "つと"
+        },
+        {
+          "t": "思",
+          "f": "おも"
+        },
+        {
+          "t": "います",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
       ]
     },
     {
@@ -319,13 +464,32 @@
       "romaji": "Tanaka-san wa kono nyuusu o shiranai to omoimasu.",
       "arti": "Saya rasa Pak Tanaka tidak mengetahui berita ini.",
       "segments": [
-        { "t": "田中", "f": "たなか" },
-        { "t": "さんはこのニュースを" },
-        { "t": "知", "f": "し" },
-        { "t": "らないと" },
-        { "t": "思", "f": "おも" },
-        { "t": "います", "role": "pattern", "note": "Negatif ditaruh sebelum と (しらないと思います)." },
-        { "t": "。" }
+        {
+          "t": "田中",
+          "f": "たなか"
+        },
+        {
+          "t": "さんはこのニュースを"
+        },
+        {
+          "t": "知",
+          "f": "し"
+        },
+        {
+          "t": "らないと"
+        },
+        {
+          "t": "思",
+          "f": "おも"
+        },
+        {
+          "t": "います",
+          "role": "pattern",
+          "note": "Negatif ditaruh sebelum と (しらないと思います)."
+        },
+        {
+          "t": "。"
+        }
       ]
     },
     {
@@ -334,10 +498,31 @@
       "romaji": "Neru mae ni 'Oyasuminasai' to iimasu.",
       "arti": "Sebelum tidur, kita mengucapkan 'Selamat tidur'.",
       "segments": [
-        { "t": "寝る前に「おやすみなさい」と" },
-        { "t": "言", "f": "い" },
-        { "t": "います", "role": "pattern" },
-        { "t": "。" }
+        {
+          "t": "寝",
+          "f": "ね"
+        },
+        {
+          "t": "る"
+        },
+        {
+          "t": "前",
+          "f": "まえ"
+        },
+        {
+          "t": "に「おやすみなさい」と"
+        },
+        {
+          "t": "言",
+          "f": "い"
+        },
+        {
+          "t": "います",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
       ]
     },
     {
@@ -346,12 +531,39 @@
       "romaji": "Nichiyoubi ni kouen de omatsuri ga arimasu.",
       "arti": "Pada hari Minggu diadakan festival di taman.",
       "segments": [
-        { "t": "日曜日に" },
-        { "t": "公園", "f": "こうえん" },
-        { "t": "で", "role": "particle", "note": "Lokasi acara memakai で." },
-        { "t": "お祭りが" },
-        { "t": "あります", "role": "pattern" },
-        { "t": "。" }
+        {
+          "t": "日曜日",
+          "f": "にちようび"
+        },
+        {
+          "t": "に"
+        },
+        {
+          "t": "公園",
+          "f": "こうえん"
+        },
+        {
+          "t": "で",
+          "role": "particle",
+          "note": "Lokasi acara memakai で."
+        },
+        {
+          "t": "お"
+        },
+        {
+          "t": "祭",
+          "f": "まつ"
+        },
+        {
+          "t": "りが"
+        },
+        {
+          "t": "あります",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
       ]
     },
     {
@@ -360,12 +572,27 @@
       "romaji": "Kono chiimu wa kitto katsu to omoimasu.",
       "arti": "Saya rasa tim ini pasti akan menang.",
       "segments": [
-        { "t": "このチームはきっと" },
-        { "t": "勝", "f": "か" },
-        { "t": "つと" },
-        { "t": "思", "f": "おも" },
-        { "t": "います", "role": "pattern" },
-        { "t": "。" }
+        {
+          "t": "このチームはきっと"
+        },
+        {
+          "t": "勝",
+          "f": "か"
+        },
+        {
+          "t": "つと"
+        },
+        {
+          "t": "思",
+          "f": "おも"
+        },
+        {
+          "t": "います",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
       ]
     },
     {
@@ -374,14 +601,56 @@
       "romaji": "Ane wa rainen kaisha o yamete, Nihon e ryuugaku suru to iimashita.",
       "arti": "Kakak perempuan saya berkata tahun depan akan berhenti dari perusahaan dan kuliah di Jepang.",
       "segments": [
-        { "t": "姉は来年会社を" },
-        { "t": "辞", "f": "や" },
-        { "t": "めて、日本へ" },
-        { "t": "留学", "f": "りゅうがく" },
-        { "t": "すると" },
-        { "t": "言", "f": "い" },
-        { "t": "いました", "role": "pattern" },
-        { "t": "。" }
+        {
+          "t": "姉",
+          "f": "あね"
+        },
+        {
+          "t": "は"
+        },
+        {
+          "t": "来年",
+          "f": "らいねん"
+        },
+        {
+          "t": "会社",
+          "f": "かいしゃ"
+        },
+        {
+          "t": "を"
+        },
+        {
+          "t": "辞",
+          "f": "や"
+        },
+        {
+          "t": "めて、"
+        },
+        {
+          "t": "日本",
+          "f": "にほん"
+        },
+        {
+          "t": "へ"
+        },
+        {
+          "t": "留学",
+          "f": "りゅうがく"
+        },
+        {
+          "t": "すると"
+        },
+        {
+          "t": "言",
+          "f": "い"
+        },
+        {
+          "t": "いました",
+          "role": "pattern"
+        },
+        {
+          "t": "。"
+        }
       ]
     }
   ],
@@ -398,7 +667,23 @@
         "romaji": "Rina-san, kinou no sakkaa no nyuusu o mimashita ka.",
         "arti": "Rina, apakah kamu sudah melihat berita sepak bola kemarin?",
         "segments": [
-          { "t": "リナさん、昨日のサッカーのニュースを見ましたか。" }
+          {
+            "t": "リナさん、"
+          },
+          {
+            "t": "昨日",
+            "f": "きのう"
+          },
+          {
+            "t": "のサッカーのニュースを"
+          },
+          {
+            "t": "見",
+            "f": "み"
+          },
+          {
+            "t": "ましたか。"
+          }
         ]
       },
       {
@@ -410,13 +695,42 @@
         "romaji": "Ee, mimashita. Sugoi shiai datta to omoimasu. Budi-san mo mita deshou?",
         "arti": "Ya, sudah lihat. Menurut saya itu pertandingan yang luar biasa. Budi juga nonton, kan?",
         "segments": [
-          { "t": "ええ、見ました。すごい試合" },
-          { "t": "だったと" },
-          { "t": "思", "f": "おも" },
-          { "t": "います", "role": "pattern" },
-          { "t": "。ブディさんも" },
-          { "t": "見", "f": "み" },
-          { "t": "たでしょう？", "role": "pattern" }
+          {
+            "t": "ええ、"
+          },
+          {
+            "t": "見",
+            "f": "み"
+          },
+          {
+            "t": "ました。すごい"
+          },
+          {
+            "t": "試合",
+            "f": "しあい"
+          },
+          {
+            "t": "だったと"
+          },
+          {
+            "t": "思",
+            "f": "おも"
+          },
+          {
+            "t": "います",
+            "role": "pattern"
+          },
+          {
+            "t": "。ブディさんも"
+          },
+          {
+            "t": "見",
+            "f": "み"
+          },
+          {
+            "t": "たでしょう？",
+            "role": "pattern"
+          }
         ]
       },
       {
@@ -428,12 +742,41 @@
         "romaji": "Hai! Tsugi no shiai mo kitto katsu to omoimasu yo.",
         "arti": "Ya! Saya rasa pertandingan berikutnya juga pasti akan menang lho.",
         "segments": [
-          { "t": "はい！次の試合もきっと" },
-          { "t": "勝", "f": "か" },
-          { "t": "つと" },
-          { "t": "思", "f": "おも" },
-          { "t": "います", "role": "pattern" },
-          { "t": "よ。" }
+          {
+            "t": "はい！"
+          },
+          {
+            "t": "次",
+            "f": "つぎ"
+          },
+          {
+            "t": "の"
+          },
+          {
+            "t": "試合",
+            "f": "しあい"
+          },
+          {
+            "t": "もきっと"
+          },
+          {
+            "t": "勝",
+            "f": "か"
+          },
+          {
+            "t": "つと"
+          },
+          {
+            "t": "思",
+            "f": "おも"
+          },
+          {
+            "t": "います",
+            "role": "pattern"
+          },
+          {
+            "t": "よ。"
+          }
         ]
       },
       {
@@ -445,10 +788,52 @@
         "romaji": "Tokorode, konshuu no doyoubi ni eki no mae de omatsuri ga aru deshou?",
         "arti": "Ngomong-ngomong, Sabtu minggu ini ada festival di depan stasiun, kan?",
         "segments": [
-          { "t": "ところで、今週の土曜日に駅の前" },
-          { "t": "で", "role": "particle" },
-          { "t": "お祭りが" },
-          { "t": "あるでしょう？", "role": "pattern" }
+          {
+            "t": "ところで、"
+          },
+          {
+            "t": "今週",
+            "f": "こんしゅう"
+          },
+          {
+            "t": "の"
+          },
+          {
+            "t": "土曜日",
+            "f": "どようび"
+          },
+          {
+            "t": "に"
+          },
+          {
+            "t": "駅",
+            "f": "えき"
+          },
+          {
+            "t": "の"
+          },
+          {
+            "t": "前",
+            "f": "まえ"
+          },
+          {
+            "t": "で",
+            "role": "particle"
+          },
+          {
+            "t": "お"
+          },
+          {
+            "t": "祭",
+            "f": "まつ"
+          },
+          {
+            "t": "りが"
+          },
+          {
+            "t": "あるでしょう？",
+            "role": "pattern"
+          }
         ]
       },
       {
@@ -460,10 +845,41 @@
         "romaji": "Ee. Tanaka-san wa totemo nigiyaka da to iimashita. Issho ni ikimasen ka.",
         "arti": "Ya. Pak Tanaka bilang sangat meriah. Maukah pergi bersama?",
         "segments": [
-          { "t": "ええ。田中さんはとてもにぎやかだと" },
-          { "t": "言", "f": "い" },
-          { "t": "いました", "role": "pattern" },
-          { "t": "。一緒に行きませんか。" }
+          {
+            "t": "ええ。"
+          },
+          {
+            "t": "田中",
+            "f": "たなか"
+          },
+          {
+            "t": "さんはとてもにぎやかだと"
+          },
+          {
+            "t": "言",
+            "f": "い"
+          },
+          {
+            "t": "いました",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          },
+          {
+            "t": "一緒",
+            "f": "いっしょ"
+          },
+          {
+            "t": "に"
+          },
+          {
+            "t": "行",
+            "f": "い"
+          },
+          {
+            "t": "きませんか。"
+          }
         ]
       },
       {
@@ -475,12 +891,48 @@
         "romaji": "Ii desu ne! Demo, hito ga ooi to omoimasu kara, mochimono ni ki o tsukemashou.",
         "arti": "Ide bagus! Tapi saya rasa orangnya akan ramai, jadi mari berhati-hati dengan barang bawaan.",
         "segments": [
-          { "t": "いいですね！でも、人が多いと" },
-          { "t": "思", "f": "おも" },
-          { "t": "います", "role": "pattern" },
-          { "t": "から、持ち物に" },
-          { "t": "気", "f": "き" },
-          { "t": "をつけましょう。" }
+          {
+            "t": "いいですね！でも、"
+          },
+          {
+            "t": "人",
+            "f": "ひと"
+          },
+          {
+            "t": "が"
+          },
+          {
+            "t": "多",
+            "f": "おお"
+          },
+          {
+            "t": "いと"
+          },
+          {
+            "t": "思",
+            "f": "おも"
+          },
+          {
+            "t": "います",
+            "role": "pattern"
+          },
+          {
+            "t": "から、"
+          },
+          {
+            "t": "持ち物",
+            "f": "もちもの"
+          },
+          {
+            "t": "に"
+          },
+          {
+            "t": "気",
+            "f": "き"
+          },
+          {
+            "t": "をつけましょう。"
+          }
         ]
       }
     ]
@@ -489,61 +941,121 @@
     {
       "karakter": "思",
       "arti": "berpikir / merasa",
-      "onyomi": ["シ"],
-      "kunyomi": ["おも(う)"],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "おも(う)"
+      ],
       "goresan": 9,
       "tips": "Bagian atas menyerupai otak/kepala (田) di atas hati (心) = berpikir dan merasakan.",
       "contohKata": [
-        { "kata": "思います", "baca": "おもいます", "arti": "berpikir / mengira" },
-        { "kata": "思い出", "baca": "おもいで", "arti": "kenangan" }
+        {
+          "kata": "思います",
+          "baca": "おもいます",
+          "arti": "berpikir / mengira"
+        },
+        {
+          "kata": "思い出",
+          "baca": "おもいで",
+          "arti": "kenangan"
+        }
       ]
     },
     {
       "karakter": "言",
       "arti": "berkata / kata",
-      "onyomi": ["ゲン", "ゴン"],
-      "kunyomi": ["い(う)", "こと"],
+      "onyomi": [
+        "ゲン",
+        "ゴン"
+      ],
+      "kunyomi": [
+        "い(う)",
+        "こと"
+      ],
       "goresan": 7,
       "tips": "Gelombang suara keluar dari mulut (口) di bagian bawah = ucapan.",
       "contohKata": [
-        { "kata": "言います", "baca": "いいます", "arti": "berkata" },
-        { "kata": "言葉", "baca": "ことば", "arti": "kata / bahasa" }
+        {
+          "kata": "言います",
+          "baca": "いいます",
+          "arti": "berkata"
+        },
+        {
+          "kata": "言葉",
+          "baca": "ことば",
+          "arti": "kata / bahasa"
+        }
       ]
     },
     {
       "karakter": "勝",
       "arti": "menang",
-      "onyomi": ["ショウ"],
-      "kunyomi": ["か(つ)"],
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "か(つ)"
+      ],
       "goresan": 12,
       "tips": "Tubuh/daging (月) yang mengerahkan tenaga (力) hingga meraih kemenangan.",
       "contohKata": [
-        { "kata": "勝ちます", "baca": "かちます", "arti": "menang" },
-        { "kata": "優勝", "baca": "ゆうしょう", "arti": "juara pertama" }
+        {
+          "kata": "勝ちます",
+          "baca": "かちます",
+          "arti": "menang"
+        },
+        {
+          "kata": "優勝",
+          "baca": "ゆうしょう",
+          "arti": "juara pertama"
+        }
       ]
     },
     {
       "karakter": "負",
       "arti": "kalah / menanggung",
-      "onyomi": ["フ"],
-      "kunyomi": ["ま(ける)"],
+      "onyomi": [
+        "フ"
+      ],
+      "kunyomi": [
+        "ま(ける)"
+      ],
       "goresan": 9,
       "tips": "Orang di atas (⺈) yang kehilangan harta kerang (貝) = kalah.",
       "contohKata": [
-        { "kata": "負けます", "baca": "まけます", "arti": "kalah" },
-        { "kata": "勝負", "baca": "しょうぶ", "arti": "pertandingan menang-kalah" }
+        {
+          "kata": "負けます",
+          "baca": "まけます",
+          "arti": "kalah"
+        },
+        {
+          "kata": "勝負",
+          "baca": "しょうぶ",
+          "arti": "pertandingan menang-kalah"
+        }
       ]
     },
     {
       "karakter": "意",
       "arti": "pikiran / maksud / makna",
-      "onyomi": ["イ"],
+      "onyomi": [
+        "イ"
+      ],
       "kunyomi": [],
       "goresan": 13,
       "tips": "Suara (音) yang lahir dari dalam hati (心) = maksud atau opini.",
       "contohKata": [
-        { "kata": "意見", "baca": "いけん", "arti": "pendapat / opini" },
-        { "kata": "意味", "baca": "いみ", "arti": "arti / makna" }
+        {
+          "kata": "意見",
+          "baca": "いけん",
+          "arti": "pendapat / opini"
+        },
+        {
+          "kata": "意味",
+          "baca": "いみ",
+          "arti": "arti / makna"
+        }
       ]
     }
   ],
@@ -553,7 +1065,12 @@
       "type": "multiple_choice",
       "prompt": "Lengkapi kalimat dugaan 'Saya rasa besok akan turun hujan':",
       "promptJp": "あしたは あめが（　）おもいます。",
-      "options": ["ふると", "ふりますと", "ふってと", "ふるに"],
+      "options": [
+        "ふると",
+        "ふりますと",
+        "ふってと",
+        "ふるに"
+      ],
       "correctIndex": 0,
       "pembahasan": "Di depan と おもいます wajib memakai Bentuk Biasa (ふる) dan partikel と."
     },
@@ -562,7 +1079,12 @@
       "type": "multiple_choice",
       "prompt": "Lengkapi opini kata sifat な 'Menurut saya kota ini praktis':",
       "promptJp": "この まちは（　）とおもいます。",
-      "options": ["べんりだ", "べんり", "べんりな", "べんりです"],
+      "options": [
+        "べんりだ",
+        "べんり",
+        "べんりな",
+        "べんりです"
+      ],
       "correctIndex": 0,
       "pembahasan": "Kata sifat な (dan kata benda) WAJIB memakai だ sebelum と おもいます → べんりだと おもいます."
     },
@@ -571,7 +1093,12 @@
       "type": "multiple_choice",
       "prompt": "Lengkapi opini negatif yang paling alami 'Saya rasa dia tidak akan datang':",
       "promptJp": "かれは きょう（　）とおもいます。",
-      "options": ["こない", "きません", "くるない", "きたない"],
+      "options": [
+        "こない",
+        "きません",
+        "くるない",
+        "きたない"
+      ],
       "correctIndex": 0,
       "pembahasan": "Untuk menyatakan 'saya rasa tidak ...', negasikan kata kerja di dalam Bentuk Biasa (きます → こない) sebelum と おもいます."
     },
@@ -580,7 +1107,12 @@
       "type": "multiple_choice",
       "prompt": "Lengkapi opini kata sifat い 'Menurut saya buku ini menarik':",
       "promptJp": "この ほんは（　）とおもいます。",
-      "options": ["おもしろい", "おもしろいだ", "おもしろいです", "おもしろくて"],
+      "options": [
+        "おもしろい",
+        "おもしろいだ",
+        "おもしろいです",
+        "おもしろくて"
+      ],
       "correctIndex": 0,
       "pembahasan": "Kata sifat い TIDAK memakai だ sebelum と おもいます: cukup おもしろいと おもいます."
     },
@@ -589,7 +1121,12 @@
       "type": "multiple_choice",
       "prompt": "Lengkapi kutipan tidak langsung 'Guru berkata bahwa ujiannya hari Senin':",
       "promptJp": "せんせいは しけんは げつようび（　）いいました。",
-      "options": ["だと", "と", "ですと", "なと"],
+      "options": [
+        "だと",
+        "と",
+        "ですと",
+        "なと"
+      ],
       "correctIndex": 0,
       "pembahasan": "Kata benda (げつようび) dalam Bentuk Biasa menjadi げつようびだ + と いいました."
     },
@@ -598,7 +1135,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk yang BENAR untuk meminta persetujuan dengan ～でしょう？ pada kata benda:",
       "promptJp": "あしたは やすみ（　）？",
-      "options": ["でしょう", "だでしょう", "なでしょう", "ですでしょう"],
+      "options": [
+        "でしょう",
+        "だでしょう",
+        "なでしょう",
+        "ですでしょう"
+      ],
       "correctIndex": 0,
       "pembahasan": "Di depan でしょう？, akhiran だ untuk Kata Benda & Kata Sifat な WAJIB dihilangkan: やすみでしょう？"
     },
@@ -607,7 +1149,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk yang tepat untuk ～でしょう？ pada kata sifat な:",
       "promptJp": "きょうとは きれい（　）？",
-      "options": ["でしょう", "だでしょう", "なでしょう", "くでしょう"],
+      "options": [
+        "でしょう",
+        "だでしょう",
+        "なでしょう",
+        "くでしょう"
+      ],
       "correctIndex": 0,
       "pembahasan": "きれい (な-adj) langsung diikuti でしょう？ tanpa だ maupun な."
     },
@@ -616,7 +1163,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih partikel yang tepat untuk lokasi penyelenggaraan festival:",
       "promptJp": "らいしゅう とうきょう（　）コンサートが あります。",
-      "options": ["で", "に", "を", "へ"],
+      "options": [
+        "で",
+        "に",
+        "を",
+        "へ"
+      ],
       "correctIndex": 0,
       "pembahasan": "Jika あります berarti 'diadakan/berlangsung' untuk sebuah acara (コンサート, おまつり, しあい), lokasinya wajib memakai で."
     },
@@ -625,7 +1177,12 @@
       "type": "multiple_choice",
       "prompt": "Lengkapi pertanyaan 'Bagaimana pendapat Anda tentang pendidikan di Jepang?'",
       "promptJp": "にほんの きょういく（　）どう おもいますか。",
-      "options": ["について", "によって", "にとって", "にくらべて"],
+      "options": [
+        "について",
+        "によって",
+        "にとって",
+        "にくらべて"
+      ],
       "correctIndex": 0,
       "pembahasan": "Pola baku untuk menanyakan pendapat mengenai suatu topik adalah N について どう おもいますか."
     },
@@ -646,7 +1203,12 @@
       "id": "b21-q11",
       "type": "multiple_choice",
       "prompt": "Pilih pasangan kata kerja berlawanan 'menang' dan 'kalah':",
-      "options": ["かちます · まけます", "まけます · かちます", "やめます · うごきます", "おもいます · いいます"],
+      "options": [
+        "かちます · まけます",
+        "まけます · かちます",
+        "やめます · うごきます",
+        "おもいます · いいます"
+      ],
       "correctIndex": 0,
       "pembahasan": "勝ちます (かちます) = menang; 負けます (まけます) = kalah."
     },
@@ -654,7 +1216,12 @@
       "id": "b21-q12",
       "type": "multiple_choice",
       "prompt": "Apa arti dari frasa やくに たちます (役に立ちます)?",
-      "options": ["Berguna / bermanfaat", "Berhati-hati", "Mengundurkan diri", "Belajar di luar negeri"],
+      "options": [
+        "Berguna / bermanfaat",
+        "Berhati-hati",
+        "Mengundurkan diri",
+        "Belajar di luar negeri"
+      ],
       "correctIndex": 0,
       "pembahasan": "役に立ちます berarti berguna/bermanfaat (mis. この アプリは べんきょうに やくに たちます)."
     },
@@ -662,7 +1229,12 @@
       "id": "b21-q13",
       "type": "multiple_choice",
       "prompt": "Apa arti dari frasa きを つけます (気をつけます)?",
-      "options": ["Berhati-hati / waspada", "Menyampaikan pendapat", "Menang pertandingan", "Membuang waktu"],
+      "options": [
+        "Berhati-hati / waspada",
+        "Menyampaikan pendapat",
+        "Menang pertandingan",
+        "Membuang waktu"
+      ],
       "correctIndex": 0,
       "pembahasan": "気をつけます berarti berhati-hati (mis. くるまに きを つけてください = hati-hati terhadap mobil)."
     },
@@ -670,7 +1242,12 @@
       "id": "b21-q14",
       "type": "multiple_choice",
       "prompt": "Apa arti dari kata sifat ふべん (不便)?",
-      "options": ["Tidak praktis / merepotkan", "Sia-sia / boros", "Sangat hebat", "Benar / sungguh"],
+      "options": [
+        "Tidak praktis / merepotkan",
+        "Sia-sia / boros",
+        "Sangat hebat",
+        "Benar / sungguh"
+      ],
       "correctIndex": 0,
       "pembahasan": "不便 (ふべん) adalah lawan kata dari 便利 (べんり = praktis)."
     },
@@ -678,7 +1255,12 @@
       "id": "b21-q15",
       "type": "multiple_choice",
       "prompt": "Apa arti dari kata sifat むだ (無駄)?",
-      "options": ["Sia-sia / boros", "Tidak praktis", "Sungguh-sungguh", "Luar biasa"],
+      "options": [
+        "Sia-sia / boros",
+        "Tidak praktis",
+        "Sungguh-sungguh",
+        "Luar biasa"
+      ],
       "correctIndex": 0,
       "pembahasan": "無駄 (むだ) berarti sia-sia atau boros (mis. じかんが むだだと おもいます)."
     },
@@ -686,7 +1268,12 @@
       "id": "b21-q16",
       "type": "multiple_choice",
       "prompt": "Lawan kata dari ほんとう (本当 = benar/fakta) adalah ...",
-      "options": ["うそ", "いけん", "はなし", "ニュース"],
+      "options": [
+        "うそ",
+        "いけん",
+        "はなし",
+        "ニュース"
+      ],
       "correctIndex": 0,
       "pembahasan": "本当 (ほんとう = kebenaran) berlawanan arti dengan 嘘 (うそ = kebohongan)."
     },
@@ -694,7 +1281,12 @@
       "id": "b21-q17",
       "type": "multiple_choice",
       "prompt": "Apa arti dari kata kerja やめます (辞めます)?",
-      "options": ["Berhenti / mengundurkan diri (dari pekerjaan/sekolah)", "Bergerak / berjalan", "Berpikir / mengira", "Mencari tahu"],
+      "options": [
+        "Berhenti / mengundurkan diri (dari pekerjaan/sekolah)",
+        "Bergerak / berjalan",
+        "Berpikir / mengira",
+        "Mencari tahu"
+      ],
       "correctIndex": 0,
       "pembahasan": "辞めます berarti berhenti dari institusi seperti kantor/kampus (かいしゃを やめます)."
     },
@@ -702,7 +1294,12 @@
       "id": "b21-q18",
       "type": "multiple_choice",
       "prompt": "Apa arti dari kata kerja りゅうがくします (留学します)?",
-      "options": ["Belajar di luar negeri", "Bekerja lembur", "Berwisata ke luar negeri", "Dinas ke luar kota"],
+      "options": [
+        "Belajar di luar negeri",
+        "Bekerja lembur",
+        "Berwisata ke luar negeri",
+        "Dinas ke luar kota"
+      ],
       "correctIndex": 0,
       "pembahasan": "留学します berarti menempuh studi di luar negeri."
     },
@@ -711,7 +1308,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih partikel yang tepat untuk 'berhati-hati terhadap mobil':",
       "promptJp": "みちを あるくとき、くるま（　）きを つけてください。",
-      "options": ["に", "を", "で", "へ"],
+      "options": [
+        "に",
+        "を",
+        "で",
+        "へ"
+      ],
       "correctIndex": 0,
       "pembahasan": "Hal yang harus diwaspadai dengan 気をつけます selalu memakai partikel に."
     },
@@ -732,7 +1334,12 @@
       "id": "b21-q21",
       "type": "multiple_choice",
       "prompt": "Apa bacaan yang benar untuk Kanji 思います dan 言います?",
-      "options": ["おもいます · いいます", "いいます · おもいます", "かちます · まけます", "うごきます · やめます"],
+      "options": [
+        "おもいます · いいます",
+        "いいます · おもいます",
+        "かちます · まけます",
+        "うごきます · やめます"
+      ],
       "correctIndex": 0,
       "pembahasan": "思います = おもいます (berpikir) dan 言います = いいます (berkata)."
     },
@@ -740,7 +1347,12 @@
       "id": "b21-q22",
       "type": "multiple_choice",
       "prompt": "Apa bacaan yang benar untuk Kanji 意見?",
-      "options": ["いけん", "いみ", "はなし", "ほんとう"],
+      "options": [
+        "いけん",
+        "いみ",
+        "はなし",
+        "ほんとう"
+      ],
       "correctIndex": 0,
       "pembahasan": "意見 dibaca いけん, artinya pendapat/opini."
     },
@@ -748,7 +1360,12 @@
       "id": "b21-q23",
       "type": "multiple_choice",
       "prompt": "Apa bacaan yang benar untuk Kanji 勝ちます dan 負けます?",
-      "options": ["かちます · まけます", "まけます · かちます", "やめます · たちます", "しらべます · なおします"],
+      "options": [
+        "かちます · まけます",
+        "まけます · かちます",
+        "やめます · たちます",
+        "しらべます · なおします"
+      ],
       "correctIndex": 0,
       "pembahasan": "勝ちます = かちます (menang) dan 負けます = まけます (kalah)."
     },
@@ -770,7 +1387,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk lampau yang benar di dalam ～と思います ('Saya rasa tes kemarin sulit'):",
       "promptJp": "きのうの テストは（　）とおもいます。",
-      "options": ["むずかしかった", "むずかしかったです", "むずかしいだった", "むずかしかっただ"],
+      "options": [
+        "むずかしかった",
+        "むずかしかったです",
+        "むずかしいだった",
+        "むずかしかっただ"
+      ],
       "correctIndex": 0,
       "pembahasan": "Bentuk Biasa lampau dari むずかしい adalah むずかしかった (tanpa です maupun だ)."
     },
@@ -792,7 +1414,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk yang tepat untuk kalimat 'Jam ini rusak, tidak bergerak':",
       "promptJp": "この とけいは（　）いません。",
-      "options": ["うごいて", "うごきて", "うごんで", "うごって"],
+      "options": [
+        "うごいて",
+        "うごきて",
+        "うごんで",
+        "うごって"
+      ],
       "correctIndex": 0,
       "pembahasan": "動きます (Gol. I berakhiran き → いて) Bentuk て-nya adalah うごいて → うごいていません."
     },
@@ -854,7 +1481,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk negatif yang tepat di depan と おもいます ('Menurut saya tempat ini tidak merepotkan'):",
       "promptJp": "この ばしょは（　）とおもいます。",
-      "options": ["ふべんじゃない", "ふべんだない", "ふべんくない", "ふべんじゃありません"],
+      "options": [
+        "ふべんじゃない",
+        "ふべんだない",
+        "ふべんくない",
+        "ふべんじゃありません"
+      ],
       "correctIndex": 0,
       "pembahasan": "Bentuk Biasa negatif dari kata sifat な (ふべん) adalah ふべんじゃない → ふべんじゃないと おもいます."
     },
@@ -903,7 +1535,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih kata benda yang tepat untuk 'menyatakan pendapat dalam rapat':",
       "promptJp": "かいぎで じぶんの（　）を いいました。",
-      "options": ["いけん", "うそ", "ふべん", "むだ"],
+      "options": [
+        "いけん",
+        "うそ",
+        "ふべん",
+        "むだ"
+      ],
       "correctIndex": 0,
       "pembahasan": "意見 (いけん) berarti pendapat/opini; いけんを いいます = menyampaikan pendapat."
     },
@@ -912,7 +1549,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk biasa dari やくに たちます yang benar di depan と おもいます:",
       "promptJp": "この ほんは しごとに（　）とおもいます。",
-      "options": ["やくに たつ", "やくに たち", "やくに たって", "やくに たちる"],
+      "options": [
+        "やくに たつ",
+        "やくに たち",
+        "やくに たって",
+        "やくに たちる"
+      ],
       "correctIndex": 0,
       "pembahasan": "立ちます (Gol. I berakhiran ち → つ) Bentuk Kamusnya adalah たつ → やくに たつと おもいます."
     },
@@ -921,7 +1563,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih partikel yang tepat untuk kalimat 'Saya berhenti dari perusahaan bulan lalu':",
       "promptJp": "せんげつ かいしゃ（　）やめました。",
-      "options": ["を", "に", "で", "が"],
+      "options": [
+        "を",
+        "に",
+        "で",
+        "が"
+      ],
       "correctIndex": 0,
       "pembahasan": "Kata kerja 辞めます (berhenti dari kantor/sekolah) selalu menandai tempat yang ditinggalkan dengan partikel を."
     },
@@ -942,7 +1589,12 @@
       "id": "b21-q40",
       "type": "multiple_choice",
       "prompt": "Pilih pasangan kata yang memiliki arti berlawanan:",
-      "options": ["べんり ↔ ふべん", "ほんとう ↔ いけん", "すごい ↔ むだ", "ニュース ↔ はなし"],
+      "options": [
+        "べんり ↔ ふべん",
+        "ほんとう ↔ いけん",
+        "すごい ↔ むだ",
+        "ニュース ↔ はなし"
+      ],
       "correctIndex": 0,
       "pembahasan": "便利 (べんり = praktis) berlawanan arti dengan 不便 (ふべん = tidak praktis)."
     },
@@ -964,7 +1616,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk biasa dari まけます (kalah) untuk kalimat 'Saya rasa tidak akan kalah':",
       "promptJp": "わたしたちの チームは（　）とおもいます。",
-      "options": ["まけない", "まかない", "まけらない", "まけじゃない"],
+      "options": [
+        "まけない",
+        "まかない",
+        "まけらない",
+        "まけじゃない"
+      ],
       "correctIndex": 0,
       "pembahasan": "負けます adalah Golongan II → Bentuk ない adalah まけない → まけないと おもいます."
     },
@@ -972,7 +1629,12 @@
       "id": "b21-q43",
       "type": "multiple_choice",
       "prompt": "Apa arti dari ungkapan 'すごいですね！'?",
-      "options": ["Hebat ya! / Luar biasa!", "Tidak praktis ya!", "Bohong ya!", "Berhati-hatilah!"],
+      "options": [
+        "Hebat ya! / Luar biasa!",
+        "Tidak praktis ya!",
+        "Bohong ya!",
+        "Berhati-hatilah!"
+      ],
       "correctIndex": 0,
       "pembahasan": "すごい adalah kata sifat い untuk memuji sesuatu yang hebat atau luar biasa."
     },
@@ -981,7 +1643,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk yang tepat untuk kutipan tidak langsung ucapan lampau 'きのう いそがしかったです':",
       "promptJp": "さとうさんは きのう（　）と いいました。",
-      "options": ["いそがしかった", "いそがしいだった", "いそがしかったです", "いそがしいだ"],
+      "options": [
+        "いそがしかった",
+        "いそがしいだった",
+        "いそがしかったです",
+        "いそがしいだ"
+      ],
       "correctIndex": 0,
       "pembahasan": "Bentuk Biasa lampau dari いそがしい adalah いそがしかった → いそがしかったと いいました."
     },
@@ -989,128 +1656,292 @@
       "id": "b21-q45",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Saya rasa besok akan turun hujan.'",
-      "tokens": ["あしたは", "あめが", "ふると", "おもいます。"],
-      "correctOrder": ["あしたは", "あめが", "ふると", "おもいます。"],
+      "tokens": [
+        "あしたは",
+        "あめが",
+        "ふると",
+        "おもいます。"
+      ],
+      "correctOrder": [
+        "あしたは",
+        "あめが",
+        "ふると",
+        "おもいます。"
+      ],
       "pembahasan": "Bentuk Biasa + と おもいます: あしたは あめが ふると おもいます。"
     },
     {
       "id": "b21-q46",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Menurut saya transportasi Jepang praktis.'",
-      "tokens": ["にほんの", "こうつうは", "べんりだと", "おもいます。"],
-      "correctOrder": ["にほんの", "こうつうは", "べんりだと", "おもいます。"],
+      "tokens": [
+        "にほんの",
+        "こうつうは",
+        "べんりだと",
+        "おもいます。"
+      ],
+      "correctOrder": [
+        "にほんの",
+        "こうつうは",
+        "べんりだと",
+        "おもいます。"
+      ],
       "pembahasan": "な-adj memakai だ di depan と おもいます: にほんの こうつうは べんりだと おもいます。"
     },
     {
       "id": "b21-q47",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Saya rasa Budi tidak mengetahui berita itu.'",
-      "tokens": ["ブディさんは", "その", "ニュースを", "しらないと", "おもいます。"],
-      "correctOrder": ["ブディさんは", "その", "ニュースを", "しらないと", "おもいます。"],
+      "tokens": [
+        "ブディさんは",
+        "その",
+        "ニュースを",
+        "しらないと",
+        "おもいます。"
+      ],
+      "correctOrder": [
+        "ブディさんは",
+        "その",
+        "ニュースを",
+        "しらないと",
+        "おもいます。"
+      ],
       "pembahasan": "Negatif ditaruh pada kata kerja sebelum と: しらないと おもいます."
     },
     {
       "id": "b21-q48",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Pak Tanaka berkata minggu depan akan dinas ke Osaka.'",
-      "tokens": ["たなかさんは", "らいしゅう", "おおさかへ", "しゅっちょうすると", "いいました。"],
-      "correctOrder": ["たなかさんは", "らいしゅう", "おおさかへ", "しゅっちょうすると", "いいました。"],
+      "tokens": [
+        "たなかさんは",
+        "らいしゅう",
+        "おおさかへ",
+        "しゅっちょうすると",
+        "いいました。"
+      ],
+      "correctOrder": [
+        "たなかさんは",
+        "らいしゅう",
+        "おおさかへ",
+        "しゅっちょうすると",
+        "いいました。"
+      ],
       "pembahasan": "Kutipan tidak langsung: Bentuk Kamus (しゅっちょうする) + と いいました."
     },
     {
       "id": "b21-q49",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Bagaimana pendapat Anda tentang buku ini?'",
-      "tokens": ["この", "ほんについて", "どう", "おもいますか。"],
-      "correctOrder": ["この", "ほんについて", "どう", "おもいますか。"],
+      "tokens": [
+        "この",
+        "ほんについて",
+        "どう",
+        "おもいますか。"
+      ],
+      "correctOrder": [
+        "この",
+        "ほんについて",
+        "どう",
+        "おもいますか。"
+      ],
       "pembahasan": "N について どう おもいますか: この ほんについて どう おもいますか。"
     },
     {
       "id": "b21-q50",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Besok kamu pergi ke pesta, kan?'",
-      "tokens": ["あした", "パーティーに", "いく", "でしょう？"],
-      "correctOrder": ["あした", "パーティーに", "いく", "でしょう？"],
+      "tokens": [
+        "あした",
+        "パーティーに",
+        "いく",
+        "でしょう？"
+      ],
+      "correctOrder": [
+        "あした",
+        "パーティーに",
+        "いく",
+        "でしょう？"
+      ],
       "pembahasan": "Bentuk Kamus + でしょう？: あした パーティーに いく でしょう？"
     },
     {
       "id": "b21-q51",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Hari Minggu diadakan festival di taman.'",
-      "tokens": ["にちようびに", "こうえんで", "おまつりが", "あります。"],
-      "correctOrder": ["にちようびに", "こうえんで", "おまつりが", "あります。"],
+      "tokens": [
+        "にちようびに",
+        "こうえんで",
+        "おまつりが",
+        "あります。"
+      ],
+      "correctOrder": [
+        "にちようびに",
+        "こうえんで",
+        "おまつりが",
+        "あります。"
+      ],
       "pembahasan": "Tempat acara memakai で: にちようびに こうえんで おまつりが あります。"
     },
     {
       "id": "b21-q52",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Menurut saya kamus ini sangat berguna.'",
-      "tokens": ["この", "じしょは", "とても", "やくにたつと", "おもいます。"],
-      "correctOrder": ["この", "じしょは", "とても", "やくにたつと", "おもいます。"],
+      "tokens": [
+        "この",
+        "じしょは",
+        "とても",
+        "やくにたつと",
+        "おもいます。"
+      ],
+      "correctOrder": [
+        "この",
+        "じしょは",
+        "とても",
+        "やくにたつと",
+        "おもいます。"
+      ],
       "pembahasan": "役に立ちます → やくにたつ + と おもいます."
     },
     {
       "id": "b21-q53",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Saya juga berpikir begitu.'",
-      "tokens": ["わたしも", "そう", "おもいます。"],
-      "correctOrder": ["わたしも", "そう", "おもいます。"],
+      "tokens": [
+        "わたしも",
+        "そう",
+        "おもいます。"
+      ],
+      "correctOrder": [
+        "わたしも",
+        "そう",
+        "おもいます。"
+      ],
       "pembahasan": "そう langsung diikuti おもいます tanpa と: わたしも そう おもいます。"
     },
     {
       "id": "b21-q54",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Menurut saya cerita itu bohong.'",
-      "tokens": ["その", "はなしは", "うそだと", "おもいます。"],
-      "correctOrder": ["その", "はなしは", "うそだと", "おもいます。"],
+      "tokens": [
+        "その",
+        "はなしは",
+        "うそだと",
+        "おもいます。"
+      ],
+      "correctOrder": [
+        "その",
+        "はなしは",
+        "うそだと",
+        "おもいます。"
+      ],
       "pembahasan": "Kata benda memakai だ di depan と おもいます: その はなしは うそだと おもいます。"
     },
     {
       "id": "b21-q55",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Sebelum tidur, kita mengucapkan Oyasuminasai.'",
-      "tokens": ["ねる", "まえに、", "「おやすみなさい」と", "いいます。"],
-      "correctOrder": ["ねる", "まえに、", "「おやすみなさい」と", "いいます。"],
+      "tokens": [
+        "ねる",
+        "まえに、",
+        "「おやすみなさい」と",
+        "いいます。"
+      ],
+      "correctOrder": [
+        "ねる",
+        "まえに、",
+        "「おやすみなさい」と",
+        "いいます。"
+      ],
       "pembahasan": "V Bentuk Kamus + まえに + 「…」と いいます."
     },
     {
       "id": "b21-q56",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Saya rasa tim kita pasti akan menang.'",
-      "tokens": ["わたしたちの", "チームは", "きっと", "かつと", "おもいます。"],
-      "correctOrder": ["わたしたちの", "チームは", "きっと", "かつと", "おもいます。"],
+      "tokens": [
+        "わたしたちの",
+        "チームは",
+        "きっと",
+        "かつと",
+        "おもいます。"
+      ],
+      "correctOrder": [
+        "わたしたちの",
+        "チームは",
+        "きっと",
+        "かつと",
+        "おもいます。"
+      ],
       "pembahasan": "勝ちます → かつ + と おもいます."
     },
     {
       "id": "b21-q57",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Di sini tidak praktis, kan?'",
-      "tokens": ["ここは", "ちょっと", "ふべん", "でしょう？"],
-      "correctOrder": ["ここは", "ちょっと", "ふべん", "でしょう？"],
+      "tokens": [
+        "ここは",
+        "ちょっと",
+        "ふべん",
+        "でしょう？"
+      ],
+      "correctOrder": [
+        "ここは",
+        "ちょっと",
+        "ふべん",
+        "でしょう？"
+      ],
       "pembahasan": "な-adj di depan でしょう？ tidak memakai だ: ここは ちょっと ふべん でしょう？"
     },
     {
       "id": "b21-q58",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Kakak saya berkata akan belajar di luar negeri tahun depan.'",
-      "tokens": ["あねは", "らいねん", "りゅうがくすると", "いいました。"],
-      "correctOrder": ["あねは", "らいねん", "りゅうがくすると", "いいました。"],
+      "tokens": [
+        "あねは",
+        "らいねん",
+        "りゅうがくすると",
+        "いいました。"
+      ],
+      "correctOrder": [
+        "あねは",
+        "らいねん",
+        "りゅうがくすると",
+        "いいました。"
+      ],
       "pembahasan": "留学します → りゅうがくする + と いいました."
     },
     {
       "id": "b21-q59",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Tolong berhati-hati terhadap mobil.'",
-      "tokens": ["くるまに", "きをつけて", "ください。"],
-      "correctOrder": ["くるまに", "きをつけて", "ください。"],
+      "tokens": [
+        "くるまに",
+        "きをつけて",
+        "ください。"
+      ],
+      "correctOrder": [
+        "くるまに",
+        "きをつけて",
+        "ください。"
+      ],
       "pembahasan": "気をつけます memakai partikel に: くるまに きをつけて ください。"
     },
     {
       "id": "b21-q60",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Saya menyampaikan pendapat saya sendiri di rapat.'",
-      "tokens": ["かいぎで", "じぶんの", "いけんを", "いいました。"],
-      "correctOrder": ["かいぎで", "じぶんの", "いけんを", "いいました。"],
+      "tokens": [
+        "かいぎで",
+        "じぶんの",
+        "いけんを",
+        "いいました。"
+      ],
+      "correctOrder": [
+        "かいぎで",
+        "じぶんの",
+        "いけんを",
+        "いいました。"
+      ],
       "pembahasan": "かいぎで じぶんの いけんを いいました。"
     }
   ]

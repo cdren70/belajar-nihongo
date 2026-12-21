@@ -202,10 +202,43 @@
           "romaji": "Moshi okane ga takusan attara, sekai o ryokou shitai desu.",
           "arti": "Kalau seandainya punya banyak uang, saya ingin berkeliling dunia.",
           "segments": [
-            { "t": "もし", "role": "pattern", "note": "Penguat kalimat pengandaian." },
-            { "t": "お金がたくさん" },
-            { "t": "あったら", "role": "pattern", "note": "あります → あった + ら." },
-            { "t": "、世界を旅行したいです。" }
+            {
+              "t": "もし",
+              "role": "pattern",
+              "note": "Penguat kalimat pengandaian."
+            },
+            {
+              "t": "お"
+            },
+            {
+              "t": "金",
+              "f": "かね"
+            },
+            {
+              "t": "がたくさん"
+            },
+            {
+              "t": "あったら",
+              "role": "pattern",
+              "note": "あります → あった + ら."
+            },
+            {
+              "t": "、"
+            },
+            {
+              "t": "世界",
+              "f": "せかい"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "旅行",
+              "f": "りょこう"
+            },
+            {
+              "t": "したいです。"
+            }
           ]
         }
       ]
@@ -223,10 +256,32 @@
           "romaji": "Kuukou ni tsuitara, sugu denwa shite kudasai.",
           "arti": "Kalau nanti sudah tiba di bandara, tolong segera telepon ya.",
           "segments": [
-            { "t": "空港に" },
-            { "t": "着", "f": "つ" },
-            { "t": "いたら", "role": "pattern", "note": "着きます → ついた + ら = kalau sudah tiba." },
-            { "t": "、すぐ電話してください。" }
+            {
+              "t": "空港",
+              "f": "くうこう"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "着",
+              "f": "つ"
+            },
+            {
+              "t": "いたら",
+              "role": "pattern",
+              "note": "着きます → ついた + ら = kalau sudah tiba."
+            },
+            {
+              "t": "、すぐ"
+            },
+            {
+              "t": "電話",
+              "f": "でんわ"
+            },
+            {
+              "t": "してください。"
+            }
           ]
         }
       ]
@@ -244,10 +299,39 @@
           "romaji": "Ame ga futte mo, ashita no shiai wa arimasu.",
           "arti": "Meskipun hujan turun, pertandingan besok tetap diadakan.",
           "segments": [
-            { "t": "雨が" },
-            { "t": "降", "f": "ふ" },
-            { "t": "っても", "role": "pattern", "note": "V Bentuk て + も = meskipun." },
-            { "t": "、明日の試合はあります。" }
+            {
+              "t": "雨",
+              "f": "あめ"
+            },
+            {
+              "t": "が"
+            },
+            {
+              "t": "降",
+              "f": "ふ"
+            },
+            {
+              "t": "っても",
+              "role": "pattern",
+              "note": "V Bentuk て + も = meskipun."
+            },
+            {
+              "t": "、"
+            },
+            {
+              "t": "明日",
+              "f": "あした"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "試合",
+              "f": "しあい"
+            },
+            {
+              "t": "はあります。"
+            }
           ]
         }
       ]
@@ -265,10 +349,29 @@
           "romaji": "Ikura kangaete mo, kono mondai wa wakarimasen.",
           "arti": "Betapapun saya memikirkannya, saya tetap tidak mengerti soal ini.",
           "segments": [
-            { "t": "いくら", "role": "pattern", "note": "Berpasangan wajib dengan ～ても." },
-            { "t": "考", "f": "かんが" },
-            { "t": "えても", "role": "pattern" },
-            { "t": "、この問題はわかりません。" }
+            {
+              "t": "いくら",
+              "role": "pattern",
+              "note": "Berpasangan wajib dengan ～ても."
+            },
+            {
+              "t": "考",
+              "f": "かんが"
+            },
+            {
+              "t": "えても",
+              "role": "pattern"
+            },
+            {
+              "t": "、この"
+            },
+            {
+              "t": "問題",
+              "f": "もんだい"
+            },
+            {
+              "t": "はわかりません。"
+            }
           ]
         }
       ]
@@ -281,9 +384,39 @@
       "romaji": "Ashita tenki ga yokattara, umi e ikimashou.",
       "arti": "Kalau besok cuacanya bagus, ayo pergi ke pantai.",
       "segments": [
-        { "t": "明日天気が" },
-        { "t": "よかったら", "role": "pattern", "note": "いい → よかった + ら." },
-        { "t": "、海へ行きましょう。" }
+        {
+          "t": "明日",
+          "f": "あした"
+        },
+        {
+          "t": "天気",
+          "f": "てんき"
+        },
+        {
+          "t": "が"
+        },
+        {
+          "t": "よかったら",
+          "role": "pattern",
+          "note": "いい → よかった + ら."
+        },
+        {
+          "t": "、"
+        },
+        {
+          "t": "海",
+          "f": "うみ"
+        },
+        {
+          "t": "へ"
+        },
+        {
+          "t": "行",
+          "f": "い"
+        },
+        {
+          "t": "きましょう。"
+        }
       ]
     },
     {
@@ -292,10 +425,49 @@
       "romaji": "Okane ga tarinakattara, watashi ga sukoshi kashite agemasu yo.",
       "arti": "Kalau uangnya tidak cukup, saya pinjamkan sedikit ya.",
       "segments": [
-        { "t": "お金が" },
-        { "t": "足", "f": "た" },
-        { "t": "りなかったら", "role": "pattern", "note": "足ります (Gol. II) → たりない → たりなかったら." },
-        { "t": "、私が少し貸してあげますよ。" }
+        {
+          "t": "お"
+        },
+        {
+          "t": "金",
+          "f": "かね"
+        },
+        {
+          "t": "が"
+        },
+        {
+          "t": "足",
+          "f": "た"
+        },
+        {
+          "t": "りなかったら",
+          "role": "pattern",
+          "note": "足ります (Gol. II) → たりない → たりなかったら."
+        },
+        {
+          "t": "、"
+        },
+        {
+          "t": "私",
+          "f": "わたし"
+        },
+        {
+          "t": "が"
+        },
+        {
+          "t": "少",
+          "f": "すこ"
+        },
+        {
+          "t": "し"
+        },
+        {
+          "t": "貸",
+          "f": "か"
+        },
+        {
+          "t": "してあげますよ。"
+        }
       ]
     },
     {
@@ -304,12 +476,45 @@
       "romaji": "Toshi o tottara, shizuka na inaka ni sumitai desu.",
       "arti": "Kalau nanti sudah tua, saya ingin tinggal di pedesaan yang tenang.",
       "segments": [
-        { "t": "年を" },
-        { "t": "取", "f": "と" },
-        { "t": "ったら", "role": "pattern" },
-        { "t": "、静かな" },
-        { "t": "田舎", "f": "いなか" },
-        { "t": "に住みたいです。" }
+        {
+          "t": "年",
+          "f": "とし"
+        },
+        {
+          "t": "を"
+        },
+        {
+          "t": "取",
+          "f": "と"
+        },
+        {
+          "t": "ったら",
+          "role": "pattern"
+        },
+        {
+          "t": "、"
+        },
+        {
+          "t": "静",
+          "f": "しず"
+        },
+        {
+          "t": "かな"
+        },
+        {
+          "t": "田舎",
+          "f": "いなか"
+        },
+        {
+          "t": "に"
+        },
+        {
+          "t": "住",
+          "f": "す"
+        },
+        {
+          "t": "みたいです。"
+        }
       ]
     },
     {
@@ -318,9 +523,32 @@
       "romaji": "Takakute mo, Nihonsei no kamera o kaitai desu.",
       "arti": "Meskipun mahal, saya ingin membeli kamera buatan Jepang.",
       "segments": [
-        { "t": "高", "f": "たか" },
-        { "t": "くても", "role": "pattern", "note": "Kata sifat い (い→くても)." },
-        { "t": "、日本製のカメラを買いたいです。" }
+        {
+          "t": "高",
+          "f": "たか"
+        },
+        {
+          "t": "くても",
+          "role": "pattern",
+          "note": "Kata sifat い (い→くても)."
+        },
+        {
+          "t": "、"
+        },
+        {
+          "t": "日本製",
+          "f": "にほんせい"
+        },
+        {
+          "t": "のカメラを"
+        },
+        {
+          "t": "買",
+          "f": "か"
+        },
+        {
+          "t": "いたいです。"
+        }
       ]
     },
     {
@@ -329,12 +557,40 @@
       "romaji": "Nichiyoubi demo, shigoto ga isogashikattara hatarakimasu.",
       "arti": "Meskipun hari Minggu, kalau pekerjaan sibuk saya tetap bekerja.",
       "segments": [
-        { "t": "日曜日" },
-        { "t": "でも", "role": "pattern", "note": "Kata benda + でも = meskipun." },
-        { "t": "、仕事が" },
-        { "t": "忙", "f": "いそが" },
-        { "t": "しかったら", "role": "pattern" },
-        { "t": "働きます。" }
+        {
+          "t": "日曜日",
+          "f": "にちようび"
+        },
+        {
+          "t": "でも",
+          "role": "pattern",
+          "note": "Kata benda + でも = meskipun."
+        },
+        {
+          "t": "、"
+        },
+        {
+          "t": "仕事",
+          "f": "しごと"
+        },
+        {
+          "t": "が"
+        },
+        {
+          "t": "忙",
+          "f": "いそが"
+        },
+        {
+          "t": "しかったら",
+          "role": "pattern"
+        },
+        {
+          "t": "働",
+          "f": "はたら"
+        },
+        {
+          "t": "きます。"
+        }
       ]
     },
     {
@@ -343,9 +599,30 @@
       "romaji": "Chansu ga attara, zehi mata Nihon e ikitai desu.",
       "arti": "Kalau ada kesempatan, saya sangat ingin pergi ke Jepang lagi.",
       "segments": [
-        { "t": "チャンスが" },
-        { "t": "あったら", "role": "pattern" },
-        { "t": "、ぜひまた日本へ行きたいです。" }
+        {
+          "t": "チャンスが"
+        },
+        {
+          "t": "あったら",
+          "role": "pattern"
+        },
+        {
+          "t": "、ぜひまた"
+        },
+        {
+          "t": "日本",
+          "f": "にほん"
+        },
+        {
+          "t": "へ"
+        },
+        {
+          "t": "行",
+          "f": "い"
+        },
+        {
+          "t": "きたいです。"
+        }
       ]
     }
   ],
@@ -362,9 +639,28 @@
         "romaji": "Tanaka-san, ima made iroiro osewa ni narimashita.",
         "arti": "Pak Tanaka, terima kasih banyak atas segala bantuannya selama ini.",
         "segments": [
-          { "t": "田中さん、今までいろいろ" },
-          { "t": "お世話になりました", "role": "pattern" },
-          { "t": "。" }
+          {
+            "t": "田中",
+            "f": "たなか"
+          },
+          {
+            "t": "さん、"
+          },
+          {
+            "t": "今",
+            "f": "いま"
+          },
+          {
+            "t": "までいろいろ"
+          },
+          {
+            "t": "お世話になりました",
+            "f": "おせわになりました",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
         ]
       },
       {
@@ -376,12 +672,34 @@
         "romaji": "Kochira koso. Oosaka e tenkin shite mo, ganbatte kudasai ne.",
         "arti": "Sama-sama. Meskipun sudah pindah tugas ke Osaka, tetap semangat ya.",
         "segments": [
-          { "t": "こちらこそ。大阪へ" },
-          { "t": "転勤", "f": "てんきん" },
-          { "t": "しても", "role": "pattern" },
-          { "t": "、" },
-          { "t": "頑張", "f": "がんば" },
-          { "t": "ってくださいね。" }
+          {
+            "t": "こちらこそ。"
+          },
+          {
+            "t": "大阪",
+            "f": "おおさか"
+          },
+          {
+            "t": "へ"
+          },
+          {
+            "t": "転勤",
+            "f": "てんきん"
+          },
+          {
+            "t": "しても",
+            "role": "pattern"
+          },
+          {
+            "t": "、"
+          },
+          {
+            "t": "頑張",
+            "f": "がんば"
+          },
+          {
+            "t": "ってくださいね。"
+          }
         ]
       },
       {
@@ -393,10 +711,34 @@
         "romaji": "Hai, arigatou gozaimasu. Oosaka ni tsuitara, sugu renraku shimasu.",
         "arti": "Baik, terima kasih banyak. Kalau nanti sudah tiba di Osaka, saya akan segera menghubungi Bapak.",
         "segments": [
-          { "t": "はい、ありがとうございます。大阪に" },
-          { "t": "着", "f": "つ" },
-          { "t": "いたら", "role": "pattern" },
-          { "t": "、すぐ連絡します。" }
+          {
+            "t": "はい、ありがとうございます。"
+          },
+          {
+            "t": "大阪",
+            "f": "おおさか"
+          },
+          {
+            "t": "に"
+          },
+          {
+            "t": "着",
+            "f": "つ"
+          },
+          {
+            "t": "いたら",
+            "role": "pattern"
+          },
+          {
+            "t": "、すぐ"
+          },
+          {
+            "t": "連絡",
+            "f": "れんらく"
+          },
+          {
+            "t": "します。"
+          }
         ]
       },
       {
@@ -408,10 +750,45 @@
         "romaji": "Moshi Oosaka e shucchou suru chansu ga attara, issho ni ippai nomimashou.",
         "arti": "Kalau seandainya ada kesempatan dinas ke Osaka, mari kita minum segelas bersama.",
         "segments": [
-          { "t": "もし", "role": "pattern" },
-          { "t": "大阪へ出張するチャンスが" },
-          { "t": "あったら", "role": "pattern" },
-          { "t": "、一緒にいっぱい飲みましょう。" }
+          {
+            "t": "もし",
+            "role": "pattern"
+          },
+          {
+            "t": "大阪",
+            "f": "おおさか"
+          },
+          {
+            "t": "へ"
+          },
+          {
+            "t": "出張",
+            "f": "しゅっちょう"
+          },
+          {
+            "t": "するチャンスが"
+          },
+          {
+            "t": "あったら",
+            "role": "pattern"
+          },
+          {
+            "t": "、"
+          },
+          {
+            "t": "一緒",
+            "f": "いっしょ"
+          },
+          {
+            "t": "にいっぱい"
+          },
+          {
+            "t": "飲",
+            "f": "の"
+          },
+          {
+            "t": "みましょう。"
+          }
         ]
       },
       {
@@ -423,11 +800,38 @@
         "romaji": "Zehi! Ikura isogashikute mo, jikan o tsukurimasu.",
         "arti": "Tentu saja! Betapapun sibuknya, saya akan meluangkan waktu.",
         "segments": [
-          { "t": "ぜひ！" },
-          { "t": "いくら", "role": "pattern" },
-          { "t": "忙", "f": "いそが" },
-          { "t": "しくても", "role": "pattern" },
-          { "t": "、時間を作ります。" }
+          {
+            "t": "ぜひ！"
+          },
+          {
+            "t": "いくら",
+            "role": "pattern"
+          },
+          {
+            "t": "忙",
+            "f": "いそが"
+          },
+          {
+            "t": "しくても",
+            "role": "pattern"
+          },
+          {
+            "t": "、"
+          },
+          {
+            "t": "時間",
+            "f": "じかん"
+          },
+          {
+            "t": "を"
+          },
+          {
+            "t": "作",
+            "f": "つく"
+          },
+          {
+            "t": "ります。"
+          }
         ]
       },
       {
@@ -439,9 +843,21 @@
         "romaji": "Tanoshimi ni shite imasu. Soredewa, douzo ogenki de.",
         "arti": "Saya menantikannya. Kalau begitu, semoga sehat selalu.",
         "segments": [
-          { "t": "楽しみにしています。それでは、" },
-          { "t": "どうぞお元気で", "role": "pattern" },
-          { "t": "。" }
+          {
+            "t": "楽",
+            "f": "たの"
+          },
+          {
+            "t": "しみにしています。それでは、"
+          },
+          {
+            "t": "どうぞお元気で",
+            "f": "どうぞおげんきで",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          }
         ]
       }
     ]
@@ -450,61 +866,122 @@
     {
       "karakter": "考",
       "arti": "berpikir / mempertimbangkan",
-      "onyomi": ["コウ"],
-      "kunyomi": ["かんが(える)"],
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "かんが(える)"
+      ],
       "goresan": 6,
       "tips": "Bagian atas menyerupai orang bijak berpengalaman (耂) yang merenung dengan tenang.",
       "contohKata": [
-        { "kata": "考えます", "baca": "かんがえます", "arti": "berpikir / mempertimbangkan" },
-        { "kata": "参考", "baca": "さんこう", "arti": "referensi" }
+        {
+          "kata": "考えます",
+          "baca": "かんがえます",
+          "arti": "berpikir / mempertimbangkan"
+        },
+        {
+          "kata": "参考",
+          "baca": "さんこう",
+          "arti": "referensi"
+        }
       ]
     },
     {
       "karakter": "足",
       "arti": "kaki / cukup",
-      "onyomi": ["ソク"],
-      "kunyomi": ["あし", "た(りる)"],
+      "onyomi": [
+        "ソク"
+      ],
+      "kunyomi": [
+        "あし",
+        "た(りる)"
+      ],
       "goresan": 7,
       "tips": "Lutut (口) dan telapak kaki yang menapak mantap = kaki, juga bermakna cukup/memenuhi.",
       "contohKata": [
-        { "kata": "足ります", "baca": "たります", "arti": "cukup / mencukupi" },
-        { "kata": "足", "baca": "あし", "arti": "kaki" }
+        {
+          "kata": "足ります",
+          "baca": "たります",
+          "arti": "cukup / mencukupi"
+        },
+        {
+          "kata": "足",
+          "baca": "あし",
+          "arti": "kaki"
+        }
       ]
     },
     {
       "karakter": "田",
       "arti": "sawah / ladang",
-      "onyomi": ["デン"],
-      "kunyomi": ["た"],
+      "onyomi": [
+        "デン"
+      ],
+      "kunyomi": [
+        "た"
+      ],
       "goresan": 5,
       "tips": "Gambar langsung petak sawah persegi yang dibagi empat saluran air.",
       "contohKata": [
-        { "kata": "田舎", "baca": "いなか", "arti": "kampung halaman / pedesaan" },
-        { "kata": "田中さん", "baca": "たなかさん", "arti": "Sdr. Tanaka" }
+        {
+          "kata": "田舎",
+          "baca": "いなか",
+          "arti": "kampung halaman / pedesaan"
+        },
+        {
+          "kata": "田中さん",
+          "baca": "たなかさん",
+          "arti": "Sdr. Tanaka"
+        }
       ]
     },
     {
       "karakter": "転",
       "arti": "berputar / berpindah",
-      "onyomi": ["テン"],
-      "kunyomi": ["ころ(ぶ)"],
+      "onyomi": [
+        "テン"
+      ],
+      "kunyomi": [
+        "ころ(ぶ)"
+      ],
       "goresan": 11,
       "tips": "Roda kereta (車) yang bergulir dan berputar (云) menuju tempat baru.",
       "contohKata": [
-        { "kata": "転勤", "baca": "てんきん", "arti": "mutasi / pindah tugas kerja" },
-        { "kata": "自転車", "baca": "じてんしゃ", "arti": "sepeda" }
+        {
+          "kata": "転勤",
+          "baca": "てんきん",
+          "arti": "mutasi / pindah tugas kerja"
+        },
+        {
+          "kata": "自転車",
+          "baca": "じてんしゃ",
+          "arti": "sepeda"
+        }
       ]
     },
     {
       "karakter": "館",
       "arti": "gedung publik / balai",
-      "onyomi": ["カン"],
-      "kunyomi": ["やかた"],
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": [
+        "やかた"
+      ],
       "goresan": 16,
       "tips": "Makanan/jamuan (食) dan pejabat (官) — gedung besar tempat menerima tamu atau pelayanan umum.",
       "contohKata": [
-        { "kata": "大使館", "baca": "たいしかん", "arti": "kedutaan besar" },
-        { "kata": "図書館", "baca": "としょかん", "arti": "perpustakaan" }
+        {
+          "kata": "大使館",
+          "baca": "たいしかん",
+          "arti": "kedutaan besar"
+        },
+        {
+          "kata": "図書館",
+          "baca": "としょかん",
+          "arti": "perpustakaan"
+        }
       ]
     }
   ],
@@ -513,7 +990,12 @@
       "id": "b25-q1",
       "type": "multiple_choice",
       "prompt": "Pilih bentuk ～たら yang benar dari kata kerja つきます (着きます = tiba):",
-      "options": ["ついたら", "つきったら", "つきたら", "ついったら"],
+      "options": [
+        "ついたら",
+        "つきったら",
+        "つきたら",
+        "ついったら"
+      ],
       "correctIndex": 0,
       "pembahasan": "着きます (き→いた) memiliki Bentuk た = ついた, lalu ditambah ら menjadi ついたら."
     },
@@ -521,7 +1003,12 @@
       "id": "b25-q2",
       "type": "multiple_choice",
       "prompt": "Pilih bentuk ～たら yang benar dari kata sifat いい (bagus/baik):",
-      "options": ["よかったら", "いかったら", "いいだったら", "よくたら"],
+      "options": [
+        "よかったら",
+        "いかったら",
+        "いいだったら",
+        "よくたら"
+      ],
       "correctIndex": 0,
       "pembahasan": "いい berkonjugasi dari よい: lampau biasa = よかった → ditambah ら menjadi よかったら."
     },
@@ -529,7 +1016,12 @@
       "id": "b25-q3",
       "type": "multiple_choice",
       "prompt": "Pilih bentuk ～たら yang benar dari kata sifat な (ひま = senggang):",
-      "options": ["ひまだったら", "ひまかったら", "ひまならたら", "ひまてたら"],
+      "options": [
+        "ひまだったら",
+        "ひまかったら",
+        "ひまならたら",
+        "ひまてたら"
+      ],
       "correctIndex": 0,
       "pembahasan": "Kata sifat な dan Kata Benda mengambil bentuk lampau biasa だった + ら → ひまだったら."
     },
@@ -538,7 +1030,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk ～たら yang benar untuk kata benda (あめ = hujan):",
       "promptJp": "あした（　）、うちで やすみます。",
-      "options": ["あめだったら", "あめかったら", "あめいたら", "あめならたら"],
+      "options": [
+        "あめだったら",
+        "あめかったら",
+        "あめいたら",
+        "あめならたら"
+      ],
       "correctIndex": 0,
       "pembahasan": "Kata benda + だったら = kalau hujan (あめだったら)."
     },
@@ -547,7 +1044,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk negatif ～たら yang benar dari たります (足ります = cukup, Gol. II):",
       "promptJp": "おかねが（　）、いってください。",
-      "options": ["たりなかったら", "たらなかったら", "たりませんたら", "たりないたら"],
+      "options": [
+        "たりなかったら",
+        "たらなかったら",
+        "たりませんたら",
+        "たりないたら"
+      ],
       "correctIndex": 0,
       "pembahasan": "足ります adalah Golongan II! Bentuk ない = たりない → lampau negatif = たりなかった + ら = たりなかったら."
     },
@@ -556,7 +1058,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk ～ても yang benar dari kata kerja ふります (降ります = turun hujan):",
       "promptJp": "あめが（　）、サッカーを します。",
-      "options": ["ふっても", "ふりても", "ふったらも", "ふるても"],
+      "options": [
+        "ふっても",
+        "ふりても",
+        "ふったらも",
+        "ふるても"
+      ],
       "correctIndex": 0,
       "pembahasan": "降ります (り→って) Bentuk て-nya ふって + も = ふっても ('meskipun turun hujan')."
     },
@@ -565,7 +1072,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk ～ても yang benar dari kata sifat い (たかい = mahal):",
       "promptJp": "（　）、この じしょを かいます。",
-      "options": ["たかくても", "たかいでも", "たかっても", "たかいでても"],
+      "options": [
+        "たかくても",
+        "たかいでも",
+        "たかっても",
+        "たかいでても"
+      ],
       "correctIndex": 0,
       "pembahasan": "Kata sifat い mengganti い → くても: たかい → たかくても ('meskipun mahal')."
     },
@@ -573,7 +1085,12 @@
       "id": "b25-q8",
       "type": "multiple_choice",
       "prompt": "Pilih bentuk ～ても yang benar dari kata sifat な (べんり = praktis) dan kata benda (にちようび):",
-      "options": ["べんりでも · にちようびでも", "べんりくても · にちようびくても", "べんりなでも · にちようびのでも", "べんりっても · にちようびっても"],
+      "options": [
+        "べんりでも · にちようびでも",
+        "べんりくても · にちようびくても",
+        "べんりなでも · にちようびのでも",
+        "べんりっても · にちようびっても"
+      ],
       "correctIndex": 0,
       "pembahasan": "Baik kata sifat な maupun kata benda cukup ditambah でも: べんりでも, にちようびでも."
     },
@@ -582,7 +1099,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih pasangan penguat yang tepat untuk kalimat pengandaian berikut:",
       "promptJp": "（　）いちおくえん あったら、いえを たてたいです。",
-      "options": ["もし", "いくら", "なかなか", "もうすぐ"],
+      "options": [
+        "もし",
+        "いくら",
+        "なかなか",
+        "もうすぐ"
+      ],
       "correctIndex": 0,
       "pembahasan": "もし selalu berpasangan dengan ～たら untuk mempertegas pengandaian ('kalau seandainya')."
     },
@@ -591,7 +1113,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih pasangan penguat yang tepat untuk kalimat konsesif berikut:",
       "promptJp": "（　）かんがえても、こたえが わかりません。",
-      "options": ["いくら", "もし", "ぜひ", "だんだん"],
+      "options": [
+        "いくら",
+        "もし",
+        "ぜひ",
+        "だんだん"
+      ],
       "correctIndex": 0,
       "pembahasan": "いくら yang berpasangan dengan ～ても berarti 'betapapun ... tetap saja'."
     },
@@ -638,7 +1165,12 @@
       "id": "b25-q14",
       "type": "multiple_choice",
       "prompt": "Apa arti kata benda てんきん (転勤)?",
-      "options": ["Mutasi / pindah tugas kerja", "Pindahan rumah biasa", "Dinas luar kota singkat", "Berhenti bekerja"],
+      "options": [
+        "Mutasi / pindah tugas kerja",
+        "Pindahan rumah biasa",
+        "Dinas luar kota singkat",
+        "Berhenti bekerja"
+      ],
       "correctIndex": 0,
       "pembahasan": "転勤 (てんきん) berarti dipindahtugaskan ke cabang perusahaan di kota/negara lain."
     },
@@ -646,7 +1178,12 @@
       "id": "b25-q15",
       "type": "multiple_choice",
       "prompt": "Apa arti kata benda いなか (田舎)?",
-      "options": ["Kampung halaman / pedesaan", "Kedutaan besar", "Kota metropolitan", "Stasiun pusat"],
+      "options": [
+        "Kampung halaman / pedesaan",
+        "Kedutaan besar",
+        "Kota metropolitan",
+        "Stasiun pusat"
+      ],
       "correctIndex": 0,
       "pembahasan": "田舎 (いなか) berarti pedesaan atau kampung halaman."
     },
@@ -654,7 +1191,12 @@
       "id": "b25-q16",
       "type": "multiple_choice",
       "prompt": "Apa arti kata benda たいしかん (大使館)?",
-      "options": ["Kedutaan besar", "Perpustakaan", "Museum seni", "Balai kota"],
+      "options": [
+        "Kedutaan besar",
+        "Perpustakaan",
+        "Museum seni",
+        "Balai kota"
+      ],
       "correctIndex": 0,
       "pembahasan": "大使館 (たいしかん) adalah kedutaan besar."
     },
@@ -662,7 +1204,12 @@
       "id": "b25-q17",
       "type": "multiple_choice",
       "prompt": "Apa arti dari frasa としを とります (年を取ります)?",
-      "options": ["Bertambah usia / menjadi tua", "Mengambil foto tahunan", "Merayakan Tahun Baru", "Menghabiskan satu tahun"],
+      "options": [
+        "Bertambah usia / menjadi tua",
+        "Mengambil foto tahunan",
+        "Merayakan Tahun Baru",
+        "Menghabiskan satu tahun"
+      ],
       "correctIndex": 0,
       "pembahasan": "年を取ります (としをとります) adalah ungkapan baku untuk 'bertambah umur / menua'."
     },
@@ -670,7 +1217,12 @@
       "id": "b25-q18",
       "type": "multiple_choice",
       "prompt": "Apa arti dari kata kerja がんばります (頑張ります)?",
-      "options": ["Berusaha keras / berjuang", "Beristirahat", "Mempertimbangkan", "Mencukupi"],
+      "options": [
+        "Berusaha keras / berjuang",
+        "Beristirahat",
+        "Mempertimbangkan",
+        "Mencukupi"
+      ],
       "correctIndex": 0,
       "pembahasan": "頑張ります (がんばります) menyatakan tekad untuk berusaha sekuat tenaga."
     },
@@ -678,7 +1230,12 @@
       "id": "b25-q19",
       "type": "multiple_choice",
       "prompt": "Apa nilai angka dari いちおく (一億)?",
-      "options": ["100.000.000 (seratus juta)", "1.000.000 (satu juta)", "10.000.000 (sepuluh juta)", "10.000 (sepuluh ribu)"],
+      "options": [
+        "100.000.000 (seratus juta)",
+        "1.000.000 (satu juta)",
+        "10.000.000 (sepuluh juta)",
+        "10.000 (sepuluh ribu)"
+      ],
       "correctIndex": 0,
       "pembahasan": "Sistem bilangan Jepang mengelompokkan tiap 4 digit: 一万 = 10.000, 一億 = 100.000.000."
     },
@@ -686,7 +1243,12 @@
       "id": "b25-q20",
       "type": "multiple_choice",
       "prompt": "Apa bacaan yang benar untuk Kanji 考えます dan 足ります?",
-      "options": ["かんがえます · たります", "たります · かんがえます", "おもいます · つきます", "かんがえます · つきます"],
+      "options": [
+        "かんがえます · たります",
+        "たります · かんがえます",
+        "おもいます · つきます",
+        "かんがえます · つきます"
+      ],
       "correctIndex": 0,
       "pembahasan": "考えます = かんがえます (berpikir/mempertimbangkan) dan 足ります = たります (cukup)."
     },
@@ -694,7 +1256,12 @@
       "id": "b25-q21",
       "type": "multiple_choice",
       "prompt": "Apa bacaan yang benar untuk Kanji 田舎 dan 大使館?",
-      "options": ["いなか · たいしかん", "でんしゃ · たいしかん", "いなか · としょかん", "たなか · たいしかん"],
+      "options": [
+        "いなか · たいしかん",
+        "でんしゃ · たいしかん",
+        "いなか · としょかん",
+        "たなか · たいしかん"
+      ],
       "correctIndex": 0,
       "pembahasan": "田舎 memiliki bacaan khusus (jukujikun) いなか; 大使館 dibaca たいしかん."
     },
@@ -702,7 +1269,12 @@
       "id": "b25-q22",
       "type": "multiple_choice",
       "prompt": "Apa bacaan yang benar untuk Kanji 転勤?",
-      "options": ["てんきん", "でんきん", "しゅっちょう", "ひっこし"],
+      "options": [
+        "てんきん",
+        "でんきん",
+        "しゅっちょう",
+        "ひっこし"
+      ],
       "correctIndex": 0,
       "pembahasan": "転勤 dibaca てんきん, artinya mutasi/pindah tugas kerja."
     },
@@ -711,7 +1283,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk ～ても yang benar dari kata sifat いい ('meskipun cuaca bagus, tidak pergi'):",
       "promptJp": "てんきが（　）、きょうは でかけません。",
-      "options": ["よくても", "いくても", "いいでも", "よかっても"],
+      "options": [
+        "よくても",
+        "いくても",
+        "いいでも",
+        "よかっても"
+      ],
       "correctIndex": 0,
       "pembahasan": "いい → よくて + も = よくても."
     },
@@ -720,7 +1297,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk negatif ～ても ('meskipun tidak paham semuanya, tidak apa-apa'):",
       "promptJp": "ぜんぶ（　）、だいじょうぶですよ。",
-      "options": ["わからなくても", "わからないでも", "わかりませんても", "わからなかったも"],
+      "options": [
+        "わからなくても",
+        "わからないでも",
+        "わかりませんても",
+        "わからなかったも"
+      ],
       "correctIndex": 0,
       "pembahasan": "Bentuk negatif ～ても dibentuk dari Bentuk ない (buang い) + くても → わからなくても."
     },
@@ -728,7 +1310,12 @@
       "id": "b25-q25",
       "type": "multiple_choice",
       "prompt": "Pilih bentuk ～たら yang benar dari のみます (minum) dan きます (datang):",
-      "options": ["のんだら · きたら", "のんたら · こたら", "のみたら · きたら", "のんだら · くたら"],
+      "options": [
+        "のんだら · きたら",
+        "のんたら · こたら",
+        "のみたら · きたら",
+        "のんだら · くたら"
+      ],
       "correctIndex": 0,
       "pembahasan": "飲みます → のんだ + ら = のんだら (tetap pakai だ!); 来ます → きた + ら = きたら."
     },
@@ -737,7 +1324,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk ～ても yang benar dari よみます (membaca):",
       "promptJp": "なんかい（　）、この ほんは おもしろいです。",
-      "options": ["よんでも", "よんても", "よみても", "よんだも"],
+      "options": [
+        "よんでも",
+        "よんても",
+        "よみても",
+        "よんだも"
+      ],
       "correctIndex": 0,
       "pembahasan": "読みます Bentuk て-nya よんで + も = よんでも (tetap pakai で!)."
     },
@@ -772,7 +1364,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk negatif ～たら dari kata sifat い (やすくない → 'kalau tidak murah'):",
       "promptJp": "あまり（　）、かいません。",
-      "options": ["やすくなかったら", "やすいじゃなかったら", "やすくないたら", "やすかったら"],
+      "options": [
+        "やすくなかったら",
+        "やすいじゃなかったら",
+        "やすくないたら",
+        "やすかったら"
+      ],
       "correctIndex": 0,
       "pembahasan": "Lampau negatif biasa やすくなかった + ら = やすくなかったら."
     },
@@ -781,7 +1378,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk negatif ～たら dari kata benda (やすみじゃない → 'kalau bukan hari libur'):",
       "promptJp": "あした（　）、かいしゃへ いきます。",
-      "options": ["やすみじゃなかったら", "やすみなかったら", "やすみじゃなくたら", "やすみだったたら"],
+      "options": [
+        "やすみじゃなかったら",
+        "やすみなかったら",
+        "やすみじゃなくたら",
+        "やすみだったたら"
+      ],
       "correctIndex": 0,
       "pembahasan": "Lampau negatif biasa kata benda やすみじゃなかった + ら = やすみじゃなかったら."
     },
@@ -818,7 +1420,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk yang tepat untuk melengkapi 'Kalau besok tidak hujan, ayo piknik':",
       "promptJp": "あした あめが（　）、ピクニックへ いきましょう。",
-      "options": ["ふらなかったら", "ふらなくても", "ふりませんでしたら", "ふらないたら"],
+      "options": [
+        "ふらなかったら",
+        "ふらなくても",
+        "ふりませんでしたら",
+        "ふらないたら"
+      ],
       "correctIndex": 0,
       "pembahasan": "降ります → ふらない → ふらなかった + ら = ふらなかったら ('kalau tidak turun hujan')."
     },
@@ -827,7 +1434,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih kata yang tepat untuk melengkapi 'Kalau ada kesempatan, saya ingin kuliah di Jepang':",
       "promptJp": "（　）が あったら、にほんへ りゅうがくしたいです。",
-      "options": ["チャンス", "グループ", "てんきん", "たいしかん"],
+      "options": [
+        "チャンス",
+        "グループ",
+        "てんきん",
+        "たいしかん"
+      ],
       "correctIndex": 0,
       "pembahasan": "チャンスが あったら = kalau ada kesempatan/peluang."
     },
@@ -862,7 +1474,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih partikel yang tepat untuk 'tiba di stasiun':",
       "promptJp": "えき（　）ついたら、メッセージを おくってください。",
-      "options": ["に", "を", "で", "から"],
+      "options": [
+        "に",
+        "を",
+        "で",
+        "から"
+      ],
       "correctIndex": 0,
       "pembahasan": "Kata kerja 着きます (つきます = tiba) menandai lokasi tujuan dengan partikel に."
     },
@@ -884,7 +1501,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk ～ても yang benar dari kata sifat な (しずか = tenang):",
       "promptJp": "ここが（　）、えきから とおいですから ふべんです。",
-      "options": ["しずかでも", "しずかくても", "しずかなでも", "しずかっても"],
+      "options": [
+        "しずかでも",
+        "しずかくても",
+        "しずかなでも",
+        "しずかっても"
+      ],
       "correctIndex": 0,
       "pembahasan": "Kata sifat な langsung ditambah でも: しずかでも ('meskipun tenang')."
     },
@@ -893,7 +1515,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih kalimat yang tepat untuk 'Saya ingin membagi menjadi tiga grup':",
       "promptJp": "みっつの（　）で れんしゅうしましょう。",
-      "options": ["グループ", "チャンス", "おく", "いなか"],
+      "options": [
+        "グループ",
+        "チャンス",
+        "おく",
+        "いなか"
+      ],
       "correctIndex": 0,
       "pembahasan": "グループ berarti kelompok/grup."
     },
@@ -915,7 +1542,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk ～たら yang benar dari しごとが おわります (pekerjaan selesai):",
       "promptJp": "しごとが（　）、いっしょに ばんごはんを たべませんか。",
-      "options": ["おわったら", "おわりたら", "おわっても", "おわると"],
+      "options": [
+        "おわったら",
+        "おわりたら",
+        "おわっても",
+        "おわると"
+      ],
       "correctIndex": 0,
       "pembahasan": "終わります → おわった + ら = おわったら (boleh diikuti ajakan たべませんか)."
     },
@@ -936,7 +1568,12 @@
       "id": "b25-q44",
       "type": "multiple_choice",
       "prompt": "Pilih bentuk ～たら yang benar dari かんがえます (mempertimbangkan, Gol. II):",
-      "options": ["かんがえたら", "かんがえったら", "かんがったら", "かんがえんだら"],
+      "options": [
+        "かんがえたら",
+        "かんがえったら",
+        "かんがったら",
+        "かんがえんだら"
+      ],
       "correctIndex": 0,
       "pembahasan": "考えます (Gol. II) → Bentuk た = かんがえた + ら = かんがえたら."
     },
@@ -944,128 +1581,292 @@
       "id": "b25-q45",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Kalau seandainya punya uang, saya ingin pergi ke Jepang.'",
-      "tokens": ["もし", "おかねが", "あったら、", "にほんへ", "いきたいです。"],
-      "correctOrder": ["もし", "おかねが", "あったら、", "にほんへ", "いきたいです。"],
+      "tokens": [
+        "もし",
+        "おかねが",
+        "あったら、",
+        "にほんへ",
+        "いきたいです。"
+      ],
+      "correctOrder": [
+        "もし",
+        "おかねが",
+        "あったら、",
+        "にほんへ",
+        "いきたいです。"
+      ],
       "pembahasan": "もし berpasangan dengan ～たら: もし おかねが あったら、にほんへ いきたいです。"
     },
     {
       "id": "b25-q46",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Meskipun hujan turun, saya pergi ke sekolah.'",
-      "tokens": ["あめが", "ふっても、", "がっこうへ", "いきます。"],
-      "correctOrder": ["あめが", "ふっても、", "がっこうへ", "いきます。"],
+      "tokens": [
+        "あめが",
+        "ふっても、",
+        "がっこうへ",
+        "いきます。"
+      ],
+      "correctOrder": [
+        "あめが",
+        "ふっても、",
+        "がっこうへ",
+        "いきます。"
+      ],
       "pembahasan": "V Bentuk て + も: あめが ふっても、がっこうへ いきます。"
     },
     {
       "id": "b25-q47",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Kalau nanti sudah tiba di stasiun, tolong telepon.'",
-      "tokens": ["えきに", "ついたら、", "でんわして", "ください。"],
-      "correctOrder": ["えきに", "ついたら、", "でんわして", "ください。"],
+      "tokens": [
+        "えきに",
+        "ついたら、",
+        "でんわして",
+        "ください。"
+      ],
+      "correctOrder": [
+        "えきに",
+        "ついたら、",
+        "でんわして",
+        "ください。"
+      ],
       "pembahasan": "着きます → ついたら + でんわして ください."
     },
     {
       "id": "b25-q48",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Betapapun saya pikirkan, saya tetap tidak mengerti.'",
-      "tokens": ["いくら", "かんがえても、", "わかりません。"],
-      "correctOrder": ["いくら", "かんがえても、", "わかりません。"],
+      "tokens": [
+        "いくら",
+        "かんがえても、",
+        "わかりません。"
+      ],
+      "correctOrder": [
+        "いくら",
+        "かんがえても、",
+        "わかりません。"
+      ],
       "pembahasan": "いくら berpasangan dengan ～ても: いくら かんがえても、わかりません。"
     },
     {
       "id": "b25-q49",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Kalau besok cuacanya bagus, ayo pergi ke pantai.'",
-      "tokens": ["あした", "てんきが", "よかったら、", "うみへ", "いきましょう。"],
-      "correctOrder": ["あした", "てんきが", "よかったら、", "うみへ", "いきましょう。"],
+      "tokens": [
+        "あした",
+        "てんきが",
+        "よかったら、",
+        "うみへ",
+        "いきましょう。"
+      ],
+      "correctOrder": [
+        "あした",
+        "てんきが",
+        "よかったら、",
+        "うみへ",
+        "いきましょう。"
+      ],
       "pembahasan": "いい → よかったら + ajakan いきましょう."
     },
     {
       "id": "b25-q50",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Kalau uangnya tidak cukup, saya akan meminjamkan.'",
-      "tokens": ["おかねが", "たりなかったら、", "わたしが", "かしますよ。"],
-      "correctOrder": ["おかねが", "たりなかったら、", "わたしが", "かしますよ。"],
+      "tokens": [
+        "おかねが",
+        "たりなかったら、",
+        "わたしが",
+        "かしますよ。"
+      ],
+      "correctOrder": [
+        "おかねが",
+        "たりなかったら、",
+        "わたしが",
+        "かしますよ。"
+      ],
       "pembahasan": "足ります (Gol. II) → たりなかったら: おかねが たりなかったら、わたしが かしますよ。"
     },
     {
       "id": "b25-q51",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Meskipun mahal, saya ingin membeli kamera ini.'",
-      "tokens": ["たかくても、", "この", "カメラを", "かいたいです。"],
-      "correctOrder": ["たかくても、", "この", "カメラを", "かいたいです。"],
+      "tokens": [
+        "たかくても、",
+        "この",
+        "カメラを",
+        "かいたいです。"
+      ],
+      "correctOrder": [
+        "たかくても、",
+        "この",
+        "カメラを",
+        "かいたいです。"
+      ],
       "pembahasan": "い-adj (い→くても): たかくても、この カメラを かいたいです。"
     },
     {
       "id": "b25-q52",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Meskipun hari Minggu, saya bekerja di kantor.'",
-      "tokens": ["にちようび", "でも、", "かいしゃで", "はたらきます。"],
-      "correctOrder": ["にちようび", "でも、", "かいしゃで", "はたらきます。"],
+      "tokens": [
+        "にちようび",
+        "でも、",
+        "かいしゃで",
+        "はたらきます。"
+      ],
+      "correctOrder": [
+        "にちようび",
+        "でも、",
+        "かいしゃで",
+        "はたらきます。"
+      ],
       "pembahasan": "Kata benda + でも: にちようび でも、かいしゃで はたらきます。"
     },
     {
       "id": "b25-q53",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Kalau sudah tua, saya ingin tinggal di pedesaan.'",
-      "tokens": ["としを", "とったら、", "いなかに", "すみたいです。"],
-      "correctOrder": ["としを", "とったら、", "いなかに", "すみたいです。"],
+      "tokens": [
+        "としを",
+        "とったら、",
+        "いなかに",
+        "すみたいです。"
+      ],
+      "correctOrder": [
+        "としを",
+        "とったら、",
+        "いなかに",
+        "すみたいです。"
+      ],
       "pembahasan": "としを とったら + いなかに すみたいです."
     },
     {
       "id": "b25-q54",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Kalau besok senggang, maukah pergi menonton film?'",
-      "tokens": ["あした", "ひまだったら、", "えいがを", "みに", "いきませんか。"],
-      "correctOrder": ["あした", "ひまだったら、", "えいがを", "みに", "いきませんか。"],
+      "tokens": [
+        "あした",
+        "ひまだったら、",
+        "えいがを",
+        "みに",
+        "いきませんか。"
+      ],
+      "correctOrder": [
+        "あした",
+        "ひまだったら、",
+        "えいがを",
+        "みに",
+        "いきませんか。"
+      ],
       "pembahasan": "な-adj + だったら: あした ひまだったら、えいがを みに いきませんか。"
     },
     {
       "id": "b25-q55",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Kalau ada kesempatan, saya ingin pergi ke Jepang lagi.'",
-      "tokens": ["チャンスが", "あったら、", "また", "にほんへ", "いきたいです。"],
-      "correctOrder": ["チャンスが", "あったら、", "また", "にほんへ", "いきたいです。"],
+      "tokens": [
+        "チャンスが",
+        "あったら、",
+        "また",
+        "にほんへ",
+        "いきたいです。"
+      ],
+      "correctOrder": [
+        "チャンスが",
+        "あったら、",
+        "また",
+        "にほんへ",
+        "いきたいです。"
+      ],
       "pembahasan": "チャンスが あったら、また にほんへ いきたいです。"
     },
     {
       "id": "b25-q56",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Betapapun murahnya, saya tidak akan membelinya.'",
-      "tokens": ["いくら", "やすくても、", "わたしは", "かいません。"],
-      "correctOrder": ["いくら", "やすくても、", "わたしは", "かいません。"],
+      "tokens": [
+        "いくら",
+        "やすくても、",
+        "わたしは",
+        "かいません。"
+      ],
+      "correctOrder": [
+        "いくら",
+        "やすくても、",
+        "わたしは",
+        "かいません。"
+      ],
       "pembahasan": "いくら + い-adjくても: いくら やすくても、わたしは かいません。"
     },
     {
       "id": "b25-q57",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Kalau sudah jam 10, mari kita berangkat.'",
-      "tokens": ["じゅうじに", "なったら、", "でかけましょう。"],
-      "correctOrder": ["じゅうじに", "なったら、", "でかけましょう。"],
+      "tokens": [
+        "じゅうじに",
+        "なったら、",
+        "でかけましょう。"
+      ],
+      "correctOrder": [
+        "じゅうじに",
+        "なったら、",
+        "でかけましょう。"
+      ],
       "pembahasan": "じゅうじに なったら、でかけましょう。"
     },
     {
       "id": "b25-q58",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Meskipun sudah minum obat, demamnya tidak turun.'",
-      "tokens": ["くすりを", "のんでも、", "ねつが", "さがりません。"],
-      "correctOrder": ["くすりを", "のんでも、", "ねつが", "さがりません。"],
+      "tokens": [
+        "くすりを",
+        "のんでも、",
+        "ねつが",
+        "さがりません。"
+      ],
+      "correctOrder": [
+        "くすりを",
+        "のんでも、",
+        "ねつが",
+        "さがりません。"
+      ],
       "pembahasan": "飲みます → のんでも: くすりを のんでも、ねつが さがりません。"
     },
     {
       "id": "b25-q59",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Kalau pekerjaan selesai, mari kita makan bersama.'",
-      "tokens": ["しごとが", "おわったら、", "いっしょに", "たべましょう。"],
-      "correctOrder": ["しごとが", "おわったら、", "いっしょに", "たべましょう。"],
+      "tokens": [
+        "しごとが",
+        "おわったら、",
+        "いっしょに",
+        "たべましょう。"
+      ],
+      "correctOrder": [
+        "しごとが",
+        "おわったら、",
+        "いっしょに",
+        "たべましょう。"
+      ],
       "pembahasan": "しごとが おわったら、いっしょに たべましょう。"
     },
     {
       "id": "b25-q60",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Terima kasih banyak atas segala bantuannya selama ini.'",
-      "tokens": ["いままで", "いろいろ", "おせわに", "なりました。"],
-      "correctOrder": ["いままで", "いろいろ", "おせわに", "なりました。"],
+      "tokens": [
+        "いままで",
+        "いろいろ",
+        "おせわに",
+        "なりました。"
+      ],
+      "correctOrder": [
+        "いままで",
+        "いろいろ",
+        "おせわに",
+        "なりました。"
+      ],
       "pembahasan": "Ungkapan perpisahan sopan: いままで いろいろ おせわに なりました。"
     }
   ]

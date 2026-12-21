@@ -801,14 +801,22 @@
         "arti": "Ya, di lantai dua ada toko roti, kafe, dan lain-lain.",
         "segments": [
           {
-            "t": "ええ、二階"
+            "t": "ええ、"
+          },
+          {
+            "t": "二階",
+            "f": "にかい"
           },
           {
             "t": "に",
             "role": "particle"
           },
           {
-            "t": "パン屋"
+            "t": "パン"
+          },
+          {
+            "t": "屋",
+            "f": "や"
           },
           {
             "t": "や",

@@ -203,13 +203,34 @@
           "romaji": "Kore wa watashi ga kinou katta keeki desu.",
           "arti": "Ini adalah kue yang saya beli kemarin.",
           "segments": [
-            { "t": "これは" },
-            { "t": "私", "f": "わたし" },
-            { "t": "が", "role": "particle", "note": "Subjek dalam anak kalimat penjelas wajib memakai が." },
-            { "t": "昨日", "f": "きのう" },
-            { "t": "買", "f": "か" },
-            { "t": "った", "role": "pattern", "note": "Bentuk Biasa diletakkan tepat di depan kata benda ケーキ." },
-            { "t": "ケーキです。" }
+            {
+              "t": "これは"
+            },
+            {
+              "t": "私",
+              "f": "わたし"
+            },
+            {
+              "t": "が",
+              "role": "particle",
+              "note": "Subjek dalam anak kalimat penjelas wajib memakai が."
+            },
+            {
+              "t": "昨日",
+              "f": "きのう"
+            },
+            {
+              "t": "買",
+              "f": "か"
+            },
+            {
+              "t": "った",
+              "role": "pattern",
+              "note": "Bentuk Biasa diletakkan tepat di depan kata benda ケーキ."
+            },
+            {
+              "t": "ケーキです。"
+            }
           ]
         }
       ]
@@ -227,14 +248,45 @@
           "romaji": "Watashi ga umareta machi wa shizuka de kirei na tokoro deshita.",
           "arti": "Kota tempat saya lahir adalah tempat yang tenang dan indah.",
           "segments": [
-            { "t": "私", "f": "わたし" },
-            { "t": "が", "role": "particle" },
-            { "t": "生", "f": "う" },
-            { "t": "まれた", "role": "pattern" },
-            { "t": "町", "f": "まち" },
-            { "t": "は", "role": "particle", "note": "Seluruh frasa 'わたしが うまれた まち' menjadi topik kalimat." },
-            { "t": "静", "f": "しず" },
-            { "t": "かできれいな所でした。" }
+            {
+              "t": "私",
+              "f": "わたし"
+            },
+            {
+              "t": "が",
+              "role": "particle"
+            },
+            {
+              "t": "生",
+              "f": "う"
+            },
+            {
+              "t": "まれた",
+              "role": "pattern"
+            },
+            {
+              "t": "町",
+              "f": "まち"
+            },
+            {
+              "t": "は",
+              "role": "particle",
+              "note": "Seluruh frasa 'わたしが うまれた まち' menjadi topik kalimat."
+            },
+            {
+              "t": "静",
+              "f": "しず"
+            },
+            {
+              "t": "かできれいな"
+            },
+            {
+              "t": "所",
+              "f": "ところ"
+            },
+            {
+              "t": "でした。"
+            }
           ]
         }
       ]
@@ -252,13 +304,39 @@
           "romaji": "Kyou wa tomodachi to au yakusoku ga arimasu.",
           "arti": "Hari ini saya punya janji bertemu dengan teman.",
           "segments": [
-            { "t": "今日", "f": "きょう" },
-            { "t": "は友達と" },
-            { "t": "会", "f": "あ" },
-            { "t": "う", "role": "pattern" },
-            { "t": "約束", "f": "やくそく" },
-            { "t": "があります", "role": "pattern" },
-            { "t": "。" }
+            {
+              "t": "今日",
+              "f": "きょう"
+            },
+            {
+              "t": "は"
+            },
+            {
+              "t": "友達",
+              "f": "ともだち"
+            },
+            {
+              "t": "と"
+            },
+            {
+              "t": "会",
+              "f": "あ"
+            },
+            {
+              "t": "う",
+              "role": "pattern"
+            },
+            {
+              "t": "約束",
+              "f": "やくそく"
+            },
+            {
+              "t": "があります",
+              "role": "pattern"
+            },
+            {
+              "t": "。"
+            }
           ]
         }
       ]
@@ -276,13 +354,47 @@
           "romaji": "Ano shiroi boushi o kabutte iru hito ga Yamada-san desu.",
           "arti": "Orang yang sedang memakai topi putih itu adalah Pak Yamada.",
           "segments": [
-            { "t": "あの白い" },
-            { "t": "帽子", "f": "ぼうし" },
-            { "t": "を", "role": "particle" },
-            { "t": "被", "f": "かぶ" },
-            { "t": "っている", "role": "pattern", "note": "Topi memakai 被ります → Bentuk ている untuk status sedang dipakai." },
-            { "t": "人", "f": "ひと" },
-            { "t": "が山田さんです。" }
+            {
+              "t": "あの"
+            },
+            {
+              "t": "白",
+              "f": "しろ"
+            },
+            {
+              "t": "い"
+            },
+            {
+              "t": "帽子",
+              "f": "ぼうし"
+            },
+            {
+              "t": "を",
+              "role": "particle"
+            },
+            {
+              "t": "被",
+              "f": "かぶ"
+            },
+            {
+              "t": "っている",
+              "role": "pattern",
+              "note": "Topi memakai 被ります → Bentuk ている untuk status sedang dipakai."
+            },
+            {
+              "t": "人",
+              "f": "ひと"
+            },
+            {
+              "t": "が"
+            },
+            {
+              "t": "山田",
+              "f": "やまだ"
+            },
+            {
+              "t": "さんです。"
+            }
           ]
         }
       ]
@@ -295,12 +407,36 @@
       "romaji": "Megane o kakete iru hito ga Tanaka-san desu.",
       "arti": "Orang yang memakai kacamata adalah Pak Tanaka.",
       "segments": [
-        { "t": "眼鏡", "f": "めがね" },
-        { "t": "を", "role": "particle" },
-        { "t": "掛", "f": "か" },
-        { "t": "けている", "role": "pattern" },
-        { "t": "人", "f": "ひと" },
-        { "t": "が田中さんです。" }
+        {
+          "t": "眼鏡",
+          "f": "めがね"
+        },
+        {
+          "t": "を",
+          "role": "particle"
+        },
+        {
+          "t": "掛",
+          "f": "か"
+        },
+        {
+          "t": "けている",
+          "role": "pattern"
+        },
+        {
+          "t": "人",
+          "f": "ひと"
+        },
+        {
+          "t": "が"
+        },
+        {
+          "t": "田中",
+          "f": "たなか"
+        },
+        {
+          "t": "さんです。"
+        }
       ]
     },
     {
@@ -309,11 +445,36 @@
       "romaji": "Kinou tomodachi ga kureta obentou wa totemo oishikatta desu.",
       "arti": "Bekal makan siang yang diberikan teman kemarin sangat enak.",
       "segments": [
-        { "t": "昨日友達" },
-        { "t": "が", "role": "particle" },
-        { "t": "くれた", "role": "pattern" },
-        { "t": "お弁当", "f": "おべんとう" },
-        { "t": "はとても美味しかったです。" }
+        {
+          "t": "昨日",
+          "f": "きのう"
+        },
+        {
+          "t": "友達",
+          "f": "ともだち"
+        },
+        {
+          "t": "が",
+          "role": "particle"
+        },
+        {
+          "t": "くれた",
+          "role": "pattern"
+        },
+        {
+          "t": "お弁当",
+          "f": "おべんとう"
+        },
+        {
+          "t": "はとても"
+        },
+        {
+          "t": "美味",
+          "f": "おい"
+        },
+        {
+          "t": "しかったです。"
+        }
       ]
     },
     {
@@ -322,11 +483,42 @@
       "romaji": "Isogashikute, asagohan o taberu jikan ga arimasen deshita.",
       "arti": "Karena sibuk, saya tidak punya waktu untuk makan pagi.",
       "segments": [
-        { "t": "忙しくて、朝ご飯を" },
-        { "t": "食", "f": "た" },
-        { "t": "べる", "role": "pattern" },
-        { "t": "時間", "f": "じかん" },
-        { "t": "がありませんでした。" }
+        {
+          "t": "忙",
+          "f": "いそが"
+        },
+        {
+          "t": "しくて、"
+        },
+        {
+          "t": "朝",
+          "f": "あさ"
+        },
+        {
+          "t": "ご"
+        },
+        {
+          "t": "飯",
+          "f": "はん"
+        },
+        {
+          "t": "を"
+        },
+        {
+          "t": "食",
+          "f": "た"
+        },
+        {
+          "t": "べる",
+          "role": "pattern"
+        },
+        {
+          "t": "時間",
+          "f": "じかん"
+        },
+        {
+          "t": "がありませんでした。"
+        }
       ]
     },
     {
@@ -335,11 +527,49 @@
       "romaji": "Shiyakusho e iku youji ga arimasu kara, kyou wa hayaku kaerimasu.",
       "arti": "Karena ada urusan pergi ke kantor balai kota, hari ini saya pulang lebih awal.",
       "segments": [
-        { "t": "市役所へ" },
-        { "t": "行", "f": "い" },
-        { "t": "く", "role": "pattern" },
-        { "t": "用事", "f": "ようじ" },
-        { "t": "がありますから、今日は早く帰ります。" }
+        {
+          "t": "市役所",
+          "f": "しやくしょ"
+        },
+        {
+          "t": "へ"
+        },
+        {
+          "t": "行",
+          "f": "い"
+        },
+        {
+          "t": "く",
+          "role": "pattern"
+        },
+        {
+          "t": "用事",
+          "f": "ようじ"
+        },
+        {
+          "t": "がありますから、"
+        },
+        {
+          "t": "今日",
+          "f": "きょう"
+        },
+        {
+          "t": "は"
+        },
+        {
+          "t": "早",
+          "f": "はや"
+        },
+        {
+          "t": "く"
+        },
+        {
+          "t": "帰",
+          "f": "かえ"
+        },
+        {
+          "t": "ります。"
+        }
       ]
     },
     {
@@ -348,10 +578,31 @@
       "romaji": "Watashi wa yuumoa ga aru hito ga suki desu.",
       "arti": "Saya suka orang yang punya selera humor.",
       "segments": [
-        { "t": "私はユーモアが" },
-        { "t": "ある", "role": "pattern" },
-        { "t": "人", "f": "ひと" },
-        { "t": "が好きです。" }
+        {
+          "t": "私",
+          "f": "わたし"
+        },
+        {
+          "t": "はユーモアが"
+        },
+        {
+          "t": "ある",
+          "role": "pattern"
+        },
+        {
+          "t": "人",
+          "f": "ひと"
+        },
+        {
+          "t": "が"
+        },
+        {
+          "t": "好",
+          "f": "す"
+        },
+        {
+          "t": "きです。"
+        }
       ]
     },
     {
@@ -360,13 +611,56 @@
       "romaji": "Kuroi suutsu o kite, kawa no kutsu o haite iru hito ga shachou desu.",
       "arti": "Orang yang memakai setelan jas hitam dan sepatu kulit adalah direktur utama.",
       "segments": [
-        { "t": "黒いスーツを" },
-        { "t": "着", "f": "き" },
-        { "t": "て、革の靴を" },
-        { "t": "履", "f": "は" },
-        { "t": "いている", "role": "pattern" },
-        { "t": "人", "f": "ひと" },
-        { "t": "が社長です。" }
+        {
+          "t": "黒",
+          "f": "くろ"
+        },
+        {
+          "t": "いスーツを"
+        },
+        {
+          "t": "着",
+          "f": "き"
+        },
+        {
+          "t": "て、"
+        },
+        {
+          "t": "革",
+          "f": "かわ"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "靴",
+          "f": "くつ"
+        },
+        {
+          "t": "を"
+        },
+        {
+          "t": "履",
+          "f": "は"
+        },
+        {
+          "t": "いている",
+          "role": "pattern"
+        },
+        {
+          "t": "人",
+          "f": "ひと"
+        },
+        {
+          "t": "が"
+        },
+        {
+          "t": "社長",
+          "f": "しゃちょう"
+        },
+        {
+          "t": "です。"
+        }
       ]
     }
   ],
@@ -383,11 +677,24 @@
         "romaji": "Sari-san, kore wa doko de totta shashin desu ka.",
         "arti": "Sari, ini foto yang diambil di mana?",
         "segments": [
-          { "t": "サリさん、これはどこで" },
-          { "t": "撮", "f": "と" },
-          { "t": "った", "role": "pattern" },
-          { "t": "写真", "f": "しゃしん" },
-          { "t": "ですか。" }
+          {
+            "t": "サリさん、これはどこで"
+          },
+          {
+            "t": "撮",
+            "f": "と"
+          },
+          {
+            "t": "った",
+            "role": "pattern"
+          },
+          {
+            "t": "写真",
+            "f": "しゃしん"
+          },
+          {
+            "t": "ですか。"
+          }
         ]
       },
       {
@@ -399,12 +706,57 @@
         "romaji": "Watashi ga umareta machi de totta shashin desu. Totemo shizuka na tokoro desu.",
         "arti": "Ini foto yang diambil di kota tempat saya lahir. Tempat yang sangat tenang.",
         "segments": [
-          { "t": "私", "f": "わたし" },
-          { "t": "が", "role": "particle" },
-          { "t": "生", "f": "う" },
-          { "t": "まれた", "role": "pattern" },
-          { "t": "町", "f": "まち" },
-          { "t": "で撮った写真です。とても静かな所です。" }
+          {
+            "t": "私",
+            "f": "わたし"
+          },
+          {
+            "t": "が",
+            "role": "particle"
+          },
+          {
+            "t": "生",
+            "f": "う"
+          },
+          {
+            "t": "まれた",
+            "role": "pattern"
+          },
+          {
+            "t": "町",
+            "f": "まち"
+          },
+          {
+            "t": "で"
+          },
+          {
+            "t": "撮",
+            "f": "と"
+          },
+          {
+            "t": "った"
+          },
+          {
+            "t": "写真",
+            "f": "しゃしん"
+          },
+          {
+            "t": "です。とても"
+          },
+          {
+            "t": "静",
+            "f": "しず"
+          },
+          {
+            "t": "かな"
+          },
+          {
+            "t": "所",
+            "f": "ところ"
+          },
+          {
+            "t": "です。"
+          }
         ]
       },
       {
@@ -416,11 +768,38 @@
         "romaji": "Kirei desu ne! A, aoi seetaa o kite iru hito wa dare desu ka.",
         "arti": "Indah sekali ya! Oh, orang yang sedang memakai sweter biru itu siapa?",
         "segments": [
-          { "t": "きれいですね！あ、青いセーターを" },
-          { "t": "着", "f": "き" },
-          { "t": "ている", "role": "pattern" },
-          { "t": "人", "f": "ひと" },
-          { "t": "は誰ですか。" }
+          {
+            "t": "きれいですね！あ、"
+          },
+          {
+            "t": "青",
+            "f": "あお"
+          },
+          {
+            "t": "いセーターを"
+          },
+          {
+            "t": "着",
+            "f": "き"
+          },
+          {
+            "t": "ている",
+            "role": "pattern"
+          },
+          {
+            "t": "人",
+            "f": "ひと"
+          },
+          {
+            "t": "は"
+          },
+          {
+            "t": "誰",
+            "f": "だれ"
+          },
+          {
+            "t": "ですか。"
+          }
         ]
       },
       {
@@ -432,7 +811,27 @@
         "romaji": "Ani desu. Yuumoa ga atte, totemo yasashii hito desu yo.",
         "arti": "Itu kakak laki-laki saya. Dia punya selera humor dan orang yang sangat baik hati lho.",
         "segments": [
-          { "t": "兄です。ユーモアがあって、とても優しい人ですよ。" }
+          {
+            "t": "兄",
+            "f": "あに"
+          },
+          {
+            "t": "です。ユーモアがあって、とても"
+          },
+          {
+            "t": "優",
+            "f": "やさ"
+          },
+          {
+            "t": "しい"
+          },
+          {
+            "t": "人",
+            "f": "ひと"
+          },
+          {
+            "t": "ですよ。"
+          }
         ]
       },
       {
@@ -444,9 +843,37 @@
         "romaji": "Suteki na gokazoku desu ne. Tokorode, konshuu no doyoubi, tsugou ga ii desu ka.",
         "arti": "Keluarga yang menyenangkan ya. Ngomong-ngomong, Sabtu minggu ini waktumu cocok?",
         "segments": [
-          { "t": "すてきなご家族ですね。ところで、今週の土曜日、" },
-          { "t": "都合", "f": "つごう" },
-          { "t": "がいいですか。" }
+          {
+            "t": "すてきなご"
+          },
+          {
+            "t": "家族",
+            "f": "かぞく"
+          },
+          {
+            "t": "ですね。ところで、"
+          },
+          {
+            "t": "今週",
+            "f": "こんしゅう"
+          },
+          {
+            "t": "の"
+          },
+          {
+            "t": "土曜日",
+            "f": "どようび"
+          },
+          {
+            "t": "、"
+          },
+          {
+            "t": "都合",
+            "f": "つごう"
+          },
+          {
+            "t": "がいいですか。"
+          }
         ]
       },
       {
@@ -458,12 +885,56 @@
         "romaji": "Sumimasen, doyoubi wa tomodachi to au yakusoku ga arimasu. Nichiyoubi nara daijoubu desu.",
         "arti": "Maaf, hari Sabtu saya ada janji bertemu teman. Kalau hari Minggu saya bisa.",
         "segments": [
-          { "t": "すみません、土曜日は友達と" },
-          { "t": "会", "f": "あ" },
-          { "t": "う", "role": "pattern" },
-          { "t": "約束", "f": "やくそく" },
-          { "t": "があります", "role": "pattern" },
-          { "t": "。日曜日なら大丈夫です。" }
+          {
+            "t": "すみません、"
+          },
+          {
+            "t": "土曜日",
+            "f": "どようび"
+          },
+          {
+            "t": "は"
+          },
+          {
+            "t": "友達",
+            "f": "ともだち"
+          },
+          {
+            "t": "と"
+          },
+          {
+            "t": "会",
+            "f": "あ"
+          },
+          {
+            "t": "う",
+            "role": "pattern"
+          },
+          {
+            "t": "約束",
+            "f": "やくそく"
+          },
+          {
+            "t": "があります",
+            "role": "pattern"
+          },
+          {
+            "t": "。"
+          },
+          {
+            "t": "日曜日",
+            "f": "にちようび"
+          },
+          {
+            "t": "なら"
+          },
+          {
+            "t": "大丈夫",
+            "f": "だいじょうぶ"
+          },
+          {
+            "t": "です。"
+          }
         ]
       }
     ]
@@ -472,61 +943,123 @@
     {
       "karakter": "着",
       "arti": "memakai (baju) / tiba",
-      "onyomi": ["チャク"],
-      "kunyomi": ["き(る)", "つ(く)"],
+      "onyomi": [
+        "チャク"
+      ],
+      "kunyomi": [
+        "き(る)",
+        "つ(く)"
+      ],
       "goresan": 12,
       "tips": "Bulu domba (羊) di atas mata (目) — baju wol hangat yang dipakai atau tiba di tujuan.",
       "contohKata": [
-        { "kata": "着ます", "baca": "きます", "arti": "memakai (baju/jaket)" },
-        { "kata": "着物", "baca": "きもの", "arti": "kimono" }
+        {
+          "kata": "着ます",
+          "baca": "きます",
+          "arti": "memakai (baju/jaket)"
+        },
+        {
+          "kata": "着物",
+          "baca": "きもの",
+          "arti": "kimono"
+        }
       ]
     },
     {
       "karakter": "生",
       "arti": "lahir / hidup / mentah",
-      "onyomi": ["セイ", "ショウ"],
-      "kunyomi": ["う(まれる)", "い(きる)", "なま"],
+      "onyomi": [
+        "セイ",
+        "ショウ"
+      ],
+      "kunyomi": [
+        "う(まれる)",
+        "い(きる)",
+        "なま"
+      ],
       "goresan": 5,
       "tips": "Tunas tanaman muda yang tumbuh menembus permukaan tanah = kehidupan/kelahiran.",
       "contohKata": [
-        { "kata": "生まれます", "baca": "うまれます", "arti": "lahir" },
-        { "kata": "学生", "baca": "がくせい", "arti": "pelajar / mahasiswa" }
+        {
+          "kata": "生まれます",
+          "baca": "うまれます",
+          "arti": "lahir"
+        },
+        {
+          "kata": "学生",
+          "baca": "がくせい",
+          "arti": "pelajar / mahasiswa"
+        }
       ]
     },
     {
       "karakter": "用",
       "arti": "urusan / kegunaan / memakai",
-      "onyomi": ["ヨウ"],
-      "kunyomi": ["もち(いる)"],
+      "onyomi": [
+        "ヨウ"
+      ],
+      "kunyomi": [
+        "もち(いる)"
+      ],
       "goresan": 5,
       "tips": "Bentuk pagar kayu atau perkakas praktis yang dimanfaatkan untuk keperluan sehari-hari.",
       "contohKata": [
-        { "kata": "用事", "baca": "ようじ", "arti": "urusan / keperluan" },
-        { "kata": "利用", "baca": "りよう", "arti": "pemanfaatan / penggunaan" }
+        {
+          "kata": "用事",
+          "baca": "ようじ",
+          "arti": "urusan / keperluan"
+        },
+        {
+          "kata": "利用",
+          "baca": "りよう",
+          "arti": "pemanfaatan / penggunaan"
+        }
       ]
     },
     {
       "karakter": "約",
       "arti": "janji / sekitar",
-      "onyomi": ["ヤク"],
+      "onyomi": [
+        "ヤク"
+      ],
       "kunyomi": [],
       "goresan": 9,
       "tips": "Benang (糸) yang mengikat komitmen (勺) menjadi sebuah janji.",
       "contohKata": [
-        { "kata": "約束", "baca": "やくそく", "arti": "janji" },
-        { "kata": "予約", "baca": "よやく", "arti": "reservasi / pemesanan" }
+        {
+          "kata": "約束",
+          "baca": "やくそく",
+          "arti": "janji"
+        },
+        {
+          "kata": "予約",
+          "baca": "よやく",
+          "arti": "reservasi / pemesanan"
+        }
       ]
     },
     {
       "karakter": "束",
       "arti": "ikat / berkas / janji",
-      "onyomi": ["ソク"],
-      "kunyomi": ["たば"],
+      "onyomi": [
+        "ソク"
+      ],
+      "kunyomi": [
+        "たば"
+      ],
       "goresan": 7,
       "tips": "Tumpukan kayu (木) yang diikat erat melingkar di tengahnya (口).",
       "contohKata": [
-        { "kata": "約束", "baca": "やくそく", "arti": "janji" },
-        { "kata": "花束", "baca": "はなたば", "arti": "buket bunga" }
+        {
+          "kata": "約束",
+          "baca": "やくそく",
+          "arti": "janji"
+        },
+        {
+          "kata": "花束",
+          "baca": "はなたば",
+          "arti": "buket bunga"
+        }
       ]
     }
   ],
@@ -536,7 +1069,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk kata kerja yang tepat untuk menjelaskan kata benda 'kue yang saya beli kemarin':",
       "promptJp": "これは きのう わたしが（　）ケーキです。",
-      "options": ["かった", "かいました", "かって", "かう"],
+      "options": [
+        "かった",
+        "かいました",
+        "かって",
+        "かう"
+      ],
       "correctIndex": 0,
       "pembahasan": "Anak kalimat penjelas kata benda wajib memakai Bentuk Biasa. Karena kemarin (lampau), gunakan Bentuk た: かった ケーキ."
     },
@@ -545,7 +1083,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih partikel subjek yang WAJIB dipakai di dalam anak kalimat penjelas kata benda:",
       "promptJp": "これは はは（　）つくった おべんとうです。",
-      "options": ["が", "は", "を", "で"],
+      "options": [
+        "が",
+        "は",
+        "を",
+        "で"
+      ],
       "correctIndex": 0,
       "pembahasan": "Aturan emas Bab 22: subjek di dalam anak kalimat penjelas kata benda WAJIB menggunakan が (ははが つくった), bukan は!"
     },
@@ -554,7 +1097,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih kata kerja yang tepat untuk 'memakai topi':",
       "promptJp": "あかい ぼうしを（　）ひとが さとうさんです。",
-      "options": ["かぶっている", "きている", "はいている", "かけている"],
+      "options": [
+        "かぶっている",
+        "きている",
+        "はいている",
+        "かけている"
+      ],
       "correctIndex": 0,
       "pembahasan": "Untuk benda yang dipakai di kepala seperti topi (ぼうし), kata kerjanya adalah 被ります (かぶっている)."
     },
@@ -563,7 +1111,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih kata kerja yang tepat untuk 'memakai kacamata':",
       "promptJp": "めがねを（　）ひとが わたしの せんせいです。",
-      "options": ["かけている", "かぶっている", "はいている", "きている"],
+      "options": [
+        "かけている",
+        "かぶっている",
+        "はいている",
+        "きている"
+      ],
       "correctIndex": 0,
       "pembahasan": "Kacamata (めがね) selalu berpasangan dengan 掛けます (かけている)."
     },
@@ -572,7 +1125,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih kata kerja yang tepat untuk 'memakai sepatu / celana':",
       "promptJp": "しろい くつを（　）ひとが おとうとです。",
-      "options": ["はいている", "きている", "かけている", "かぶっている"],
+      "options": [
+        "はいている",
+        "きている",
+        "かけている",
+        "かぶっている"
+      ],
       "correctIndex": 0,
       "pembahasan": "Alas kaki (くつ) dan pakaian bawah (ズボン, スカート) memakai 履きます (はいている)."
     },
@@ -581,7 +1139,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih kata kerja yang tepat untuk 'memakai mantel / sweter':",
       "promptJp": "くろい コートを（　）ひとを しっていますか。",
-      "options": ["きている", "はいている", "かけている", "かぶっている"],
+      "options": [
+        "きている",
+        "はいている",
+        "かけている",
+        "かぶっている"
+      ],
       "correctIndex": 0,
       "pembahasan": "Pakaian tubuh bagian atas (コート, セーター, スーツ, シャツ) memakai 着ます (きている)."
     },
@@ -590,7 +1153,12 @@
       "type": "multiple_choice",
       "prompt": "Lengkapi kalimat 'Saya tidak punya waktu untuk membaca koran di pagi hari':",
       "promptJp": "あさ しんぶんを（　）じかんが ありません。",
-      "options": ["よむ", "よみます", "よんで", "よんだ"],
+      "options": [
+        "よむ",
+        "よみます",
+        "よんで",
+        "よんだ"
+      ],
       "correctIndex": 0,
       "pembahasan": "Di depan じかん / やくそく / ようじ yang menyatakan tujuan kegiatan, gunakan Bentuk Kamus (よむ じかん)."
     },
@@ -599,7 +1167,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih kata benda yang tepat untuk 'Saya ada janji makan bersama teman malam ini':",
       "promptJp": "こんばん ともだちと しょくじする（　）が あります。",
-      "options": ["やくそく", "ユーモア", "ロボット", "コート"],
+      "options": [
+        "やくそく",
+        "ユーモア",
+        "ロボット",
+        "コート"
+      ],
       "correctIndex": 0,
       "pembahasan": "約束 (やくそく) berarti janji: ともだちと しょくじする やくそくが あります."
     },
@@ -621,7 +1194,12 @@
       "type": "multiple_choice",
       "prompt": "Lengkapi frasa 'kota tempat saya lahir':",
       "promptJp": "ここは わたしが（　）まちです。",
-      "options": ["うまれた", "うまれる", "うまれました", "うまれて"],
+      "options": [
+        "うまれた",
+        "うまれる",
+        "うまれました",
+        "うまれて"
+      ],
       "correctIndex": 0,
       "pembahasan": "Karena kelahiran sudah terjadi di masa lalu, gunakan Bentuk た: わたしが うまれた まち."
     },
@@ -655,7 +1233,12 @@
       "id": "b22-q13",
       "type": "multiple_choice",
       "prompt": "Apa arti dari kata benda ようじ (用事)?",
-      "options": ["Urusan / keperluan", "Janji bertemu", "Bekal makan siang", "Waktu luang"],
+      "options": [
+        "Urusan / keperluan",
+        "Janji bertemu",
+        "Bekal makan siang",
+        "Waktu luang"
+      ],
       "correctIndex": 0,
       "pembahasan": "用事 (ようじ) berarti urusan/keperluan, mis. ぎんこうへ いく ようじが あります."
     },
@@ -663,7 +1246,12 @@
       "id": "b22-q14",
       "type": "multiple_choice",
       "prompt": "Apa arti dari kata benda おべんとう (お弁当)?",
-      "options": ["Bekal makan siang", "Kue ulang tahun", "Setelan jas", "Kacamata baca"],
+      "options": [
+        "Bekal makan siang",
+        "Kue ulang tahun",
+        "Setelan jas",
+        "Kacamata baca"
+      ],
       "correctIndex": 0,
       "pembahasan": "お弁当 (おべんとう) adalah kotak bekal makanan."
     },
@@ -671,7 +1259,12 @@
       "id": "b22-q15",
       "type": "multiple_choice",
       "prompt": "Apa arti dari わたしたち (私たち)?",
-      "options": ["Kami / kita", "Mereka", "Kalian", "Saya sendiri"],
+      "options": [
+        "Kami / kita",
+        "Mereka",
+        "Kalian",
+        "Saya sendiri"
+      ],
       "correctIndex": 0,
       "pembahasan": "私たち (わたしたち) adalah bentuk jamak dari わたし ('kami / kita')."
     },
@@ -680,7 +1273,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk yang tepat untuk kalimat 'Saya ingin rumah yang punya taman luas':",
       "promptJp": "わたしは ひろい にわが（　）うちが ほしいです。",
-      "options": ["ある", "あります", "あって", "あるな"],
+      "options": [
+        "ある",
+        "あります",
+        "あって",
+        "あるな"
+      ],
       "correctIndex": 0,
       "pembahasan": "Bentuk Kamus ある langsung diletakkan di depan うち: ひろい にわが ある うち."
     },
@@ -689,7 +1287,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk yang tepat untuk 'orang yang tidak merokok':",
       "promptJp": "たばこを（　）ひとが いいです。",
-      "options": ["すわない", "すいません", "すわなくて", "すわなかっただ"],
+      "options": [
+        "すわない",
+        "すいません",
+        "すわなくて",
+        "すわなかっただ"
+      ],
       "correctIndex": 0,
       "pembahasan": "Bentuk Biasa negatif (ない形) dari 吸います adalah すわない → すわない ひと."
     },
@@ -725,7 +1328,12 @@
       "id": "b22-q20",
       "type": "multiple_choice",
       "prompt": "Apa bacaan yang benar untuk Kanji 着ます dan 生まれます?",
-      "options": ["きます · うまれます", "はきます · うまれます", "きます · いきます", "かけます · すみます"],
+      "options": [
+        "きます · うまれます",
+        "はきます · うまれます",
+        "きます · いきます",
+        "かけます · すみます"
+      ],
       "correctIndex": 0,
       "pembahasan": "着ます dibaca きます (memakai baju) dan 生まれます dibaca うまれます (lahir)."
     },
@@ -733,7 +1341,12 @@
       "id": "b22-q21",
       "type": "multiple_choice",
       "prompt": "Apa bacaan yang benar untuk Kanji 用事 dan 約束?",
-      "options": ["ようじ · やくそく", "やくそく · ようじ", "つごう · よやく", "しごと · じかん"],
+      "options": [
+        "ようじ · やくそく",
+        "やくそく · ようじ",
+        "つごう · よやく",
+        "しごと · じかん"
+      ],
       "correctIndex": 0,
       "pembahasan": "用事 = ようじ (urusan) dan 約束 = やくそく (janji)."
     },
@@ -742,7 +1355,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk penjelas yang benar untuk kata sifat な di depan kata benda:",
       "promptJp": "わたしは（　）まちに すみたいです。",
-      "options": ["しずかな", "しずかだ", "しずかで", "しずかの"],
+      "options": [
+        "しずかな",
+        "しずかだ",
+        "しずかで",
+        "しずかの"
+      ],
       "correctIndex": 0,
       "pembahasan": "Saat kata sifat な memodifikasi kata benda secara langsung, gunakan な (しずかな まち), bukan だ!"
     },
@@ -751,7 +1369,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk penjelas yang benar untuk kata benda di depan kata benda:",
       "promptJp": "きょねん りょこうで とった（　）しゃしんを みます。",
-      "options": ["きょうとの", "きょうとだ", "きょうとな", "きょうとで"],
+      "options": [
+        "きょうとの",
+        "きょうとだ",
+        "きょうとな",
+        "きょうとで"
+      ],
       "correctIndex": 0,
       "pembahasan": "Kata benda memodifikasi kata benda lain menggunakan の (きょうとの しゃしん)."
     },
@@ -799,7 +1422,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk yang tepat untuk 'Saya mencari apartemen yang dekat dengan stasiun':",
       "promptJp": "えきから（　）アパートを さがしています。",
-      "options": ["ちかい", "ちかいだ", "ちかいな", "ちかくて"],
+      "options": [
+        "ちかい",
+        "ちかいだ",
+        "ちかいな",
+        "ちかくて"
+      ],
       "correctIndex": 0,
       "pembahasan": "Kata sifat い (ちかい) langsung memodifikasi kata benda tanpa tambahan apa pun: ちかい アパート."
     },
@@ -808,7 +1436,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih kata kerja yang tepat untuk 'memakai setelan jas (スーツ)':",
       "promptJp": "あした めんせつが ありますから、スーツを（　）。",
-      "options": ["きます", "はきます", "かぶります", "かけます"],
+      "options": [
+        "きます",
+        "はきます",
+        "かぶります",
+        "かけます"
+      ],
       "correctIndex": 0,
       "pembahasan": "Setelan jas (スーツ) termasuk pakaian tubuh utama/atas, sehingga menggunakan 着ます (きます)."
     },
@@ -817,7 +1450,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih kata kerja yang tepat untuk 'memakai celana panjang (ズボン)':",
       "promptJp": "さむいですから、ながい ズボンを（　）。",
-      "options": ["はきます", "きます", "かぶります", "かけます"],
+      "options": [
+        "はきます",
+        "きます",
+        "かぶります",
+        "かけます"
+      ],
       "correctIndex": 0,
       "pembahasan": "Celana (ズボン), rok (スカート), sepatu (くつ), dan kaus kaki (くつした) semuanya menggunakan 履きます (はきます)."
     },
@@ -852,7 +1490,12 @@
       "type": "multiple_choice",
       "prompt": "Lengkapi pertanyaan 'Baju apa yang kamu beli kemarin?'",
       "promptJp": "きのう（　）ふくを かいましたか。",
-      "options": ["どんな", "だれが", "いつ", "どこへ"],
+      "options": [
+        "どんな",
+        "だれが",
+        "いつ",
+        "どこへ"
+      ],
       "correctIndex": 0,
       "pembahasan": "どんな + Kata Benda menanyakan jenis/ciri pakaian yang dibeli ('baju yang seperti apa?')."
     },
@@ -888,7 +1531,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih partikel yang tepat setelah seluruh frasa kata benda termodifikasi:",
       "promptJp": "きのう ともだちと みた えいが（　）とても おもしろかったです。",
-      "options": ["は", "を", "に", "で"],
+      "options": [
+        "は",
+        "を",
+        "に",
+        "で"
+      ],
       "correctIndex": 0,
       "pembahasan": "Seluruh frasa 'きのう ともだちと みた えいが' berfungsi sebagai topik kalimat utama, sehingga diikuti は."
     },
@@ -897,7 +1545,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih partikel yang tepat untuk objek berupa frasa kata benda termodifikasi:",
       "promptJp": "でんしゃの なかで かった かさ（　）わすれました。",
-      "options": ["を", "が", "に", "で"],
+      "options": [
+        "を",
+        "が",
+        "に",
+        "で"
+      ],
       "correctIndex": 0,
       "pembahasan": "Karena kata kerja utamanya わすれました (melupakan sesuatu), seluruh frasa objek 'かった かさ' ditandai を."
     },
@@ -918,7 +1571,12 @@
       "id": "b22-q38",
       "type": "multiple_choice",
       "prompt": "Pilih Bentuk ている yang benar dari はきます (memakai sepatu) dan かぶります (memakai topi):",
-      "options": ["はいている · かぶっている", "はきっている · かぶりている", "はいでいる · かぶっている", "はいている · かぶんでいる"],
+      "options": [
+        "はいている · かぶっている",
+        "はきっている · かぶりている",
+        "はいでいる · かぶっている",
+        "はいている · かぶんでいる"
+      ],
       "correctIndex": 0,
       "pembahasan": "履きます (き→いて) → はいている; 被ります (り→って) → かぶっている."
     },
@@ -940,7 +1598,12 @@
       "type": "multiple_choice",
       "prompt": "Pilih bentuk negatif lampau biasa di depan kata benda ('surat yang tidak dikirim kemarin'):",
       "promptJp": "きのう（　）てがみを きょう だします。",
-      "options": ["ださなかった", "だしませんでした", "ださないだった", "ださなくて"],
+      "options": [
+        "ださなかった",
+        "だしませんでした",
+        "ださないだった",
+        "ださなくて"
+      ],
       "correctIndex": 0,
       "pembahasan": "出します → ださない → lampau negatif biasa: ださなかった + てがみ."
     },
@@ -948,7 +1611,12 @@
       "id": "b22-q41",
       "type": "multiple_choice",
       "prompt": "Apa arti kata セーター dan コート?",
-      "options": ["Sweter · Mantel", "Mantel · Sweter", "Setelan jas · Topi", "Kacamata · Sepatu"],
+      "options": [
+        "Sweter · Mantel",
+        "Mantel · Sweter",
+        "Setelan jas · Topi",
+        "Kacamata · Sepatu"
+      ],
       "correctIndex": 0,
       "pembahasan": "セーター = sweter; コート = mantel/jas panjang (coat)."
     },
@@ -995,128 +1663,308 @@
       "id": "b22-q45",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Ini adalah kue yang dibuat oleh ibu.'",
-      "tokens": ["これは", "ははが", "つくった", "ケーキです。"],
-      "correctOrder": ["これは", "ははが", "つくった", "ケーキです。"],
+      "tokens": [
+        "これは",
+        "ははが",
+        "つくった",
+        "ケーキです。"
+      ],
+      "correctOrder": [
+        "これは",
+        "ははが",
+        "つくった",
+        "ケーキです。"
+      ],
       "pembahasan": "Subjek anak kalimat memakai が + Bentuk た di depan kata benda: これは ははが つくった ケーキです。"
     },
     {
       "id": "b22-q46",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Orang yang memakai kacamata itu adalah Pak Tanaka.'",
-      "tokens": ["あの", "めがねを", "かけている", "ひとは", "たなかさんです。"],
-      "correctOrder": ["あの", "めがねを", "かけている", "ひとは", "たなかさんです。"],
+      "tokens": [
+        "あの",
+        "めがねを",
+        "かけている",
+        "ひとは",
+        "たなかさんです。"
+      ],
+      "correctOrder": [
+        "あの",
+        "めがねを",
+        "かけている",
+        "ひとは",
+        "たなかさんです。"
+      ],
       "pembahasan": "めがねを かけている ひと ditaruh sebagai topik kalimat."
     },
     {
       "id": "b22-q47",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Saya tidak punya waktu untuk sarapan.'",
-      "tokens": ["あさごはんを", "たべる", "じかんが", "ありません。"],
-      "correctOrder": ["あさごはんを", "たべる", "じかんが", "ありません。"],
+      "tokens": [
+        "あさごはんを",
+        "たべる",
+        "じかんが",
+        "ありません。"
+      ],
+      "correctOrder": [
+        "あさごはんを",
+        "たべる",
+        "じかんが",
+        "ありません。"
+      ],
       "pembahasan": "V Bentuk Kamus + じかんが ありません: あさごはんを たべる じかんが ありません。"
     },
     {
       "id": "b22-q48",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Hari ini saya punya janji bertemu dengan teman.'",
-      "tokens": ["きょうは", "ともだちと", "あう", "やくそくが", "あります。"],
-      "correctOrder": ["きょうは", "ともだちと", "あう", "やくそくが", "あります。"],
+      "tokens": [
+        "きょうは",
+        "ともだちと",
+        "あう",
+        "やくそくが",
+        "あります。"
+      ],
+      "correctOrder": [
+        "きょうは",
+        "ともだちと",
+        "あう",
+        "やくそくが",
+        "あります。"
+      ],
       "pembahasan": "V Bentuk Kamus + やくそくが あります."
     },
     {
       "id": "b22-q49",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Ini adalah kota tempat saya lahir.'",
-      "tokens": ["ここは", "わたしが", "うまれた", "まちです。"],
-      "correctOrder": ["ここは", "わたしが", "うまれた", "まちです。"],
+      "tokens": [
+        "ここは",
+        "わたしが",
+        "うまれた",
+        "まちです。"
+      ],
+      "correctOrder": [
+        "ここは",
+        "わたしが",
+        "うまれた",
+        "まちです。"
+      ],
       "pembahasan": "わたしが うまれた まち = kota tempat saya lahir."
     },
     {
       "id": "b22-q50",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Orang yang memakai topi putih itu adalah adik saya.'",
-      "tokens": ["しろい", "ぼうしを", "かぶっている", "ひとは", "おとうとです。"],
-      "correctOrder": ["しろい", "ぼうしを", "かぶっている", "ひとは", "おとうとです。"],
+      "tokens": [
+        "しろい",
+        "ぼうしを",
+        "かぶっている",
+        "ひとは",
+        "おとうとです。"
+      ],
+      "correctOrder": [
+        "しろい",
+        "ぼうしを",
+        "かぶっている",
+        "ひとは",
+        "おとうとです。"
+      ],
       "pembahasan": "Topi memakai かぶっている di depan ひと."
     },
     {
       "id": "b22-q51",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Saya melupakan payung yang saya beli kemarin.'",
-      "tokens": ["きのう", "かった", "かさを", "わすれました。"],
-      "correctOrder": ["きのう", "かった", "かさを", "わすれました。"],
+      "tokens": [
+        "きのう",
+        "かった",
+        "かさを",
+        "わすれました。"
+      ],
+      "correctOrder": [
+        "きのう",
+        "かった",
+        "かさを",
+        "わすれました。"
+      ],
       "pembahasan": "きのう かった かさ menjadi objek dengan を sebelum わすれました."
     },
     {
       "id": "b22-q52",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Saya suka orang yang punya selera humor.'",
-      "tokens": ["わたしは", "ユーモアが", "ある", "ひとが", "すきです。"],
-      "correctOrder": ["わたしは", "ユーモアが", "ある", "ひとが", "すきです。"],
+      "tokens": [
+        "わたしは",
+        "ユーモアが",
+        "ある",
+        "ひとが",
+        "すきです。"
+      ],
+      "correctOrder": [
+        "わたしは",
+        "ユーモアが",
+        "ある",
+        "ひとが",
+        "すきです。"
+      ],
       "pembahasan": "ユーモアが ある ひと + が すきです."
     },
     {
       "id": "b22-q53",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Saya punya urusan pergi ke balai kota.'",
-      "tokens": ["しやくしょへ", "いく", "ようじが", "あります。"],
-      "correctOrder": ["しやくしょへ", "いく", "ようじが", "あります。"],
+      "tokens": [
+        "しやくしょへ",
+        "いく",
+        "ようじが",
+        "あります。"
+      ],
+      "correctOrder": [
+        "しやくしょへ",
+        "いく",
+        "ようじが",
+        "あります。"
+      ],
       "pembahasan": "V Bentuk Kamus + ようじが あります: しやくしょへ いく ようじが あります。"
     },
     {
       "id": "b22-q54",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Ini adalah foto yang diambil di Kyoto.'",
-      "tokens": ["これは", "きょうとで", "とった", "しゃしんです。"],
-      "correctOrder": ["これは", "きょうとで", "とった", "しゃしんです。"],
+      "tokens": [
+        "これは",
+        "きょうとで",
+        "とった",
+        "しゃしんです。"
+      ],
+      "correctOrder": [
+        "これは",
+        "きょうとで",
+        "とった",
+        "しゃしんです。"
+      ],
       "pembahasan": "きょうとで とった しゃしん = foto yang diambil di Kyoto."
     },
     {
       "id": "b22-q55",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Orang yang memakai sweter merah itu adalah Sari.'",
-      "tokens": ["あかい", "セーターを", "きている", "ひとは", "サリさんです。"],
-      "correctOrder": ["あかい", "セーターを", "きている", "ひとは", "サリさんです。"],
+      "tokens": [
+        "あかい",
+        "セーターを",
+        "きている",
+        "ひとは",
+        "サリさんです。"
+      ],
+      "correctOrder": [
+        "あかい",
+        "セーターを",
+        "きている",
+        "ひとは",
+        "サリさんです。"
+      ],
       "pembahasan": "Sweter memakai きている di depan ひと."
     },
     {
       "id": "b22-q56",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Bekal yang dibuat oleh kakak perempuan sangat enak.'",
-      "tokens": ["あねが", "つくった", "おべんとうは", "とても", "おいしかったです。"],
-      "correctOrder": ["あねが", "つくった", "おべんとうは", "とても", "おいしかったです。"],
+      "tokens": [
+        "あねが",
+        "つくった",
+        "おべんとうは",
+        "とても",
+        "おいしかったです。"
+      ],
+      "correctOrder": [
+        "あねが",
+        "つくった",
+        "おべんとうは",
+        "とても",
+        "おいしかったです。"
+      ],
       "pembahasan": "Subjek anak kalimat memakai が (あねが), lalu seluruh frasa diikuti は."
     },
     {
       "id": "b22-q57",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Saya menginginkan robot yang membuat masakan.'",
-      "tokens": ["りょうりを", "つくる", "ロボットが", "ほしいです。"],
-      "correctOrder": ["りょうりを", "つくる", "ロボットが", "ほしいです。"],
+      "tokens": [
+        "りょうりを",
+        "つくる",
+        "ロボットが",
+        "ほしいです。"
+      ],
+      "correctOrder": [
+        "りょうりを",
+        "つくる",
+        "ロボットが",
+        "ほしいです。"
+      ],
       "pembahasan": "りょうりを つくる ロボット + が ほしいです."
     },
     {
       "id": "b22-q58",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Orang yang memakai setelan jas hitam adalah direktur.'",
-      "tokens": ["くろい", "スーツを", "きている", "ひとは", "しゃちょうです。"],
-      "correctOrder": ["くろい", "スーツを", "きている", "ひとは", "しゃちょうです。"],
+      "tokens": [
+        "くろい",
+        "スーツを",
+        "きている",
+        "ひとは",
+        "しゃちょうです。"
+      ],
+      "correctOrder": [
+        "くろい",
+        "スーツを",
+        "きている",
+        "ひとは",
+        "しゃちょうです。"
+      ],
       "pembahasan": "Setelan jas memakai きている."
     },
     {
       "id": "b22-q59",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Buku yang saya pinjam minggu lalu ada di atas meja.'",
-      "tokens": ["せんしゅう", "かりた", "ほんは", "つくえの", "うえに", "あります。"],
-      "correctOrder": ["せんしゅう", "かりた", "ほんは", "つくえの", "うえに", "あります。"],
+      "tokens": [
+        "せんしゅう",
+        "かりた",
+        "ほんは",
+        "つくえの",
+        "うえに",
+        "あります。"
+      ],
+      "correctOrder": [
+        "せんしゅう",
+        "かりた",
+        "ほんは",
+        "つくえの",
+        "うえに",
+        "あります。"
+      ],
       "pembahasan": "せんしゅう かりた ほん menjadi topik dengan は."
     },
     {
       "id": "b22-q60",
       "type": "sentence_order",
       "prompt": "Susun menjadi: 'Orang yang memakai sepatu baru itu adalah Budi.'",
-      "tokens": ["あたらしい", "くつを", "はいている", "ひとは", "ブディさんです。"],
-      "correctOrder": ["あたらしい", "くつを", "はいている", "ひとは", "ブディさんです。"],
+      "tokens": [
+        "あたらしい",
+        "くつを",
+        "はいている",
+        "ひとは",
+        "ブディさんです。"
+      ],
+      "correctOrder": [
+        "あたらしい",
+        "くつを",
+        "はいている",
+        "ひとは",
+        "ブディさんです。"
+      ],
       "pembahasan": "Sepatu memakai はいている di depan ひと."
     }
   ]
