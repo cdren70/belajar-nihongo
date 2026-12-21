@@ -11,6 +11,7 @@ import {
   isQuizPassing,
 } from "@/lib/quiz-rules";
 import { ChapterBrowser } from "./chapter-browser";
+import { RouteLoadingSignal } from "@/components/navigation-progress";
 
 export const metadata: Metadata = { title: "Kurikulum 50 Bab JLPT N5–N4" };
 
@@ -34,6 +35,7 @@ export default function ChapterListPage() {
         <Suspense
           fallback={
             <div className="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
+              <RouteLoadingSignal />
               {Array.from({ length: 9 }).map((_, idx) => (
                 <div key={idx} className="card space-y-3 p-4">
                   <div className="flex items-center justify-between">

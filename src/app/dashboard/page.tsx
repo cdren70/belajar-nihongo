@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 import { requireUser } from "@/lib/auth";
 import { getUserDashboardSummary, type ChapterProgressRow } from "@/lib/data/user-data";
+import { RouteLoadingSignal } from "@/components/navigation-progress";
 import { CHAPTERS } from "@/content/chapters";
 import {
   N5_GRAND_EXAM_QUESTION_COUNT,
@@ -41,6 +42,7 @@ export default function DashboardPage() {
 function DashboardSkeleton() {
   return (
     <div className="space-y-8">
+      <RouteLoadingSignal />
       <div className="card flex flex-col justify-between gap-4 p-6 sm:flex-row sm:items-center">
         <div className="space-y-2.5">
           <div className="skeleton h-4 w-44 rounded-lg" />

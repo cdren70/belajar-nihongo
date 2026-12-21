@@ -25,6 +25,7 @@ import {
 } from "@/lib/quiz-rules";
 import { getUserMasterySets } from "@/lib/data/user-data";
 import { ChapterWorkspace } from "@/components/learning/chapter-workspace";
+import { RouteLoadingSignal } from "@/components/navigation-progress";
 
 export function generateStaticParams() {
   return CHAPTERS.map((c) => ({ bab: String(c.bab) }));
@@ -68,6 +69,7 @@ export default function ChapterDetailPage({
         <Suspense
           fallback={
             <div className="space-y-4">
+              <RouteLoadingSignal />
               <div className="card flex items-center gap-2 overflow-hidden p-2">
                 {Array.from({ length: 6 }).map((_, idx) => (
                   <div key={idx} className="skeleton h-9 w-24 shrink-0 rounded-xl" />

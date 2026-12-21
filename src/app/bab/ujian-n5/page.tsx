@@ -22,6 +22,7 @@ import {
   isN5GrandExamUnlocked,
 } from "@/lib/quiz-rules";
 import { N5GrandExamRunner } from "./n5-exam-runner";
+import { RouteLoadingSignal } from "@/components/navigation-progress";
 
 export const metadata: Metadata = {
   title: "Ujian Akbar JLPT N5 (Bab 1–25)",
@@ -72,6 +73,7 @@ export default function N5GrandExamPage() {
         <Suspense
           fallback={
             <div className="card space-y-5 p-6">
+              <RouteLoadingSignal />
               <div className="flex items-center justify-between">
                 <div className="skeleton h-5 w-36 rounded-lg" />
                 <div className="skeleton h-7 w-24 rounded-full" />
