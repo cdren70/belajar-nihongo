@@ -342,6 +342,34 @@
               "t": "けません。"
             }
           ]
+        },
+        {
+          "id": "b9-p3-c2",
+          "plainJp": "かんじがあまりわかりません。",
+          "romaji": "Kanji ga amari wakarimasen.",
+          "arti": "Saya tidak begitu mengerti Kanji.",
+          "segments": [
+            {
+              "t": "漢字",
+              "f": "かんじ"
+            },
+            {
+              "t": "が",
+              "role": "particle"
+            },
+            {
+              "t": "あまり",
+              "role": "pattern",
+              "note": "あまり dan ぜんぜん selalu berpasangan dengan bentuk negatif (～ません)."
+            },
+            {
+              "t": "わかりません",
+              "role": "verb"
+            },
+            {
+              "t": "。"
+            }
+          ]
         }
       ]
     },

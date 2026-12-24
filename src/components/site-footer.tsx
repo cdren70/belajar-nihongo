@@ -58,6 +58,9 @@ async function FooterLinks() {
         <Link href="/kana" className="hover:text-slate-900 dark:hover:text-white">
           Huruf Kana
         </Link>
+        <Link href="/referensi" className="hover:text-slate-900 dark:hover:text-white">
+          Buku Saku N5
+        </Link>
         <Link href="/pengaturan" className="hover:text-slate-900 dark:hover:text-white">
           Pengaturan &amp; Keamanan
         </Link>
@@ -69,6 +72,9 @@ async function FooterLinks() {
     <nav className="flex flex-wrap gap-5 text-sm font-medium" aria-label="Navigasi footer">
       <Link href="/bab" className="hover:text-slate-900 dark:hover:text-white">
         Kurikulum 50 Bab
+      </Link>
+      <Link href="/referensi" className="hover:text-slate-900 dark:hover:text-white">
+        Buku Saku N5
       </Link>
       <Link href="/daftar" className="hover:text-slate-900 dark:hover:text-white">
         Daftar Akun

@@ -233,6 +233,38 @@
               "t": "。"
             }
           ]
+        },
+        {
+          "id": "b6-p1-c2",
+          "plainJp": "まいあさしんぶんをよみます。",
+          "romaji": "Maiasa shinbun o yomimasu.",
+          "arti": "Setiap pagi saya membaca koran.",
+          "segments": [
+            {
+              "t": "毎朝",
+              "f": "まいあさ"
+            },
+            {
+              "t": "新聞",
+              "f": "しんぶん"
+            },
+            {
+              "t": "を",
+              "role": "pattern",
+              "note": "Partikel を menandai objek langsung dari kata kerja transitif."
+            },
+            {
+              "t": "読",
+              "f": "よ"
+            },
+            {
+              "t": "みます",
+              "role": "verb"
+            },
+            {
+              "t": "。"
+            }
+          ]
         }
       ]
     },

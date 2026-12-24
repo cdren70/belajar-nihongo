@@ -393,6 +393,50 @@
               "t": "。"
             }
           ]
+        },
+        {
+          "id": "b24-p4-c2",
+          "plainJp": "せんせいがにほんごのさくぶんをなおしてくれました。",
+          "romaji": "Sensei ga Nihongo no sakubun o naoshite kuremashita.",
+          "arti": "Guru mengoreksikan karangan bahasa Jepang saya.",
+          "segments": [
+            {
+              "t": "先生",
+              "f": "せんせい"
+            },
+            {
+              "t": "が",
+              "role": "particle",
+              "note": "Pelaku kebaikan menjadi subjek (は / が) saat memakai ～てくれます."
+            },
+            {
+              "t": "日本語",
+              "f": "にほんご"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "作文",
+              "f": "さくぶん"
+            },
+            {
+              "t": "を",
+              "role": "particle"
+            },
+            {
+              "t": "直",
+              "f": "なお"
+            },
+            {
+              "t": "してくれました",
+              "role": "pattern",
+              "note": "Menunjukkan rasa syukur karena guru melakukan hal baik bagi pembicara."
+            },
+            {
+              "t": "。"
+            }
+          ]
         }
       ]
     }

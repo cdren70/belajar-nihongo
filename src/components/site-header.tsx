@@ -22,6 +22,9 @@ export function SiteHeader() {
                 <Link href="/kana" className="btn-ghost whitespace-nowrap px-3 py-2">
                   Kana
                 </Link>
+                <Link href="/referensi" className="btn-ghost whitespace-nowrap px-3 py-2">
+                  Buku Saku
+                </Link>
                 <Link href="/dashboard" className="btn-ghost whitespace-nowrap px-3 py-2">
                   Dashboard
                 </Link>

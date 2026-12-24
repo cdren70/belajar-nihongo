@@ -2,7 +2,7 @@
 // - HANYA meng-cache aset publik statis (/audio/*.mp3 dan /icons/*).
 // - TIDAK PERNAH mencegat/meng-cache HTML terautentikasi, Server Actions, atau Supabase API.
 
-const STATIC_CACHE = "bn-static-v4";
+const STATIC_CACHE = "bn-static-v6";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(

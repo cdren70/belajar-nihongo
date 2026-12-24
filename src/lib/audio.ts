@@ -61,6 +61,67 @@ let cachedVoices: SpeechSynthesisVoice[] = [];
 let pendingTimer: number | null = null;
 let safetyTimer: number | null = null;
 let activeAudio: HTMLAudioElement | null = null;
+let activeSourceNode: MediaElementAudioSourceNode | null = null;
+let studioCtx: AudioContext | null = null;
+let studioInputNode: AudioNode | null = null;
+
+/**
+ * Rantai audio studio ringan (High-pass 80Hz → DynamicsCompressor → Makeup Gain +2.4dB)
+ * agar seluruh klip (suku kata pendek Kana, kosakata, Buku Saku, hingga 6 suara Kaiwa)
+ * memiliki tingkat kekerasan (loudness) yang konsisten, lantang, dan jernih tanpa distorsi.
+ */
+function ensureStudioChain(): { ctx: AudioContext; input: AudioNode } | null {
+  if (typeof window === "undefined") return null;
+  try {
+    if (!studioCtx) {
+      const AudioCtx =
+        window.AudioContext ||
+        (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+      if (!AudioCtx) return null;
+
+      const ctx = new AudioCtx();
+      const highpass = ctx.createBiquadFilter();
+      highpass.type = "highpass";
+      highpass.frequency.value = 80;
+
+      const compressor = ctx.createDynamicsCompressor();
+      compressor.threshold.value = -24;
+      compressor.knee.value = 18;
+      compressor.ratio.value = 3.5;
+      compressor.attack.value = 0.004;
+      compressor.release.value = 0.16;
+
+      const makeupGain = ctx.createGain();
+      makeupGain.gain.value = 1.32;
+
+      highpass.connect(compressor);
+      compressor.connect(makeupGain);
+      makeupGain.connect(ctx.destination);
+
+      studioCtx = ctx;
+      studioInputNode = highpass;
+    }
+
+    if (studioCtx.state === "suspended") {
+      void studioCtx.resume();
+    }
+    if (!studioInputNode) return null;
+    return { ctx: studioCtx, input: studioInputNode };
+  } catch {
+    return null;
+  }
+}
+
+function disconnectActiveSource() {
+  if (activeSourceNode) {
+    try {
+      activeSourceNode.disconnect();
+    } catch {
+      // Abaikan bila sudah terputus
+    }
+    activeSourceNode = null;
+  }
+}
 
 function normalizeTextKey(text: string): string {
   return text.replace(/\s+/g, " ").trim();
@@ -141,6 +202,7 @@ export function stopJapaneseSpeech() {
     }
     activeAudio = null;
   }
+  disconnectActiveSource();
 
   if ("speechSynthesis" in window) {
     window.speechSynthesis.cancel();
@@ -231,13 +293,32 @@ function playNeuralAudioUrl(
 
   activeAudio = audio;
 
+  // Hubungkan melalui Studio Loudness Leveler (Web Audio) bila didukung browser
+  try {
+    const chain = ensureStudioChain();
+    if (chain) {
+      disconnectActiveSource();
+      const source = chain.ctx.createMediaElementSource(audio);
+      source.connect(chain.input);
+      activeSourceNode = source;
+    }
+  } catch {
+    // Fallback mulus ke pemutaran HTMLAudioElement langsung
+  }
+
   audio.onplay = () => options?.onStart?.();
   audio.onended = () => {
-    if (activeAudio === audio) activeAudio = null;
+    if (activeAudio === audio) {
+      activeAudio = null;
+      disconnectActiveSource();
+    }
     options?.onEnd?.();
   };
   audio.onerror = () => {
-    if (activeAudio === audio) activeAudio = null;
+    if (activeAudio === audio) {
+      activeAudio = null;
+      disconnectActiveSource();
+    }
     // Fallback mulus ke Web Speech API jika file MP3 gagal dimuat
     speakWithWebSpeechFallback(clean, options);
   };
@@ -245,7 +326,10 @@ function playNeuralAudioUrl(
   const playPromise = audio.play();
   if (playPromise && typeof playPromise.catch === "function") {
     playPromise.catch(() => {
-      if (activeAudio === audio) activeAudio = null;
+      if (activeAudio === audio) {
+        activeAudio = null;
+        disconnectActiveSource();
+      }
       speakWithWebSpeechFallback(clean, options);
     });
   }

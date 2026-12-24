@@ -7,6 +7,7 @@ import { JapaneseText } from "./japanese-text";
 import {
   hasNeuralAudio,
   isSpeechSupported,
+  preloadAudioManifest,
   speakJapanese,
   speakJapaneseAsync,
   stopJapaneseSpeech,
@@ -30,6 +31,7 @@ export function KaiwaPlayer({ dialogue, compact = false }: KaiwaPlayerProps) {
   const hasStudioAudio = dialogue.baris.some((line) => hasNeuralAudio(line.plainJp));
 
   useEffect(() => {
+    preloadAudioManifest();
     return () => {
       cancelRef.current = true;
       stopJapaneseSpeech();

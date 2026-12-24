@@ -252,8 +252,53 @@
               "t": "。"
             }
           ]
+        },
+        {
+          "id": "b5-p2-c2",
+          "plainJp": "えきからうちまであるいてかえります。",
+          "romaji": "Eki kara uchi made aruite kaerimasu.",
+          "arti": "Saya pulang dari stasiun ke rumah dengan berjalan kaki.",
+          "segments": [
+            {
+              "t": "駅",
+              "f": "えき"
+            },
+            {
+              "t": "から",
+              "role": "particle"
+            },
+            {
+              "t": "家",
+              "f": "うち"
+            },
+            {
+              "t": "まで",
+              "role": "particle"
+            },
+            {
+              "t": "歩",
+              "f": "ある"
+            },
+            {
+              "t": "いて",
+              "role": "pattern",
+              "note": "Berjalan kaki (あるいて) langsung tanpa partikel で."
+            },
+            {
+              "t": "帰",
+              "f": "かえ"
+            },
+            {
+              "t": "ります",
+              "role": "verb"
+            },
+            {
+              "t": "。"
+            }
+          ]
         }
-      ]
+      ],
+      "catatan": "Pengecualian penting! 'Dengan berjalan kaki' adalah あるいて TANPA partikel で (salah: あるいて で ✗ → benar: あるいて いきます ✓)."
     },
     {
       "id": "b5-p3",
@@ -297,7 +342,8 @@
             }
           ]
         }
-      ]
+      ],
+      "catatan": "Jika melakukan aktivitas sendirian, gunakan ひとりで TANPA partikel と (mis. ひとりで とうきょうへ いきます)."
     },
     {
       "id": "b5-p4",
@@ -364,7 +410,8 @@
             }
           ]
         }
-      ]
+      ],
+      "catatan": "Kata tanya いつ (kapan) TIDAK pernah memakai partikel に (salah: いつ に いきますか ✗ → benar: いつ いきますか ✓). Untuk tanggal 1–10 dan 20, perhatikan bacaan khusus (ついたち〜とおか, はつか)."
     }
   ],
   "contohKalimat": [

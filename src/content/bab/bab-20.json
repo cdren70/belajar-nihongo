@@ -328,6 +328,49 @@
               "t": "、とてもおいしい。"
             }
           ]
+        },
+        {
+          "id": "b20-p3-c2",
+          "plainJp": "きょうはやすみだから、ひまだよ。",
+          "romaji": "Kyou wa yasumi dakara, hima da yo.",
+          "arti": "Karena hari ini libur, aku senggang kok.",
+          "segments": [
+            {
+              "t": "今日",
+              "f": "きょう"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "休",
+              "f": "やす"
+            },
+            {
+              "t": "み"
+            },
+            {
+              "t": "だから",
+              "role": "pattern",
+              "note": "Bentuk biasa dari ですから pada Kata Benda / KS-な adalah だから."
+            },
+            {
+              "t": "、"
+            },
+            {
+              "t": "暇",
+              "f": "ひま"
+            },
+            {
+              "t": "だよ",
+              "role": "pattern",
+              "note": "Bentuk biasa dari 暇です."
+            },
+            {
+              "t": "。"
+            }
+          ]
         }
       ]
     },

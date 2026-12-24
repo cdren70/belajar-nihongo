@@ -193,7 +193,8 @@
             }
           ]
         }
-      ]
+      ],
+      "catatan": "Versi lebih sopan untuk ここ・そこ・あそこ adalah こちら・そちら・あちら, sering digunakan staf toko atau kantor saat mengarahkan tamu."
     },
     {
       "id": "b3-p2",
@@ -229,7 +230,8 @@
             }
           ]
         }
-      ]
+      ],
+      "catatan": "Bedakan sudut pandang: ここ は しょくどう です (menjelaskan tempat ini apa) vs しょくどう は あそこ です (menjawab di mana lokasi tempat tersebut)."
     },
     {
       "id": "b3-p3",
@@ -268,7 +270,8 @@
             }
           ]
         }
-      ]
+      ],
+      "catatan": "どちら secara harfiah berarti 'arah mana', tetapi sangat sopan dipakai untuk menanyakan negara (おくに), perusahaan (かいしゃ), atau universitas seseorang."
     },
     {
       "id": "b3-p4",
@@ -313,8 +316,43 @@
               "t": "。"
             }
           ]
+        },
+        {
+          "id": "b3-p4-c2",
+          "plainJp": "このとけいはいくらですか。さんぜんはっぴゃくえんです。",
+          "romaji": "Kono tokei wa ikura desu ka. Sanzen happyaku en desu.",
+          "arti": "Jam ini berapa harganya? Harganya 3.800 yen.",
+          "segments": [
+            {
+              "t": "この"
+            },
+            {
+              "t": "時計",
+              "f": "とけい"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "いくらですか",
+              "role": "pattern",
+              "note": "Dipakai untuk menanyakan harga barang."
+            },
+            {
+              "t": "。"
+            },
+            {
+              "t": "3,800円",
+              "f": "さんぜんはっぴゃくえん"
+            },
+            {
+              "t": "です。"
+            }
+          ]
         }
-      ]
+      ],
+      "catatan": "N₁ の N₂ di sini menyatakan asal/merek (にほん の くるま = mobil buatan Jepang). Saat menanyakan harga barang yang dekat dengan Anda, gunakan これは いくらですか."
     }
   ],
   "contohKalimat": [

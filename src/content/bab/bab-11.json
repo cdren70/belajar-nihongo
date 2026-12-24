@@ -225,6 +225,39 @@
               "t": "。"
             }
           ]
+        },
+        {
+          "id": "b11-p1-c2",
+          "plainJp": "きょうしつにがくせいがふたりいます。",
+          "romaji": "Kyoushitsu ni gakusei ga futari imasu.",
+          "arti": "Di ruang kelas ada dua orang siswa.",
+          "segments": [
+            {
+              "t": "教室",
+              "f": "きょうしつ"
+            },
+            {
+              "t": "に",
+              "role": "particle"
+            },
+            {
+              "t": "学生",
+              "f": "がくせい"
+            },
+            {
+              "t": "が",
+              "role": "particle"
+            },
+            {
+              "t": "二人",
+              "f": "ふたり",
+              "role": "pattern",
+              "note": "Bacaan khusus jumlah orang: 1 orang = ひとり, 2 orang = ふたり, 3+ = ～にん."
+            },
+            {
+              "t": "います。"
+            }
+          ]
         }
       ]
     },

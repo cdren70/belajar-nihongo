@@ -21,7 +21,7 @@ import {
   YOON_KANA_ROWS,
   type KanaCell,
 } from "@/content/kana";
-import { speakJapanese } from "@/lib/audio";
+import { preloadAudioManifest, speakJapanese } from "@/lib/audio";
 import { SpeakButton } from "@/components/speak-button";
 
 type ScriptMode = "hiragana" | "katakana" | "both";
@@ -105,6 +105,10 @@ export function KanaDojo() {
     readBestStreak,
     () => 0,
   );
+
+  useEffect(() => {
+    preloadAudioManifest();
+  }, []);
 
   const activeRows = useMemo(() => {
     if (tab === "dakuten") return DAKUTEN_KANA_ROWS;

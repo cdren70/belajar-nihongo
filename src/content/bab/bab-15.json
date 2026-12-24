@@ -364,6 +364,44 @@
               "t": "。"
             }
           ]
+        },
+        {
+          "id": "b15-p4-c2",
+          "plainJp": "いいえ、そのみせのでんわばんごうをしりません。",
+          "romaji": "Iie, sono mise no denwa bangou o shirimasen.",
+          "arti": "Tidak, saya tidak tahu nomor telepon toko itu.",
+          "segments": [
+            {
+              "t": "いいえ、その"
+            },
+            {
+              "t": "店",
+              "f": "みせ"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "電話番号",
+              "f": "でんわばんごう"
+            },
+            {
+              "t": "を",
+              "role": "particle"
+            },
+            {
+              "t": "知",
+              "f": "し"
+            },
+            {
+              "t": "りません",
+              "role": "pattern",
+              "note": "Jebakan klasik JLPT N5: 'tidak tahu' adalah 知りません (bukan 知っていません)."
+            },
+            {
+              "t": "。"
+            }
+          ]
         }
       ]
     }

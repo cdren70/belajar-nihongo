@@ -263,7 +263,8 @@
             }
           ]
         }
-      ]
+      ],
+      "catatan": "Bentuk ～ます berfungsi ganda untuk kebiasaan rutin (まいにち) DAN rencana masa depan (あした). Untuk kemarin (きのう), wajib ubah ke ～ました / ～ませんでした."
     },
     {
       "id": "b4-p3",
@@ -303,8 +304,46 @@
               "t": "。"
             }
           ]
+        },
+        {
+          "id": "b4-p3-c2",
+          "plainJp": "あしたはろくじにおきます。",
+          "romaji": "Ashita wa roku-ji ni okimasu.",
+          "arti": "Besok saya bangun pada pukul enam.",
+          "segments": [
+            {
+              "t": "明日",
+              "f": "あした",
+              "note": "Waktu relatif (besok) TIDAK memakai partikel に."
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "6時",
+              "f": "ろくじ"
+            },
+            {
+              "t": "に",
+              "role": "pattern",
+              "note": "Waktu berangka (jam 6) WAJIB memakai partikel に."
+            },
+            {
+              "t": "起",
+              "f": "お"
+            },
+            {
+              "t": "きます",
+              "role": "verb"
+            },
+            {
+              "t": "。"
+            }
+          ]
         }
-      ]
+      ],
+      "catatan": "Jebakan umum: partikel に WAJIB untuk waktu berangka (7じに, げつようびに), tetapi DILARANG untuk waktu relatif seperti きょう (hari ini), あした (besok), dan まいにち (setiap hari)."
     },
     {
       "id": "b4-p4",
@@ -349,7 +388,8 @@
             }
           ]
         }
-      ]
+      ],
+      "catatan": "から (mulai dari) dan まで (sampai) bisa dipakai bersamaan maupun terpisah (mis. 9じ から はたらきます atau 5じ まで べんきょうします)."
     }
   ],
   "contohKalimat": [

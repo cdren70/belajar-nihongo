@@ -244,6 +244,49 @@
               "t": "。"
             }
           ]
+        },
+        {
+          "id": "b21-p1-c2",
+          "plainJp": "かれはきょうパーティーにこないとおもいます。",
+          "romaji": "Kare wa kyou paatii ni konai to omoimasu.",
+          "arti": "Saya rasa dia hari ini tidak akan datang ke pesta.",
+          "segments": [
+            {
+              "t": "彼",
+              "f": "かれ"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "今日",
+              "f": "きょう"
+            },
+            {
+              "t": "パーティーに"
+            },
+            {
+              "t": "来",
+              "f": "こ"
+            },
+            {
+              "t": "ないと",
+              "role": "pattern",
+              "note": "Untuk menyangkal dugaan, negasikan bagian dalam (来ない), bukan 思いません."
+            },
+            {
+              "t": "思",
+              "f": "おも"
+            },
+            {
+              "t": "います",
+              "role": "verb"
+            },
+            {
+              "t": "。"
+            }
+          ]
         }
       ]
     },

@@ -200,7 +200,8 @@
             }
           ]
         }
-      ]
+      ],
+      "catatan": "これ・それ・あれ berdiri sendiri sebagai kata benda (langsung diikuti は), sehingga TIDAK boleh diikuti kata benda di belakangnya (salah: これ ほん ✗ → benar: この ほん ✓)."
     },
     {
       "id": "b2-p2",
@@ -242,6 +243,41 @@
             },
             {
               "t": "。"
+            }
+          ]
+        },
+        {
+          "id": "b2-p2-c2",
+          "plainJp": "あのかばんはさとうさんのです。",
+          "romaji": "Ano kaban wa Satou-san no desu.",
+          "arti": "Tas yang di sana itu adalah milik Sdr. Sato.",
+          "segments": [
+            {
+              "t": "あの",
+              "role": "pattern",
+              "note": "あの + Kata Benda untuk benda yang jauh dari pembicara dan lawan bicara."
+            },
+            {
+              "t": "かばん"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "佐藤",
+              "f": "さとう"
+            },
+            {
+              "t": "さん"
+            },
+            {
+              "t": "の",
+              "role": "particle",
+              "note": "Menyatakan kepemilikan tanpa mengulang kata かばん."
+            },
+            {
+              "t": "です。"
             }
           ]
         }
@@ -287,7 +323,8 @@
             }
           ]
         }
-      ]
+      ],
+      "catatan": "Saat menyangkal dengan halus, ちがいます ('bukan/keliru') sangat sering dipakai dalam percakapan nyata. Untuk menegaskan kebenaran, cukup jawab はい、そうです."
     },
     {
       "id": "b2-p4",
@@ -329,7 +366,8 @@
             }
           ]
         }
-      ]
+      ],
+      "catatan": "Karena ini pertanyaan memilih salah satu dari dua opsi, JANGAN menjawab dengan はい atau いいえ — langsung sebutkan pilihan yang benar (mis. 「あ」です)."
     }
   ],
   "contohKalimat": [

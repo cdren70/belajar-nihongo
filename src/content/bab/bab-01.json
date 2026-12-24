@@ -277,8 +277,51 @@
               "t": "。"
             }
           ]
+        },
+        {
+          "id": "b1-p2-c2",
+          "plainJp": "やまださんはがくせいではありません。かいしゃいんです。",
+          "romaji": "Yamada-san wa gakusei dewa arimasen. Kaishain desu.",
+          "arti": "Sdr. Yamada bukan mahasiswa. Beliau adalah karyawan perusahaan.",
+          "segments": [
+            {
+              "t": "山田",
+              "f": "やまだ"
+            },
+            {
+              "t": "さん"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "学生",
+              "f": "がくせい"
+            },
+            {
+              "t": "ではありません",
+              "role": "pattern",
+              "note": "Bentuk negatif yang lebih formal daripada じゃありません."
+            },
+            {
+              "t": "。"
+            },
+            {
+              "t": "会社員",
+              "f": "かいしゃいん"
+            },
+            {
+              "t": "です",
+              "role": "pattern"
+            },
+            {
+              "t": "。"
+            }
+          ]
         }
-      ]
+      ],
+      "catatan": "Dalam percakapan sehari-hari gunakan じゃありません; dalam pidato resmi atau tulisan formal gunakan ではありません. Hindari menukar partikel は dengan が pada pola dasar ini."
     },
     {
       "id": "b1-p3",
@@ -391,7 +434,8 @@
             }
           ]
         }
-      ]
+      ],
+      "catatan": "Partikel も langsung menggantikan は (jangan menulis はも). Untuk kepemilikan atau afiliasi (N₁ の N₂), pemilik/lembaga selalu diletakkan di depan の (mis. さくらだいがくの がくせい)."
     }
   ],
   "contohKalimat": [

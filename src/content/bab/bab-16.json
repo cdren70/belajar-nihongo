@@ -421,6 +421,37 @@
               "t": "かです。"
             }
           ]
+        },
+        {
+          "id": "b16-p4-c2",
+          "plainJp": "このまちはしずかできれいです。",
+          "romaji": "Kono machi wa shizuka de kirei desu.",
+          "arti": "Kota ini tenang dan bersih.",
+          "segments": [
+            {
+              "t": "この"
+            },
+            {
+              "t": "町",
+              "f": "まち"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "静",
+              "f": "しず"
+            },
+            {
+              "t": "かで",
+              "role": "pattern",
+              "note": "Menyambung kata sifat な memakai ～で (sedangkan KS-い memakai ～くて)."
+            },
+            {
+              "t": "きれいです。"
+            }
+          ]
         }
       ]
     }

@@ -50,6 +50,15 @@ const SHORTCUTS: SearchEntry[] = [
     keywords: "kurikulum daftar materi bab minna nihongo",
   },
   {
+    id: "go-referensi",
+    title: "Buku Saku Referensi Wajib JLPT N5",
+    subtitle: "Tabel konjugasi kata kerja, angka/jam, kalender, 7 counters & keluarga",
+    href: "/referensi",
+    badge: "5 Tabel",
+    category: "pintasan",
+    keywords: "referensi buku saku konjugasi kata kerja angka jam menit tanggal bulan hari counter satuan keluarga",
+  },
+  {
     id: "go-ujian-n5",
     title: "Ujian Akbar JLPT N5 (50 Soal)",
     subtitle: "Simulasi komprehensif Bab 1–25 dari bank 1.500 soal + Rapor Unit 1–5",

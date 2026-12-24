@@ -325,6 +325,46 @@
               "t": "。"
             }
           ]
+        },
+        {
+          "id": "b14-p3-c2",
+          "plainJp": "いまそとはあめがふっています。",
+          "romaji": "Ima soto wa ame ga futte imasu.",
+          "arti": "Sekarang di luar sedang turun hujan.",
+          "segments": [
+            {
+              "t": "今",
+              "f": "いま"
+            },
+            {
+              "t": "外",
+              "f": "そと"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "雨",
+              "f": "あめ"
+            },
+            {
+              "t": "が",
+              "role": "particle"
+            },
+            {
+              "t": "降",
+              "f": "ふ"
+            },
+            {
+              "t": "っています",
+              "role": "pattern",
+              "note": "降ります (Gol. I berakhiran り) → 降って + います ('sedang turun')."
+            },
+            {
+              "t": "。"
+            }
+          ]
         }
       ]
     },

@@ -274,6 +274,36 @@
               "t": "。"
             }
           ]
+        },
+        {
+          "id": "b13-p2-c2",
+          "plainJp": "おなかがいっぱいですから、なにもたべたくないです。",
+          "romaji": "Onaka ga ippai desu kara, nanimo tabetakunai desu.",
+          "arti": "Karena perut sudah kenyang, saya tidak ingin makan apa pun.",
+          "segments": [
+            {
+              "t": "おなかがいっぱいですから、"
+            },
+            {
+              "t": "何",
+              "f": "なに"
+            },
+            {
+              "t": "も"
+            },
+            {
+              "t": "食",
+              "f": "た"
+            },
+            {
+              "t": "べたくないです",
+              "role": "pattern",
+              "note": "Bentuk ～たい berubah seperti KS-い: ～たいです → ～たくないです."
+            },
+            {
+              "t": "。"
+            }
+          ]
         }
       ]
     },

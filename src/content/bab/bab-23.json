@@ -289,6 +289,41 @@
               "t": "いました。"
             }
           ]
+        },
+        {
+          "id": "b23-p2-c2",
+          "plainJp": "にほんへきたとき、このカメラをかいました。",
+          "romaji": "Nihon e kita toki, kono kamera o kaimashita.",
+          "arti": "Setelah tiba di Jepang, saya membeli kamera ini.",
+          "segments": [
+            {
+              "t": "日本",
+              "f": "にほん"
+            },
+            {
+              "t": "へ",
+              "role": "particle"
+            },
+            {
+              "t": "来",
+              "f": "き"
+            },
+            {
+              "t": "たとき",
+              "role": "pattern",
+              "note": "V-た + とき berarti aksi pertama sudah selesai (sesampainya di Jepang, baru beli)."
+            },
+            {
+              "t": "、このカメラを"
+            },
+            {
+              "t": "買",
+              "f": "か"
+            },
+            {
+              "t": "いました。"
+            }
+          ]
         }
       ]
     },

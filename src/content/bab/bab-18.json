@@ -309,6 +309,41 @@
               "t": "。"
             }
           ]
+        },
+        {
+          "id": "b18-p2-c2",
+          "plainJp": "わたしはくるまのうんてんができます。",
+          "romaji": "Watashi wa kuruma no unten ga dekimasu.",
+          "arti": "Saya bisa menyetir mobil.",
+          "segments": [
+            {
+              "t": "私",
+              "f": "わたし"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "車",
+              "f": "くるま"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "運転",
+              "f": "うんてん"
+            },
+            {
+              "t": "ができます",
+              "role": "pattern",
+              "note": "Jika memakai Kata Benda langsung (運転, 料理, 英語), tidak perlu menambahkan こと."
+            },
+            {
+              "t": "。"
+            }
+          ]
         }
       ]
     },

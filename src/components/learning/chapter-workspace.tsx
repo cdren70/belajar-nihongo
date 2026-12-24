@@ -499,9 +499,18 @@ export function ChapterWorkspace({
                     </p>
                   </div>
                 </div>
-                <span className="badge bg-white/90 text-brand-800 ring-1 ring-brand-200 dark:bg-brand-900/80 dark:text-brand-200 dark:ring-brand-700">
-                  Cheat Sheet
-                </span>
+                <div className="flex flex-wrap items-center gap-2">
+                  <Link
+                    href="/referensi"
+                    className="inline-flex items-center gap-1 rounded-full bg-white/95 px-3 py-1 text-xs font-semibold text-brand-800 ring-1 ring-brand-300/90 transition hover:bg-brand-50 dark:bg-brand-900/80 dark:text-brand-200 dark:ring-brand-700 dark:hover:bg-brand-800"
+                  >
+                    Buku Saku N5
+                    <ArrowRight className="size-3" />
+                  </Link>
+                  <span className="badge bg-white/90 text-brand-800 ring-1 ring-brand-200 dark:bg-brand-900/80 dark:text-brand-200 dark:ring-brand-700">
+                    Cheat Sheet
+                  </span>
+                </div>
               </div>
 
               <div className="mt-4 grid gap-3 sm:grid-cols-2">

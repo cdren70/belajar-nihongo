@@ -333,6 +333,41 @@
               "t": "はあります。"
             }
           ]
+        },
+        {
+          "id": "b25-p3-c2",
+          "plainJp": "にちようびでも、しごとをします。",
+          "romaji": "Nichiyoubi demo, shigoto o shimasu.",
+          "arti": "Meskipun hari Minggu, saya tetap bekerja.",
+          "segments": [
+            {
+              "t": "日曜日",
+              "f": "にちようび"
+            },
+            {
+              "t": "でも",
+              "role": "pattern",
+              "note": "Kata Benda & KS-な memakai ～でも ('meskipun ...')."
+            },
+            {
+              "t": "、"
+            },
+            {
+              "t": "仕事",
+              "f": "しごと"
+            },
+            {
+              "t": "を",
+              "role": "particle"
+            },
+            {
+              "t": "します",
+              "role": "verb"
+            },
+            {
+              "t": "。"
+            }
+          ]
         }
       ]
     },

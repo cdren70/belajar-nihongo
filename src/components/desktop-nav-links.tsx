@@ -7,6 +7,7 @@ const NAV_ITEMS = [
   { href: "/", label: "Beranda", exact: true },
   { href: "/bab", label: "Kurikulum", exact: false },
   { href: "/kana", label: "Kana", jpBadge: "あ", exact: false },
+  { href: "/referensi", label: "Buku Saku", jpBadge: "辞", exact: false },
   { href: "/dashboard", label: "Dashboard", exact: false },
 ];
 

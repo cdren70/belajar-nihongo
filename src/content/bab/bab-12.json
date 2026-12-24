@@ -233,6 +233,37 @@
               "t": "。"
             }
           ]
+        },
+        {
+          "id": "b12-p1-c2",
+          "plainJp": "きのうのテストはむずかしくなかったです。",
+          "romaji": "Kinou no tesuto wa muzukashikunakatta desu.",
+          "arti": "Ujian kemarin tidak sulit.",
+          "segments": [
+            {
+              "t": "昨日",
+              "f": "きのう"
+            },
+            {
+              "t": "のテスト"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "難",
+              "f": "むずか"
+            },
+            {
+              "t": "しくなかったです",
+              "role": "pattern",
+              "note": "Lampau negatif KS-い: buang い → くなかったです."
+            },
+            {
+              "t": "。"
+            }
+          ]
         }
       ]
     },

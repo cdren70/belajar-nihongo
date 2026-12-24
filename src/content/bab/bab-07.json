@@ -380,6 +380,45 @@
               "t": "。"
             }
           ]
+        },
+        {
+          "id": "b7-p4-c2",
+          "plainJp": "もうひるごはんをたべましたか。いいえ、まだです。",
+          "romaji": "Mou hirugohan o tabemashita ka. Iie, mada desu.",
+          "arti": "Apakah sudah makan siang? Belum.",
+          "segments": [
+            {
+              "t": "もう",
+              "role": "pattern",
+              "note": "Berarti 'sudah' dalam kalimat tanya lampau."
+            },
+            {
+              "t": "昼",
+              "f": "ひる"
+            },
+            {
+              "t": "ごはん"
+            },
+            {
+              "t": "を",
+              "role": "particle"
+            },
+            {
+              "t": "食",
+              "f": "た"
+            },
+            {
+              "t": "べましたか。いいえ、"
+            },
+            {
+              "t": "まだです",
+              "role": "pattern",
+              "note": "Jawaban sopan 'belum' — jangan menjawab たべませんでした."
+            },
+            {
+              "t": "。"
+            }
+          ]
         }
       ]
     }

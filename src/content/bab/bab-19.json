@@ -391,6 +391,34 @@
               "t": "ね。"
             }
           ]
+        },
+        {
+          "id": "b19-p4-c2",
+          "plainJp": "へやがきれいになりました。",
+          "romaji": "Heya ga kirei ni narimashita.",
+          "arti": "Kamarnya menjadi bersih.",
+          "segments": [
+            {
+              "t": "部屋",
+              "f": "へや"
+            },
+            {
+              "t": "が",
+              "role": "particle"
+            },
+            {
+              "t": "きれいに",
+              "role": "pattern",
+              "note": "Kata Sifat な & Kata Benda memakai ～になります (sedangkan KS-い memakai ～くなります)."
+            },
+            {
+              "t": "なりました",
+              "role": "verb"
+            },
+            {
+              "t": "。"
+            }
+          ]
         }
       ]
     }

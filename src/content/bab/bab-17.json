@@ -403,6 +403,41 @@
               "t": "。"
             }
           ]
+        },
+        {
+          "id": "b17-p4-c2",
+          "plainJp": "レポートはきんようびまでにださなければなりません。",
+          "romaji": "Repooto wa kinyoubi made ni dasanakereba narimasen.",
+          "arti": "Laporan harus dikumpulkan paling lambat hari Jumat.",
+          "segments": [
+            {
+              "t": "レポート"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "金曜日",
+              "f": "きんようび"
+            },
+            {
+              "t": "までに",
+              "role": "pattern",
+              "note": "～までに menandai tenggat/batas akhir suatu tindakan (paling lambat)."
+            },
+            {
+              "t": "出",
+              "f": "だ"
+            },
+            {
+              "t": "さなければなりません",
+              "role": "pattern"
+            },
+            {
+              "t": "。"
+            }
+          ]
         }
       ]
     }

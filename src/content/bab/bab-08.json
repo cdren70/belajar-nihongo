@@ -273,6 +273,53 @@
               "t": "。"
             }
           ]
+        },
+        {
+          "id": "b8-p2-c2",
+          "plainJp": "きょうはてんきがよくないです。そして、しずかじゃありません。",
+          "romaji": "Kyou wa tenki ga yokunai desu. Soshite, shizuka ja arimasen.",
+          "arti": "Hari ini cuacanya tidak bagus. Dan lagi, tidak tenang.",
+          "segments": [
+            {
+              "t": "今日",
+              "f": "きょう"
+            },
+            {
+              "t": "は",
+              "role": "particle"
+            },
+            {
+              "t": "天気",
+              "f": "てんき"
+            },
+            {
+              "t": "が",
+              "role": "particle"
+            },
+            {
+              "t": "よくないです",
+              "role": "pattern",
+              "note": "Pengecualian wajib: いい → よくないです (bukan いくないです)."
+            },
+            {
+              "t": "。そして、"
+            },
+            {
+              "t": "静",
+              "f": "しず"
+            },
+            {
+              "t": "か"
+            },
+            {
+              "t": "じゃありません",
+              "role": "pattern",
+              "note": "Negatif kata sifat な memakai じゃありません."
+            },
+            {
+              "t": "。"
+            }
+          ]
         }
       ]
     },

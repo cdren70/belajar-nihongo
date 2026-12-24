@@ -232,6 +232,37 @@
               "t": "ケーキです。"
             }
           ]
+        },
+        {
+          "id": "b22-p1-c2",
+          "plainJp": "これはははがつくったケーキです。",
+          "romaji": "Kore wa haha ga tsukutta keeki desu.",
+          "arti": "Ini adalah kue yang dibuat oleh ibu saya.",
+          "segments": [
+            {
+              "t": "これは"
+            },
+            {
+              "t": "母",
+              "f": "はは"
+            },
+            {
+              "t": "が",
+              "role": "pattern",
+              "note": "Jebakan wajib JLPT N5: subjek di dalam anak kalimat penjelas memakai が, BUKAN は."
+            },
+            {
+              "t": "作",
+              "f": "つく"
+            },
+            {
+              "t": "ったケーキ",
+              "role": "pattern"
+            },
+            {
+              "t": "です。"
+            }
+          ]
         }
       ]
     },

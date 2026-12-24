@@ -227,6 +227,38 @@
               "t": "。"
             }
           ]
+        },
+        {
+          "id": "b10-p1-c2",
+          "plainJp": "にわにいぬがいます。",
+          "romaji": "Niwa ni inu ga imasu.",
+          "arti": "Di halaman ada seekor anjing.",
+          "segments": [
+            {
+              "t": "庭",
+              "f": "にわ"
+            },
+            {
+              "t": "に",
+              "role": "particle"
+            },
+            {
+              "t": "犬",
+              "f": "いぬ"
+            },
+            {
+              "t": "が",
+              "role": "particle"
+            },
+            {
+              "t": "います",
+              "role": "pattern",
+              "note": "Gunakan います untuk manusia dan hewan (makhluk hidup)."
+            },
+            {
+              "t": "。"
+            }
+          ]
         }
       ]
     },

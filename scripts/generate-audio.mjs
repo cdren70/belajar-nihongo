@@ -5,36 +5,42 @@ import { MsEdgeTTS, OUTPUT_FORMAT } from "msedge-tts";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const BAB_DIR = path.join(ROOT, "src", "content", "bab");
+const KANA_TS_PATH = path.join(ROOT, "src", "content", "kana.ts");
+const REF_TS_PATH = path.join(ROOT, "src", "content", "reference-n5.ts");
 const AUDIO_OUT_DIR = path.join(ROOT, "public", "audio");
 const MANIFEST_PATH = path.join(ROOT, "src", "content", "audio-manifest.json");
 const ENV_LOCAL_PATH = path.join(ROOT, ".env.local");
 
 /**
- * Casting multi-suara penutur asli Jepang (Azure Neural HD):
- * - nanami: wanita hangat & jelas (utama untuk Kosakata/Contoh/Kanji + gaya `chat` untuk Sari/Mika)
- * - aoi: wanita cerah & sopan (Rina, Yuki, Staf Toko)
- * - keita: pria dewasa muda ramah (Budi, Andi)
- * - daichi: pria matang & tenang (Tanaka, Sato, Yamada, Petugas)
+ * Casting 6 suara penutur asli Jepang (Azure Neural HD, 24kHz 96kbps) terkalibrasi penuh:
+ * - nanami : wanita hangat & jernih (utama Kosakata/Contoh/Kana/Referensi + Sari, Mika — tanpa style="chat" agar volume tegas & merata)
+ * - aoi    : wanita muda cerah (Rina, Yuki)
+ * - mayu   : wanita sopan & berwibawa (Staf Toko — berbeda total dari Aoi di Bab 3)
+ * - keita  : pria muda ramah (Budi)
+ * - naoki  : pria dewasa tegas (Andi — berbeda total dari Keita di Bab 20)
+ * - daichi : pria matang & tenang (Tanaka, Sato, Yamada, Petugas)
  */
 const VOICES = {
   nanami: "ja-JP-NanamiNeural",
   aoi: "ja-JP-AoiNeural",
+  mayu: "ja-JP-MayuNeural",
   keita: "ja-JP-KeitaNeural",
+  naoki: "ja-JP-NaokiNeural",
   daichi: "ja-JP-DaichiNeural",
 };
 
 const SPEAKER_VOICE_MAP = {
-  Budi: { voice: "keita", style: null, pitch: "+4%", rate: "-2%" },
-  Andi: { voice: "keita", style: null, pitch: "+4%", rate: "-2%" },
-  Tanaka: { voice: "daichi", style: null, pitch: "-7%", rate: "-4%" },
-  Sato: { voice: "daichi", style: null, pitch: "-7%", rate: "-4%" },
-  Yamada: { voice: "daichi", style: null, pitch: "-7%", rate: "-4%" },
-  Petugas: { voice: "daichi", style: null, pitch: "-7%", rate: "-4%" },
-  Sari: { voice: "nanami", style: "chat", pitch: "0%", rate: "-2%" },
-  Mika: { voice: "nanami", style: "chat", pitch: "0%", rate: "-2%" },
-  Rina: { voice: "aoi", style: null, pitch: "+4%", rate: "-2%" },
-  Yuki: { voice: "aoi", style: null, pitch: "+4%", rate: "-2%" },
-  "Staf Toko": { voice: "aoi", style: null, pitch: "+4%", rate: "-2%" },
+  Budi: { voice: "keita", style: null, pitch: "+4%", rate: "-2%", volume: "+8%" },
+  Andi: { voice: "naoki", style: null, pitch: "-2%", rate: "-2%", volume: "+10%" },
+  Tanaka: { voice: "daichi", style: null, pitch: "-7%", rate: "-3%", volume: "+10%" },
+  Sato: { voice: "daichi", style: null, pitch: "-7%", rate: "-3%", volume: "+10%" },
+  Yamada: { voice: "daichi", style: null, pitch: "-7%", rate: "-3%", volume: "+10%" },
+  Petugas: { voice: "daichi", style: null, pitch: "-7%", rate: "-3%", volume: "+10%" },
+  Sari: { voice: "nanami", style: null, pitch: "0%", rate: "-2%", volume: "+8%" },
+  Mika: { voice: "nanami", style: null, pitch: "-1%", rate: "-2%", volume: "+8%" },
+  Rina: { voice: "aoi", style: null, pitch: "+3%", rate: "-2%", volume: "+10%" },
+  Yuki: { voice: "aoi", style: null, pitch: "+3%", rate: "-2%", volume: "+10%" },
+  "Staf Toko": { voice: "mayu", style: null, pitch: "-2%", rate: "-3%", volume: "+10%" },
 };
 
 /**
@@ -80,12 +86,15 @@ function parseCliArgs() {
   const args = process.argv.slice(2);
   let force = false;
   let onlyFolders = null;
+  let onlyKaiwa = false;
   let provider = "auto";
   let delayMs = 0;
 
   for (const arg of args) {
     if (arg === "--force") {
       force = true;
+    } else if (arg === "--only-kaiwa") {
+      onlyKaiwa = true;
     } else if (arg.startsWith("--only=")) {
       const list = arg
         .slice("--only=".length)
@@ -100,7 +109,7 @@ function parseCliArgs() {
     }
   }
 
-  return { force, onlyFolders, provider, delayMs };
+  return { force, onlyFolders, onlyKaiwa, provider, delayMs };
 }
 
 function normalizeKey(text) {
@@ -159,11 +168,12 @@ function pickKanjiExampleSpeechText(ck) {
   return kata;
 }
 
-function buildSsml(text, { voiceName, style, rate, pitch }) {
+function buildSsml(text, { voiceName, style, rate, pitch, volume }) {
   const escaped = escapeXml(text);
   const prosodyAttrs = [];
   if (rate) prosodyAttrs.push(`rate="${rate}"`);
   if (pitch && pitch !== "0%") prosodyAttrs.push(`pitch="${pitch}"`);
+  if (volume) prosodyAttrs.push(`volume="${volume}"`);
   const prosody =
     prosodyAttrs.length > 0
       ? `<prosody ${prosodyAttrs.join(" ")}>${escaped}</prosody>`
@@ -186,6 +196,7 @@ async function synthesizeWithAzure(job, { key, region }) {
     style: job.style,
     rate: job.rate,
     pitch: job.pitch,
+    volume: job.volume ?? "+8%",
   });
 
   const endpoint = `https://${region}.tts.speech.microsoft.com/cognitiveservices/v1`;
@@ -198,7 +209,7 @@ async function synthesizeWithAzure(job, { key, region }) {
         "Ocp-Apim-Subscription-Key": key,
         "Content-Type": "application/ssml+xml",
         "X-Microsoft-OutputFormat": "audio-24khz-96kbitrate-mono-mp3",
-        "User-Agent": "BelajarNihongo-AudioPipeline/2.0",
+        "User-Agent": "BelajarNihongo-AudioPipeline/3.0",
       },
       body: ssml,
     });
@@ -214,12 +225,12 @@ async function synthesizeWithAzure(job, { key, region }) {
       return "generated";
     }
 
-    // Tangani rate-limit (429) Azure Free Tier F0 atau gangguan sementara (5xx) dengan backoff halus
     if ((res.status === 429 || res.status >= 500) && attempt < maxAttempts) {
       const retryAfterSec = Number(res.headers.get("retry-after"));
-      const waitMs = Number.isFinite(retryAfterSec) && retryAfterSec > 0
-        ? retryAfterSec * 1000 + 300
-        : Math.min(12000, 1800 * attempt);
+      const waitMs =
+        Number.isFinite(retryAfterSec) && retryAfterSec > 0
+          ? retryAfterSec * 1000 + 300
+          : Math.min(12000, 1800 * attempt);
       await sleep(waitMs);
       continue;
     }
@@ -254,58 +265,105 @@ async function synthesizeWithEdgeFallback(tts, job) {
   return "generated";
 }
 
-async function collectJobs(onlyFolders) {
-  /** @type {{ key: string; speechText: string; voiceKey: keyof typeof VOICES; style: string | null; rate: string; pitch: string | null; relUrl: string; filePath: string; folder: string }[]} */
+/** Ekstrak semua 104 huruf Kana & contoh katanya dari src/content/kana.ts */
+async function extractKanaEntries() {
+  const raw = await fs.readFile(KANA_TS_PATH, "utf8");
+  const cellRe = /\{\s*h:\s*"([^"]+)",\s*k:\s*"([^"]+)",\s*r:\s*"([^"]+)",\s*wordJp:\s*"([^"]+)"/g;
+  const cells = [];
+  let m;
+  while ((m = cellRe.exec(raw)) !== null) {
+    cells.push({ h: m[1], k: m[2], r: m[3], wordJp: m[4] });
+  }
+  return cells;
+}
+
+/** Ekstrak seluruh teks audio dari src/content/reference-n5.ts */
+async function extractReferenceEntries() {
+  const raw = await fs.readFile(REF_TS_PATH, "utf8");
+  const keys = new Set();
+
+  const patterns = [
+    /masuKana:\s*"([^"]+)"/g,
+    /\bkana:\s*"([^"]+)"/g,
+    /sendiriKana:\s*"([^"]+)"/g,
+    /orangLainKana:\s*"([^"]+)"/g,
+  ];
+
+  for (const re of patterns) {
+    let m;
+    while ((m = re.exec(raw)) !== null) {
+      const first = m[1].split("/")[0]?.trim();
+      if (first) keys.add(first);
+    }
+  }
+  return [...keys];
+}
+
+async function collectJobs(onlyFolders, onlyKaiwa) {
+  /** @type {{ keys: string[]; speechText: string; voiceKey: keyof typeof VOICES; style: string | null; rate: string; pitch: string | null; volume: string; relUrl: string; filePath: string; folder: string; isKaiwa: boolean }[]} */
   const jobs = [];
   const seenFile = new Set();
+  const coveredKeys = new Set();
 
-  const addJob = (key, speechText, opts, folder, filename) => {
+  const addJob = (keysInput, speechText, opts, folder, filename, isKaiwa = false) => {
+    const keys = (Array.isArray(keysInput) ? keysInput : [keysInput])
+      .map(normalizeKey)
+      .filter(Boolean);
+    if (keys.length === 0 || !cleanForSpeech(speechText)) return;
+
+    for (const k of keys) coveredKeys.add(k);
+
+    if (onlyKaiwa && !isKaiwa) return;
     if (onlyFolders && !onlyFolders.has(folder)) return;
-    const cleanKey = normalizeKey(key);
-    if (!cleanKey || !cleanForSpeech(speechText)) return;
+
     const relUrl = `/audio/${folder}/${filename}.mp3`;
     const filePath = path.join(AUDIO_OUT_DIR, folder, `${filename}.mp3`);
     if (seenFile.has(filePath)) return;
     seenFile.add(filePath);
+
     jobs.push({
-      key: cleanKey,
+      keys,
       speechText,
       voiceKey: opts.voiceKey,
       style: opts.style ?? null,
       rate: opts.rate ?? "-5%",
       pitch: opts.pitch ?? null,
+      volume: opts.volume ?? "+8%",
       relUrl,
       filePath,
       folder,
+      isKaiwa,
     });
   };
 
-  // 1. Klip Demo Interaktif Beranda (menggunakan teks ber-Kanji agar aksen Tokyo natural)
+  // 1. Klip Demo Interaktif Beranda
   addJob(
     "わたしはインドネシアのがくせいです。",
     "私はインドネシアの学生です。",
-    { voiceKey: "nanami", style: null, rate: "-4%", pitch: null },
+    { voiceKey: "nanami", style: null, rate: "-4%", pitch: null, volume: "+8%" },
     "demo",
     "demo-sentence",
   );
   addJob(
     "はじめまして。ブディです。どうぞよろしくおねがいします。",
     "はじめまして。ブディです。どうぞよろしくお願いします。",
-    { voiceKey: "keita", style: null, rate: "-2%", pitch: "+4%" },
+    { voiceKey: "keita", style: null, rate: "-2%", pitch: "+4%", volume: "+8%" },
     "demo",
     "demo-k1",
+    true,
   );
   addJob(
     "こちらこそ。たなかです。よろしくおねがいします。",
     "こちらこそ。田中です。よろしくお願いします。",
-    { voiceKey: "daichi", style: null, rate: "-4%", pitch: "-7%" },
+    { voiceKey: "daichi", style: null, rate: "-3%", pitch: "-7%", volume: "+10%" },
     "demo",
     "demo-k2",
+    true,
   );
   addJob(
     "わたし（　）がくせいです。",
     "私は、学生です。",
-    { voiceKey: "nanami", style: null, rate: "-5%", pitch: null },
+    { voiceKey: "nanami", style: null, rate: "-5%", pitch: null, volume: "+8%" },
     "demo",
     "demo-q1",
   );
@@ -316,13 +374,12 @@ async function collectJobs(onlyFolders) {
     const raw = await fs.readFile(path.join(BAB_DIR, file), "utf8");
     const chapter = JSON.parse(raw);
     const folder = `bab-${String(chapter.bab).padStart(2, "0")}`;
-    if (onlyFolders && !onlyFolders.has(folder)) continue;
 
     for (const v of chapter.kosakata ?? []) {
       addJob(
         v.kana,
         pickVocabSpeechText(v),
-        { voiceKey: "nanami", style: null, rate: "-5%" },
+        { voiceKey: "nanami", style: null, rate: "-5%", volume: "+8%" },
         folder,
         v.id,
       );
@@ -334,7 +391,7 @@ async function collectJobs(onlyFolders) {
         addJob(
           c.plainJp,
           kanjiSentence,
-          { voiceKey: "nanami", style: null, rate: "-4%" },
+          { voiceKey: "nanami", style: null, rate: "-4%", volume: "+8%" },
           folder,
           c.id,
         );
@@ -346,7 +403,7 @@ async function collectJobs(onlyFolders) {
       addJob(
         e.plainJp,
         kanjiSentence,
-        { voiceKey: "nanami", style: null, rate: "-4%" },
+        { voiceKey: "nanami", style: null, rate: "-4%", volume: "+8%" },
         folder,
         e.id,
       );
@@ -356,8 +413,9 @@ async function collectJobs(onlyFolders) {
       const cast = SPEAKER_VOICE_MAP[k.speaker] ?? {
         voice: "aoi",
         style: null,
-        pitch: "+4%",
+        pitch: "+3%",
         rate: "-2%",
+        volume: "+10%",
       };
       const kanjiSentence = buildKanjiFromSegments(k.segments, k.plainJp);
       addJob(
@@ -368,9 +426,11 @@ async function collectJobs(onlyFolders) {
           style: cast.style,
           rate: cast.rate,
           pitch: cast.pitch,
+          volume: cast.volume,
         },
         folder,
         k.id,
+        true,
       );
     }
 
@@ -380,7 +440,7 @@ async function collectJobs(onlyFolders) {
         addJob(
           ck.baca,
           pickKanjiExampleSpeechText(ck),
-          { voiceKey: "nanami", style: null, rate: "-5%" },
+          { voiceKey: "nanami", style: null, rate: "-5%", volume: "+8%" },
           folder,
           `kanji-${kj.karakter}-${i + 1}`,
         );
@@ -388,12 +448,63 @@ async function collectJobs(onlyFolders) {
     }
   }
 
+  // 3. Dojo Huruf Kana (104 suku kata + contoh kata unik)
+  // Memakai Katakana (cell.k) untuk sintesis suku kata tunggal agar は/へ/を tidak pernah dibaca sebagai partikel!
+  const toSafeSlug = (r) =>
+    String(r)
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-|-$/g, "");
+  const kanaCells = await extractKanaEntries();
+  for (let i = 0; i < kanaCells.length; i++) {
+    const cell = kanaCells[i];
+    const slug = `${String(i + 1).padStart(3, "0")}-${toSafeSlug(cell.r)}`;
+    addJob(
+      [cell.h, cell.k],
+      cell.k,
+      { voiceKey: "nanami", style: null, rate: "-8%", pitch: "+1%", volume: "+12%" },
+      "kana",
+      `s-${slug}`,
+    );
+  }
+  const seenKanaWords = new Set();
+  for (let i = 0; i < kanaCells.length; i++) {
+    const cell = kanaCells[i];
+    const wordKey = normalizeKey(cell.wordJp);
+    if (!wordKey || coveredKeys.has(wordKey) || seenKanaWords.has(wordKey)) continue;
+    seenKanaWords.add(wordKey);
+    const slug = `${String(i + 1).padStart(3, "0")}-${toSafeSlug(cell.r)}`;
+    addJob(
+      wordKey,
+      wordKey,
+      { voiceKey: "nanami", style: null, rate: "-5%", volume: "+10%" },
+      "kana",
+      `w-${slug}`,
+    );
+  }
+
+  // 4. Buku Saku Referensi Wajib JLPT N5 (semua bacaan unik yang belum ada di bab 1-25)
+  const refKeys = await extractReferenceEntries();
+  let refIdx = 0;
+  for (const rawKey of refKeys) {
+    const cleanKey = normalizeKey(rawKey);
+    if (!cleanKey || coveredKeys.has(cleanKey)) continue;
+    refIdx++;
+    addJob(
+      cleanKey,
+      cleanKey,
+      { voiceKey: "nanami", style: null, rate: "-5%", volume: "+10%" },
+      "ref",
+      `r-${String(refIdx).padStart(3, "0")}`,
+    );
+  }
+
   return jobs;
 }
 
 async function main() {
   await loadEnvLocal();
-  const { force, onlyFolders, provider, delayMs } = parseCliArgs();
+  const { force, onlyFolders, onlyKaiwa, provider, delayMs } = parseCliArgs();
 
   const azureKey = process.env.AZURE_SPEECH_KEY?.trim() ?? "";
   const azureRegion = process.env.AZURE_SPEECH_REGION?.trim() ?? "";
@@ -404,19 +515,23 @@ async function main() {
     throw new Error("AZURE_SPEECH_KEY dan AZURE_SPEECH_REGION wajib diisi di .env.local");
   }
 
-  const jobs = await collectJobs(onlyFolders);
-  const scopeLabel = onlyFolders ? ` [${[...onlyFolders].join(", ")}]` : " [semua bab]";
+  const jobs = await collectJobs(onlyFolders, onlyKaiwa);
+  const scopeLabel = onlyKaiwa
+    ? " [khusus Kaiwa]"
+    : onlyFolders
+      ? ` [${[...onlyFolders].join(", ")}]`
+      : " [semua bab + kana + referensi]";
   console.log(
     `Menyiapkan ${jobs.length} klip audio${scopeLabel} · Engine: ${
       useAzure
-        ? `Azure AI Speech (${azureRegion}, 24kHz 96kbps MP3, SSML + Kanji)`
+        ? `Azure AI Speech (${azureRegion}, 24kHz 96kbps MP3, 6-Voice Calibrated SSML)`
         : "Edge TTS Fallback (48kbps)"
     }${force ? " · MODE FORCE OVERWRITE" : ""}`,
   );
 
-  // Muat manifest lama agar mode --only tetap mempertahankan entri bab lainnya
+  // Muat manifest lama bila berjalan dalam mode parsial (--only atau --only-kaiwa)
   let manifest = {};
-  if (onlyFolders) {
+  if (onlyFolders || onlyKaiwa) {
     try {
       manifest = JSON.parse(await fs.readFile(MANIFEST_PATH, "utf8"));
     } catch {
@@ -438,8 +553,7 @@ async function main() {
   let failed = 0;
   let totalChars = 0;
 
-  // Azure Free F0 nyaman dengan jeda ringan agar minim 429; default 150ms bila tidak di-override
-  const effectiveDelay = useAzure ? (delayMs || 150) : delayMs;
+  const effectiveDelay = useAzure ? (delayMs || 140) : delayMs;
 
   for (let i = 0; i < jobs.length; i++) {
     const job = jobs[i];
@@ -463,7 +577,9 @@ async function main() {
           }
         } else {
           const tts =
-            job.voiceKey === "keita" || job.voiceKey === "daichi" ? maleTts : femaleTts;
+            job.voiceKey === "keita" || job.voiceKey === "daichi" || job.voiceKey === "naoki"
+              ? maleTts
+              : femaleTts;
           status = await synthesizeWithEdgeFallback(tts, job);
         }
       }
@@ -472,14 +588,16 @@ async function main() {
       else if (status === "cached") cached++;
 
       if (status === "generated" || status === "cached") {
-        manifest[job.key] = job.relUrl;
+        for (const k of job.keys) {
+          manifest[k] = job.relUrl;
+        }
       }
     } catch (err) {
       failed++;
       console.error(`Gagal [${job.relUrl}]:`, err?.message ?? err);
     }
 
-    if ((i + 1) % 20 === 0 || i === jobs.length - 1) {
+    if ((i + 1) % 25 === 0 || i === jobs.length - 1) {
       console.log(
         `Progres: ${i + 1}/${jobs.length} (baru: ${generated}, cache: ${cached}, gagal: ${failed})`,
       );

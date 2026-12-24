@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import {
+  BookMarked,
   BookOpen,
   Home,
   Languages,
@@ -29,6 +30,7 @@ export function MobileNav({ isLoggedIn, userName, userEmail }: MobileNavProps) {
     { href: "/", label: "Beranda", icon: Home },
     { href: "/bab", label: "Kurikulum 50 Bab", icon: BookOpen },
     { href: "/kana", label: "Dojo Huruf Kana (あ/ア)", icon: Languages },
+    { href: "/referensi", label: "Buku Saku Referensi N5", icon: BookMarked },
     ...(isLoggedIn
       ? [
           { href: "/dashboard", label: "Dashboard Progres", icon: LayoutDashboard },

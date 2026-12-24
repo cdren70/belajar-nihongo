@@ -7,7 +7,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: [
       {
         userAgent: "*",
-        allow: ["/", "/bab", "/kana"],
+        allow: ["/", "/bab", "/kana", "/referensi"],
         disallow: [
           "/dashboard",
           "/pengaturan",
